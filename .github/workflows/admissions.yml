@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: 安装招生简章解析依赖
-        run: python -m pip install pypdf==7.4.2
+        run: python -m pip install -r scraper/requirements-admissions.txt
       - name: 复查官方页面，变化或受阻时提示维护者
         run: python -m scraper.programs.monitor_admissions --live admissions-review
       - name: 归档候选与复查报告

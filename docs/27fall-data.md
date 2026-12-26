@@ -138,10 +138,10 @@ python -m tools.program_mapping
 
 ## 如何复采、识别变化
 
-在仓库根目录运行。HTML 使用标准库，PDF 需要安装文字层解析依赖：
+在仓库根目录运行。HTML 使用标准库。部分公开简章使用 AES 加密或内嵌 CFF 字体；本地回放、Pages 发布和定期复查共用以下 PDF 依赖：
 
 ```bash
-python -m pip install pypdf==7.4.2
+python -m pip install -r scraper/requirements-admissions.txt
 
 # 离线：逐页回放已经归档的官方响应并核对字段
 python -m scraper.programs.monitor_admissions

@@ -420,11 +420,11 @@ CS Rankings 提供的官方院系 URL 优先于未核验的项目入口。若某
 4. 检查生成的 manifest.json、projects.json、sources.json、reviews.json 和 raw/ 中的输入副本。
 5. 重建主库、离线复放证据并运行回归。提交前按[发布规则](docs/DATA_CONTRACT.md#14-发布规则)安装增量校验依赖。
 
-    python -m pip install "jsonschema[format-nongpl]>=4.18,<5" pypdf==7.4.2
+    python -m pip install "jsonschema[format-nongpl]>=4.18,<5" -r scraper/requirements-admissions.txt
     python -m tools.check_schemas --base HEAD
     python -m tools.data_pipeline all --strict
-    python -m scraper.programs.monitor_admissions
     python run_all_tests.py
+    python -m scraper.programs.monitor_admissions
     cd frontend
     npm test
     npm run build

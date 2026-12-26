@@ -166,6 +166,15 @@ class AdmissionMonitorTest(unittest.TestCase):
         page["catalog_href"] = ["/programme/a", "/programme/b"]
         self.assertEqual(monitor.missing_fields(page, self.content + link), ["project.url"])
 
+    def test_rwth_public_pdf_replay(self):
+        """在全库回放前，用亚琛工大的公开简章验证 AES PDF 能读取并匹配学术条件。"""
+        folder = monitor.ROOT / "u_rwth_aachen_university" / "raw"
+        pages = json.loads((folder / "27fall_evidence.json").read_bytes())["pages"]
+        page = next(p for p in pages if p["source_id"] == "src_27_map_rrw6p")
+        self.assertIn("academic", page["markers"])
+        result = monitor.check_page(folder, page)
+        self.assertEqual(result["status"], "matched", result)
+
     def test_pdf_catalogue_replays_uri_annotations(self):
         from pypdf import PdfWriter
         from pypdf.annotations import Link

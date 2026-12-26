@@ -345,9 +345,9 @@ QS、THE、ARWU、U.S. News 和 CS Rankings 各自实现 adapter，统一提供�
 
 ## 14. 发布规则
 
-首次运行增量 Schema 校验时安装依赖。对本地未提交的改动以 HEAD 为基线，PR 改用目标分支的基线提交：
+首次运行增量 Schema 校验和招生证据回放时安装依赖。对本地未提交的改动以 HEAD 为基线，PR 改用目标分支的基线提交：
 
-    python -m pip install "jsonschema[format-nongpl]>=4.18,<5" pypdf==7.4.2
+    python -m pip install "jsonschema[format-nongpl]>=4.18,<5" -r scraper/requirements-admissions.txt
     python -m tools.check_schemas --base HEAD
 
 脚本检查新增、修改或删除的四种原始 JSON。新增包必须满足完整结构；旧包按文件、实体、字段和错误内容

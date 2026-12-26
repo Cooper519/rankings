@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Computer Science",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/computer-science-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_computer-science",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_computer-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +52,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 honours degree in any subject other than computing.",
+            "source_id": "src_27_uk_birmingham_computer-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_computer-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "12780",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_computer-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birm_int",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_computer-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +108,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "School of Computer Science",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +117,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_data-science",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_data-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +153,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 Honours Degree in any subject other than computing.",
+            "source_id": "src_27_uk_birmingham_data-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_data-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "12780",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_data-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_data-science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_data-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +209,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "School of Computer Science",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/artificial-intelligence-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +218,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_artificial-intelligence",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_artificial-intelligence",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +254,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 Honours degree in a numerate discipline.",
+            "source_id": "src_27_uk_birmingham_artificial-intelligence",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_artificial-intelligence",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "12780",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_artificial-intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_artificial-intelligence",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_artificial-intelligence",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +373,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/mechanical-engineering-courses/mechanical-engineering-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,17 +386,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_af7cfa96b619",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_birmingham_w21",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_ukmap_birmingham_w21",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,16 +418,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A 2:1 Honours degree in a relevant subject.",
+            "source_id": "src_ukmap_birmingham_w21",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_birmingham_w21",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。官网现行项目条件，2027 年秋季适用情况待确认。 For this course we require IELTS 6.0 with no less than 5.5 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmap_birmingham_w21",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +443,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +452,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_civil-engineering",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_civil-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +488,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A 2:2 Honours Degree in Civil Engineering or a relevant non-engineering subject",
+            "source_id": "src_27_uk_birmingham_civil-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_civil-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "11790",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_civil-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33750",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_civil-engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_civil-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +544,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "School of Chemical Engineering",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,17 +557,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_af7cfa96b619",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_birmingham_w5",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_ukmap_birmingham_w5",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,16 +589,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A 2:1 Honours degree in a relevant subject.",
+            "source_id": "src_ukmap_birmingham_w5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_birmingham_w5",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。官网现行项目条件，2027 年秋季适用情况待确认。 For this course we require IELTS 6.0 with no less than 5.5 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmap_birmingham_w5",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +614,7 @@
     "name": "MSc Materials Science and Engineering",
     "degree": "MSc",
     "department": "School of Metallurgy and Materials",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/materials-science-and-engineering-courses/materials-science-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +623,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "map_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK and non visa requiring applicants",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_ukmap_birmingham_mse",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmap_birmingham_mse",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,16 +659,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:2 Honours degree or above in engineering/technical subjects (eg, Physics, Chemistry, Materials Science, Engineering, Mathematics or any physical sciences subject).",
+            "source_id": "src_ukmap_birmingham_mse",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_birmingham_mse",
+          "verification_status": "needs_review",
+          "notes": " For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmap_birmingham_mse",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +747,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "School of Chemistry",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemistry-courses/chemistry-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,17 +760,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_af7cfa96b619",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_birmingham_w2",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_ukmap_birmingham_w2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,16 +792,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A 2:1 Honours degree (or the equivalent) in a relevant subject.",
+            "source_id": "src_ukmap_birmingham_w2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_birmingham_w2",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。官网现行项目条件，2027 年秋季适用情况待确认。 For this course we require IELTS 6.0 with no less than 5.5 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmap_birmingham_w2",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +943,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "School of Mathematics",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/mathematics-courses/statistics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +952,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_statistics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_statistics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +988,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A 2:1 Honours Degree in Mathematics and/or Statistics or a programme with advanced mathematical and/or statistical components.",
+            "source_id": "src_27_uk_birmingham_statistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_statistics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.0 with no less than 5.5 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "11790",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "31500",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_statistics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1044,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "School of Psychology",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/psychology-courses/psychology-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1053,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_psychology",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_psychology",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1089,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A minimum of a 2:1 or equivalent in Psychology or a related discipline",
+            "source_id": "src_27_uk_birmingham_psychology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_psychology",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "11790",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_psychology",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "32580",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_psychology",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_psychology",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1145,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/economics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1154,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_economics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_economics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,17 +1190,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "Honours degree (2:1 or higher) or postgraduate diploma",
+            "source_id": "src_27_uk_birmingham_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_economics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "15480",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "32580",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_economics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1246,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Birmingham Business School",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,21 +1255,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_mba",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_mba",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,17 +1291,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 Honours degree plus 3+ years' professional experience",
+            "source_id": "src_27_uk_birmingham_mba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_mba",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "40410",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_mba",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "40410",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_mba",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_mba",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1410,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Birmingham Business School",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/management-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1419,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_management",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1455,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "Honours degree (2:1 or higher) or postgraduate diploma",
+            "source_id": "src_27_uk_birmingham_management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18360",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_management",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34830",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_management",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1511,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Birmingham Business School",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/marketing-courses/marketing-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1520,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_marketing",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_marketing",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1556,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "Honours degree (2:1 or higher) or postgraduate diploma",
+            "source_id": "src_27_uk_birmingham_marketing",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_marketing",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18360",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_marketing",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34830",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_marketing",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_marketing",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1675,7 @@
     "name": "MSc Human Resource Management",
     "degree": "MSc",
     "department": "Birmingham Business School",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/human-resource-management-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1684,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_human-resource-management",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_human-resource-management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,17 +1720,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "Honours degree (2:1 or higher) or postgraduate diploma",
+            "source_id": "src_27_uk_birmingham_human-resource-management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_human-resource-management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18360",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_human-resource-management",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34830",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_human-resource-management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_human-resource-management",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1776,7 @@
     "name": "MSc International Business",
     "degree": "MSc",
     "department": "Birmingham Business School",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +1785,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_international-business",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_international-business",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,17 +1821,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "Honours degree (2:1 or higher) or postgraduate diploma",
+            "source_id": "src_27_uk_birmingham_international-business",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_international-business",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18360",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_international-business",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34830",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_international-business",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_international-business",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1393,7 +1877,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Birmingham Law School",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/law-courses/general-law-llm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,21 +1886,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_af7cfa96b619",
+            "applicant_group": "英国申请人或无须签证者",
+            "round": "额满可能提前关闭",
+            "source_id": "src_ukmore_birmingham_lawg",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_birmingham_lawg",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,16 +1922,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "You should have (or be predicted to get) a 2:1 Honours degree in Law or an allied subject (such as Politics, Business, Economics, Philosophy or Criminology) OR an equivalent qualification from a recognised institution.",
+            "source_id": "src_ukmore_birmingham_lawg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_birmingham_lawg",
+          "verification_status": "needs_review",
+          "notes": "官网名称 General Law LLM。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmore_birmingham_lawg",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1947,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "School of Education",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/teacher-education-courses/education-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1956,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_af7cfa96b619",
+            "applicant_group": "英国申请人或无须签证者",
+            "round": "额满可能提前关闭",
+            "source_id": "src_ukmore_birmingham_edu",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_birmingham_edu",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,16 +1992,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "A 2:1 or above (or international equivalent) Bachelor's degree is required. Applicants without a 2:1 are welcome to apply, but should have a degree and a minimum of three years relevant professional experience post degree, in an education-focused setting.",
+            "source_id": "src_ukmore_birmingham_edu",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_birmingham_edu",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmore_birmingham_edu",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +2080,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/history-and-heritage-courses/history-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,21 +2089,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_history",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_history",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,17 +2125,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 Honours degree",
+            "source_id": "src_27_uk_birmingham_history",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_history",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "11790",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_history",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "28080",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_history",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_history",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2181,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/philosophy-courses/philosophy-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,21 +2190,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_philosophy",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_birmingham_philosophy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2226,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 Honours degree in Philosophy or a relevant subject",
+            "source_id": "src_27_uk_birmingham_philosophy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_philosophy",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to: 项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "11790",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_philosophy",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "28080",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_philosophy",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_philosophy",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +2282,7 @@
     "name": "MA Politics",
     "degree": "MA",
     "department": "Department of Political Science and International Studies",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/politics-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,13 +2291,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "英国及无需签证的申请人",
             "round": null,
-            "source_id": "src_af7cfa96b619",
+            "source_id": "src_27_uk_birmingham_politics",
             "verification_status": "needs_review"
           }
         ],
@@ -1747,17 +2322,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "Honours degree (2:1) or equivalent",
+            "source_id": "src_27_uk_birmingham_politics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_birmingham_politics",
+          "verification_status": "needs_review",
+          "notes": "项目满额即关闭。学校公布的大部分海外申请人常规日期为 2027-07-02；因项目可能另定，需签证者须向项目确认。"
         },
-        "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "11790",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK/Ireland",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_birmingham_politics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "29070",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_bint_politics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_birmingham_politics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通常要求成绩单，在读可交阶段成绩单",
+          "通常需学术推荐信",
+          "适用者：英语考试证明",
+          "个人陈述：校方建议约 5,000 个字符，按项目要求调整"
+        ],
+        "material_source_id": "src_27_uk_birm_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1771,7 +2378,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Department of Social Policy, Sociology and Criminology",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/social-policy-and-social-work-courses/sociology-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,21 +2387,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_af7cfa96b619",
+            "applicant_group": "英国申请人或无须签证者",
+            "round": "额满可能提前关闭",
+            "source_id": "src_ukmore_birmingham_soc",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_birmingham_soc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,16 +2423,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "For entry onto this programme you will normally have an undergraduate degree of at least a 2:1 in a relevant subject. Applicants are required to offer a relevant degree subject, and we will consider the following subjects: social policy, sociology, criminology, cultural studies, politics, international relations, generic social science degrees, a business-related subject, human/social geography, media studies, art history, history and philosophy. Applicants with a 2:2 degree classification will be considered on a case-by-case basis, if you have extensive related work experience.",
+            "source_id": "src_ukmore_birmingham_soc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_birmingham_soc",
+          "verification_status": "needs_review",
+          "notes": "官网两处均要求 IELTS 总分 6.5，但单项最低要求分别为 6.0 和 6.5；请向院系确认。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：International applicants will be required to hold an IELTs 6.5 with no less than 6.0 in each band or equivalent qualification. For this course we require IELTS 6.5 with no less than 6.5 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmore_birmingham_soc",
         "verification_status": "needs_review"
       }
     ],
@@ -1834,7 +2448,7 @@
     "name": "MA Social Work",
     "degree": "MA",
     "department": "Department of Social Work and Social Care",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/social-policy-and-social-work-courses/social-work-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1843,21 +2457,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_af7cfa96b619",
+            "applicant_group": "英国申请人或无须签证者",
+            "round": "额满可能提前关闭",
+            "source_id": "src_ukmore_birmingham_social",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_ukmore_birmingham_social",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1873,17 +2493,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "2:1 Honours Degree (or international equivalent) in any subject, and 3 months (minimum 400 hours) of full-time work experience in a social care setting, either in a paid of voluntary capacity. Applicants with a 2:2 degree classification may be considered on a case-by-case basis. GCSE Mathematics and English at grade C/4 or certificated equivalent level two numeracy and literacy qualification A minimum of 3 months' related practice-based experience. This can be in a variety of fields and does not have to be in a social work setting. Personal experience may count towards your practice-based experience but it is important that you are able to evidence some practice-based experience alongside this. This must show a sustained commitment, evidenced by a practice-based reference. Please note that work experience is not considered in lieu of meeting the academic entry requirements. You will be required to meet the practice element in addition to meeting the academic criteria. If your qualifications differ from those listed here, please contact the central Admissions team for guidance. Shortlisted applicants will be required to read a short academic text and complete a written test on their understanding of general issues related to social work. Applicants will then complete an interview with a member of academic staff. Selected applicants will be required to complete an Enhanced Disclosure and Barring Service (DBS) check and Declaration of Suitability for Social Work form before registration on the programme.",
+            "source_id": "src_ukmore_birmingham_social",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_birmingham_social",
+          "verification_status": "needs_review",
+          "notes": "通过 UCAS 申请。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：For this course we require IELTS 7.0 with no less than 6.5 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_birmingham_social",
+        "verification_status": "needs_review",
+        "material_source_id": "src_ukmore_birmingham_social",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "学术推荐信（确认符合学术要求）",
+          "个人陈述，说明相关经历与社会工作志向",
+          "社会照护实习或工作推荐信",
+          "录取后注册前：增强版 DBS 审查及专业适任声明"
+        ]
       }
     ],
     "status": "active",
@@ -2149,7 +2778,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Institute of Applied Health Research",
-    "official_url": "https://www.birmingham.ac.uk/",
+    "official_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/public-health-mph",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2158,21 +2787,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-27",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_af7cfa96b619",
+            "applicant_group": "英国申请人或无须签证者",
+            "round": "额满可能提前关闭",
+            "source_id": "src_ukmore_birmingham_mph",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_af7cfa96b619",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_birmingham_mph",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2188,16 +2823,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_af7cfa96b619",
+            "status": "required",
+            "description": "You should have or expect to obtain a 2:1 undergraduate Honours degree in a subject relevant to public health, including most biological sciences. Applicants with a 2:2 degree plus relevant work experience may be considered.",
+            "source_id": "src_ukmore_birmingham_mph",
             "verification_status": "needs_review"
           },
-          "source_id": "src_af7cfa96b619",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_birmingham_mph",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to:"
         },
         "fees": [],
-        "source_id": "src_af7cfa96b619",
+        "source_id": "src_ukmore_birmingham_mph",
         "verification_status": "needs_review"
       }
     ],

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_universitat_politecnica_de_valencia",
+  "captured_at": "2026-12-26T02:37:34+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_universitat_politecnica_de_valencia_main_muemisaci_erasmus_mundus_master_degree_in_engineering_for_environmental_sustaina",
+    "u_universitat_politecnica_de_valencia_main_muemisaci"
+  ],
+  "issues": [
+    "仅使用项目独立录取条件页，非目标年度学费及开学日不录入。",
+    "MUEMISACI 是官网使用的项目代码。"
+  ],
+  "pages": [
+    {
+      "url": "https://www.upv.es/estudios/master/muemisaci/en/admission/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T02:37:34+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "requested_url": "https://www.upv.es/estudios/master/muemisaci/en/admission/",
+      "source_id": "src_27_south_vp_ad",
+      "title": "Admission | MUEMISACI | UPV",
+      "content_hash": "sha256:32956607eda840a3f750cdd9d06c83bfdb11ef4570633eaab8d4be04f76b041e",
+      "raw_file": "27fall/src_27_south_vp_ad.html.gz",
+      "anchor": "",
+      "locator": "MUEMISACI / Admission requirements",
+      "markers": {
+        "academic": [
+          "university degree of at least 180 ECTS in Civil and/or Environmental Engineering or a related field",
+          "minimum English level of B2"
+        ],
+        "materials": [
+          "identification, CV, academic transcript, degree, English test, motivation letter and references"
+        ]
+      },
+      "text_snippet": "university degree of at least 180 ECTS in Civil and/or Environmental Engineering or a related field · minimum English level of B2 · identification, CV, academic transcript, degree, English test, motivation letter and references",
+      "class": "official_admission"
+    }
+  ]
+}

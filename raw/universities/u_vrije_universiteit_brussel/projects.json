@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-applied-sciences-and-engineering-computer-science/master-applied-sciences-and-engineering-computer-science-admission-enrolment",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,55 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），在比利时有效居留者按 EEA 组",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民或居住在比利时且有有效居留的非 EEA 公民",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历新申请；在比利时取得的欧洲或国际文凭按外国学历处理",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起 4.5（单项 ≥4）；此前 79（单项 ≥18）"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +80,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "计算机科学或同等学术本科，逐案评审。入学凭据若来自 EEA、瑞士、英国以外国家，必须交 GRE 数学成绩；ETS 送分并在筛选表上传 PDF，无硬性最低分。",
+            "source_id": "src_bnl27_vub_cs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_vub_cs",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl27_vub_cs",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证双面或护照",
+          "证件照",
+          "高等教育文凭（应届可交指定在读证明）",
+          "官方成绩单，必要时附认证译件",
+          "语言证明（适用时）",
+          "动机信（建议 1 页 A4）",
+          "推荐信两封（按项目要求）",
+          "中国公民另核 CHSI 与录取后 APS 要求"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +117,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-applied-informatics-artificial-intelligence-data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,47 +126,90 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0；VUB 英语授课常规硕士，其他豁免另核）"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1493_adm",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1493",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "仅应用信息学硕士 AI 与数据科学方向：计算机、信息学、软件工程、人工智能或同等学术本科。准入学位来自 EEA、瑞士与英国以外者，须交 GRE 数学成绩。",
+            "source_id": "src_bnlm_mapvub1_1493_adm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub1_1493_adm",
+          "verification_status": "needs_review",
+          "notes": "仅限指定方向和筛选路径。非直入资格及豁免须由学院复核。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub1_1493",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）",
+          "受邀后三周内完成筛选表；准入学位来自 EEA、瑞士及英国以外者须提交 GRE 数学部分，由 ETS 送至 6345 并上传成绩 PDF"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +223,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-electrical-engineering/master-electrical-engineering-admission-enrolment",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,17 +236,27 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_48eaac289c59",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（项目页；单项要求另核）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 79（新版另核）"
+              }
+            ],
+            "source_id": "src_bnl27_v_electrical-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,16 +272,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "工程科学本科至少 3 年或 180 ECTS，整体达到 B 或 GPA 3/4，数学至少 20 ECTS 且达到 B，其他基础科学至少 15 ECTS。经 ULB 申请，不走 VUB 常规入口。",
+            "source_id": "src_bnl27_v_electrical-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_v_electrical-engineering",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
+        "source_id": "src_bnl27_v_electrical-engineering",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +360,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-biomedical-engineering/master-biomedical-engineering-admission-enrolment",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +369,55 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），在比利时有效居留者按 EEA 组",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民或居住在比利时且有有效居留的非 EEA 公民",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历新申请；在比利时取得的欧洲或国际文凭按外国学历处理",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（项目页；单项要求另核）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 79（新版另核）"
+              }
+            ],
+            "source_id": "src_bnl27_v_biomedical-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +433,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "生物医学工程方向的工程学术本科可直入；其他工程、精确或应用科学本科逐案评估，可能需先修课程。须交 GRE 数学成绩，EEA 高校学位可豁免。",
+            "source_id": "src_bnl27_v_biomedical-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_v_biomedical-engineering",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl27_v_biomedical-engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证双面或护照",
+          "证件照",
+          "高等教育文凭（应届可交指定在读证明）",
+          "官方成绩单，必要时附认证译件",
+          "语言证明（适用时）",
+          "动机信（建议 1 页 A4）",
+          "推荐信两封（按项目要求）",
+          "中国公民另核 CHSI 与录取后 APS 要求"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +470,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-physics-and-astronomy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,47 +479,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0；VUB 英语授课常规硕士，其他豁免另核）"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1426",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1426",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "仅物理与天文学：弗拉芒物理或物理与天文学本科；其他理学、应用科学、生命科学或非弗拉芒学历按学业与技能逐案审查。",
+            "source_id": "src_bnlm_mapvub1_1426_adm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub1_1426_adm",
+          "verification_status": "needs_review",
+          "notes": "仅限指定方向和筛选路径。非直入资格及豁免须由学院复核。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub1_1426",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +575,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-chemistry/master-chemistry-admission-enrolment",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +584,55 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），在比利时有效居留者按 EEA 组",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民或居住在比利时且有有效居留的非 EEA 公民",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历新申请；在比利时取得的欧洲或国际文凭按外国学历处理",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起 4.5（单项 ≥4）；此前 79（单项 ≥18）"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +648,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "理学、应用科学、生命科学等本科，成绩须相当于二等一或以上（总评大于 70%），本科论文占至少 6% 学分；各方向另有化学课程要求。",
+            "source_id": "src_bnl27_v_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_v_chemistry",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl27_v_chemistry",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证双面或护照",
+          "证件照",
+          "高等教育文凭（应届可交指定在读证明）",
+          "官方成绩单，必要时附认证译件",
+          "语言证明（适用时）",
+          "动机信（建议 1 页 A4）",
+          "推荐信两封（按项目要求）",
+          "中国公民另核 CHSI 与录取后 APS 要求"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +685,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-biology/master-biology-admission-enrolment",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +694,55 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），在比利时有效居留者按 EEA 组",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民或居住在比利时且有有效居留的非 EEA 公民",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历新申请；在比利时取得的欧洲或国际文凭按外国学历处理",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起 4.5（单项 ≥4）；此前 79（单项 ≥18）"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +758,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "非弗拉芒理学、应用科学或生命科学学术本科，按科学能力和技能评审。不含 TROPIMUNDO。",
+            "source_id": "src_bnl27_v_biology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_v_biology",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl27_v_biology",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证双面或护照",
+          "证件照",
+          "高等教育文凭（应届可交指定在读证明）",
+          "官方成绩单，必要时附认证译件",
+          "语言证明（适用时）",
+          "动机信（建议 1 页 A4）",
+          "推荐信两封（按项目要求）",
+          "中国公民另核 CHSI 与录取后 APS 要求"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +795,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/wiskunde-en-data-science/programma/master/master-science-wiskunde-fundamentele-wiskunde",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,47 +804,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_4038",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_4038",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_4038",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_4038",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of science wiskunde: fundamentele wiskunde。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_4038",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +900,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economic and Social Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/toegepaste-economische-wetenschappen/programma/master/master-tew",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,47 +909,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3898",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3898",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3898",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_3898",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master TEW。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_3898",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +1005,7 @@
     "name": "MSc Business",
     "degree": "MSc",
     "department": "Faculty of Economic and Social Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/studying-vub/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-international-business",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,47 +1014,92 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_visa",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_visa",
+            "round": "外国学历、须学生签证",
+            "source_id": "src_bnlm_mapvub1_1438_adm",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_no_visa",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_no_visa",
+            "round": "外国学历、无需学生签证",
+            "source_id": "src_bnlm_mapvub1_1438_adm",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历",
+            "source_id": "src_bnlm_mapvub1_1438_adm",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5，单项 6.0（接受 One Skill Retake）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 79、单项 18；此日起 4.5、单项 4；不接受拼分"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1438",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1438",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "仅 International Business 方向，需筛选路径：工商管理、国际商务、商业经济学或相近学术本科，法律 6 ECTS、管理 24、经济学 15、定量方法 24；一般要求 GPA 3/4 或 70%。",
+            "source_id": "src_bnlm_mapvub1_1438_adm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub1_1438_adm",
+          "verification_status": "needs_review",
+          "notes": "仅限指定方向和筛选路径。非直入资格及豁免须由学院复核。学位和成绩单需涵盖全部高等教育；英语成绩按校级非豁免要求。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub1_1438",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1113,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/rechten/programma/master/master-rechten-law-and-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,47 +1122,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3924",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3924",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3924",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_3924",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Rechten law and technology。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_3924",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1344,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Faculty of Psychology and Educational Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/psychologie/programma/master/master-klinische-psychologie",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,47 +1353,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3915",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3915",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3915",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_3915",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master klinische psychologie。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_3915",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1449,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Faculty of Economic and Social Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/sociologie/programma/master/master-sociologie",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,47 +1458,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3889",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3889",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3889",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_3889",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Sociologie。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_3889",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1554,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Economic and Social Sciences",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/en/studying-vub/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-political-science-european-and-international-governance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,47 +1563,92 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_visa",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_visa",
+            "round": "外国学历、须学生签证",
+            "source_id": "src_bnlm_mapvub1_1442_adm",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_no_visa",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_no_visa",
+            "round": "外国学历、无需学生签证",
+            "source_id": "src_bnlm_mapvub1_1442_adm",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历",
+            "source_id": "src_bnlm_mapvub1_1442_adm",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5，单项 6.0（接受 One Skill Retake）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 79、单项 18；此日起 4.5、单项 4；不接受拼分"
+              }
+            ],
+            "source_id": "src_bnl27_vublang",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1442",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub1_1442",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_48eaac289c59",
+            "status": "required",
+            "description": "仅欧洲与国际治理方向，需筛选路径：政治学、国际关系或欧盟研究本科，或在相关领域修满 30 学分。一般要求 GPA 3/4 或 70%。",
+            "source_id": "src_bnlm_mapvub1_1442_adm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub1_1442_adm",
+          "verification_status": "needs_review",
+          "notes": "仅限指定方向和筛选路径。非直入资格及豁免须由学院复核。学位和成绩单需涵盖全部高等教育；英语成绩按校级非豁免要求。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub1_1442",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1662,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Arts and Philosophy",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/geschiedenis/programma/master/master-in-de-geschiedenis",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,47 +1671,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3950",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3950",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_3950",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_3950",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master in de Geschiedenis。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_3950",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1767,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Arts and Philosophy",
-    "official_url": "https://www.vub.be/en",
+    "official_url": "https://www.vub.be/nl/studeren-aan-de-vub/alle-opleidingen/bachelor-en-masteropleidingen-aan-de-vub/wijsbegeerte-en-moraalwetenschappen/programma/master/master-wijsbegeerte-en-moraalwetenschappen-0",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,47 +1776,89 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_foreign_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_48eaac289c59",
+            "applicant_group": "foreign_non_eea",
+            "round": "外国学历、非 EEA 公民（含英国），居比且持有效居留许可者按 EEA 日期",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_foreign_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "foreign_eea",
+            "round": "外国学历、EEA 公民及居比且持有效居留许可者",
+            "source_id": "src_bnl27_vubwhen",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_belgian_degree",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-23",
+            "date_end": null,
+            "applicant_group": "belgian_degree",
+            "round": "比利时学历，欧洲与国际文凭另按外国学历程序",
+            "source_id": "src_bnl27_vubwhen",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_48eaac289c59",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（荷兰语授课校级线；亦可 NT2 II，首次注册时考试证书不超过 5 年）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_vubnl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_4009",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_4009",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_48eaac289c59",
+            "source_id": "src_bnlm_mapvub3_4009",
             "verification_status": "needs_review"
           },
-          "source_id": "src_48eaac289c59",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapvub3_4009",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Wijsbegeerte en Moraalwetenschappen。适用于 2027/28 VUB 常规硕士；不含 Bruface、治理学院、城市研究及研究生证书等独立招生路径。校级语言证明仅适用于须提交成绩者，既有荷语学历等替代途径与院系加严条件见官网。VUB 校级申请材料另有国别说明：中国公民可用毕业证与学位证 CHSI 验证报告替代普通学位材料；APS 在录取后要求，不作为申请阶段上传项。"
         },
         "fees": [],
-        "source_id": "src_48eaac289c59",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapvub3_4009",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_vubdoc",
+        "materials": [
+          "身份证正反面或护照",
+          "近期学生证照片",
+          "高等教育学位证（毕业年可交校方签发的在读、预计毕业日期及学位名称证明）",
+          "正式签章或可数字验证的成绩单；学位和成绩原文非英、荷、法、德语须附认证翻译",
+          "语言能力证明（如适用）",
+          "动机信（建议一页 A4）",
+          "推荐信两封（以该专业是否要求为准）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

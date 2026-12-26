@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "CS",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/computer-science-cmsc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -17,26 +17,44 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "award27_1",
+            "date_type": "exact",
+            "date": "2026-12-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
-            "verification_status": "needs_review"
+            "round": "本地及国际申请人",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_cs"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x7",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +64,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "须有扎实的数学及理论计算机科学基础。硕士申请不要求 GRE 普通考试、专项考试或写作样本。",
+            "source_id": "src_27_mapus_p7x7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x7",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历"
+        ],
+        "material_source_id": "src_27_mapus_p7x7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +97,7 @@
     "name": "MS ECE",
     "degree": "MS",
     "department": "ECE",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/electrical-computer-engineering-enee/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,27 +106,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x10_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-26",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x10",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x10_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-26",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x10",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x10",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -109,17 +165,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "电气、计算机工程或相关专业本科，总评至少 B+，特别情况可放宽。",
+            "source_id": "src_27_mapus_p7x10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x10",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x10",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "写作样本（可选）"
+        ],
+        "material_source_id": "src_27_mapus_p7x10",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +199,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "ME",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/mechanical-engineering-enme/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,27 +208,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x15_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x15_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x15",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x15",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -172,17 +267,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "机械工程学士或合适的技术背景，可能需要补修本科课程。",
+            "source_id": "src_27_mapus_p7x15",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x15",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x15",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "研究或工作经历说明、写作样本（可选）"
+        ],
+        "material_source_id": "src_27_mapus_p7x15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +301,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "CEE",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/civil-environmental-engineering-ence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,27 +310,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x6_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x6",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x6_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-02",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x6",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x6",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -235,17 +369,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "认可高校学士，通常为工程、物理科学、数学等定量学科；跨专业可个案评估、补课。硕士最低 GPA 3.0，其他表现突出者可能获暂准录取。",
+            "source_id": "src_27_mapus_p7x6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x6",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 秋季资助优先日期通常为 1 月 15 日，未标年份。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x6",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历"
+        ],
+        "material_source_id": "src_27_mapus_p7x6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +402,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "ChBE",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/chemical-engineering-ench/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,14 +424,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x4",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -303,12 +463,22 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x4",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 目录的秋季截止栏未直接注明 2027 秋季，未推算申请日期。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x4",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "写作样本、研究或工作经历说明（硕士可选）"
+        ],
+        "material_source_id": "src_27_mapus_p7x4",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +492,7 @@
     "name": "MS Bioengineering",
     "degree": "MS",
     "department": "BioE",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/bioengineering-bioe/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,27 +501,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x2_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x2_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x2",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -361,17 +560,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "认可高校科学或工程类学士；入学前须完成微积分 I、II、III 和微分方程。",
+            "source_id": "src_27_mapus_p7x2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x2",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x2",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "个人经历陈述（可选）"
+        ],
+        "material_source_id": "src_27_mapus_p7x2",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +594,7 @@
     "name": "MS Materials Science",
     "degree": "MS",
     "department": "MSE",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/materials-science-engineering-enma/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,14 +616,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x13",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -424,17 +650,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "须持认可的科学或工程类学士学位。",
+            "source_id": "src_27_mapus_p7x13",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x13",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 目录的秋季截止栏未直接注明 2027 秋季，未推算申请日期。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x13",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "研究或工作经历说明"
+        ],
+        "material_source_id": "src_27_mapus_p7x13",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +684,7 @@
     "name": "MS Aerospace Engineering",
     "degree": "MS",
     "department": "AE",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/aerospace-engineering-enae/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,27 +693,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x0_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-02",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x0_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-12",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x0",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -487,17 +752,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "航空航天工程或相近领域理学学士，建议 GPA 达到 3.2/4.0。成绩略低者如能提供其他突出成果，可获有条件录取。",
+            "source_id": "src_27_mapus_p7x0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x0",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 申请资助强烈建议提供 GRE。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x0",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "研究或工作经历说明",
+          "写作样本与 PDF 作品集（可选）"
+        ],
+        "material_source_id": "src_27_mapus_p7x0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +787,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Physics",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/physics-phys/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +809,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -555,12 +848,22 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x17",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 物理 GRE 专项可选。通常期望学过中级力学、电磁学、物理光学、量子物理和热力学。 目录的秋季截止栏未直接注明 2027 秋季，未推算申请日期。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x17",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "补充申请"
+        ],
+        "material_source_id": "src_27_mapus_p7x17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +877,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Chemistry",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/chemistry-chem/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -618,11 +921,12 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x5",
+          "verification_status": "needs_review",
+          "notes": "化学专业的介绍以博士录取为主，尚未确认独立招收硕士。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
+        "source_id": "src_27_mapus_p7x5",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +941,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "Biology",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/biological-sciences-bisi/biological-sciences-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -681,11 +985,12 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_cru_umdb",
+          "verification_status": "needs_review",
+          "notes": "2026/27 校方目录：生物科学 BISI 的 MS 不单独录取，限攻读博士过程中取得。论文或非论文路径均为 30 学分，不是硕士招生门槛。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
+        "source_id": "src_map27_cru_umdb",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +1194,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Econ",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/economics-econ/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -933,11 +1238,12 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x8",
+          "verification_status": "needs_review",
+          "notes": "经济学 MA 为攻读博士期间可取得的学位，非独立硕士申请。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
+        "source_id": "src_27_mapus_p7x8",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1258,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "English",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/english-language-literature-engl/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -974,14 +1280,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_mapus_p7x11",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -991,17 +1314,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "英语专业课 GPA 应达到 3.5，并具备 24 学分高阶英语课程。",
+            "source_id": "src_27_mapus_p7x11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x11",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 目录的秋季截止栏未直接注明 2027 秋季，未推算申请日期。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x11",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "学术简历",
+          "附参考文献的批评性写作样本一份（约 12–20 页）"
+        ],
+        "material_source_id": "src_27_mapus_p7x11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1348,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Smith",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/business-administration-fmba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1357,39 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x3_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1059,12 +1410,21 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x3",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 全日制两年制 MBA，须提交 GMAT 或 GRE 其一，符合条件可豁免。目录国际生秋季截止栏为 N/A。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x3",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请短文",
+          "成绩单",
+          "两封推荐信",
+          "简历"
+        ],
+        "material_source_id": "src_27_mapus_p7x3",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1627,7 @@
     "name": "MPH",
     "degree": "MPH",
     "department": "Public Health",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://sph.umd.edu/academics/masters-degrees/mph-master-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,27 +1636,78 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_fgusa_f7adg_19_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "international",
+            "round": "线下 MPH 七个方向最终截止",
+            "source_id": "src_27_fgusa_f7adg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_fgusa_f7adg_19_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-02",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "线下 MPH 七个方向最终截止",
+            "source_id": "src_27_fgusa_f7adg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_fgusa_f7adg_19_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-14",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "线上行为与社区健康、全球环境与职业健康、健康素养与公共卫生传播",
+            "source_id": "src_27_fgusa_f7adg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_fgusa_f7adg_19_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-14",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "线上公共卫生实践与政策（仅限在美学生）",
+            "source_id": "src_27_fgusa_f7adg",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_27_fgusa_f7adg",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1306,17 +1717,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "已获或正在攻读四年制学士学位，GPA 至少 3.0；MPH 还须至少一门本科数学或统计学课程。",
+            "source_id": "src_27_fgusa_f7adg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fgusa_f7mph",
+          "verification_status": "needs_review",
+          "notes": "马里兰大学帕克分校 MPH 共 45 学分。线下各方向与线上各方向分别按官网 2027 秋选项卡最终截止日登记，须在截止日前完成提交和验证。 线下限行为与社区健康、生物统计、环境卫生、流行病学、医疗管理、健康公平、卫生政策分析与评估。每周期仅申请一个方向；线上签证限制见原文。不适用 MCP-MPH。 极少数情况可经项目委员会提请研究生院批准 GPA 豁免。 仅列校级英语直接入学分数；符合指定学历豁免者除外，单项下限和附加英语课程录取另见要求页。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fgusa_f7mph",
+        "verification_status": "needs_review",
+        "materials": [
+          "适用方向须同时完成 SOPHAS 与 UMD 补充申请",
+          "全部就读院校成绩单",
+          "三封推荐信",
+          "PDF 简历及目的陈述",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_fgusa_f7adg",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1751,7 @@
     "name": "MEd",
     "degree": "MEd",
     "department": "Education",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://education.umd.edu/academics/programs/masters/human-development-med",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1357,9 +1778,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec639c4d8203",
+            "source_id": "src_map27_pru_mdmed",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1369,17 +1790,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "须提供定量分析能力证明，说明相关数学、统计、软件使用或研究经历。",
+            "source_id": "src_map27_pru_mdmed",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_pru_mdmed",
+          "verification_status": "needs_review",
+          "notes": "仅校内全日制人类发展方向，30 学分。招生页标秋季入学及 2026 年 12 月 1 日截止，未标入学年份。建议申请前联系拟任导师。GRE 可选，不计入录取标准。不要求写作样本。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_pru_mdmed",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述，说明拟合作导师",
+          "成绩单",
+          "适用时提交 TOEFL、IELTS 或 PTE",
+          "三封推荐信",
+          "简历",
+          "200 至 300 词定量或分析能力短答"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_pru_mddead"
       }
     ],
     "status": "active",
@@ -1456,7 +1888,7 @@
     "name": "MA Journalism",
     "degree": "MA",
     "department": "Journalism",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/journalism-jour/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1897,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x12_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x12",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x12_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x12",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +1956,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec639c4d8203",
+            "status": "required",
+            "description": "认可高校学士，无须新闻学本科背景或从业经历。",
+            "source_id": "src_27_mapus_p7x12",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x12",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。 新闻学 MA 的材料清单标 GRE 可选，但同页正文称必须参加，提交前请向院系确认。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x12",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "三封推荐信",
+          "简历",
+          "三份写作样本",
+          "PDF 作品集、补充申请及研究或工作经历说明（可选）"
+        ],
+        "material_source_id": "src_27_mapus_p7x12",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +1991,7 @@
     "name": "MPP",
     "degree": "MPP",
     "department": "Public Policy",
-    "official_url": "https://www.umd.edu/",
+    "official_url": "https://academiccatalog.umd.edu/graduate/programs/public-policy-mapo/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,21 +2000,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p7x20_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec639c4d8203",
+            "applicant_group": "domestic",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x20",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p7x20_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-12",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季硕士申请截止",
+            "source_id": "src_27_mapus_p7x20",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec639c4d8203",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前，直接入学）",
+                "min_score": "96"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起，直接入学）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS Academic（直接入学）",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE Academic（直接入学）",
+                "min_score": "68"
+              }
+            ],
+            "source_id": "src_27_mapus_s7e",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1563,12 +2064,22 @@
             "source_id": "src_ec639c4d8203",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec639c4d8203",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p7x20",
+          "verification_status": "needs_review",
+          "notes": "英语为研究生院直接入学门槛。按读、听、说、写，托福旧制单项 26/24/22/24，新制 5/5/4.5/5，雅思 7/7/6.5/7；PTE 写作 68。持美国地区认证院校或校方名单内英语国家认可院校学位可免试。附加英语课程录取标准另计。"
         },
         "fees": [],
-        "source_id": "src_ec639c4d8203",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p7x20",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "成绩单",
+          "两封推荐信",
+          "简历",
+          "补充申请"
+        ],
+        "material_source_id": "src_27_mapus_p7x20",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

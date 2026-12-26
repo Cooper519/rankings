@@ -1,4 +1,5 @@
-import { createContext, useCallback, useContext, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
+import { useLocation } from 'react-router-dom'
 import UniversityDrawer from '../components/UniversityDrawer'
 
 interface DrawerCtx {
@@ -15,6 +16,8 @@ export function DrawerProvider({ children }: { children: ReactNode }) {
   const [id, setId] = useState<string | null>(null)
   const open = useCallback((universityId: string) => setId(universityId), [])
   const close = useCallback(() => setId(null), [])
+  const location = useLocation()
+  useEffect(close, [location,close])
   return (
     <Ctx.Provider value={{ open, close }}>
       {children}

@@ -79,22 +79,56 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyushu_main_ee_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-05-08",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "电气与电子工程·全球硕士课程 · 特别选拔",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_ee_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-05-14",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "电气与电子工程·全球硕士课程 · 特别选拔",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_ee_27fall_application_open_2",
+            "event": "application_open",
+            "date": "2026-07-01",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "电气与电子工程·全球硕士课程 · 一般选拔",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_ee_27fall_application_deadline_2",
+            "event": "application_deadline",
+            "date": "2026-07-09",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "电气与电子工程·全球硕士课程 · 一般选拔",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +143,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "至 2027-09-30 满足学历资格路径之一，如完成 16 年正规教育、大学毕业或取得同等学士学位。须提前与拟申请导师联系。境外大学本科毕业或应届生原则上须于 2026-04-26 23:00 前提交 PSD 预评估并在申请前获准，指定在读研究生及 MEXT 学生例外。",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kyuisee_alias",
+          "verification_status": "extracted",
+          "notes": "电气与电子工程·全球硕士课程。英语考试可选 TOEIC 听读、TOEFL iBT 或 IELTS，须在一般选拔申请截止日之前两年内取得。一般选拔为笔试，特别选拔另有口试评选。"
         },
-        "fees": [],
-        "source_id": "src_32765f4691a3",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kyushu_main_ee_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "condition": "电气与电子工程·全球硕士课程；按简章列示，最终金额可能调整。",
+            "applicant_group": "all",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_kyushu_main_ee_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "condition": "电气与电子工程·全球硕士课程；按简章列示，最终金额可能调整。",
+            "applicant_group": "all",
+            "source_id": "src_27_kyuisee_alias",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kyuisee_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "成绩单、毕业或预毕业证明",
+          "审查费缴费凭证",
+          "英语考试成绩",
+          "护照及近三个月证件照",
+          "特别选拔加交短文，适用者另交资格预审表"
+        ],
+        "material_source_id": "src_27_kyuisee_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -133,7 +200,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Engineering",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.eng.kyushu-u.ac.jp/en/graduate/grad-mechanical/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,10 +213,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_mech_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -172,13 +240,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyushu_dwekyushu2_405",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyushu_dwekyushu2_405",
+          "verification_status": "needs_review",
+          "notes": "以上为《九州大学大学院通则》第 10 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -196,7 +265,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Engineering",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.eng.kyushu-u.ac.jp/en/graduate/grad-civil/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,10 +278,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_civil_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -235,13 +305,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyushu_dwekyushu2_405",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyushu_dwekyushu2_405",
+          "verification_status": "needs_review",
+          "notes": "以上为《九州大学大学院通则》第 10 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -259,7 +330,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Engineering",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.eng.kyushu-u.ac.jp/en/graduate/grad-chemical/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,10 +343,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_chemical_27fall_unknown"
           }
         ],
         "requirements": {
@@ -298,13 +370,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyushu_dwekyushu2_405",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyushu_dwekyushu2_405",
+          "verification_status": "needs_review",
+          "notes": "以上为《九州大学大学院通则》第 10 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -385,7 +458,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Science",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.sci.kyushu-u.ac.jp/e/departments/phys/phys.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,10 +471,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_physics_27fall_unknown"
           }
         ],
         "requirements": {
@@ -424,13 +498,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyushu_dwekyushu2_405",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyushu_dwekyushu2_405",
+          "verification_status": "needs_review",
+          "notes": "以上为《九州大学大学院通则》第 10 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -448,7 +523,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Science",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.scc.kyushu-u.ac.jp/en/application/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,17 +536,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_chemistry_27fall_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_32765f4691a3",
+            "source_id": "src_map27_kyushu_wkym4",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,13 +563,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyushu_dwekyushu2_405",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyushu_dwekyushu2_405",
+          "verification_status": "needs_review",
+          "notes": "以上为《九州大学大学院通则》第 10 条第 1 款所列的部分资格途径。院系另有说明：仅一般选拔和自荐选拔采用 TOEIC 听读或说写，成绩须在入试前两年内；不推及国际生特别选拔，2027 秋季待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -637,7 +714,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Medical Sciences",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.med.kyushu-u.ac.jp/graduate/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +727,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_medicine_27fall_unknown"
           }
         ],
         "requirements": {
@@ -676,13 +754,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "报考资格包括完成 16 年学校教育（如四年制本科毕业）等情形。",
+            "source_id": "src_direct27_kyushu_wdjky2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_kyushu_wdjky2",
+          "verification_status": "needs_review",
+          "notes": "仅对应医科学专攻的两年制研究型修士，不是医学专攻四年制博士。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -700,7 +779,7 @@
     "name": "MSc Dentistry",
     "degree": "MSc",
     "department": "Dental Sciences",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.dent.kyushu-u.ac.jp/about/policy_g/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +792,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_dentistry_27fall_unknown"
           }
         ],
         "requirements": {
@@ -739,13 +819,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "要求具备相当于大学毕业水平的基础学力，区分一般、在职及外国人选拔。",
+            "source_id": "src_direct27_kyushu_wdtk0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_kyushu_wdtk0",
+          "verification_status": "needs_review",
+          "notes": "仅对应研究型修士（口腔科学），非牙医执业项目。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -763,7 +844,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Pharmaceutical Sciences",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.phar.kyushu-u.ac.jp/about/f/afterR2_drug_discovery_masters.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,10 +857,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyushu_main_pharmacy_27fall_unknown"
           }
         ],
         "requirements": {
@@ -802,13 +884,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
+            "status": "required",
+            "description": "要求有药学基础知识、实际英语运用能力和推进创药研究的意愿与素养。",
+            "source_id": "src_direct27_kyushu_wddky1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_kyushu_wddky1",
+          "verification_status": "needs_review",
+          "notes": "仅对应研究型修士（創薬科学），非药剂师执业课程。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_32765f4691a3",
@@ -889,7 +972,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.law.kyushu-u.ac.jp/programsinenglish/html/programs-admissions/academic-programs/ll-m/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,22 +981,32 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "u_kyushu_main_law_27fall_application_deadline_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date": "2026-12-11",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "LL.M. 自费及日本政府奖学金 · 要求在 12 月 11 日前送达，非邮戳日",
+            "source_id": "src_map27_kyushu_kyulawguide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5（新制）或 92（原制）"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "高于 7.0"
+              }
+            ],
+            "source_id": "src_map27_kyushu_kyulawguide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -928,17 +1021,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须取得认可大学的法律学位，并有覆盖全程的经济支持。",
+            "source_id": "src_map27_kyushu_kyulawguide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kyushu_kyulawguide",
+          "verification_status": "extracted",
+          "notes": "仅适用于 LL.M. 自费和日本政府奖学金合并简章。非英语母语者提交 TOEFL iBT、IELTS 或同等证明；IELTS 必须高于 7.0。日本政府奖学金申请人不能豁免英语证明，并另有分项或全英授课证明要求。挂号航空或等效快递送达，英语、日语以外的文件须附译文。 可用考试：TOEFL iBT、IELTS。"
         },
         "fees": [],
-        "source_id": "src_32765f4691a3",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kyushu_kyulawguide",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_kyushu_kyulawguide",
+        "material_verification_status": "extracted",
+        "materials": [
+          "LL.M. 申请表，整套材料正本和副本各一份",
+          "毕业证或预计毕业证明",
+          "正式成绩单（含本科）及评分制度说明",
+          "两封推荐信；日本政府奖学金申请人须有一封由院长致九州大学校长",
+          "适用的英语能力证明"
+        ]
       }
     ],
     "status": "active",
@@ -952,7 +1055,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Economics",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://www.econ.kyushu-u.ac.jp/english/pa_index/pa_index2/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,47 +1064,80 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyushu_main_economics_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-04-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "2027 年 10 月入学 · 国际硕士网申及电子材料，推荐信同日截止",
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_economics_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-04-16",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "2027 年 10 月入学 · 国际硕士网申及电子材料，推荐信同日截止",
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_economics_27fall_document_deadline_1",
+            "event": "document_deadline",
+            "date": "2027-04-23",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "毕业或预毕业证明与成绩单纸本须送达",
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "入学前完成 16 年学校教育，或在日本境外完成 15 年学校教育，并取得相应大学学士或同等学位；同等学力申请人须另行预审。",
+            "source_id": "src_map27_kyushu_kyuecoguide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kyushu_kyuecoguide",
+          "verification_status": "extracted",
+          "notes": "九州大学经济学府国际硕士（公共经济学、金融与商业经济学），2027 年 10 月入学。英语成绩须为申请前两年内；英语为主要语言国家的国民，或能证明在此类国家完成或将完成英语授课学位者可豁免。GRE 或 GMAT 建议提交，五年内有效。 可用考试：TOEFL、TOEIC、IELTS、Cambridge。 入学考试申请费为 30,000 日元。"
         },
         "fees": [],
-        "source_id": "src_32765f4691a3",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kyushu_kyuecoguide",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_kyushu_kyuecoguide",
+        "material_verification_status": "extracted",
+        "materials": [
+          "Excel 申请表、附照片并签字的申请短文",
+          "毕业或预毕业证明及正式成绩单（电子版及邮寄件）",
+          "英语能力证明（获豁免除外）",
+          "缴费证明",
+          "推荐人直接提交两封电子推荐信，至少一人须教过或指导过申请人"
+        ]
       }
     ],
     "status": "active",
@@ -1078,7 +1214,7 @@
     "name": "MSc Agriculture",
     "degree": "MSc",
     "department": "Agriculture",
-    "official_url": "https://www.kyushu-u.ac.jp/en/",
+    "official_url": "https://ag.kyushu-u.ac.jp/english/international_exchange/how_to_apply/index.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,22 +1223,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyushu_main_agriculture_27fall_document_deadline_1",
+            "event": "document_deadline",
+            "date": "2027-02-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "IGP 第 1 轮 · 导师转交学院截止，须提前向导师提交",
+            "source_id": "src_map27_kyushu_kyuagguide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_agriculture_27fall_document_deadline_2",
+            "event": "document_deadline",
+            "date": "2027-03-26",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "IGP 第 2 轮 · 导师转交学院截止，须提前向导师提交",
+            "source_id": "src_map27_kyushu_kyuagguide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_agriculture_27fall_document_deadline_3",
+            "event": "document_deadline",
+            "date": "2027-06-04",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "IGP 第 3 轮 · 导师转交学院截止，须提前向导师提交",
+            "source_id": "src_map27_kyushu_kyuagguide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_kyushu_kyuagguide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -1117,17 +1276,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "一般须于 2027 年 9 月 30 日前完成 16 年教育并获海外学士学位（包括三年制学士）；日本境内英语授课学士亦可。同等学力者须先参加资格审查。",
+            "source_id": "src_map27_kyushu_kyuagguide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kyushu_kyuagguide",
+          "verification_status": "extracted",
+          "notes": "九州大学农学院国际研究生项目（IGP）一般申请。三轮日期均为拟接收导师转交学院的最晚日期；申请人需提前联系导师，按其更早期限提交。日本籍学生须有符合简章的英语授课经历。非英语母语者提交两年内官方英语成绩；曾以英语为主要授课语言者须提供学校证明。 可用考试：TOEFL iBT、TOEIC 四技能、IELTS、Cambridge。 入学考试申请费为 30,000 日元。"
         },
         "fees": [],
-        "source_id": "src_32765f4691a3",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kyushu_kyuagguide",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_kyushu_kyuagguide",
+        "material_verification_status": "extracted",
+        "materials": [
+          "导师提供的申请表和研究计划表",
+          "学士学位或预毕业证明、正式成绩单及评分制度说明",
+          "两封推荐信，由推荐方通过机构邮箱向导师和学院直送（符合条件的本校在读生可免）",
+          "两页英文论文摘要；原课程无论文要求者须说明并改交已写研究论文",
+          "英语证明、国籍或居住证明、照片及缴费凭证"
+        ]
       }
     ],
     "status": "active",
@@ -1150,22 +1319,43 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyushu_main_design_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-07-27",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "设计学府一般入试·10 月入学 · 无需资格预审者，日本时间 09:00 至 16:00，邮寄须在截止前送达",
+            "source_id": "src_27_kyudesign_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyushu_main_design_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-07-30",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "设计学府一般入试·10 月入学 · 无需资格预审者，日本时间 09:00 至 16:00，邮寄须在截止前送达",
+            "source_id": "src_27_kyudesign_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "3（原制 44）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_kyudesign_alias",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -1180,17 +1370,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_32765f4691a3",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "至 2027-09-30 满足学历资格路径之一，如完成 16 年正规教育、大学毕业或取得同等学士学位。须在申请期开始前向拟申请导师咨询研究内容。资格第 9 至 11 类另须预审，不适用一般申请时间。",
+            "source_id": "src_27_kyudesign_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_32765f4691a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kyudesign_alias",
+          "verification_status": "extracted",
+          "notes": "设计学府一般入试·10 月入学。TOEFL 仅接受考点考试；英语授课本科毕业者可凭学校出具的正式授课语言证明免交。报名时须选定 10 月入学。"
         },
-        "fees": [],
-        "source_id": "src_32765f4691a3",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kyushu_main_design_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "condition": "设计学府一般入试·10 月入学；按简章列示，最终金额可能调整。",
+            "applicant_group": "all",
+            "source_id": "src_27_kyudesign_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_kyushu_main_design_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "condition": "设计学府一般入试·10 月入学；按简章列示，最终金额可能调整。",
+            "applicant_group": "all",
+            "source_id": "src_27_kyudesign_alias",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kyudesign_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "申请表、准考证、身份确认表及照片",
+          "正式成绩单、毕业或预计毕业证明",
+          "英语成绩或授课语言证明",
+          "报名费支付证明"
+        ],
+        "material_source_id": "src_27_kyudesign_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",

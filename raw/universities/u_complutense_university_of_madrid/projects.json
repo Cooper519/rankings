@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economics",
-    "official_url": "https://www.ucm.es/",
+    "official_url": "https://www.ucm.es/master-economia/admision-y-matricula",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -20,10 +20,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_103f5c8497e4",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_e9d81578fcea"
           }
         ],
         "requirements": {
@@ -46,17 +47,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_103f5c8497e4",
+            "status": "required",
+            "description": "主要面向经济学、工商管理或相近专业毕业生。其他有扎实数学、统计和量化训练的申请人需自行补足经济分析基础。",
+            "source_id": "src_27_south_ms_ucmec",
             "verification_status": "needs_review"
           },
-          "source_id": "src_103f5c8497e4",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_ucmec",
+          "verification_status": "needs_review",
+          "notes": "专业页 C、D 节列出常设背景与评价规则，须核实 2027/28 年度适用性。A 节为旧学年的日历，未沿用。"
         },
         "fees": [],
-        "source_id": "src_103f5c8497e4",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ms_ucmec",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科官方成绩单",
+          "简历及所列资历的书面证明"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ms_ucmec"
       }
     ],
     "status": "active",
@@ -70,7 +78,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "Faculty of Commerce",
-    "official_url": "https://www.ucm.es/",
+    "official_url": "https://www.ucm.es/mba/criterios-de-admision",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,17 +91,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_103f5c8497e4",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_9baacd68b598"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_103f5c8497e4",
+            "tests": [
+              {
+                "name": "非西语母语外籍申请人：西班牙语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_ms_ucmb",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +123,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_103f5c8497e4",
+            "status": "required",
+            "description": "非欧洲高等教育区学历须申请学历层次核验。评分中学业成绩占 60/100，简历、专业匹配、问卷各占 10 分，其余为英语和其他资历。",
+            "source_id": "src_27_south_ms_ucmb",
             "verification_status": "needs_review"
           },
-          "source_id": "src_103f5c8497e4",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_ucmb",
+          "verification_status": "needs_review",
+          "notes": "官网未分年度列出该条件，2027/28 年度须复核。材料清单仅适用于欧洲高等教育区外学历。2027/28 校级日程待批准，须另核各轮专业名单。"
         },
         "fees": [],
-        "source_id": "src_103f5c8497e4",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ms_ucmb",
+        "verification_status": "needs_review",
+        "materials": [
+          "非欧洲高等教育区学历：身份证、护照或 NIE",
+          "简历及资历证明",
+          "学位证明或官方等值文件",
+          "含学分、均分及评分范围的正式成绩单",
+          "按规定附西班牙语宣誓翻译",
+          "均分换算证明",
+          "原学历可在颁发国攻读硕士的证明",
+          "适用时附西语证明及项目要求的其他材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_evucmaj"
       }
     ],
     "status": "active",
@@ -322,7 +349,7 @@
     "name": "MSc Dentistry",
     "degree": "MSc",
     "department": "Faculty of Dentistry",
-    "official_url": "https://www.ucm.es/",
+    "official_url": "https://www.ucm.es/masterodontologia/acceso-y-admision",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,10 +362,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_103f5c8497e4",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_14c4591e5a4a"
           }
         ],
         "requirements": {
@@ -361,17 +389,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_103f5c8497e4",
+            "status": "required",
+            "description": "境外学历须经过均分等值换算，学业成绩最高 60 分。推荐牙科、口腔医学、医学及其他健康或生物医学背景。",
+            "source_id": "src_27_south_ms_cc84ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_103f5c8497e4",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_cc84ad",
+          "verification_status": "needs_review",
+          "notes": "Ciencias Odontológicas 是研究型硕士，英语列为建议能力。官网未分年度列出该条件，2027/28 年度须复核。材料清单仅适用于欧洲高等教育区外学历。2027/28 校级日程待批准，须另核各轮专业名单。"
         },
         "fees": [],
-        "source_id": "src_103f5c8497e4",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ms_cc84ad",
+        "verification_status": "needs_review",
+        "materials": [
+          "非欧洲高等教育区学历：身份证、护照或 NIE",
+          "简历及资历证明",
+          "学位证明或官方等值文件",
+          "含学分、均分及评分范围的正式成绩单",
+          "按规定附西班牙语宣誓翻译",
+          "均分换算证明",
+          "原学历可在颁发国攻读硕士的证明",
+          "适用时附西语证明及项目要求的其他材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_evucmaj"
       }
     ],
     "status": "active",
@@ -700,7 +741,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Philosophy",
-    "official_url": "https://www.ucm.es/",
+    "official_url": "https://www.ucm.es/estudios/master-estudiosavanzadosenfilosofia",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,17 +754,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_103f5c8497e4",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_34802fd652d7"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_103f5c8497e4",
+            "tests": [
+              {
+                "name": "境外学历且非西语母语者：西班牙语 CEFR（校级，专业另有规定除外）",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_evucm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +786,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_103f5c8497e4",
+            "status": "required",
+            "description": "专业面向哲学本科，以及法律与哲学、政治与哲学双学位毕业生。其他人文、法律或社会科学背景者须掌握各哲学传统的概念与理论，可按委员会建议选学哲学本科课程。校级准入：须有西班牙官方大学学位、获认可的等效学历，或可在颁发国攻读硕士的境外学历。非欧洲高等教育区申请人提交时须已毕业，录取后校方核查学历层次。",
+            "source_id": "src_27_south_fphrec",
             "verification_status": "needs_review"
           },
-          "source_id": "src_103f5c8497e4",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evucm",
+          "verification_status": "needs_review",
+          "notes": "依据学院入学背景说明，语言门槛为校级通则，材料仅适用于欧洲高等教育区外学历。2027/28 校级时间表待批准，各轮开放专业尚待确认。"
         },
         "fees": [],
-        "source_id": "src_103f5c8497e4",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_muc_estudiosavanzadosenfilosofia",
+        "verification_status": "needs_review",
+        "materials": [
+          "非欧洲高等教育区学历：身份证、护照或 NIE",
+          "简历及资历证明",
+          "学位证明或官方等值文件",
+          "含学分、均分及评分范围的正式成绩单",
+          "按规定附西班牙语宣誓翻译",
+          "均分换算证明",
+          "原学历可在颁发国攻读硕士的证明",
+          "适用时附西语证明及项目要求的其他材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_evucmaj"
       }
     ],
     "status": "active",
@@ -1204,7 +1264,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Mathematics",
-    "official_url": "https://www.ucm.es/",
+    "official_url": "https://www.ucm.es/estudios/master-matematicasavanzadas",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,17 +1277,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_103f5c8497e4",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_309282e58219"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_103f5c8497e4",
+            "tests": [
+              {
+                "name": "境外学历且非西语母语者：西班牙语 CEFR（校级，专业另有规定除外）",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_evucm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1309,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_103f5c8497e4",
+            "status": "required",
+            "description": "专业面向数学或数学课程比重较大的相关专业毕业生，期望具备扎实的代数、分析等基础及深造意愿。校级准入：须有西班牙官方大学学位、获认可的等效学历，或可在颁发国攻读硕士的境外学历。非欧洲高等教育区申请人提交时须已毕业，录取后校方核查学历层次。",
+            "source_id": "src_27_south_fmathrec",
             "verification_status": "needs_review"
           },
-          "source_id": "src_103f5c8497e4",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evucm",
+          "verification_status": "needs_review",
+          "notes": "依据学院入学背景说明，语言门槛为校级通则，材料仅适用于欧洲高等教育区外学历。2027/28 校级时间表待批准，各轮开放专业尚待确认。"
         },
         "fees": [],
-        "source_id": "src_103f5c8497e4",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_muc_matematicasavanzadas",
+        "verification_status": "needs_review",
+        "materials": [
+          "非欧洲高等教育区学历：身份证、护照或 NIE",
+          "简历及资历证明",
+          "学位证明或官方等值文件",
+          "含学分、均分及评分范围的正式成绩单",
+          "按规定附西班牙语宣誓翻译",
+          "均分换算证明",
+          "原学历可在颁发国攻读硕士的证明",
+          "适用时附西语证明及项目要求的其他材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_evucmaj"
       }
     ],
     "status": "active",
@@ -1456,7 +1535,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Political Science",
-    "official_url": "https://www.ucm.es/",
+    "official_url": "https://webs.ucm.es/centros/cont/descargas/documento29861.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1469,10 +1548,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_103f5c8497e4",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_976d52648a20"
           }
         ],
         "requirements": {
@@ -1500,11 +1580,12 @@
             "source_id": "src_103f5c8497e4",
             "verification_status": "needs_review"
           },
-          "source_id": "src_103f5c8497e4",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_xcucmp2",
+          "verification_status": "needs_review",
+          "notes": "仅核实 2006–2010 年政治学硕士旧制授位。2010/11 起改制为政治分析，不套用后者的申请条件或日期，未确认原项目 2027 年招生。"
         },
         "fees": [],
-        "source_id": "src_103f5c8497e4",
+        "source_id": "src_27_south_xcucmp2",
         "verification_status": "needs_review"
       }
     ],

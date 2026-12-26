@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economics and Business Administration",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.gsefm.eu/degree-programs/economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,28 +16,60 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "tl_27_dge_r1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_13d959c56fda",
+            "applicant_group": "申请 GSEFM 量化经济学方向硕士的所有申请人",
+            "round": "2027 年 9 月入学第 1 轮",
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_dge_r2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "申请 GSEFM 量化经济学方向硕士的所有申请人",
+            "round": "2027 年 9 月入学第 2 轮",
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_dge_r3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "申请 GSEFM 量化经济学方向硕士的所有申请人",
+            "round": "2027 年 9 月入学第 3 轮",
+            "source_id": "src_27_map_dgadm",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "93"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ]
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review",
+            "status": "optional",
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
@@ -46,21 +78,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "入学时须有足够量化训练的学士学位，否则须完成具备充分量化训练的硕士。可在毕业前申请，最迟须在开学后六个月内提交学士学位证明。不限经济或商科背景，无最低 GPA；须掌握多元微积分、统计推断、线性回归与线性代数。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_dge",
+          "verification_status": "needs_review",
+          "notes": "法兰克福大学 GSEFM 研究型硕士 MSQ（M.Sc.）的 Quantitative Economics 方向，可单独申请硕士。2027/28 冬季申请页已开放并指向招生轮次说明；该说明对全部方向列三轮月日，FAQ 确认每年仅一次、9 月入学，故对应 2027 年 9 月同一届。前两轮未获录取者自动进入第三轮。可选交 GRE 定量成绩。截止时已超过四年的成绩不计。中学至少两年或大学至少一年全英语授课可凭相应证明满足英语要求，免交考试成绩。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_dge",
+        "verification_status": "needs_review",
+        "materials": [
+          "在法兰克福大学在线门户按方向单独申请",
+          "两篇短文，分别说明量化方法运用和目标领域论文计划，每篇最多 2,000 词",
+          "两封保密评价信（至少一封来自大学教授），由评价人直接提交表格和单独书面意见",
+          "英语授课证明，或由考试机构寄送托福或雅思成绩",
+          "选交定量考试成绩时须由第三方直接提交"
+        ],
+        "material_source_id": "src_27_map_dgadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_german_university_frankfurt_main_business",
@@ -70,7 +115,7 @@
     "name": "MSc Business Administration",
     "degree": "MSc",
     "department": "Faculty of Economics and Business Administration",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/betriebswirtschaftslehre-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +136,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz0",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH（可等效或按规定豁免）",
+                "min_score": "2"
+              },
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +163,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz0",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "经济管理类本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。经济管理类课程至少 90 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz0",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 1 月 15 日至 5 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz0",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "简历",
+          "外语能力证明"
+        ],
+        "material_source_id": "src_27_fz0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +195,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Faculty of Economics and Business Administration",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.gsefm.eu/degree-programs/finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +204,96 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "tl_27_dgf_r1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_13d959c56fda",
+            "applicant_group": "申请 GSEFM 量化金融方向硕士的所有申请人",
+            "round": "2027 年 9 月入学第 1 轮",
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_dgf_r2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "申请 GSEFM 量化金融方向硕士的所有申请人",
+            "round": "2027 年 9 月入学第 2 轮",
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_dgf_r3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "申请 GSEFM 量化金融方向硕士的所有申请人",
+            "round": "2027 年 9 月入学第 3 轮",
+            "source_id": "src_27_map_dgadm",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "93"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ]
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review",
+            "status": "optional",
+            "min_score": null
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_13d959c56fda",
+            "source_id": "src_27_map_dgadm",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dgadm",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "入学时须有足够量化训练的学士学位，否则须完成具备充分量化训练的硕士。可在毕业前申请，最迟须在开学后六个月内提交学士学位证明。不限经济或商科背景，无最低 GPA；须掌握多元微积分、统计推断、线性回归与线性代数。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_dgf",
+          "verification_status": "needs_review",
+          "notes": "法兰克福大学 GSEFM 研究型硕士 MSQ（M.Sc.）的 Quantitative Finance 方向，可单独申请硕士。2027/28 冬季申请页已开放并指向招生轮次说明；该说明对全部方向列三轮月日，FAQ 确认每年仅一次、9 月入学，故对应 2027 年 9 月同一届。前两轮未获录取者自动进入第三轮。可选交 GRE 或 GMAT（含 Focus）定量成绩。截止时已超过四年的成绩不计。中学至少两年或大学至少一年全英语授课可凭相应证明满足英语要求，免交考试成绩。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_dgf",
+        "verification_status": "needs_review",
+        "materials": [
+          "在法兰克福大学在线门户按方向单独申请",
+          "两篇短文，分别说明量化方法运用和目标领域论文计划，每篇最多 2,000 词",
+          "两封保密评价信（至少一封来自大学教授），由评价人直接提交表格和单独书面意见",
+          "英语授课证明，或由考试机构寄送托福或雅思成绩",
+          "选交定量考试成绩时须由第三方直接提交"
+        ],
+        "material_source_id": "src_27_map_dgadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_german_university_frankfurt_main_law",
@@ -448,7 +555,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Faculty of Psychology and Sports Sciences",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/psychologie-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -469,10 +576,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz7",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,17 +599,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "心理学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz7",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 6 月 1 日至 7 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz7",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "外语能力证明"
+        ],
+        "material_source_id": "src_27_fz7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +693,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Philosophy and History",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/philosophie-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -595,10 +714,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz9",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -613,17 +737,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "哲学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。另需英语以外一门外语，如法语 A2、拉丁语或古希腊语。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz9",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 6 月 1 日至 8 月 31 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz9",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "外语能力证明",
+          "考试资格声明"
+        ],
+        "material_source_id": "src_27_fz9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +769,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Philosophy and History",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/geschichte-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -658,10 +790,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz10",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH（可等效或按规定豁免）",
+                "min_score": "2"
+              },
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -676,17 +817,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "历史学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz10",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 5 月 1 日至 8 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz10",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）"
+        ],
+        "material_source_id": "src_27_fz10",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1162,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Faculty of Biochemistry, Chemistry and Pharmacy",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/chemie-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1036,10 +1183,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz15",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH（可等效或按规定豁免）",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1054,17 +1206,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz15",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "化学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz15",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 5 月 1 日至 8 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz15",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "文凭补充文件"
+        ],
+        "material_source_id": "src_27_fz15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1237,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Physics",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/physik-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1099,10 +1258,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz16",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH（可等效或按规定豁免）",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1117,17 +1281,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz16",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "物理学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz16",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 6 月 1 日至 8 月 31 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz16",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "考试资格声明"
+        ],
+        "material_source_id": "src_27_fz16",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1312,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Computer Science and Mathematics",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/mathematik-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1162,10 +1333,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz17",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1180,17 +1351,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz17",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "数学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz17",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 5 月 1 日至 8 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz17",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）"
+        ],
+        "material_source_id": "src_27_fz17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1381,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Computer Science and Mathematics",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/informatik-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1225,10 +1402,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz18",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1243,17 +1425,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz18",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "计算机本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。英语最低 B1，建议 B2。已获至少 80% 本科学分可申请附条件录取，还须已注册或完成本科论文。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz18",
+          "verification_status": "needs_review",
+          "notes": "常规冬季申请期 4 月 1 日至 6 月 30 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz18",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "简历",
+          "外语能力证明",
+          "数学及计算机基础课程表"
+        ],
+        "material_source_id": "src_27_fz18",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1458,7 @@
     "name": "MSc Geosciences",
     "degree": "MSc",
     "department": "Faculty of Geosciences and Geography",
-    "official_url": "https://www.uni-frankfurt.de/en",
+    "official_url": "https://www.uni-frankfurt.de/de/studium/studiengaenge/geowissenschaften-master/bewerbung-zulassung",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1288,10 +1479,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_fz19",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1306,17 +1502,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_13d959c56fda",
-            "verification_status": "needs_review"
+            "source_id": "src_27_fz19",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "地球科学本科或相同、相关领域同等学历，标准学制至少 6 学期、180 CP。已获至少 80% 本科学分可申请附条件录取，以项目其他条件为准。"
           },
-          "source_id": "src_13d959c56fda",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fz19",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_13d959c56fda",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fz19",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书与成绩单（未毕业者按规定提供临时成绩记录）",
+          "简历",
+          "动机信",
+          "外语能力证明"
+        ],
+        "material_source_id": "src_27_fz19",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

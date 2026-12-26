@@ -322,7 +322,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/physics-general-master-programme-NAFYK-ALLM",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +331,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn5",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn5",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "普通方向：180 学分物理本科学位，至少 90 学分物理。",
+            "source_id": "src_n27_14_lnn5",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn5",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "370000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn5",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn5",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_chemistry",
@@ -385,7 +410,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/chemistry-physical-chemistry-master-programme-NAKEM-FYKE",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -395,50 +420,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_mlch1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_mlch1",
+          "verification_status": "needs_review",
+          "notes": "NAKEM 三个方向分别核对。英语须为 Swedish English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "化学各方向均须 180 学分本科或同等学历。物理化学：化学 90（含物化 15）和数学 15，或物理 75 和数学 30；生化：化学 90（含生化 15）；合成与分析：化学 90（含普化 7.5、物化 15、无机 15、有机 22.5、分析 15）及数学 15。",
+            "source_id": "src_n27_14_mlch1",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_mlch1",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "370000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_mlch1",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_mlch1",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "NAKEM 三个方向分别核对。英语须为 Swedish English 6 或同等水平。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_lund_university_main_biology",
@@ -448,7 +487,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/biology-general-master-programme-NABIO-ALLM",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +496,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn7",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn7",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "普通方向：180 学分本科，含 90 学分科学、15 学分化学、5 学分统计和 60 学分生物（细胞、遗传、微生物、生态、植物与动物学）。",
+            "source_id": "src_n27_14_lnn7",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn7",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "370000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn7",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn7",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_mathematics",
@@ -511,7 +575,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Centre for Mathematical Sciences",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/mathematics-master-programme-NAMAT",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +584,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n14_lumath",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n14_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "本科至少 180 学分或同等，数学 ≥90 学分；数值分析方向可用数学 ≥60 加数值分析及计算科学 ≥30 学分。",
+            "status": "required",
+            "source_id": "src_27_n14_lumath",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
+          "notes": "国际第一轮，材料需按学历所在国家或地区补充。",
+          "source_id": "src_27_n14_lumath",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "370000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n14_lumath",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n14_lumath",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n14_lumathhow",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Mathematics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_lund_university_main_statistics",
@@ -637,7 +755,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/psychology-master-of-science-programme-SAMPS",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +764,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn10",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn10",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "本科主修心理学，心理学至少 90 ECTS，其中心理学研究方法和统计至少 15 ECTS。",
+            "source_id": "src_n27_14_lnn10",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn10",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "270000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn10",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn10",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_economics",
@@ -700,7 +843,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/economics-masters-programme-two-years-EAECO",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,51 +852,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n14_lu11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n14_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "理学、文学本科或同等；经济学 ≥60 学分，包括中级微观经济学与计量经济学或同等知识。",
+            "status": "required",
+            "source_id": "src_27_n14_lu11",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
+          "notes": "国际第一轮，材料需按学历所在国家或地区补充。",
+          "source_id": "src_27_n14_lu11",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "300000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n14_lu11",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n14_lu11",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n14_lu11how",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Economics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_lund_university_main_business",
@@ -826,7 +1022,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Lund University School of Economics and Management",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/finance-masters-programme-one-year-EAGFN",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,51 +1031,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn13",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn13",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "一年制：BA/BSc，工商管理或经济学至少 90 学分，含基础微观经济学、中级金融、计量经济学或统计。",
+            "source_id": "src_n27_14_lnn13",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn13",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "160000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn13",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn13",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_management",
@@ -889,7 +1110,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Lund University School of Economics and Management",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/management-masters-programme-one-year-EAGMA",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,51 +1119,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn16",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn16",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "BA/BSc，本科主修须为工商管理和管理学以外的专业。",
+            "source_id": "src_n27_14_lnn16",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn16",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "160000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn16",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn16",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_accounting",
@@ -952,7 +1198,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "Lund University School of Economics and Management",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/accounting-and-finance-masters-programme-one-year-EAGAF",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -962,50 +1208,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn14",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn14",
+          "verification_status": "needs_review",
+          "notes": "仅限 Accounting and Finance 一年制硕士下的会计与管理控制方向，非单独招生。英语须为 Swedish English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "会计与管理控制方向：BA/BSc 含至少 90 学分工商管理，须含公司财务或财务管理及财务会计课程，另须财务或管理会计 15 学分。",
+            "source_id": "src_n27_14_lnn14",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn14",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "150000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn14",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn14",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "仅限 Accounting and Finance 一年制硕士下的会计与管理控制方向，非单独招生。英语须为 Swedish English 6 或同等水平。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_lund_university_main_marketing",
@@ -1015,7 +1275,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Lund University School of Economics and Management",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/international-marketing-brand-management-masters-programme-one-year-EAGIB",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1284,101 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "仅限 EAGIB；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "仅限 EAGIB；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn15",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "仅限 EAGIB；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn15",
+          "verification_status": "needs_review",
+          "notes": "LUSEM 目录与 EAGIB 大纲确认：一年制 MSc in Business and Economics（60 学分），主修工商管理，方向为 International Marketing and Brand Management，非独立 MSc Marketing。申请时须在品牌与国际市场战略、国际消费趋势与品牌创新两条路径中选择一条。英语须达瑞典 English 6 / Level 2 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "仅限 EAGIB：须有 BA/BSc 学位，含至少 60 学分工商管理课程或同等背景。按既往大学成绩与申请目的陈述择优。",
+            "source_id": "src_n27_14_lnn15",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n14_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "150000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "仅适用于欧盟、欧洲经济区及瑞士以外且不符合豁免条件的学生。",
+            "source_id": "src_n27_14_lnn15",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn15",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请目的陈述（说明申请该项目的理由）"
+        ],
+        "material_source_id": "src_n27_14_lnn15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "LUSEM 目录与 EAGIB 大纲确认：一年制 MSc in Business and Economics（60 学分），主修工商管理，方向为 International Marketing and Brand Management，非独立 MSc Marketing。申请时须在品牌与国际市场战略、国际消费趋势与品牌创新两条路径中选择一条。英语须达瑞典 English 6 / Level 2 或同等水平。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_lund_university_main_law",
@@ -1204,7 +1514,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Centre for Languages and Literature",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/literature-culture-media-english-literature-masters-programme-HALKM-ENGE",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1214,50 +1524,69 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_mlenglit",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_mlenglit",
+          "verification_status": "needs_review",
+          "notes": "英语文学方向（HALKM-ENGE），隶属 Literature – Culture – Media；不适用于语言学项目。英语为母语、且大学第一学位以英语授课者可申请豁免。",
+          "academic": {
+            "status": "required",
+            "description": "英语文学方向：英语文学本科学位，含本专业 90 学分。",
+            "source_id": "src_n27_14_mlenglit",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7.5（单项 ≥7.0）"
+              }
+            ],
+            "source_id": "src_n27_14_mlenglit",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "270000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_mlenglit",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_mlenglit",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "英语文学方向（HALKM-ENGE），隶属 Literature – Culture – Media；不适用于语言学项目。英语为母语、且大学第一学位以英语授课者可申请豁免。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_lund_university_main_history",
@@ -1267,7 +1596,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lu.se/studera/historiska-studier-historia-masterprogram-HAHII-HIST",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1277,50 +1606,58 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
+            "round": "瑞典语历史方向，全国第二轮；国际生可申请，需居留许可者注意办理时间",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
+          "source_id": "src_routes27_14_hist",
+          "verification_status": "needs_review",
+          "notes": "历史研究硕士 HAHII 的历史方向，瑞典语授课，须符合瑞典语和英语要求。院系说明每年秋季开学，最晚 4 月 15 日经 Antagning.se 申请，与瑞典 2027 秋全国第二轮截止日一致。国际生可申请，需居留许可的非欧盟或欧洲经济区学生可能来不及办妥。院系未标年的开放日与平台相差一天，2027 具体开班及代码须再核。",
+          "academic": {
+            "status": "required",
+            "description": "须获历史学、思想与科学史或其他以历史为重点的学科学士学位。",
+            "source_id": "src_routes27_14_hist",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_routes27_14_hist",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_0052cc07faa6",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_14_mlhist",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信（个人学习意向，PDF）",
+          "学士论文（PDF）"
+        ],
+        "material_source_id": "src_faculty27_14_histannual",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "历史研究硕士 HAHII 的历史方向，瑞典语授课，须符合瑞典语和英语要求。院系说明每年秋季开学，最晚 4 月 15 日经 Antagning.se 申请，与瑞典 2027 秋全国第二轮截止日一致。国际生可申请，需居留许可的非欧盟或欧洲经济区学生可能来不及办妥。院系未标年的开放日与平台相差一天，2027 具体开班及代码须再核。",
+    "teaching_language": [
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_lund_university_main_archaeology",
@@ -1330,7 +1667,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Department of Archaeology",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/archaeology-theory-and-practice-masters-programme-HAAAH",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,51 +1676,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn21",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn21",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "考古理论与实践方向：考古、历史考古、古典考古与古代史、历史骨学或同等本科学历。",
+            "source_id": "src_n27_14_lnn21",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn21",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "270000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn21",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn21",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_architecture",
@@ -1393,7 +1755,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "Department of Architecture and Built Environment",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/architecture-masters-programme-TAMAR",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,51 +1764,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n14_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_lnn22",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_14_lnn22",
+          "verification_status": "needs_review",
+          "notes": "英语须达到瑞典 English 6 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "建筑学本科，并提交能体现个人独立创作的数字作品集。",
+            "source_id": "src_n27_14_lnn22",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_lnn22",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "540000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_lnn22",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_lnn22",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语须达到瑞典 English 6 或同等水平。"
   },
   {
     "project_id": "u_lund_university_main_music",
@@ -1456,7 +1843,7 @@
     "name": "MMus Music",
     "degree": "MMus",
     "department": "Malmö Academy of Music",
-    "official_url": "https://www.lunduniversity.lu.se/",
+    "official_url": "https://www.lunduniversity.lu.se/study/music-composition-master-programme-KAMUS-KOMP",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1466,49 +1853,60 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_14_mlmusic0",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
+          "source_id": "src_n27_14_mlmusic0",
+          "verification_status": "needs_review",
+          "notes": "马尔默音乐学院 KAMUS：仅限 2027 秋所列作曲、吉他、爵士即兴、钢琴、竖笛、交响乐团乐器和声乐七个方向，各方向的试演要求不同。",
+          "academic": {
             "status": "required",
+            "description": "音乐本科 180 学分或同等资格，须通过相应硕士入学考试。",
+            "source_id": "src_n27_14_mlmusic0",
+            "verification_status": "extracted"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_0052cc07faa6",
+            "source_id": "src_n27_14_mlmusic0",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0052cc07faa6",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0052cc07faa6",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0052cc07faa6",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "390000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_14_mlmusic0",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_14_mlmusic0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "马尔默音乐学院 KAMUS：仅限 2027 秋所列作曲、吉他、爵士即兴、钢琴、竖笛、交响乐团乐器和声乐七个方向，各方向的试演要求不同。"
   }
 ]

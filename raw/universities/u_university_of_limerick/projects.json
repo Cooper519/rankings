@@ -40,9 +40,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "学院、院系课程目录或国际学生导航，非具体学位。"
   },
   {
     "project_id": "u_university_of_limerick_main_arts_humanities_social_sciences",
@@ -85,9 +85,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "学院、院系课程目录或国际学生导航，非具体学位。"
   },
   {
     "project_id": "u_university_of_limerick_main_education_and_health_sciences",
@@ -130,9 +130,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "学院、院系课程目录或国际学生导航，非具体学位。"
   },
   {
     "project_id": "u_university_of_limerick_main_kemmy_business_school",
@@ -175,9 +175,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "学院、院系课程目录或国际学生导航，非具体学位。"
   },
   {
     "project_id": "u_university_of_limerick_main_science_engineering",
@@ -220,9 +220,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "学院、院系课程目录或国际学生导航，非具体学位。"
   },
   {
     "project_id": "u_university_of_limerick_main_kemmy_business_school_taught_courses",
@@ -265,17 +265,17 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "学院、院系课程目录或国际学生导航，非具体学位。"
   },
   {
     "project_id": "u_university_of_limerick_main_advanced_healthcare_practice_msc",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "advanced_healthcare_practice_msc",
-    "name": "Advanced Healthcare Practice MSC",
-    "degree": null,
+    "name": "Advanced Healthcare Practice - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/advanced-healthcare-practice-msc",
@@ -288,8 +288,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -300,27 +323,63 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr6",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "认可医疗职业的临床人员，须有专业及学术认证的荣誉理学学士或同等学历（NFQ 8 级，2:2 或以上）。项目明确不向非欧盟学生开放。"
           },
-          "notes": "",
-          "source_id": "src_008ff72c0600",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr6",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf6_0",
+            "type": "tuition",
+            "amount": "8200",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf6",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf6_2",
+            "type": "tuition",
+            "amount": "4100",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "非全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf6",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr6",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "研究计划表"
+        ],
+        "material_source_id": "src_27_ulr6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_advanced_practice_nursing_msc",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "advanced_practice_nursing_msc",
-    "name": "Advanced Practice Nursing MSC",
-    "degree": null,
+    "name": "Advanced Practice (Nursing) - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/advanced-practice-nursing-msc",
@@ -333,8 +392,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -345,14 +427,27 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "任意专业本科 2:2 或以上（NFQ 8 级），须持爱尔兰护理与助产委员会注册；过去五年至少三年在岗，相关领域一年全职，学习期间持续执业并获护理主任背书，确定两位导师。"
           },
-          "notes": "",
-          "source_id": "src_b6031306e7de",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。本项目不符合学习签证条件。",
+          "source_id": "src_27_ulr7",
           "verification_status": "needs_review"
         },
         "fees": [
+          {
+            "fee_id": "ulf7_eu",
+            "type": "tuition",
+            "amount": "6000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf7",
+            "verification_status": "needs_review"
+          },
           {
             "fee_id": "tuition_6000_eur",
             "type": "tuition",
@@ -364,12 +459,25 @@
             "source_id": "src_b6031306e7de",
             "verification_status": "extracted"
           }
-        ]
+        ],
+        "source_id": "src_27_ulr7",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "爱尔兰护理与助产委员会有效注册证明",
+          "适用时提交 RPL 表",
+          "注册后临床经验表",
+          "专业和临床导师协议、护理主管支持文件"
+        ],
+        "material_source_id": "src_27_ulr7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; fee:EUR6000/year(non_eu)"
+    "verification_status": "needs_review",
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_advanced_practice_nursing_postgraduate_certificate_catalog_listing",
@@ -466,8 +574,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "aeronautical_engineering_msc_catalog_listing",
-    "name": "Aeronautical Engineering MSC (catalog listing)",
-    "degree": null,
+    "name": "Aeronautical Engineering - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/aeronautical-engineering-msc",
@@ -480,8 +588,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -492,19 +623,53 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。航空工程或密切相关领域。宜具备固体与流体力学、热力学、空气动力学和飞行力学基础。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr10",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf10_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf10",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf10_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf10",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr10",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr10",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_applied_economics_and_energy_analysis_professional_diploma_catalog_listing",
@@ -556,7 +721,7 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "applied_linguistics_international_ma_catalog_listing",
-    "name": "Applied Linguistics International MA (catalog listing)",
+    "name": "Applied Linguistics (International) - MA",
     "degree": "MA",
     "subject": null,
     "study_mode": null,
@@ -570,8 +735,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -582,27 +770,63 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr12",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。语言、语言学、应用语言学、媒体、传播或技术等相关领域。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr12",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf12_eu",
+            "type": "tuition",
+            "amount": "8400",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf12",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf12_non_eu",
+            "type": "tuition",
+            "amount": "19200",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf12",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr12",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "个人陈述"
+        ],
+        "material_source_id": "src_27_ulr12",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_applied_physics_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "applied_physics_msc_catalog_listing",
-    "name": "Applied Physics MSC (catalog listing)",
-    "degree": null,
+    "name": "Applied Physics - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/applied-physics-msc",
@@ -615,8 +839,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -627,27 +874,84 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr13",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。物理、化学、材料、纳米技术等理工领域；其他有较强数学和技术背景者亦可考虑。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr13",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf13_0",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf13",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf13_1",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf13",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf13_2",
+            "type": "tuition",
+            "amount": "5400",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "非全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf13",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf13_3",
+            "type": "tuition",
+            "amount": "12500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "非全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf13",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr13",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历"
+        ],
+        "material_source_id": "src_27_ulr13",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_applied_social_data_analytics_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "applied_social_data_analytics_msc_catalog_listing",
-    "name": "Applied Social Data Analytics MSC (catalog listing)",
-    "degree": null,
+    "name": "Applied Social Data Analytics - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/applied-social-data-analytics-msc",
@@ -660,8 +964,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -672,19 +999,54 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr14",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。心理学、社会学、经济学、社会科学等相关领域。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr14",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf14_eu",
+            "type": "tuition",
+            "amount": "8200",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf14",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf14_non_eu",
+            "type": "tuition",
+            "amount": "17600",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf14",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr14",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历"
+        ],
+        "material_source_id": "src_27_ulr14",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_artificial_intelligence_for_computer_vision_professional_diploma_catalog_listing",
@@ -781,7 +1143,7 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "business_administration_executive_mba_catalog_listing",
-    "name": "Business Administration Executive MBA (catalog listing)",
+    "name": "Business Administration - Executive MBA",
     "degree": "MBA",
     "subject": null,
     "study_mode": null,
@@ -795,8 +1157,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -807,27 +1192,63 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr17",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有本科（NFQ 8 级）及至少四年行业管理经验，同等资格亦可考虑。可能须交 GMAT 或 GRE，另有非正式面试。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。本项目不符合学习签证条件。",
+          "source_id": "src_27_ulr17",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf17_eu",
+            "type": "tuition",
+            "amount": "16000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf17",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf17_non_eu",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf17",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr17",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "GMAT 或 GRE 证明（如适用）"
+        ],
+        "material_source_id": "src_27_ulr17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_business_analytics_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "business_analytics_msc_catalog_listing",
-    "name": "Business Analytics MSC (catalog listing)",
-    "degree": null,
+    "name": "Business Analytics - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/business-analytics-msc",
@@ -840,8 +1261,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -852,27 +1296,62 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr18",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。商业、金融、经济、数学、工程或计算机科学等相关领域。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr18",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf18_eu",
+            "type": "tuition",
+            "amount": "12200",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf18",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf18_non_eu",
+            "type": "tuition",
+            "amount": "20400",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf18",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr18",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历"
+        ],
+        "material_source_id": "src_27_ulr18",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_chemical_and_biochemical_engineering_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "chemical_and_biochemical_engineering_msc_catalog_listing",
-    "name": "Chemical And Biochemical Engineering MSC (catalog listing)",
-    "degree": null,
+    "name": "Chemical and Biochemical Engineering - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/chemical-and-biochemical-engineering-msc",
@@ -885,8 +1364,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -897,19 +1399,53 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr19",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "化工、生化工程、材料或机械工程等相关专业本科（NFQ 8 级），至少 2:1。相关理科一等荣誉学位或有化工、生化工程工作经验者亦可申请。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr19",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf19_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf19",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf19_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf19",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr19",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr19",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_chemical_engineering_graduate_diploma_catalog_listing",
@@ -961,8 +1497,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "civil_engineering_msc_catalog_listing",
-    "name": "Civil Engineering MSC (catalog listing)",
-    "degree": null,
+    "name": "Civil Engineering - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/civil-engineering-msc",
@@ -975,8 +1511,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -987,27 +1546,61 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr21",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。土木工程或密切相关领域。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr21",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf21_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf21",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf21_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf21",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr21",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr21",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_clinical_and_community_psychology_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "clinical_and_community_psychology_msc_catalog_listing",
-    "name": "Clinical And Community Psychology MSC (catalog listing)",
-    "degree": null,
+    "name": "Clinical and Community Psychology - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/clinical-and-community-psychology-msc",
@@ -1020,8 +1613,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1032,19 +1648,53 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr22",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。心理学，另须 PSI 或同等国际认证；具备扎实研究方法经验的相关资格及工作经历也可考虑。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr22",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf22_eu",
+            "type": "tuition",
+            "amount": "9000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf22",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf22_non_eu",
+            "type": "tuition",
+            "amount": "18000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf22",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr22",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr22",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_clinical_psychology_doctorate_programme_catalog_listing",
@@ -1096,8 +1746,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "computer_vision_and_artificial_intelligence_meng_catalog_listing",
-    "name": "Computer Vision And Artificial Intelligence MENG (catalog listing)",
-    "degree": null,
+    "name": "Computer Vision and Artificial Intelligence - MEng",
+    "degree": "MEng",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/computer-vision-and-artificial-intelligence-meng",
@@ -1110,8 +1760,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1122,19 +1795,53 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr24",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。工程、计算机、数学、科学、技术，或能证明有大量数学和计算课程的其他领域；线性代数是关键要求。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr24",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf24_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf24",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf24_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf24",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr24",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr24",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_data_analytics_professional_diploma_catalog_listing",
@@ -1186,8 +1893,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "data_science_and_statistical_learning_msc_catalog_listing",
-    "name": "Data Science And Statistical Learning MSC (catalog listing)",
-    "degree": null,
+    "name": "Data Science and Statistical Learning - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/data-science-and-statistical-learning-msc",
@@ -1200,8 +1907,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1212,27 +1942,61 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr26",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。数学、统计、物理或强数量背景，须有扎实数学基础且数学课程表现优秀。统计编程经验加分，非必需。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr26",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf26_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf26",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf26_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf26",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr26",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr26",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_design_for_health_and_wellbeing_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "design_for_health_and_wellbeing_msc_catalog_listing",
-    "name": "Design For Health And Wellbeing MSC (catalog listing)",
-    "degree": null,
+    "name": "Design for Health and Wellbeing - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/design-for-health-and-wellbeing-msc",
@@ -1245,8 +2009,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1257,19 +2044,56 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr27",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。科学、工程、商科、医学、相关医疗专业、社会科学等相关领域，须接受 Garda 审查。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr27",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf27_eu",
+            "type": "tuition",
+            "amount": "8200",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf27",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf27_non_eu",
+            "type": "tuition",
+            "amount": "20800",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf27",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr27",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "个人陈述",
+          "近五年作品的电子作品集（可选）"
+        ],
+        "material_source_id": "src_27_ulr27",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_designing_healthcare_products_and_services_professional_diploma_catalog_listing",
@@ -1411,8 +2235,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "economics_and_policy_analysis_msc_catalog_listing",
-    "name": "Economics And Policy Analysis MSC (catalog listing)",
-    "degree": null,
+    "name": "Economics and Policy Analysis - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/economics-and-policy-analysis-msc",
@@ -1425,8 +2249,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1437,19 +2284,54 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr31",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。经济学，或经济学占主要比重的专业。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr31",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf31_eu",
+            "type": "tuition",
+            "amount": "10600",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf31",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf31_non_eu",
+            "type": "tuition",
+            "amount": "18900",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf31",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr31",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历"
+        ],
+        "material_source_id": "src_27_ulr31",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_economics_and_public_policy_postgraduate_diploma_catalog_listing",
@@ -1501,8 +2383,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "education_med_catalog_listing",
-    "name": "Education Med (catalog listing)",
-    "degree": null,
+    "name": "Education - MEd",
+    "degree": "MEd",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/education-med",
@@ -1515,8 +2397,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1527,19 +2432,42 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr33",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "学校认可的相关荣誉学士学位（2:1 或 2:2）或同等资格，至少一年相关教育经验。该项目仍标为即将开放。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。",
+          "source_id": "src_27_ulr33",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_ulf33_unknown",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "EUR",
+            "period": "unknown",
+            "applicant_group": "unknown",
+            "condition": "校方尚未确认费用。",
+            "source_id": "src_27_ulf33",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr33",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr33",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_education_school_leadership_med_catalog_listing",
@@ -1591,8 +2519,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "educational_leadership_international_med_catalog_listing",
-    "name": "Educational Leadership International Med (catalog listing)",
-    "degree": null,
+    "name": "Educational Leadership (International) - MEd",
+    "degree": "MEd",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/educational-leadership-international-med",
@@ -1605,8 +2533,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1617,27 +2568,63 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr35",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。相关学科，至少两年相关教育经验。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。本项目不符合学习签证条件。",
+          "source_id": "src_27_ulr35",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf35_eu",
+            "type": "tuition",
+            "amount": "5700",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf35",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf35_non_eu",
+            "type": "tuition",
+            "amount": "13600",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf35",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr35",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "个人陈述"
+        ],
+        "material_source_id": "src_27_ulr35",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_energy_science_and_engineering_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "energy_science_and_engineering_msc_catalog_listing",
-    "name": "Energy Science And Engineering MSC (catalog listing)",
-    "degree": null,
+    "name": "Energy Science and Engineering - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/energy-science-and-engineering-msc",
@@ -1650,8 +2637,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1662,19 +2672,53 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr36",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。能源相关领域，如物理、化学、科学教育、化工、土木、电子或机械工程等。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr36",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf36_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf36",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf36_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf36",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr36",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）"
+        ],
+        "material_source_id": "src_27_ulr36",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_energy_science_and_engineering_postgraduate_diploma_catalog_listing",
@@ -1726,8 +2770,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "engineering_practice_msc_catalog_listing",
-    "name": "Engineering Practice MSC (catalog listing)",
-    "degree": null,
+    "name": "Engineering Practice - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/engineering-practice-msc",
@@ -1740,8 +2784,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1752,19 +2819,43 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr38",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。任意学科，另须持两项 NFQ 9 级职业文凭（共 60 ECTS）；一项文凭（30 ECTS）加至少五年行业经验可按 RPL 评估。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。本项目不符合学习签证条件。",
+          "source_id": "src_27_ulr38",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf38_eu",
+            "type": "tuition",
+            "amount": "5400",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf38",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr38",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历"
+        ],
+        "material_source_id": "src_27_ulr38",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_environmental_science_higher_diploma_catalog_listing",
@@ -1861,8 +2952,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "finance_msc_catalog_listing",
-    "name": "Finance MSC (catalog listing)",
-    "degree": null,
+    "name": "Finance - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/finance-msc",
@@ -1875,8 +2966,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1887,19 +3001,55 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr41",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。相关学科；持相关专业资格及经验者亦可考虑。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr41",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf41_eu",
+            "type": "tuition",
+            "amount": "10600",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf41",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf41_non_eu",
+            "type": "tuition",
+            "amount": "18900",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf41",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr41",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "个人陈述"
+        ],
+        "material_source_id": "src_27_ulr41",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_financial_analytics_professional_diploma_catalog_listing",
@@ -1996,8 +3146,8 @@
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "health_informatics_msc_catalog_listing",
-    "name": "Health Informatics MSC (catalog listing)",
-    "degree": null,
+    "name": "Health Informatics - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/health-informatics-msc",
@@ -2010,8 +3160,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -2022,27 +3195,63 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr44",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "医疗行业从业者、卫生科学毕业生或有医疗经验的管理及技术人员，通常须有 NFQ 8 级一等或二等荣誉本科或同等学历。至少五年医疗领域工作经验者可另行申请，须面试。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。",
+          "source_id": "src_27_ulr44",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf44_eu",
+            "type": "tuition",
+            "amount": "8500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf44",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf44_non_eu",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "官网现行年费，2027 秋季金额和后续学年仍须复核。",
+            "source_id": "src_27_ulf44",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr44",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "个人陈述"
+        ],
+        "material_source_id": "src_27_ulr44",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_health_professions_education_msc_catalog_listing",
     "university_id": "u_university_of_limerick",
     "campus_id": "main",
     "normalized_program_code": "health_professions_education_msc_catalog_listing",
-    "name": "Health Professions Education MSC (catalog listing)",
-    "degree": null,
+    "name": "Health Professions Education - MSc",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://www.ul.ie/study/postgraduate/health-professions-education-msc",
@@ -2055,8 +3264,31 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_uleng",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic（校级，各项 ≥6.0）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（校级，2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL（校级，2026-01-21 后，各项 ≥4.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "PTE Academic（校级，各项 ≥59）",
+                "min_score": "61"
+              },
+              {
+                "name": "Duolingo（校级，各项 ≥110）",
+                "min_score": "120"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -2067,19 +3299,78 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "source_id": "src_27_ulr45",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "通常须有 NFQ 8 级本科，至少二等二级荣誉（2:2）。经认可的相应学历，至少两年相关工作经验，尤其是卫生专业、教育或管理领域。"
           },
-          "notes": "",
-          "source_id": "src_1729dcea5e29",
+          "notes": "分数为校级英语标准，部分项目要求更高；成绩须在两年内。特定英语授课学历、在爱尔兰生活并全职工作至少两年等情况可申请豁免。本校毕业生可用学号代替成绩及学历证明。本项目不符合学习签证条件。",
+          "source_id": "src_27_ulr45",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "ulf45_0",
+            "type": "tuition",
+            "amount": "7000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "远程现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf45",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf45_1",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "远程现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf45",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf45_2",
+            "type": "tuition",
+            "amount": "7250",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "eu",
+            "condition": "非全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf45",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "ulf45_3",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "year",
+            "applicant_group": "non_eu",
+            "condition": "非全日制现行费用；按学期缴纳，2027 秋季金额及后续学年仍须复核。",
+            "source_id": "src_27_ulf45",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ulr45",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单及学历证书（按要求附英文译文）",
+          "出生证明或护照复印件",
+          "英语能力证明（按适用条件提交）",
+          "简历",
+          "个人陈述（250–500 词）",
+          "两份学术或职业推荐信，签发时间须在申请前六个月内"
+        ],
+        "material_source_id": "src_27_ulr45",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "按项目入学要求和收费分栏更新。"
   },
   {
     "project_id": "u_university_of_limerick_main_healthcare_practice_professional_doctorate_catalog_listing",

@@ -1,0 +1,759 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_lebanese_american_university",
+  "captured_at": "2026-12-26T02:49:57+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_lebanese_american_university_main_online_mba_in_global_business_administration",
+    "u_lebanese_american_university_main_online_mba_in_business_analytics",
+    "u_lebanese_american_university_main_online_mba_in_healthcare_management",
+    "u_lebanese_american_university_main_ms_in_cybersecurity",
+    "u_lebanese_american_university_main_ms_in_engineering_management",
+    "u_lebanese_american_university_main_online_ms_in_applied_artificial_intelligence",
+    "u_lebanese_american_university_main_online_ms_in_computer_science",
+    "u_lebanese_american_university_main_online_ms_in_international_construction_management"
+  ],
+  "issues": [
+    "只列有证据的条件；通用入学要求未标学年时须核对适用周期。无明确年份的日期不启动倒计时。",
+    "费用页显示每学分 $552，金额为当前估算，未标明 2027 秋季最终价格。旧记录的 USD 币种及国际生分组需另核。线上项目不可套用至同校面授学位。"
+  ],
+  "pages": [
+    {
+      "url": "https://online.lau.edu.lb/programs/mba-masters-business-administration/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:eb9b44a34960b08dfc0aea713e1d160621430b97968c8b4cb103268c639da822",
+      "requested_url": "https://online.lau.edu.lb/programs/mba-masters-business-administration/admissions/",
+      "retrieved_at": "2026-12-26T02:38:23+00:00",
+      "depth": 1,
+      "title": "Business Administration MBA Admission Requirements | LAU",
+      "source_id": "src_27_lau_adm_mba_masters_business_administration",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university Minimum GPA 2.5 … Minimum GPA 2.5 (high GMAT or GRE score is accepted if the applicant … 2.5 (high GMAT or GRE score is accepted if the applicant has a lower … high GMAT or GRE score is accepted if the applicant has a lower GPA) … Work experience recommended At least one letter of recommendation … interview Start Dates January, March, June, September, and October … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Transfer Credits You may be able to transfer six … Official copies of all undergraduate and graduate college transcripts … CV or resume Personal statement Work experience recommended At least … Personal statement Work experience recommended At least one letter of … At least one letter of recommendation Applicants may be asked for an … September, and October English Language Proficiency Applicants from … applications are due two weeks before each start date … Official GMAT/GRE Score Not required Additional Requirements CV or",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university Minimum GPA 2.5",
+          "Minimum GPA 2.5 (high GMAT or GRE score is accepted if the applicant",
+          "2.5 (high GMAT or GRE score is accepted if the applicant has a lower",
+          "high GMAT or GRE score is accepted if the applicant has a lower GPA)",
+          "Work experience recommended At least one letter of recommendation",
+          "interview Start Dates January, March, June, September, and October"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Transfer Credits You may be able to transfer six"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume Personal statement Work experience recommended At least",
+          "Personal statement Work experience recommended At least one letter of",
+          "At least one letter of recommendation Applicants may be asked for an"
+        ],
+        "deadline": [
+          "September, and October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ],
+        "exams": [
+          "Official GMAT/GRE Score Not required Additional Requirements CV or"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_mba_masters_business_administration.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/mba-masters-business-administration/tuition/",
+      "retrieved_at": "2026-12-26T02:49:39+00:00",
+      "url": "https://online.lau.edu.lb/programs/mba-masters-business-administration/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Business Administration MBA Tuition | LAU",
+      "source_id": "src_27_lau_fee_0",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:53bdb3d00ff1122e7b427d60d219b8b3d58e7e9d64153118b6776a90fca8c2a6",
+      "evidence_text": "Cost per credit hour $552 Total credits 33 Total estimated cost … $18,216* Other costs to budget for The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 33 Total estimated cost",
+          "$18,216* Other costs to budget for The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_0.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/mba-masters-business-analytics/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:ec3539708f2b701ce7fd1a95fbe7fde94b73b79eb14775277b7fedc26710c42c",
+      "requested_url": "https://online.lau.edu.lb/programs/mba-masters-business-analytics/admissions/",
+      "retrieved_at": "2026-12-26T02:38:25+00:00",
+      "depth": 1,
+      "title": "Business Analytics MBA Admissions | LAU",
+      "source_id": "src_27_lau_adm_mba_masters_business_analytics",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university Minimum GPA 2.5 … Minimum GPA 2.5 (high GMAT or GRE score is accepted if the applicant … 2.5 (high GMAT or GRE score is accepted if the applicant has a lower … high GMAT or GRE score is accepted if the applicant has a lower GPA) … Work experience recommended At least one letter of recommendation … interview Start Dates January, March, June, September, and October … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Transfer Credits You may be able to transfer six … Official copies of all undergraduate and graduate college transcripts … CV or resume Personal statement Work experience recommended At least … Personal statement Work experience recommended At least one letter of … At least one letter of recommendation Applicants may be asked for an … September, and October English Language Proficiency Applicants from … applications are due two weeks before each start date … Official GMAT/GRE Score Not required Additional Requirements CV or",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university Minimum GPA 2.5",
+          "Minimum GPA 2.5 (high GMAT or GRE score is accepted if the applicant",
+          "2.5 (high GMAT or GRE score is accepted if the applicant has a lower",
+          "high GMAT or GRE score is accepted if the applicant has a lower GPA)",
+          "Work experience recommended At least one letter of recommendation",
+          "interview Start Dates January, March, June, September, and October"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Transfer Credits You may be able to transfer six"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume Personal statement Work experience recommended At least",
+          "Personal statement Work experience recommended At least one letter of",
+          "At least one letter of recommendation Applicants may be asked for an"
+        ],
+        "deadline": [
+          "September, and October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ],
+        "exams": [
+          "Official GMAT/GRE Score Not required Additional Requirements CV or"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_mba_masters_business_analytics.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/mba-masters-business-analytics/tuition/",
+      "retrieved_at": "2026-12-26T02:49:42+00:00",
+      "url": "https://online.lau.edu.lb/programs/mba-masters-business-analytics/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Online MBA Business Analytics - Tuition | LAU",
+      "source_id": "src_27_lau_fee_1",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:b5644c340a2fb3222271f40200d04c507f9c0cd2d0f3e2806bd2c16e0fc019b8",
+      "evidence_text": "Cost per credit hour $552 Total credits 33 Total estimated cost … $18,216* Other costs to budget for The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 33 Total estimated cost",
+          "$18,216* Other costs to budget for The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_1.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/mba-masters-healthcare-management/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:92409660ef9b159a08ef4faec9412a9c8228d756045dd929146c72b58eaf58e1",
+      "requested_url": "https://online.lau.edu.lb/programs/mba-masters-healthcare-management/admissions/",
+      "retrieved_at": "2026-12-26T02:38:26+00:00",
+      "depth": 1,
+      "title": "Healthcare Management MBA Admission Requirements | LAU",
+      "source_id": "src_27_lau_adm_mba_masters_healthcare_management",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university Minimum GPA 2.5 … Minimum GPA 2.5 (high GMAT or GRE score is accepted if the applicant … 2.5 (high GMAT or GRE score is accepted if the applicant has a lower … high GMAT or GRE score is accepted if the applicant has a lower GPA) … Work experience recommended At least one letter of recommendation … interview Start Dates January, March, June, September and October … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Transfer Credits You may be able to transfer six … Official copies of all undergraduate and graduate college transcripts … CV or resume Personal statement Work experience recommended At least … Personal statement Work experience recommended At least one letter of … At least one letter of recommendation Applicants may be asked for an … September and October English Language Proficiency Applicants from … applications are due two weeks before each start date … Official GMAT/GRE Score Not required Additional Requirements CV or",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university Minimum GPA 2.5",
+          "Minimum GPA 2.5 (high GMAT or GRE score is accepted if the applicant",
+          "2.5 (high GMAT or GRE score is accepted if the applicant has a lower",
+          "high GMAT or GRE score is accepted if the applicant has a lower GPA)",
+          "Work experience recommended At least one letter of recommendation",
+          "interview Start Dates January, March, June, September and October"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Transfer Credits You may be able to transfer six"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume Personal statement Work experience recommended At least",
+          "Personal statement Work experience recommended At least one letter of",
+          "At least one letter of recommendation Applicants may be asked for an"
+        ],
+        "deadline": [
+          "September and October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ],
+        "exams": [
+          "Official GMAT/GRE Score Not required Additional Requirements CV or"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_mba_masters_healthcare_management.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/mba-masters-healthcare-management/tuition/",
+      "retrieved_at": "2026-12-26T02:49:45+00:00",
+      "url": "https://online.lau.edu.lb/programs/mba-masters-healthcare-management/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Healthcare Management MBA Tuition | LAU",
+      "source_id": "src_27_lau_fee_2",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:a2e8735f36a852e6a596ca791aa14fb5b92338ad184456ca252215823fae7fdd",
+      "evidence_text": "Cost per credit hour $552 Total credits 33 Total estimated cost … $18,216* Other costs to budget for The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 33 Total estimated cost",
+          "$18,216* Other costs to budget for The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_2.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/ms-cyber-security/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:3f70157c0603268af74e5103b2806d3305e3c3e9c1fbd4d49bc8094279203bec",
+      "requested_url": "https://online.lau.edu.lb/programs/ms-cyber-security/admissions/",
+      "retrieved_at": "2026-12-26T02:38:16+00:00",
+      "depth": 2,
+      "title": "Cybersecurity Masters Admission Requirements | LAU",
+      "source_id": "src_27_lau_adm_ms_cyber_security",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university. Minimum GPA … Minimum GPA 2.5 minimum GPA on a 4.0 scale. Transcripts Official … 2.5 minimum GPA on a 4.0 scale. Transcripts Official copies of all … Recommended, but not required. Computing experience is not necessary. … Computing experience is not necessary. Other Requirements CV or … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Transfer Credits You may be able to transfer six … Official copies of all undergraduate and graduate college transcripts … CV or resume, at least one letter of recommendation and a personal … personal statement. Start Dates January, March, June, September and … at least one letter of recommendation and a personal statement. Start … September, October, January, March, May Online Application Form Apply … applications are due two weeks before each start date",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university. Minimum GPA",
+          "Minimum GPA 2.5 minimum GPA on a 4.0 scale. Transcripts Official",
+          "2.5 minimum GPA on a 4.0 scale. Transcripts Official copies of all",
+          "Recommended, but not required. Computing experience is not necessary.",
+          "Computing experience is not necessary. Other Requirements CV or"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Transfer Credits You may be able to transfer six"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume, at least one letter of recommendation and a personal",
+          "personal statement. Start Dates January, March, June, September and",
+          "at least one letter of recommendation and a personal statement. Start"
+        ],
+        "deadline": [
+          "September, October, January, March, May Online Application Form Apply",
+          "applications are due two weeks before each start date"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_ms_cyber_security.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/ms-cyber-security/tuition/",
+      "retrieved_at": "2026-12-26T02:49:47+00:00",
+      "url": "https://online.lau.edu.lb/programs/ms-cyber-security/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Cybersecurity Masters Tuition | LAU",
+      "source_id": "src_27_lau_fee_3",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:6dac751085cb3ed0b6a42aed0e025c67cb6f764262423cc3252915ad23eb3a79",
+      "evidence_text": "Cost per Credit Hour $552 Total Credits 30 Total Estimated Tuition … $16,560* Other Costs to Budget For The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per Credit Hour $552 Total Credits 30 Total Estimated Tuition",
+          "$16,560* Other Costs to Budget For The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_3.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/ms-engineering-management/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:587e5bbeeb6685f60b7ffb0aea68a7beb2c082f60a9a046e762208f4d6965bfd",
+      "requested_url": "https://online.lau.edu.lb/programs/ms-engineering-management/admissions/",
+      "retrieved_at": "2026-12-26T02:38:20+00:00",
+      "depth": 2,
+      "title": "Engineering Management Masters Admissions | LAU",
+      "source_id": "src_27_lau_adm_ms_engineering_management",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree in engineering or a related discipline from … Minimum GPA 2.75 minimum GPA on a 4.0 scale Transcripts Official … 2.75 minimum GPA on a 4.0 scale Transcripts Official copies of all … engineering or a related discipline from a recognized university … two years of engineering-related industry experience … five years of unrelated work experience if an applicant does not meet … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115 Request More Information Looking to learn more? Our … Official copies of all undergraduate and graduate college transcripts … CV or resume Personal statement At least one letter of recommendation … Personal statement At least one letter of recommendation Start Dates … At least one letter of recommendation Start Dates January, March, … September and October English Language Proficiency Applicants from … applications are due two weeks before each start date",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree in engineering or a related discipline from",
+          "Minimum GPA 2.75 minimum GPA on a 4.0 scale Transcripts Official",
+          "2.75 minimum GPA on a 4.0 scale Transcripts Official copies of all",
+          "engineering or a related discipline from a recognized university",
+          "two years of engineering-related industry experience",
+          "five years of unrelated work experience if an applicant does not meet"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115 Request More Information Looking to learn more? Our"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume Personal statement At least one letter of recommendation",
+          "Personal statement At least one letter of recommendation Start Dates",
+          "At least one letter of recommendation Start Dates January, March,"
+        ],
+        "deadline": [
+          "September and October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_ms_engineering_management.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/ms-engineering-management/tuition/",
+      "retrieved_at": "2026-12-26T02:49:50+00:00",
+      "url": "https://online.lau.edu.lb/programs/ms-engineering-management/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Engineering Management Masters Tuition | LAU",
+      "source_id": "src_27_lau_fee_4",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:6ab0b1bfa1958da3519f6134a013b41f6b7d4ec6a0ac151e019b57ddbc02a9e0",
+      "evidence_text": "Cost per credit hour $552 Total credits 30 Total estimated cost … $16,560* Other costs to budget for The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 30 Total estimated cost",
+          "$16,560* Other costs to budget for The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_4.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/ms-masters-applied-artificial-intelligence/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:756d8d716be7b57e4ce7a28a7b6cdace75b94ac2286bc87850b35f9705fa6c67",
+      "requested_url": "https://online.lau.edu.lb/programs/ms-masters-applied-artificial-intelligence/admissions/",
+      "retrieved_at": "2026-12-26T02:38:28+00:00",
+      "depth": 1,
+      "title": "Artificial Intelligence Masters Admissions | LAU",
+      "source_id": "src_27_lau_adm_ms_masters_applied_artificial_intelligence",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university. Minimum GPA … Minimum GPA This program accepts a minimum 2.5 cumulative GPA. If … 2.5 cumulative GPA. If your GPA is below 2.5 and you have adequate … adequate professional experience, an evaluation will be performed by … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Transfer Credits You may be able to transfer six … Official copies of all undergraduate and graduate college transcripts … CV or resume Personal statement Start Date January, March, June, … Personal statement Start Date January, March, June, September, … September, October English Language Proficiency Applicants from … applications are due two weeks before each start date … Official GMAT/GRE Score Not required. Additional Requirements CV or",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university. Minimum GPA",
+          "Minimum GPA This program accepts a minimum 2.5 cumulative GPA. If",
+          "2.5 cumulative GPA. If your GPA is below 2.5 and you have adequate",
+          "adequate professional experience, an evaluation will be performed by"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Transfer Credits You may be able to transfer six"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume Personal statement Start Date January, March, June,",
+          "Personal statement Start Date January, March, June, September,"
+        ],
+        "deadline": [
+          "September, October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ],
+        "exams": [
+          "Official GMAT/GRE Score Not required. Additional Requirements CV or"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_ms_masters_applied_artificial_intelligence.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/ms-masters-applied-artificial-intelligence/tuition/",
+      "retrieved_at": "2026-12-26T02:49:53+00:00",
+      "url": "https://online.lau.edu.lb/programs/ms-masters-applied-artificial-intelligence/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Artificial Intelligence Masters Tuition | LAU",
+      "source_id": "src_27_lau_fee_5",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:55e446750facb66715fa4497fddf46cd6b22e30b7fcf2cccd9627df44842bfb2",
+      "evidence_text": "Cost per credit hour $552 Total credits 30 Total estimated cost … $16,560* Other costs to budget for Other costs to budget for The … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 30 Total estimated cost",
+          "$16,560* Other costs to budget for Other costs to budget for The",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_5.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/ms-masters-computer-science/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:0e6bd6992c4e6317f2eb5ef33295c3151b97ae3dbcbde85dd8e93ec931767cae",
+      "requested_url": "https://online.lau.edu.lb/programs/ms-masters-computer-science/admissions/",
+      "retrieved_at": "2026-12-26T02:38:30+00:00",
+      "depth": 1,
+      "title": "Computer Science Masters Admission Requirements | LAU",
+      "source_id": "src_27_lau_adm_ms_masters_computer_science",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university. If your … Minimum GPA The minimum GPA is 2.75. If your GPA is below 2.75 and … 2.75. If your GPA is below 2.75 and you have adequate professional … data structures essentials. Minimum GPA The minimum GPA is 2.75. If … adequate professional experience, a holistic evaluation will be … pass mark of 8/10 to progress into the master’s program. Who is the … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Data Structure Essentials Bootcamp Entry Option … Official copies of all undergraduate and graduate college transcripts … CV or resume Personal statement Start Dates January, March, June, … Personal statement Start Dates January, March, June, September, and … September, and October English Language Proficiency Applicants from … applications are due two weeks before each start date … Official GMAT/GRE Score Not required Additional Requirements CV or",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university. If your",
+          "Minimum GPA The minimum GPA is 2.75. If your GPA is below 2.75 and",
+          "2.75. If your GPA is below 2.75 and you have adequate professional",
+          "data structures essentials. Minimum GPA The minimum GPA is 2.75. If",
+          "adequate professional experience, a holistic evaluation will be",
+          "pass mark of 8/10 to progress into the master’s program. Who is the"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Data Structure Essentials Bootcamp Entry Option"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume Personal statement Start Dates January, March, June,",
+          "Personal statement Start Dates January, March, June, September, and"
+        ],
+        "deadline": [
+          "September, and October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ],
+        "exams": [
+          "Official GMAT/GRE Score Not required Additional Requirements CV or"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_ms_masters_computer_science.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/ms-masters-computer-science/tuition/",
+      "retrieved_at": "2026-12-26T02:49:54+00:00",
+      "url": "https://online.lau.edu.lb/programs/ms-masters-computer-science/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Computer Science Masters Tuition | LAU",
+      "source_id": "src_27_lau_fee_6",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:9d9a9e8f4fa05ade135ef976d90fa72b4fc8b4c2f881790a5042e7ef867b71e8",
+      "evidence_text": "Cost per credit hour $552 Total credits 30 Total estimated cost … $16,560* Other costs to budget for The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 30 Total estimated cost",
+          "$16,560* Other costs to budget for The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_6.html.gz"
+    },
+    {
+      "url": "https://online.lau.edu.lb/programs/ms-masters-international-construction-management/admissions/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_hash": "sha256:18bc2c1cdc39885eb483f84286fb3759fd1ea70e1e4978701c3125d9fc16dcc3",
+      "requested_url": "https://online.lau.edu.lb/programs/ms-masters-international-construction-management/admissions/",
+      "retrieved_at": "2026-12-26T02:38:31+00:00",
+      "depth": 1,
+      "title": "Construction Management Masters Admissions | LAU",
+      "source_id": "src_27_lau_adm_ms_masters_international_construction_management",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Degree Bachelor’s degree from a recognized university Minimum GPA … Minimum GPA 2.75 minimum GPA on a 4.0 scale. If your GPA is below … 2.75 minimum GPA on a 4.0 scale. If your GPA is below 2.75 and you … 2 years of engineering/construction industry-related industry … 3 years of unrelated industry experience Other Requirements – CV or … adequate professional experience, a holistic evaluation will be … IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores … 6.5, 80, and 115. Transfer Credits You may be able to transfer six … Official copies of all undergraduate and graduate college transcripts … CV or resume – Personal statement – At least one letter of … Personal statement – At least one letter of recommendation Start … At least one letter of recommendation Start Dates January, March, … September, and October English Language Proficiency Applicants from … applications are due two weeks before each start date",
+      "markers": {
+        "academic": [
+          "Degree Bachelor’s degree from a recognized university Minimum GPA",
+          "Minimum GPA 2.75 minimum GPA on a 4.0 scale. If your GPA is below",
+          "2.75 minimum GPA on a 4.0 scale. If your GPA is below 2.75 and you",
+          "2 years of engineering/construction industry-related industry",
+          "3 years of unrelated industry experience Other Requirements – CV or",
+          "adequate professional experience, a holistic evaluation will be"
+        ],
+        "language": [
+          "IELTS, TOEFL iBT, or Duolingo English Test with the minimum scores",
+          "6.5, 80, and 115. Transfer Credits You may be able to transfer six"
+        ],
+        "materials": [
+          "Official copies of all undergraduate and graduate college transcripts",
+          "CV or resume – Personal statement – At least one letter of",
+          "Personal statement – At least one letter of recommendation Start",
+          "At least one letter of recommendation Start Dates January, March,"
+        ],
+        "deadline": [
+          "September, and October English Language Proficiency Applicants from",
+          "applications are due two weeks before each start date"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_adm_ms_masters_international_construction_management.html.gz"
+    },
+    {
+      "request_url": "https://online.lau.edu.lb/programs/ms-masters-international-construction-management/tuition/",
+      "retrieved_at": "2026-12-26T02:49:57+00:00",
+      "url": "https://online.lau.edu.lb/programs/ms-masters-international-construction-management/tuition/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Construction Management Masters Tuition | LAU",
+      "source_id": "src_27_lau_fee_7",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:a0da727f27a1bf8dad1ee22395dfa7124d79d2b4a1d4fc970e50f9f7dac701be",
+      "evidence_text": "Cost per credit hour $552 Total credits 30 Total estimated cost … $16,560* Other costs to budget for The total cost does not include … Program fees are reviewed annually and are subject to change each",
+      "markers": {
+        "tuition": [
+          "Cost per credit hour $552 Total credits 30 Total estimated cost",
+          "$16,560* Other costs to budget for The total cost does not include",
+          "Program fees are reviewed annually and are subject to change each"
+        ]
+      },
+      "locator": "项目官网对应要求、学费或申请材料栏，以 markers 原文定位",
+      "file": "27fall/src_27_lau_fee_7.html.gz"
+    }
+  ],
+  "prior_extractions": [
+    {
+      "project_id": "u_lebanese_american_university_main_online_mba_in_global_business_administration",
+      "reason": "旧提取将咨询表单里的国家选项和声明误当入学门槛，考试状态也须以学院明确的招生要求为准。保留旧提取供复核。",
+      "prior_requirements": {
+        "language": {
+          "status": "required",
+          "tests": []
+        },
+        "gre": {
+          "status": "required",
+          "min_score": null
+        },
+        "gmat": {
+          "status": "required",
+          "min_score": null
+        },
+        "academic": {
+          "status": "required",
+          "description": ")Wallis and FutunaWestern SaharaYemenZambiaZimbabweI confirm I have a bachelor’s degree and speak English."
+        },
+        "notes": "",
+        "source_id": "src_6505e397bb1d",
+        "verification_status": "extracted"
+      },
+      "prior_fees": [
+        {
+          "fee_id": "tuition_18216_usd",
+          "type": "tuition",
+          "amount": "18216",
+          "currency": "USD",
+          "period": "total",
+          "applicant_group": "international",
+          "condition": "nd Funding Invest in Your Future With an Affordable Degree $552 per credit hour $18,216 total tuition* Employer reimbursement acceptedEarning an MBA is an investment i",
+          "source_id": "src_6505e397bb1d",
+          "verification_status": "extracted"
+        }
+      ]
+    },
+    {
+      "project_id": "u_lebanese_american_university_main_online_mba_in_business_analytics",
+      "reason": "旧提取将咨询表单里的国家选项和声明误当入学门槛，考试状态也须以学院明确的招生要求为准。保留旧提取供复核。",
+      "prior_requirements": {
+        "language": {
+          "status": "required",
+          "tests": []
+        },
+        "gre": {
+          "status": "required",
+          "min_score": null
+        },
+        "gmat": {
+          "status": "required",
+          "min_score": null
+        },
+        "academic": {
+          "status": "required",
+          "description": ")Wallis and FutunaWestern SaharaYemenZambiaZimbabweI confirm I have a bachelor’s degree and speak English."
+        },
+        "notes": "",
+        "source_id": "src_b45f32741580",
+        "verification_status": "extracted"
+      },
+      "prior_fees": [
+        {
+          "fee_id": "tuition_18216_usd",
+          "type": "tuition",
+          "amount": "18216",
+          "currency": "USD",
+          "period": "total",
+          "applicant_group": "international",
+          "condition": "ess Tuition and Funding A Valuable Business Analytics Education $552 per credit $18,216 total estimated tuition* Employer reimbursement acceptedEarning an MBA is an in",
+          "source_id": "src_b45f32741580",
+          "verification_status": "extracted"
+        }
+      ]
+    },
+    {
+      "project_id": "u_lebanese_american_university_main_online_mba_in_healthcare_management",
+      "reason": "旧提取将咨询表单里的国家选项和声明误当入学门槛，考试状态也须以学院明确的招生要求为准。保留旧提取供复核。",
+      "prior_requirements": {
+        "language": {
+          "status": "required",
+          "tests": []
+        },
+        "gre": {
+          "status": "required",
+          "min_score": null
+        },
+        "gmat": {
+          "status": "required",
+          "min_score": null
+        },
+        "academic": {
+          "status": "required",
+          "description": ")Wallis and FutunaWestern SaharaYemenZambiaZimbabweI confirm I have a bachelor’s degree and speak English."
+        },
+        "notes": "",
+        "source_id": "src_d4e09168e2c7",
+        "verification_status": "extracted"
+      },
+      "prior_fees": [
+        {
+          "fee_id": "tuition_18216_usd",
+          "type": "tuition",
+          "amount": "18216",
+          "currency": "USD",
+          "period": "total",
+          "applicant_group": "international",
+          "condition": "ness Administration in Healthcare Management Online Degree $552 per credit hour $18,216 total tuition* Transfer credits acceptedEarning an MBA is an investment in your",
+          "source_id": "src_d4e09168e2c7",
+          "verification_status": "extracted"
+        }
+      ]
+    },
+    {
+      "project_id": "u_lebanese_american_university_main_online_ms_in_applied_artificial_intelligence",
+      "reason": "旧提取将咨询表单里的国家选项和声明误当入学门槛，考试状态也须以学院明确的招生要求为准。保留旧提取供复核。",
+      "prior_requirements": {
+        "language": {
+          "status": "required",
+          "tests": []
+        },
+        "gre": {
+          "status": "unknown",
+          "min_score": null
+        },
+        "gmat": {
+          "status": "unknown",
+          "min_score": null
+        },
+        "academic": {
+          "status": "required",
+          "description": ")Wallis and FutunaWestern SaharaYemenZambiaZimbabweI confirm I have a bachelor’s degree and speak English."
+        },
+        "notes": "",
+        "source_id": "src_4d92d4e3ad7e",
+        "verification_status": "needs_review"
+      },
+      "prior_fees": [
+        {
+          "fee_id": "tuition_16560_usd",
+          "type": "tuition",
+          "amount": "16560",
+          "currency": "USD",
+          "period": "total",
+          "applicant_group": "international",
+          "condition": "ding Invest in a Quality Artificial Intelligence Education $552 per credit hour $16,560 total estimated tuition*Education is the key to career success. Invest in your",
+          "source_id": "src_4d92d4e3ad7e",
+          "verification_status": "extracted"
+        }
+      ]
+    },
+    {
+      "project_id": "u_lebanese_american_university_main_online_ms_in_computer_science",
+      "reason": "旧提取将咨询表单里的国家选项和声明误当入学门槛，考试状态也须以学院明确的招生要求为准。保留旧提取供复核。",
+      "prior_requirements": {
+        "language": {
+          "status": "required",
+          "tests": []
+        },
+        "gre": {
+          "status": "unknown",
+          "min_score": null
+        },
+        "gmat": {
+          "status": "required",
+          "min_score": null
+        },
+        "academic": {
+          "status": "required",
+          "description": ")Wallis and FutunaWestern SaharaYemenZambiaZimbabweI confirm I have a bachelor’s degree and speak English."
+        },
+        "notes": "",
+        "source_id": "src_4acc146ddac7",
+        "verification_status": "extracted"
+      },
+      "prior_fees": [
+        {
+          "fee_id": "tuition_16560_usd",
+          "type": "tuition",
+          "amount": "16560",
+          "currency": "USD",
+          "period": "total",
+          "applicant_group": "international",
+          "condition": "nd Funding Invest in Your Future With an Affordable Degree $552 per credit hour $16,560 total tuition* Scholarships and employer reimbursement acceptedEarning an MS in",
+          "source_id": "src_4acc146ddac7",
+          "verification_status": "extracted"
+        }
+      ]
+    },
+    {
+      "project_id": "u_lebanese_american_university_main_online_ms_in_international_construction_management",
+      "reason": "旧提取将咨询表单里的国家选项和声明误当入学门槛，考试状态也须以学院明确的招生要求为准。保留旧提取供复核。",
+      "prior_requirements": {
+        "language": {
+          "status": "required",
+          "tests": []
+        },
+        "gre": {
+          "status": "unknown",
+          "min_score": null
+        },
+        "gmat": {
+          "status": "unknown",
+          "min_score": null
+        },
+        "academic": {
+          "status": "required",
+          "description": ")Wallis and FutunaWestern SaharaYemenZambiaZimbabweI confirm I have a bachelor’s degree and speak English."
+        },
+        "notes": "",
+        "source_id": "src_27209f12c6f0",
+        "verification_status": "needs_review"
+      },
+      "prior_fees": [
+        {
+          "fee_id": "tuition_16560_usd",
+          "type": "tuition",
+          "amount": "16560",
+          "currency": "USD",
+          "period": "total",
+          "applicant_group": "international",
+          "condition": "he Application Process Tuition and Funding Tuition Details $552 per credit hour $16,560 total tuition* Employer reimbursement acceptedThe Master of Science in Internat",
+          "source_id": "src_27209f12c6f0",
+          "verification_status": "extracted"
+        }
+      ]
+    }
+  ]
+}

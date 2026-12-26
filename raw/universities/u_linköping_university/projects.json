@@ -5,9 +5,9 @@
     "campus_id": "main",
     "normalized_program_code": "aeronautical_engineering_master_s_programme_120_credits",
     "name": "Aeronautical Engineering, Master's Programme, 120 credits",
-    "degree": null,
-    "subject": null,
-    "study_mode": null,
+    "degree": "MSc",
+    "subject": "Aeronautical Engineering",
+    "study_mode": "full_time",
     "official_url": "https://liu.se/en/education/program/6maer",
     "admission_cycles": [
       {
@@ -15,11 +15,62 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [],
+        "timelines": [
+          {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n12_lold",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n12_lold",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n12_sedates",
+            "verification_status": "extracted"
+          }
+        ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n12_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "航空、机械工程或同等本科；数学、应用数学或相关数学应用合计 30 ECTS，须修过编程基础。",
+            "status": "required",
+            "source_id": "src_27_n12_lold",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -29,19 +80,40 @@
             "status": "unknown",
             "min_score": null
           },
-          "academic": {
-            "status": "required",
-            "description": null
-          },
-          "notes": "",
-          "source_id": "src_739f2d14dea6",
+          "notes": "仅记录国际第一轮。",
+          "source_id": "src_27_n12_lold",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "332000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n12_lold",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n12_lold",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n12_ldocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "先修课证明（必要时附课程大纲）"
+        ]
       }
     ],
     "status": "active",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "teaching_language": [
+      "English"
+    ]
   }
 ]

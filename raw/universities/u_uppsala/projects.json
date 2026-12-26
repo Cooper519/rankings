@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Information Technology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,51 +16,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_ucomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。计算机科学 90 学分（编程、算法、数据结构、体系结构和操作系统）及数学 30 学分。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_ucomputer_science",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_ucomputer_science",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "300000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_ucomputer_science",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_ucomputer_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_uppsa_ucomputer_science",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目专用申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_data_sci",
@@ -70,7 +125,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Information Technology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-data-science-data-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -80,50 +135,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trdata_science_data_engineering",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trdata_science_data_engineering",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 3 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。计算机与数学共 80 学分。数据工程、机器学习与统计方向：计算机 15（编程 10），数学 30（线代、多元微积分、统计与概率各 5）。图像分析与机器学习方向：计算机 30（基础编程 10），数学 30（含线代、单变量微积分、统计与概率）。",
+            "source_id": "src_n27_20_trdata_science_data_engineering",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trdata_science_data_engineering",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "300000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trdata_science_data_engineering",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trdata_science_data_engineering",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 3 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_physics",
@@ -133,7 +202,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-physics-astronomy-and-space-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -143,50 +212,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trphysics_astronomy_and_space_physics",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trphysics_astronomy_and_space_physics",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 7 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。天文空间、地球物理、气象气候、核粒子、可持续能源、理论方向须物理 75 学分。数学物理方向另设要求：数学 60 学分，复分析及物理数学方法或偏微分方程，并须满足官网列明的量子物理等先修组合之一。",
+            "source_id": "src_n27_20_trphysics_astronomy_and_space_physics",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trphysics_astronomy_and_space_physics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "330000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trphysics_astronomy_and_space_physics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trphysics_astronomy_and_space_physics",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 7 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_chemistry",
@@ -196,7 +279,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-chemistry-analytical-chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -206,50 +289,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trchemistry_analytical_chemistry",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trchemistry_analytical_chemistry",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 6 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。分析、有机、可再生能源方向须化学 90 学分；分析或有机方向还须该领域 15 学分，有机方向须实验室安全面试。生物纳米材料方向化学生物物理合计 90、物理计算化学方向化学物理合计 90、生化方向化学生物合计 90，均含化学 60，生化另含生化 15。",
+            "source_id": "src_n27_20_trchemistry_analytical_chemistry",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trchemistry_analytical_chemistry",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "360000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trchemistry_analytical_chemistry",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trchemistry_analytical_chemistry",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 6 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_biology",
@@ -259,7 +356,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Biology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-biology-cell-and-molecular-biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -269,50 +366,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 7 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。细胞分子、环境毒理、免疫微生物方向须生物 60、化学 30 学分；生态保护、水生生态、进化生物、NABIS 方向要求生物 90，或生物 60 加化学或地球科学 30。",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "360000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 7 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_math",
@@ -322,7 +433,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +442,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_umathematics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。数学 90 学分。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_umathematics",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_umathematics",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "300000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_umathematics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_umathematics",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_uppsa_umathematics",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目专用申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Mathematics",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_statistics",
@@ -448,7 +614,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Psychology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +623,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_n21_uu7",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。心理学 90 学分，其中方法与统计至少 7.5 学分。",
+            "status": "required",
+            "source_id": "src_n27_20_27_n21_uu7",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "仅列乌普萨拉校区国际第一轮申请条件。",
+          "source_id": "src_n27_20_27_n21_uu7",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "276000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_n21_uu7",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_n21_uu7",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_n21_uu7",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Psychology",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_economics",
@@ -511,7 +732,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Economics",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +741,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_ueconomics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。经济学 60 学分和统计学或相关领域 15 学分。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_ueconomics",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_ueconomics",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_ueconomics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_ueconomics",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n20_udocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Economics",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_business",
@@ -574,7 +849,7 @@
     "name": "MSc Business",
     "degree": "MSc",
     "department": "Business Studies",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-business-and-management-entrepreneurship",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -584,50 +859,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trbusiness_and_management_entrepreneurship",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trbusiness_and_management_entrepreneurship",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 4 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。工商管理（创业、国际商务、营销、组织方向）须商科 90 学分及统计 15 学分。",
+            "source_id": "src_n27_20_trbusiness_and_management_entrepreneurship",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trbusiness_and_management_entrepreneurship",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trbusiness_and_management_entrepreneurship",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trbusiness_and_management_entrepreneurship",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 4 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_finance",
@@ -700,7 +989,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "Business Studies",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-accounting-and-financial-management-accounting-governance-and-financial-analysis",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -710,50 +999,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_traccounting_and_financial_management_accounting_governance_and_financial_analysis",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_traccounting_and_financial_management_accounting_governance_and_financial_analysis",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 2 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。会计与财务管理两个方向均须商科 90 学分及统计 15 学分。",
+            "source_id": "src_n27_20_traccounting_and_financial_management_accounting_governance_and_financial_analysis",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_traccounting_and_financial_management_accounting_governance_and_financial_analysis",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_traccounting_and_financial_management_accounting_governance_and_financial_analysis",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_traccounting_and_financial_management_accounting_governance_and_financial_analysis",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 2 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_law",
@@ -826,7 +1129,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Education",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-educational-sciences-education",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -836,50 +1139,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "瑞典语授课项目",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_n27_21_treducational_sciences_education",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_svtreducational_sciences_education",
+          "verification_status": "needs_review",
+          "notes": "瑞典语授课轮次。瑞典语和英语均须达到瑞典本科入学基本资格所要求的水平。",
+          "academic": {
+            "status": "required",
+            "description": "须获至少 180 瑞典高教学分的第一周期学位，其中须有 90 学分来自教育科学、社会科学或人文学科的某一科目。",
+            "source_id": "src_n27_20_svtreducational_sciences_education",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_20_svtreducational_sciences_education",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_n27_21_treducational_sciences_education",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_n27_21_treducational_sciences_education",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "Swedish"
+    ],
+    "notes": "瑞典语授课轮次。瑞典语和英语均须达到瑞典本科入学基本资格所要求的水平。"
   },
   {
     "project_id": "u_uppsala_main_english",
@@ -889,7 +1206,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "English",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-english-american-literature-and-culture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -899,50 +1216,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trenglish_american_literature_and_culture",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trenglish_american_literature_and_culture",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 3 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 7。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。语言或其他人文专业本科；美国文学文化、英国文学方向须英语、文学或同等能力学科 60 学分，英语语言学方向须英语、语言学或其他语言学科 60 学分。",
+            "source_id": "src_n27_20_trenglish_american_literature_and_culture",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trenglish_american_literature_and_culture",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trenglish_american_literature_and_culture",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trenglish_american_literature_and_culture",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 3 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 7。"
   },
   {
     "project_id": "u_uppsala_main_history",
@@ -952,7 +1283,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "History",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-modern-history",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,51 +1292,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trmodern_history",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "第一轮（国际申请）",
+            "applicant_group": "all",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trmodern_history",
+          "verification_status": "needs_review",
+          "notes": "Modern History 项目，授予历史学主修的文学硕士，120 学分，申请代码 UU-M5070。英语须达到瑞典 English 6 同等水平，认可的教育经历亦可作为证明。",
+          "academic": {
+            "status": "required",
+            "description": "须具备国际认可高校颁发、相当于瑞典 Kandidatexamen 的学士学位，主修人文或社会科学，另须至少 60 学分历史研究课程。",
+            "source_id": "src_n27_20_trmodern_history",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_trmodern_history",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trmodern_history",
+        "verification_status": "needs_review",
+        "materials": [
+          "除通用申请材料外须提交项目专属申请汇总表，选拔参考个人目的陈述"
+        ],
+        "material_source_id": "src_n27_20_trmodern_history",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "Modern History 项目，授予历史学主修的文学硕士，120 学分，申请代码 UU-M5070。英语须达到瑞典 English 6 同等水平，认可的教育经历亦可作为证明。",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_philosophy",
@@ -1015,7 +1397,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-philosophy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1406,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_uphilosophy",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。人文或社会科学本科，哲学至少 60 学分，含至少一门以 2,000 词以上哲学论文考核的课程。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_uphilosophy",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_uphilosophy",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_uphilosophy",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_uphilosophy",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_uppsa_uphilosophy",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目专用申请汇总表",
+          "英文或瑞典文哲学写作样本（至少 2,000 词）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Philosophy",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_political_sci",
@@ -1078,7 +1516,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Government",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-political-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,51 +1525,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_upolitical_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。政治学 90 学分或同等知识，以及不少于 8,000 词的政治学或相关领域本科论文或独立研究。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_upolitical_science",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_upolitical_science",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_upolitical_science",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_upolitical_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_uppsa_upolitical_science",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目专用申请汇总表",
+          "本科论文或同等作品"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Political Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_sociology",
@@ -1141,7 +1635,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Sociology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-sociology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,51 +1644,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_usociology",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。社会学或社会学取向的社会心理学 90 学分。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_usociology",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_usociology",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_usociology",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_usociology",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_uppsa_usociology",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目专用申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Sociology",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_archaeology",
@@ -1204,7 +1753,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Archaeology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-archaeology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,51 +1762,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_n21_uu19",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。主修考古学。",
+            "status": "required",
+            "source_id": "src_n27_20_27_n21_uu19",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "仅列乌普萨拉校区国际第一轮申请条件。",
+          "source_id": "src_n27_20_27_n21_uu19",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_n21_uu19",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_n21_uu19",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_n21_uu19",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Archaeology",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_linguistics",
@@ -1267,7 +1871,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Linguistics",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-languages-general-linguistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1277,50 +1881,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trlanguages_general_linguistics",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trlanguages_general_linguistics",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 1 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。普通语言学方向：本科主修普通语言学。",
+            "source_id": "src_n27_20_trlanguages_general_linguistics",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trlanguages_general_linguistics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trlanguages_general_linguistics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trlanguages_general_linguistics",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 1 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   },
   {
     "project_id": "u_uppsala_main_gender",
@@ -1330,7 +1948,7 @@
     "name": "MA Gender Studies",
     "degree": "MA",
     "department": "Gender Research",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-gender-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,51 +1957,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_n27_20_27_uppsa_ugender_studies",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。性别研究 60 学分。",
+            "status": "required",
+            "source_id": "src_n27_20_27_uppsa_ugender_studies",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "瑞典平台申请费 900 SEK（适用时）；通用申请材料见校级 Supporting documents。",
+          "source_id": "src_n27_20_27_uppsa_ugender_studies",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_n27_20_27_uppsa_ugender_studies",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_27_uppsa_ugender_studies",
+        "verification_status": "needs_review",
+        "material_source_id": "src_n27_20_27_uppsa_ugender_studies",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目专用申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Gender Studies",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_astrophysics",
@@ -1456,7 +2129,7 @@
     "name": "MSc Molecular Biology",
     "degree": "MSc",
     "department": "Biology",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-biology-cell-and-molecular-biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,51 +2138,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "生物学硕士细胞与分子生物学方向（UU-M1760），国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "生物学硕士细胞与分子生物学方向（UU-M1760），国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "细胞与分子生物学方向（UU-M1760），第一轮材料",
+            "applicant_group": "all",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+          "verification_status": "needs_review",
+          "notes": "非独立学位：申请生物学硕士的 Cell and Molecular Biology 方向（UU-M1760），授予 Master of Science（120 学分），主修 Biology。英语须达瑞典 English 6，可用认可考试或符合条件的既往学习证明。",
+          "academic": {
+            "status": "required",
+            "description": "须有国际认可高校颁发的相当于瑞典 Kandidatexamen 的学士学位，并修满生物学 60 学分、化学 30 学分。",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "360000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免条件另计。",
+            "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+        "verification_status": "needs_review",
+        "materials": [
+          "除通用材料外还须提交项目专用申请汇总表"
+        ],
+        "material_source_id": "src_n27_20_trbiology_cell_and_molecular_biology",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time",
+    "notes": "非独立学位：申请生物学硕士的 Cell and Molecular Biology 方向（UU-M1760），授予 Master of Science（120 学分），主修 Biology。英语须达瑞典 English 6，可用认可考试或符合条件的既往学习证明。"
   },
   {
     "project_id": "u_uppsala_main_biotechnology",
@@ -1645,7 +2369,7 @@
     "name": "MSc Peace and Conflict Studies",
     "degree": "MSc",
     "department": "Peace and Conflict Studies",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-peace-and-conflict-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,51 +2378,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uu26",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。和平与冲突研究 30 学分或同等知识，须提交独立撰写的英文或瑞典文论文。",
+            "status": "required",
+            "source_id": "src_27_n20_uu26",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "仅列乌普萨拉校区国际第一轮申请条件。",
+          "source_id": "src_27_n20_uu26",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "228000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n20_uu26",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n20_uu26",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n20_uu26",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表",
+          "独立完成的本科论文或学术文章"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Peace and Conflict Studies",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_sustainable_development",
@@ -1708,7 +2488,7 @@
     "name": "MSc Sustainable Development",
     "degree": "MSc",
     "department": "Geography",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-sustainable-development",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,51 +2497,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uu27",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n20_uapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n20_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须持有相当于瑞典 Kandidatexamen 的本科学位。选拔参考毕业论文、项目或既往学习摘要及动机陈述。",
+            "status": "required",
+            "source_id": "src_27_n20_uu27",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
+          "notes": "仅列乌普萨拉校区国际第一轮申请条件。",
+          "source_id": "src_27_n20_uu27",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "330000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n20_uu27",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n20_uu27",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n20_uu27",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Sustainable Development",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_uppsala_main_quantitative_finance",
@@ -1834,7 +2669,7 @@
     "name": "MSc Public Health",
     "degree": "MSc",
     "department": "Health Sciences",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1844,50 +2679,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "瑞典语授课项目",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_uu29",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_svuu29",
+          "verification_status": "needs_review",
+          "notes": "瑞典语授课轮次。瑞典语和英语均须达到瑞典本科入学基本资格所要求的水平。",
+          "academic": {
+            "status": "required",
+            "description": "须获至少 180 瑞典高教学分的第一周期学位。",
+            "source_id": "src_n27_20_svuu29",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_20_svuu29",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "330000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_uu29",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_uu29",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "Swedish"
+    ],
+    "notes": "瑞典语授课轮次。瑞典语和英语均须达到瑞典本科入学基本资格所要求的水平。"
   },
   {
     "project_id": "u_uppsala_main_geosciences",
@@ -1897,7 +2746,7 @@
     "name": "MSc Geosciences",
     "degree": "MSc",
     "department": "Geography",
-    "official_url": "https://www.uu.se/en",
+    "official_url": "https://www.uu.se/en/study/programme/masters-programme-earth-science-geology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1907,49 +2756,63 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_20_trearth_science_geology",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_20_trearth_science_geology",
+          "verification_status": "needs_review",
+          "notes": "对应 2027 秋 4 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。",
+          "academic": {
+            "status": "required",
+            "description": "须有相当于瑞典 Kandidatexamen 的学士学位。自然地理方向须地球科学 90 学分；古生物方向地球科学或生物 90；水文方向地球科学 90 加数学 15，或工程或物理 90 加地球或环境科学 30；地质方向地质 90，或地球科学 90 加化学 15，或物理或工程 90 加地球科学 30。",
+            "source_id": "src_n27_20_trearth_science_geology",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_2a90e5feabf0",
+            "source_id": "src_n27_20_trearth_science_geology",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2a90e5feabf0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_2a90e5feabf0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_2a90e5feabf0",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "330000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_20_trearth_science_geology",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_20_trearth_science_geology",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "对应 2027 秋 4 个方向，按具体方向核对先修条件。英语须相当于瑞典 English 6。"
   }
 ]

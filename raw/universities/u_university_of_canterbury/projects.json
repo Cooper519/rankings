@@ -7,7 +7,7 @@
     "name": "Master of Engineering",
     "degree": "ME",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,9 +29,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,16 +59,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "一等或二等工程荣誉学士、相关理学荣誉学士，或工程研究生证书 GPA 至少 5；还须完成实习、培训、急救证书等先修要求。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_engineering"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_engineering",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "54600",
+            "condition": "2027 年国际生特别项目费，对应 120 学分。",
+            "period": "program",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_engineering",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +96,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,9 +118,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,16 +148,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "理学或相关指定学位、研究生文凭，或通过资格衔接项目；先前学位平均成绩至少 B。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_science"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_science",
+          "verification_status": "needs_review",
+          "notes": "MSc 课程目录明确列出 Computer Science；这里是 MSc 开始阶段的共同要求。各方向先修课与 Part II 直入要求另查。澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "47600",
+            "condition": "2027 年国际生每 120 学分预估学费。",
+            "period": "120_points",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_science",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +185,7 @@
     "name": "Master of Science",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,9 +207,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -172,16 +237,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "理学或相关指定学位、研究生文凭，或通过资格衔接项目；先前学位平均成绩至少 B。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_science"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_science",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "47600",
+            "condition": "2027 年国际生每 120 学分预估学费。",
+            "period": "120_points",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_science",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +274,7 @@
     "name": "Master of Arts",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-arts",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,9 +296,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -235,16 +326,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "新西兰本科或同等学历，满足拟读专业先修要求，通常需相关 300 级课程成绩良好。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_arts"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_arts",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "60300",
+            "condition": "2027 年国际生特别项目费，对应 180 学分。",
+            "period": "program",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_arts",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_arts",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +363,7 @@
     "name": "Master of Business",
     "degree": "MBus",
     "department": "UC Business School",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.nzqa.govt.nz/nzqf/search/viewQualification.do?selectedItemKey=CN0407",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -298,16 +402,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
+            "status": "required",
+            "description": "须持有认可的本科学位。",
+            "source_id": "src_27_oc6_nz_cn0407",
             "verification_status": "needs_review"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc6_nz_cn0407",
+          "verification_status": "needs_review",
+          "notes": "新西兰资格管理局 NZQA 登记 CN0407，Master of Business。仅指现行登记资格，2027 开放学期、英语及招生要求须核对学校最新规定。"
         },
         "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "source_id": "src_27_oc6_nz_cn0407",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +427,7 @@
     "name": "Master of Education",
     "degree": "MEd",
     "department": "College of Education",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-education",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,9 +449,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -361,16 +479,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "教育或相关本科且平均 B，或新西兰大学学位加专业教师资格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_education"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_education",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "60300",
+            "condition": "2027 年国际生特别项目费，对应 180 学分。",
+            "period": "program",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_education",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_education",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +516,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-laws",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,9 +538,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -424,16 +568,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "法学学士或同等学位，平均成绩至少 B+。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_law"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_law",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "45800",
+            "condition": "2027 年国际生特别项目费，对应 120 学分。",
+            "period": "program",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_law",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_law",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +605,7 @@
     "name": "Master of Fine Arts",
     "degree": "MFA",
     "department": "Faculty of Fine Arts",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-fine-arts",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,9 +627,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,16 +657,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "美术荣誉学士或相关课程成绩良好的同等学位；也接受丰富的专业实践或教学经历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_fine_arts"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_fine_arts",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "45800",
+            "condition": "2027 年国际生特别项目费，对应 120 学分。",
+            "period": "program",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_fine_arts",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_fine_arts",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +694,7 @@
     "name": "Master of Music",
     "degree": "MMus",
     "department": "Faculty of Fine Arts",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-music",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,9 +716,22 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_oc_canterbury_guide",
+            "verification_status": "needs_review",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -550,17 +746,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "音乐荣誉学士同等水平，平均成绩至少 B，须取得入学批准并提供音乐能力证明。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_music"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_music",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 非英语母语者适用研究生通用门槛，学院可要求更高；考试在开学前两年内一次达到。雅思单项至少 6；新托福写作至少 4，其余单项至少 3.5，旧版单项至少 19。"
         },
-        "fees": [],
-        "source_id": "src_331e4aa0eccc",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "45800",
+            "condition": "2027 年国际生特别项目费，对应 120 学分。",
+            "period": "program",
+            "currency": "NZD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_canterbury_music",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_canterbury_music",
+        "verification_status": "needs_review",
+        "materials": [
+          "音乐能力证明（按专业方向提交）"
+        ],
+        "material_source_id": "src_27_oc_canterbury_music",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +788,7 @@
     "name": "Master of Social Work",
     "degree": "MSW",
     "department": "Faculty of Arts",
-    "official_url": "https://www.canterbury.ac.nz",
+    "official_url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-social-work",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,16 +827,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_331e4aa0eccc",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "目前不接受国际生入读。须持有社会工作专业资格并完成实地实践要求。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_canterbury_social_work"
           },
-          "source_id": "src_331e4aa0eccc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_canterbury_social_work",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。"
         },
         "fees": [],
-        "source_id": "src_331e4aa0eccc",
+        "source_id": "src_27_oc_canterbury_social_work",
         "verification_status": "needs_review"
       }
     ],

@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "university_id": "u_soas_university_of_london",
+  "cycle_id": "27fall",
+  "archived_at": "2026-12-26T03:06:36+00:00",
+  "records": [
+    {
+      "project_id": "u_soas_university_of_london_main_camhra_masters_scholarships",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_8561422b9ece",
+      "reasons": {
+        "requirements.academic": "奖助学金资格或附在资助目录上的通用条件，不是具体学位项目的入学要求。"
+      },
+      "original": {
+        "requirements.academic": {
+          "status": "required",
+          "description": "Applicants:For the scholarship for MA Medical Anthropology and Mental Health must hold a minimum 2:1 bachelor’s degree in a social science or humanities subject; OR in health sciences including medicine, psychology, nursing, social work."
+        }
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_postgraduate_certificate_asian_art_online_scholarship",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_53bf2a10caad",
+      "reasons": {
+        "timelines": "奖助金申请日误挂为硕士项目投递截止日。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-06-30",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_53bf2a10caad",
+            "verification_status": "needs_review",
+            "timeline_id": "application_deadline_exact_2026_06_30"
+          }
+        ],
+        "notes": "from official page; deadline:exact:2026-06-30"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_csjr_postgraduate_student_bursary",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_145700412ba5",
+      "reasons": {
+        "timelines": "奖助金申请日误挂为硕士项目投递截止日。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-08-28",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_145700412ba5",
+            "verification_status": "needs_review",
+            "timeline_id": "application_deadline_exact_2026_08_28"
+          }
+        ],
+        "notes": "from official page; deadline:exact:2026-08-28"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_soas_masters_scholarships",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_65890efa97c9",
+      "reasons": {
+        "fees": "奖学金、贷款、津贴或分期支付门槛，非项目学费。",
+        "timelines": "奖助金申请日误挂为硕士项目投递截止日。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_7000_gbp",
+            "type": "tuition",
+            "amount": "7000",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "ements.There are up to 30 scholarships available for 2026/27. Each award covers £7,000 towards tuition fees. The scholarship is for 1 year only and will be applied in",
+            "source_id": "src_65890efa97c9",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_3500_gbp",
+            "type": "tuition",
+            "amount": "3500",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "2-year courses, the award will be split across both academic years and provide £3,500 towards tuition fees in both 2026/27 and 2027/28.Eligible programmesAny full-ti",
+            "source_id": "src_65890efa97c9",
+            "verification_status": "extracted"
+          }
+        ],
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-06-30",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_65890efa97c9",
+            "verification_status": "needs_review",
+            "timeline_id": "application_deadline_exact_2026_06_30"
+          }
+        ],
+        "notes": "from official page; deadline:exact:2026-06-30; fee:GBP7000/unknown(international)"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_masters_loan",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_4e0b8bb3e1f1",
+      "reasons": {
+        "fees": "奖学金、贷款、津贴或分期支付门槛，非项目学费。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_13206_gbp",
+            "type": "tuition",
+            "amount": "13206",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "ample, if you’re studying a two-year masters and taking out the maximum loan of £13,206 you’ll receive £6,603 in year 1 and year 2. Paying your tuition fees If you’re",
+            "source_id": "src_4e0b8bb3e1f1",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_6603_gbp",
+            "type": "tuition",
+            "amount": "6603",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "ng a two-year masters and taking out the maximum loan of £13,206 you’ll receive £6,603 in year 1 and year 2. Paying your tuition fees If you’re studying an on-campus",
+            "source_id": "src_4e0b8bb3e1f1",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_1500_gbp",
+            "type": "tuition",
+            "amount": "1500",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "nts that align with your loan payments dates (if your annual fees are more than £1,500). Find out about the deadlines by which to pay fees and how to make your paymen",
+            "source_id": "src_4e0b8bb3e1f1",
+            "verification_status": "extracted"
+          }
+        ],
+        "notes": "from official page; fee:GBP13206/unknown(international)"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_doctoral_loan",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_4fa47739279a",
+      "reasons": {
+        "fees": "奖学金、贷款、津贴或分期支付门槛，非项目学费。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_1500_gbp",
+            "type": "tuition",
+            "amount": "1500",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "international",
+            "condition": "nts that align with your loan payments dates (if your annual fees are more than £1,500). Find out about the deadlines to pay fees by and how to make your payments You",
+            "source_id": "src_4fa47739279a",
+            "verification_status": "extracted"
+          }
+        ],
+        "notes": "from official page; fee:GBP1500/year(international)"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_dr_mai_yamani_scholarship",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_bb8f4aab831c",
+      "reasons": {
+        "fees": "奖学金、贷款、津贴或分期支付门槛，非项目学费。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_17340_gbp",
+            "type": "tuition",
+            "amount": "17340",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "aq or Yemen.Each award will provide tuition fees in full and a stipend of up to £17,340 to support living and study costs. There will also be one Dr Mai Yamani Scholar",
+            "source_id": "src_bb8f4aab831c",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_3340_gbp",
+            "type": "tuition",
+            "amount": "3340",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "lege. This scholarship will cover tuition fees in full, accommodation and up to £3,340 to be paid to the awardee. Eligible programmes Any full-time (1 year) taught ma",
+            "source_id": "src_bb8f4aab831c",
+            "verification_status": "extracted"
+          }
+        ],
+        "notes": "from official page; fee:GBP17340/unknown(international)"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_economic_and_social_research_council_esrc_studentships",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_f551558103ba",
+      "reasons": {
+        "fees": "奖学金、贷款、津贴或分期支付门槛，非项目学费。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_22780_gbp",
+            "type": "tuition",
+            "amount": "22780",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "7 an UBEL studentship will cover tuition fees of £5006 and a minimum stipend of £22,780. This figure includes the London Allowance.We offer a wide range of disciplinar",
+            "source_id": "src_f551558103ba",
+            "verification_status": "extracted"
+          }
+        ],
+        "notes": "from official page; fee:GBP22780/unknown(international)"
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_felix_scholarships",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_d4914a56a248",
+      "reasons": {
+        "requirements.academic": "奖助学金资格或附在资助目录上的通用条件，不是具体学位项目的入学要求。"
+      },
+      "original": {
+        "requirements.academic": {
+          "status": "required",
+          "description": "Have at least a first class bachelors degree from an Indian university or comparable institution."
+        }
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_felix_non_indian_scholarship",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_cf9c32d8ee6d",
+      "reasons": {
+        "requirements.academic": "奖助学金资格或附在资助目录上的通用条件，不是具体学位项目的入学要求。"
+      },
+      "original": {
+        "requirements.academic": {
+          "status": "required",
+          "description": "Candidates must have a first class Bachelor's degree from a university or comparable institution."
+        }
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_international_funding_catalog_listing",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_37ca44f6e1ea",
+      "reasons": {
+        "requirements.academic": "奖助学金资格或附在资助目录上的通用条件，不是具体学位项目的入学要求。"
+      },
+      "original": {
+        "requirements.academic": {
+          "status": "required",
+          "description": "Step 2: Check the entry requirements Open Academic For our Master’s programmes, we will consider a 2:2 or above Bachelor (honours) degree or international equivalent."
+        }
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_eddid_financial_international_bursaries_catalog_listing",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_37ca44f6e1ea",
+      "reasons": {
+        "requirements.academic": "奖助学金资格或附在资助目录上的通用条件，不是具体学位项目的入学要求。"
+      },
+      "original": {
+        "requirements.academic": {
+          "status": "required",
+          "description": "Step 2: Check the entry requirements Open Academic For our Master’s programmes, we will consider a 2:2 or above Bachelor (honours) degree or international equivalent."
+        }
+      }
+    },
+    {
+      "project_id": "u_soas_university_of_london_main_soas_international_academic_excellence_scholarship_catalog_listing",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_37ca44f6e1ea",
+      "reasons": {
+        "requirements.academic": "奖助学金资格或附在资助目录上的通用条件，不是具体学位项目的入学要求。"
+      },
+      "original": {
+        "requirements.academic": {
+          "status": "required",
+          "description": "Step 2: Check the entry requirements Open Academic For our Master’s programmes, we will consider a 2:2 or above Bachelor (honours) degree or international equivalent."
+        }
+      }
+    }
+  ]
+}

@@ -1,7 +1,9 @@
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { ArrowRight, Download, ExternalLink, GitCompareArrows } from 'lucide-react'
-import { Link } from 'react-router-dom'
-import Reveal from '../components/Reveal'
+import { Link, useSearchParams } from 'react-router-dom'
+import { groupLabel, roundLabel } from '../utils/countdown'
+import { feeText, hasRequirement, requirementText, timing } from '../components/ProgramCard'
+import { download, csv } from '../utils/export'
 import { useData } from '../hooks/useData'
 import { useUser } from '../store/likes'
 import type { Program, RankingSource } from '../types'
@@ -15,12 +17,14 @@ const SOURCE_LABEL: Record<RankingSource, string> = {
   csrankings: 'CS Rankings',
 }
 
-function hasRequirement(program: Program): boolean {
-  return Object.values(program.requirements || {}).some(Boolean)
+/** 相同投递事件的多份证据在详情中保留，在对比表中只显示一次。 */
+function datesFor(program: Program, events: string[]) {
+  const rows = program.timeline?.filter(t => events.includes(t.event) && t.verificationStatus !== 'rejected')
+    .map(t => [roundLabel(t), timing(t)].filter(Boolean).join(' '))
+  return [...new Set(rows)].join('；')
 }
 
 function downloadCsv(rows: CompareItem[]) {
-  const escape = (value: string | number) => `"${String(value).replace(/"/g, '""')}"`
   const header = [
     '院校', '国家', ...RANKING_SOURCES.map((source) => SOURCE_LABEL[source]),
     '项目数', '有截止日期项目', '有要求项目', '已校对项目', '学科', '官网',
@@ -35,16 +39,8 @@ function downloadCsv(rows: CompareItem[]) {
     item.verifiedPrograms,
     item.subjects.join(' / '),
     item.website,
-  ].map(escape).join(','))
-  const blob = new Blob(['\ufeff' + [header.map(escape).join(','), ...body].join('\n')], {
-    type: 'text/csv;charset=utf-8',
-  })
-  const url = URL.createObjectURL(blob)
-  const anchor = document.createElement('a')
-  anchor.href = url
-  anchor.download = 'rankingselect-university-comparison.csv'
-  anchor.click()
-  URL.revokeObjectURL(url)
+  ])
+  download('rankingselect-university-comparison.csv','text/csv;charset=utf-8',csv([header,...body]))
 }
 
 interface CompareItem {
@@ -61,7 +57,9 @@ interface CompareItem {
 }
 
 export default function Compare() {
-  const { unis, index, programsByUni, canonicalById, ready } = useData()
+  const [params,setParams] = useSearchParams()
+  const [excluded,setExcluded] = useState<string[]>([])
+  const { unis, index, programsByUni, canonicalById, ready, byProgramId } = useData()
   const user = useUser()
 
   const items = useMemo<CompareItem[]>(() => {
@@ -69,7 +67,7 @@ export default function Compare() {
     const result: CompareItem[] = []
     for (const likedId of user.likes) {
       const id = canonicalById[likedId] || likedId
-      if (seen.has(id)) continue
+      if (excluded.includes(id) || seen.has(id)) continue
       seen.add(id)
       const university = unis[id] || unis[likedId]
       if (!university) continue
@@ -90,21 +88,47 @@ export default function Compare() {
       if (result.length === 4) break
     }
     return result
-  }, [canonicalById, index.byId, programsByUni, unis, user.likes])
+  }, [canonicalById, index.byId, programsByUni, unis, user.likes, excluded])
 
+  const comparePrograms = params.get('view') === 'programs'
+  const options = comparePrograms ? user.savedPrograms.filter(id => byProgramId[id]?.program) : user.likes.filter(id => unis[id]?.name)
+  const selected = options.filter(id=>!excluded.includes(id)).slice(0,4)
+  const choices = selected.map(id => byProgramId[id])
+  const rows: [string, (p:Program)=>string][] = [
+    ['院校',p=>unis[p.universityId]?.name.en],
+    ['申请周期',p=>p.cycleId || '待确认'],
+    ['学科',p=>p.subject === 'General' ? '待分类' : p.subject+(p.subjectInferred?'（按名称）':'')],
+    ['开放申请',p=>p.applicationWindows?.map(t=>[groupLabel(t),t.date].join(' ')).join('；') || '待确认'],
+    ['申请截止',p=>datesFor(p,['deadline','application_deadline']) || p.deadlines.map(d=>[roundLabel(d),d.date].join(' ')).join('；')],
+    ['补件截止',p=>datesFor(p,['document_deadline','documents_deadline']) || '待确认'],
+    ['申请要求',requirementText],
+    ['适用条件',p=>p.requirementNotes || '请核对官网'],
+    ['学费与注册费',feeText],
+    ['材料',p=>p.materials.join('、')],
+    ['核验',p=>p.verified?'已核验':'待核对'],
+    ['官方入口',p=>p.sourceUrl],
+  ]
   return (
-    <div className="wrap compare-page">
-      <Reveal>
-        <div className="eyebrow" style={{ marginBottom: 22 }}>04 / 院校对比</div>
-        <div className="sec-head compare-head">
-          <div className="l">
-            <h1>把排名和项目覆盖，<br /><em>放在同一张表里。</em></h1>
-          </div>
-          <p className="note">按收藏顺序比较前 4 所院校。未知字段保持未知，不用空值推断“无要求”。</p>
-        </div>
-      </Reveal>
-
-      {!ready ? (
+    <div className="wrap page">
+      <div className="page-title"><h1>收藏对比</h1>
+        <div className="segmented">{['院校','项目'].map((label,i)=>
+          <button key={label} aria-pressed={comparePrograms===!!i} onClick={()=>{setParams(i?{view:'programs'}:{});setExcluded([])}}>{label}</button>)}</div>
+      </div>
+      {!!options.length && <details className="selector"><summary>选择对比对象 · {selected.length} / 4</summary>
+        {options.map(id=><label key={id}><input type="checkbox" checked={selected.includes(id)} disabled={selected.length>=4 && !selected.includes(id)}
+          onChange={()=>setExcluded(options.filter(other=>other===id ? selected.includes(id) : !selected.includes(other)))}/>
+          {comparePrograms ? byProgramId[id].program+' · '+unis[byProgramId[id].universityId].name.en : unis[id].name.en}</label>)}
+      </details>}
+      {comparePrograms ? choices.length ? <>
+        <button className="mbtn" onClick={()=>download('rankingselect-programs.csv','text/csv;charset=utf-8',
+          csv([['项目',...choices.map(p=>p.program)],...rows.map(([label,get])=>[label,...choices.map(get)])]))}>导出项目 CSV</button>
+        <div className="compare-scroll" tabIndex={0}><table className="compare-table">
+          <thead><tr><th>项目</th>{choices.map(p=><th key={p.id}><Link to={'/program/'+p.id}>{p.program}</Link></th>)}</tr></thead>
+          <tbody>{rows.map(([label,get])=><tr key={label}><th scope="row">{label}</th>
+            {choices.map(p=><td key={p.id}>{label==='官方入口' && get(p) ? <a className="src-link" href={get(p)} target="_blank" rel="noreferrer">核对官网</a> : get(p) || '待确认'}</td>)}</tr>)}</tbody>
+        </table></div>
+      </> : <div className="empty">请先选择收藏项目。<Link className="link" to="/programs">前往项目库</Link></div> :
+      !ready ? (
         <div className="empty">加载中...</div>
       ) : items.length === 0 ? (
         <div className="empty compare-empty">
@@ -118,12 +142,12 @@ export default function Compare() {
         <>
           <div className="toolbar compare-toolbar">
             <span className="pill">当前 {items.length} / 4 所</span>
-            {user.likes.length > 4 && <span className="meta-line">仅展示收藏顺序前四所</span>}
+            {user.likes.length > 4 && <span className="meta-line">上方可更换对比院校</span>}
             <button className="mbtn" data-cursor onClick={() => downloadCsv(items)}>
               <Download size={13} /> 导出对比 CSV
             </button>
           </div>
-          <Reveal delay={0.04}>
+          <div>
             <div className="compare-scroll">
               <table className="compare-table">
                 <thead>
@@ -141,7 +165,7 @@ export default function Compare() {
                   {RANKING_SOURCES.map((source) => (
                     <tr key={source}>
                       <th>{SOURCE_LABEL[source]}</th>
-                      {items.map((item) => <td className="num" key={item.id}>{item.ranks[source] ? `#${item.ranks[source]}` : '未上榜'}</td>)}
+                      {items.map((item) => <td className="num" key={item.id}>{item.ranks[source] ? `#${item.ranks[source]}` : '当前快照未收录'}</td>)}
                     </tr>
                   ))}
                   <tr>
@@ -179,7 +203,7 @@ export default function Compare() {
                 </tbody>
               </table>
             </div>
-          </Reveal>
+          </div>
         </>
       )}
     </div>

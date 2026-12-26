@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-parisian-research-master-computer-science-mpri",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,13 +16,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception_1",
+            "round": "M1 Parisian Research Master in Computer Science (MPRI) · Inception 第一批",
+            "source_id": "src_bnl2_sm_computer_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "inception_1",
+            "round": "M1 Parisian Research Master in Computer Science (MPRI) · Inception 第一批",
+            "source_id": "src_bnl2_sm_computer_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_inception_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-05",
+            "date_end": null,
+            "applicant_group": "inception_2",
+            "round": "M1 Parisian Research Master in Computer Science (MPRI) · Inception 第二批",
+            "source_id": "src_bnl2_sm_computer_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "inception_2",
+            "round": "M1 Parisian Research Master in Computer Science (MPRI) · Inception 第二批",
+            "source_id": "src_bnl2_sm_computer_science",
             "verification_status": "needs_review"
           }
         ],
@@ -46,17 +80,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Parisian Research Master in Computer Science (MPRI)：算法、可计算性、自动机、逻辑、函数式编程、离散数学和图论等理论或数学科目成绩优秀。无需英语证书，入围后以面试评估英语科研能力。",
+            "source_id": "src_bnl2_sm_computer_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_computer_science",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Parisian Research Master in Computer Science (MPRI)，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_computer_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历"
+        ],
+        "material_source_id": "src_bnl2_sm_computer_science",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +112,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/mathematics-and-applications/m1-mathematiques-fondamentales-et-applications",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,13 +121,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "M1 Mathématiques fondamentales et applications · Inception",
+            "source_id": "src_bnl2_sm_mathematics_and_applications",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-16",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "M1 Mathématiques fondamentales et applications · Inception",
+            "source_id": "src_bnl2_sm_mathematics_and_applications",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_monmaster",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-08",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Mathématiques fondamentales et applications · Mon Master",
+            "source_id": "src_bnl2_sm_mathematics_and_applications",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_monmaster",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Mathématiques fondamentales et applications · Mon Master",
+            "source_id": "src_bnl2_sm_mathematics_and_applications",
             "verification_status": "needs_review"
           }
         ],
@@ -109,17 +185,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Mathématiques fondamentales et applications：基础数学 L3 或同等资格。",
+            "source_id": "src_bnl2_sm_mathematics_and_applications",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_mathematics_and_applications",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Mathématiques fondamentales et applications，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_mathematics_and_applications",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "身份证明复印件",
+          "课程说明及学时"
+        ],
+        "material_source_id": "src_bnl2_sm_mathematics_and_applications",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +219,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/physique-fondamentale-et-applications/m1-general-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,17 +232,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_ca2626017bc1",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ca2626017bc1",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_sm_physique_fondamentale_et_applications",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +264,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 General Physics：面向物理本科，亦接受有扎实基础物理和数学功底的数学及工程本科，含量子力学、统计物理、狭义相对论和电动力学。",
+            "source_id": "src_bnl2_sm_physique_fondamentale_et_applications",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_physique_fondamentale_et_applications",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 General Physics，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_physique_fondamentale_et_applications",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "非国际申请人须交推荐人联系方式",
+          "非英语母语者须交英语证明",
+          "课程大纲及学时"
+        ],
+        "material_source_id": "src_bnl2_sm_physique_fondamentale_et_applications",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +299,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/chemistry/m1-chemistry-international-track",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,10 +312,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_ca2626017bc1",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
@@ -235,17 +339,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Chemistry - International Track：理科本科。",
+            "source_id": "src_bnl2_sm_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_chemistry",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Chemistry - International Track，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_chemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "最终学历、护照复印件",
+          "英语水平证明",
+          "推荐信"
+        ],
+        "material_source_id": "src_bnl2_sm_chemistry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +374,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/biologie-moleculaire-et-cellulaire",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,47 +383,95 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "仅奥赛 M1 细胞机制与信号方向 · Inception",
+            "source_id": "src_rbnl_sa_bmc",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-16",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "仅奥赛 M1 细胞机制与信号方向 · Inception",
+            "source_id": "src_rbnl_sa_bmc",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_mon_master",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-08",
+            "date_end": null,
+            "applicant_group": "mon_master",
+            "round": "仅奥赛 M1 细胞机制与信号方向 · Mon Master",
+            "source_id": "src_rbnl_sa_bmc",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mon_master",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "applicant_group": "mon_master",
+            "round": "仅奥赛 M1 细胞机制与信号方向 · Mon Master",
+            "source_id": "src_rbnl_sa_bmc",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ca2626017bc1",
+            "tests": [
+              {
+                "name": "法语",
+                "min_score": "C1（仅该法语方向国际生，需认证）"
+              }
+            ],
+            "source_id": "src_rbnl_sa_bmc",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ca2626017bc1",
+            "source_id": "src_bnlm_mapsa275",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ca2626017bc1",
+            "source_id": "src_bnlm_mapsa275",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅奥赛 M1 Cellular mechanisms and signalling：入学年 9 月 1 日前取得生命科学或生命与地球科学本科，须有分子生物、细胞生物、生化、遗传学基础和大二或大三对口课程。法语授课国际生需生命科学同等本科。",
+            "source_id": "src_rbnl_sa_bmc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_sa_bmc",
+          "verification_status": "needs_review",
+          "notes": "官网专业：仅 Biologie moléculaire et cellulaire 方向。依个人情况选择平台，不是两个可任选的轮次；英语国际方向另查。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapsa275",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后截至申请时全部已完成学期或学年的成绩单",
+          "简历",
+          "仅申请资历认定者提交 VAP 文件"
+        ],
+        "material_source_id": "src_rbnl_sa_bmc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +485,7 @@
     "name": "MSc Earth Sciences",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/earth-and-planetary-sciences-environment-stepe/m1-geosciences-bassins-sedimentaires-eaux-sols",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,13 +494,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "M1 Géosciences : bassins sédimentaires, eaux, sols · Inception",
+            "source_id": "src_bnl2_sm14",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-16",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "M1 Géosciences : bassins sédimentaires, eaux, sols · Inception",
+            "source_id": "src_bnl2_sm14",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_monmaster",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-08",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Géosciences : bassins sédimentaires, eaux, sols · Mon Master",
+            "source_id": "src_bnl2_sm14",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_monmaster",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Géosciences : bassins sédimentaires, eaux, sols · Mon Master",
+            "source_id": "src_bnl2_sm14",
             "verification_status": "needs_review"
           }
         ],
@@ -361,17 +558,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Géosciences : bassins sédimentaires, eaux, sols：对应地球科学、生命与地球科学入学路径。",
+            "source_id": "src_bnl2_sm14",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm14",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Géosciences : bassins sédimentaires, eaux, sols，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm14",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历"
+        ],
+        "material_source_id": "src_bnl2_sm14",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +590,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/electrical-engineering/m1-international-track-electrical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,10 +603,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_ca2626017bc1",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
@@ -424,17 +630,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 International track in electrical engineering：工程、电子、电气、自动化、计算机、应用数学、应用物理或力学等本科，建议具备数学、编程、电子和应用物理基础。",
+            "source_id": "src_bnl2_sm_electrical_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_electrical_engineering",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 International track in electrical engineering，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_electrical_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "上一年排名和年级人数",
+          "英语水平证明"
+        ],
+        "material_source_id": "src_bnl2_sm_electrical_engineering",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +664,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/mechanics/m1-mechanics-international-track",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,10 +677,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_ca2626017bc1",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
@@ -487,17 +704,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Mechanics - International track：物理和力学基础，掌握线性代数、微分学等相关数学工具。",
+            "source_id": "src_bnl2_sm_mechanics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_mechanics",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Mechanics - International track，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_mechanics",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "推荐信或实习评价，曾在法国接受高等教育者另交第二封推荐信",
+          "非英语母语者须交英语证明",
+          "课程说明及学时"
+        ],
+        "material_source_id": "src_bnl2_sm_mechanics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +739,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/civil-engineering/m1-geomechanics-and-construction-work",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -524,10 +752,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_ca2626017bc1",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
@@ -550,17 +779,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Geomechanics and Construction Work：工程类本科；入围者须接受有关学术经历的英语面试。英语证明栏同时列有雅思 6.5 与项目专用 7 两种口径，托福均为 94；需向项目核实。",
+            "source_id": "src_bnl2_sm_civil_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_civil_engineering",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Geomechanics and Construction Work，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_civil_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "护照复印件",
+          "语言证明",
+          "推荐信或实习评价，曾在法国接受高等教育者另核推荐信",
+          "课程说明及学时"
+        ],
+        "material_source_id": "src_bnl2_sm_civil_engineering",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +941,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/materials-science-and-engineering/m1-functional-materials",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +950,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "M1 Functional Materials · Inception",
+            "source_id": "src_bnl2_sm_materials_science_and_engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-16",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "M1 Functional Materials · Inception",
+            "source_id": "src_bnl2_sm_materials_science_and_engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_monmaster",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-08",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Functional Materials · Mon Master",
+            "source_id": "src_bnl2_sm_materials_science_and_engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_monmaster",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Functional Materials · Mon Master",
+            "source_id": "src_bnl2_sm_materials_science_and_engineering",
             "verification_status": "needs_review"
           }
         ],
@@ -739,17 +1014,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Functional Materials：物理、化学、材料或交叉方向本科；强烈建议法语 B2。计算材料方向另需应用数学和编程基础。",
+            "source_id": "src_bnl2_sm_materials_science_and_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_materials_science_and_engineering",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Functional Materials，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_materials_science_and_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "课程说明及学时",
+          "非法语母语者另交法语证明"
+        ],
+        "material_source_id": "src_bnl2_sm_materials_science_and_engineering",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1111,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economics and Management",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/economics/m1-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,13 +1120,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "M1 Economics · Inception",
+            "source_id": "src_bnl2_sm15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-16",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "M1 Economics · Inception",
+            "source_id": "src_bnl2_sm15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_monmaster",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-08",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Economics · Mon Master",
+            "source_id": "src_bnl2_sm15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_monmaster",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Economics · Mon Master",
+            "source_id": "src_bnl2_sm15",
             "verification_status": "needs_review"
           }
         ],
@@ -865,17 +1184,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Economics：经济学或数学本科。",
+            "source_id": "src_bnl2_sm15",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm15",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Economics，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm15",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "文凭、护照、身份证明复印件",
+          "曾在法国接受高等教育者须交两封推荐信；非英语母语者另核语言或 GMAT/GRE 证明。"
+        ],
+        "material_source_id": "src_bnl2_sm15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1218,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Faculty of Economics and Management",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/management-et-administration-des-entreprises",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,47 +1227,73 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_etos_m1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "etos_m1",
+            "round": "仅 ETOS M1 · 项目公布的投递窗口，MonMaster 或 Études en France 路径另核",
+            "source_id": "src_rbnl_sa_mgmt",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_etos_m1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-14",
+            "date_end": null,
+            "applicant_group": "etos_m1",
+            "round": "仅 ETOS M1 · 项目公布的投递窗口，MonMaster 或 Études en France 路径另核",
+            "source_id": "src_rbnl_sa_mgmt",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ca2626017bc1",
+            "tests": [
+              {
+                "name": "英语",
+                "min_score": "B1（考试或本科英语教师证明；无法提供须出具宣誓说明，由委员会评定）"
+              }
+            ],
+            "source_id": "src_rbnl_sa_mgmt",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ca2626017bc1",
+            "source_id": "src_bnlm_mapsa2119",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ca2626017bc1",
+            "source_id": "src_bnlm_mapsa2119",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 ETOS 方向 M1：主要面向管理、经济与管理或社会科学本科，委员会审核，强烈建议提供 IAE-Message。",
+            "source_id": "src_rbnl_sa_mgmt",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_sa_mgmt",
+          "verification_status": "needs_review",
+          "notes": "官网专业：仅 Management et Administration des Entreprises 方向。ETOS 官网项目窗口比 Mon Master 全国主轮短，按项目较早日期准备，须另核所用平台是否提前关闭。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapsa2119",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后截至申请时全部已完成学期或学年的成绩单",
+          "简历",
+          "仅申请资历认定者提交 VAP 文件"
+        ],
+        "material_source_id": "src_rbnl_sa_mgmt",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1559,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Humanities and Social Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/histoire/m1-histoire-culturelle-et-sociale",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,13 +1568,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "M1 Histoire culturelle et sociale · Inception",
+            "source_id": "src_bnl2_sm_histoire",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-16",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "M1 Histoire culturelle et sociale · Inception",
+            "source_id": "src_bnl2_sm_histoire",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_monmaster",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-08",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Histoire culturelle et sociale · Mon Master",
+            "source_id": "src_bnl2_sm_histoire",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_monmaster",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "applicant_group": "monmaster",
+            "round": "M1 Histoire culturelle et sociale · Mon Master",
+            "source_id": "src_bnl2_sm_histoire",
             "verification_status": "needs_review"
           }
         ],
@@ -1243,17 +1632,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Histoire culturelle et sociale：优先历史本科；其他申请人须有文化或社会史研究意向及相关学习能力。",
+            "source_id": "src_bnl2_sm_histoire",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_histoire",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Histoire culturelle et sociale，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_histoire",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历",
+          "动机信须写明研究意向",
+          "非法语母语者须提供法语证明"
+        ],
+        "material_source_id": "src_bnl2_sm_histoire",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1666,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Faculty of Humanities and Social Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/sociology/m1-quantitative-sociology-and-demographic-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,13 +1675,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_period_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-17",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "period_1",
+            "round": "M1 Quantitative Sociology and Demographic Studies · 第一时段，Mon Master / eCandidat 平台对应关系须核对",
+            "source_id": "src_bnl2_sm_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_period_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-17",
+            "date_end": null,
+            "applicant_group": "period_1",
+            "round": "M1 Quantitative Sociology and Demographic Studies · 第一时段，Mon Master / eCandidat 平台对应关系须核对",
+            "source_id": "src_bnl2_sm_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_period_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-18",
+            "date_end": null,
+            "applicant_group": "period_2",
+            "round": "M1 Quantitative Sociology and Demographic Studies · 第二时段，Mon Master / eCandidat 平台对应关系须核对",
+            "source_id": "src_bnl2_sm_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_period_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "period_2",
+            "round": "M1 Quantitative Sociology and Demographic Studies · 第二时段，Mon Master / eCandidat 平台对应关系须核对",
+            "source_id": "src_bnl2_sm_sociology",
             "verification_status": "needs_review"
           }
         ],
@@ -1306,17 +1739,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Quantitative Sociology and Demographic Studies：社会科学或定量研究方法基础且成绩较好，两者兼具更佳。",
+            "source_id": "src_bnl2_sm_sociology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_sociology",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Quantitative Sociology and Demographic Studies，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_sociology",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历"
+        ],
+        "material_source_id": "src_bnl2_sm_sociology",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1771,7 @@
     "name": "MA Political Science",
     "degree": "MA",
     "department": "Faculty of Humanities and Social Sciences",
-    "official_url": "https://www.universite-paris-saclay.fr/en",
+    "official_url": "https://www.universite-paris-saclay.fr/en/education/masters-degree/political-science/m1-multi-level-public-policies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,13 +1780,25 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_inception",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-13",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ca2626017bc1",
+            "applicant_group": "inception",
+            "round": "M1 Multi-level public policies · Inception",
+            "source_id": "src_bnl2_sm_political_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_inception",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "applicant_group": "inception",
+            "round": "M1 Multi-level public policies · Inception",
+            "source_id": "src_bnl2_sm_political_science",
             "verification_status": "needs_review"
           }
         ],
@@ -1369,17 +1822,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ca2626017bc1",
+            "status": "required",
+            "description": "仅 M1 Multi-level public policies：主要面向政治学或政治学院本科，也接受社会学、公法、历史、地理和城市规划等人文社科背景；双学位还须申请圣日耳曼昂莱政治学院四年级入学考试。",
+            "source_id": "src_bnl2_sm_political_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ca2626017bc1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_sm_political_science",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 M1 Multi-level public policies，不代表同学科其他方向。平台须按身份选择，资格要求未单独标年，提交前核实。"
         },
         "fees": [],
-        "source_id": "src_ca2626017bc1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_sm_political_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "动机信",
+          "高中毕业后至申请时所有已完成学年或学期的成绩单",
+          "简历"
+        ],
+        "material_source_id": "src_bnl2_sm_political_science",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

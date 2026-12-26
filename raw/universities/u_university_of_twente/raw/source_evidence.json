@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_university_of_twente",
+  "captured_at": "2026-12-26T01:50:53+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_university_of_twente_main_comp_sci"
+  ],
+  "issues": [
+    {
+      "project_id": "u_university_of_twente_main_comp_sci",
+      "field": "requirements.language.toefl",
+      "source_id": "src_27_twent_twentry",
+      "status": "needs_review",
+      "reason": "同页 2027 秋季专栏旧版 TOEFL 100，通用清单 90；保留两项请校方确认。"
+    },
+    {
+      "project_id": "u_university_of_twente_main_comp_sci",
+      "field": "requirements.academic.cgpa",
+      "source_id": "src_27_twent_twentry",
+      "other_source_id": "src_27_twent_twfacts",
+      "status": "needs_review",
+      "reason": "专业摘要标 70–75%，国际学历页按学历国要求，未列国家至少 70%；不作统一门槛。"
+    }
+  ],
+  "pages": [
+    {
+      "source_id": "src_27_twent_tw",
+      "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/",
+      "requested_url": "https://www.utwente.nl/en/education/master/programmes/computer-science/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Computer Science | University Master Degree",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:48:35+00:00",
+      "content_hash": "sha256:87a64b269ead8feacb11e1f19ca8ddb5c3986251cbabfe42b1e28d73b9679f97",
+      "raw_file": "27fall/src_27_twent_tw.html.gz",
+      "anchor": "",
+      "locator": "Computer Science | University Master Degree",
+      "markers": {
+        "course": [
+          "MSc | Computer Science"
+        ],
+        "intake": [
+          "1 September 2027"
+        ],
+        "study": [
+          "English-taught Duration 2 years"
+        ]
+      },
+      "text_snippet": "MSc | Computer Science · 1 September 2027 · English-taught Duration 2 years"
+    },
+    {
+      "source_id": "src_27_twent_twfacts",
+      "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/masters-structure/factsheet/",
+      "requested_url": "https://www.utwente.nl/en/education/master/programmes/computer-science/masters-structure/factsheet/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Factsheet | Master's structure | Computer Science",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:48:33+00:00",
+      "content_hash": "sha256:7a8fe3d2cf7c64f4cb0463802be3103e86c37159381c3178dba6bbb0ea61055b",
+      "raw_file": "27fall/src_27_twent_twfacts.html.gz",
+      "anchor": "",
+      "locator": "Factsheet | Master's structure | Computer Science",
+      "markers": {
+        "intake": [
+          "1 September 2027 Admission deadline"
+        ],
+        "deadline.eu": [
+          "1 July 2027 (EU)"
+        ],
+        "deadline.non_eu": [
+          "1 May 2027 (non-EU)"
+        ],
+        "tuition": [
+          "2027 / 2028 full-time, non-EU/EEA € 22,320",
+          "full-time, EU/EEA € 2,771"
+        ],
+        "cgpa": [
+          "CGPA of at least 70-75%"
+        ]
+      },
+      "text_snippet": "1 September 2027 Admission deadline · 1 July 2027 (EU) · 1 May 2027 (non-EU) · 2027 / 2028 full-time, non-EU/EEA € 22,320 · CGPA of at least 70-75%"
+    },
+    {
+      "source_id": "src_27_twent_twentry",
+      "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international/",
+      "requested_url": "https://www.utwente.nl/en/education/master/programmes/computer-science/admission/admission-international/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "For international students | Admission and application | Computer Science",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:48:37+00:00",
+      "content_hash": "sha256:196ec452fd6fef37a1f45088f7f164c075e7c084e83e20bb9ac2b6488f1a29bf",
+      "raw_file": "27fall/src_27_twent_twentry.html.gz",
+      "anchor": "",
+      "locator": "For international students | Admission and application | Computer Science",
+      "markers": {
+        "academic": [
+          "at least 60 ECTS credits in Computer Science",
+          "At least 20 ECTS credits in Mathematics",
+          "At least 15 ECTS credits in Research Projects"
+        ],
+        "language": [
+          "Intake September 2027 and onwards IELTS (academic) certificate",
+          "overall band score of at least 6.5",
+          "minimum score on each section of at least 6.0",
+          "overall score of 100",
+          "overall score of 5, and a minimum score of 5 on reading",
+          "For speaking a minimum score of 4.5"
+        ],
+        "materials": [
+          "Copy of diploma Transcript of records",
+          "Course descriptions English summary of thesis",
+          "Motivation letter (max. 1000 words)",
+          "Proof of your English proficiency"
+        ],
+        "application_fee": [
+          "application fee of €100",
+          "non-Dutch higher educational degree"
+        ]
+      },
+      "text_snippet": "at least 60 ECTS credits in Computer Science · Intake September 2027 and onwards IELTS (academic) certificate · Copy of diploma Transcript of records · application fee of €100"
+    },
+    {
+      "source_id": "src_27_twent_twdates",
+      "url": "https://www.utwente.nl/en/education/master/application-admission/deadlines/",
+      "requested_url": "https://www.utwente.nl/en/education/master/application-admission/deadlines/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "What are the application deadlines for a master's programme?",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:49:26+00:00",
+      "content_hash": "sha256:a774c5bba72ae041059448dfedeeaede6112d17241453dafe85cde62f769f543",
+      "raw_file": "27fall/src_27_twent_twdates.html.gz",
+      "anchor": "",
+      "locator": "What are the application deadlines for a master's programme?",
+      "markers": {
+        "group": [
+          "Application deadlines are based on your nationality",
+          "even if you have a Dutch or European residence permit"
+        ],
+        "documents": [
+          "all requested documents are uploaded and submitted before the application deadline"
+        ]
+      },
+      "text_snippet": "Application deadlines are based on your nationality · all requested documents are uploaded and submitted before the application deadline"
+    },
+    {
+      "source_id": "src_27_twent_twtool",
+      "url": "https://www.utwente.nl/en/education/master/application-admission/master-deadlines/",
+      "requested_url": "https://www.utwente.nl/en/education/master/application-admission/master-deadlines/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "title": "master-deadlines | Application & admission | MSc University of Twente",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:49:29+00:00",
+      "content_hash": "sha256:329d82b9ee9a1c56e5141483bd5bfcf27fc7a587cbbd7030d82a42ecf3b5fc75",
+      "raw_file": "27fall/src_27_twent_twtool.html.gz",
+      "anchor": "",
+      "locator": "master-deadlines | Application & admission | MSc University of Twente",
+      "markers": {
+        "group": [
+          "Your nationality determines the application deadline, not your residence permit",
+          "Students with an EEA nationality (non-Dutch)",
+          "Students with a non-EEA (visa) nationality"
+        ],
+        "submission": [
+          "via Osiris before 1 July",
+          "via Osiris before 1 May"
+        ]
+      },
+      "text_snippet": "Your nationality determines the application deadline, not your residence permit · via Osiris before 1 July"
+    },
+    {
+      "source_id": "src_27_twent_twfee",
+      "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/tuition-fees/",
+      "requested_url": "https://www.utwente.nl/en/education/master/programmes/computer-science/tuition-fees/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Tuition fees | Computer Science | MSc University of Twente",
+      "class": "official_fee",
+      "retrieved_at": "2026-12-26T01:50:53+00:00",
+      "content_hash": "sha256:dfcf6edd671c706d214cc55af2e2c488d44728a4b57f50e42cdec64def29c627",
+      "raw_file": "27fall/src_27_twent_twfee.html.gz",
+      "anchor": "",
+      "locator": "Tuition fees | Computer Science | MSc University of Twente",
+      "markers": {
+        "statutory": [
+          "2027-2028 (Sep-Aug) All master's (full-time) € 2,694 € 2,771",
+          "most, but not all, students from EU/EEA countries"
+        ],
+        "institutional": [
+          "Fulltime higher rate master's € 21,700 per year € 22,320 per year"
+        ]
+      },
+      "text_snippet": "2027-2028 (Sep-Aug) All master's (full-time) € 2,694 € 2,771 · Fulltime higher rate master's € 21,700 per year € 22,320 per year"
+    },
+    {
+      "source_id": "src_27_twent_twhome",
+      "url": "https://www.utwente.nl/en/",
+      "requested_url": "https://www.utwente.nl/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "University of Twente (UT) | Research University | The Netherlands",
+      "class": "navigation",
+      "retrieved_at": "2026-12-26T01:48:39+00:00",
+      "content_hash": "sha256:320184decdf3698aaa0a3cc7168bdceb2ca57df75ec3572e8eba162bc1613f30",
+      "raw_file": "27fall/src_27_twent_twhome.html.gz",
+      "anchor": "",
+      "locator": "University of Twente (UT) | Research University | The Netherlands",
+      "markers": {
+        "school": [
+          "University of Twente (UT)"
+        ]
+      },
+      "text_snippet": "University of Twente (UT)"
+    }
+  ]
+}

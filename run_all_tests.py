@@ -1,42 +1,42 @@
-﻿"""Run every scraper test module's main() and report pass/fail.
-
-pytest is unavailable offline, so this invokes each test_*.py module that
-exposes a main() entrypoint and aggregates results.
-"""
+"""执行离线回归：兼容历史 main 入口，并纳入标准 unittest。"""
 from __future__ import annotations
+
 import importlib
 import sys
 import traceback
+import unittest
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-test_files = []
-for base in [ROOT / "tools", ROOT / "scraper", ROOT / "scraper" / "programs", ROOT / "scraper" / "rankings"]:
-    test_files.extend(sorted(base.glob("test_*.py")))
 
-passed, failed = [], []
-for path in test_files:
-    rel = path.relative_to(ROOT)
-    modname = ".".join(rel.with_suffix("").parts)
-    try:
-        mod = importlib.import_module(modname)
-    except Exception as exc:  # import error
-        failed.append((rel, "import", str(exc)))
-        continue
-    if not hasattr(mod, "main"):
-        continue
-    try:
-        mod.main()
-        passed.append(rel)
-    except Exception as exc:
-        failed.append((rel, "run", traceback.format_exc(limit=4)))
+def main() -> int:
+    passed, failed = [], []
+    for folder in ("tools", "scraper", "scraper/programs", "scraper/rankings"):
+        for path in sorted((ROOT / folder).glob("test_*.py")):
+            rel = path.relative_to(ROOT)
+            try:
+                mod = importlib.import_module(".".join(rel.with_suffix("").parts))
+                suite = unittest.defaultTestLoader.loadTestsFromModule(mod)
+                if suite.countTestCases():
+                    if not unittest.TextTestRunner().run(suite).wasSuccessful():
+                        failed.append(rel)
+                        continue
+                elif hasattr(mod, "main"):
+                    mod.main()
+                else:
+                    continue
+                passed.append(rel)
+            except Exception:
+                traceback.print_exc()
+                failed.append(rel)
+    print(f"[{datetime.now().astimezone().isoformat(timespec='seconds')}] 回归模块：{len(passed)} 通过，{len(failed)} 失败")
+    for name in failed:
+        print(f"失败：{name}")
+    return int(bool(failed))
 
-print("\n==== TEST RUN SUMMARY ====")
-print("passed: %d" % len(passed))
-print("failed: %d" % len(failed))
-for rel, kind, info in failed:
-    print("\n--- FAIL %s (%s) ---" % (rel, kind))
-    print(info)
-sys.exit(1 if failed else 0)
+
+if __name__ == "__main__":
+    sys.exit(main())

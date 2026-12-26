@@ -15,19 +15,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-06-01",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63a314e7c6dc",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_06_01"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
@@ -52,9 +40,9 @@
         "fees": []
       }
     ],
-    "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-06-01"
+    "status": "inactive",
+    "verification_status": "needs_review",
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_agricultural_economics",
@@ -87,63 +75,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Agriculture (M.Agr) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study；Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e.",
+            "source_id": "src_ca27_usask_1",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_792be9d99d76",
-          "verification_status": "extracted"
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_1",
+          "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_23000_usd",
-            "type": "tuition",
-            "amount": "23000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": ") in addition to these levels. Minimum funding levels: Master’s (thesis-based): $23,000/year for 2 years Doctoral: $28,000/year for 4 years* *This department-specific",
-            "source_id": "src_792be9d99d76",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_28000_usd",
-            "type": "tuition",
-            "amount": "28000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "mum funding levels: Master’s (thesis-based): $23,000/year for 2 years Doctoral: $28,000/year for 4 years* *This department-specific minimum is higher than the college-",
-            "source_id": "src_792be9d99d76",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_2164_00_usd",
-            "type": "tuition",
-            "amount": "2164.00",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "non_eu",
-            "condition": "am. Program Canadian students International students Master of Science per term $2,164.00 CAD $4,869.00 CAD Student fees In addition to tuition above, students also pay",
-            "source_id": "src_792be9d99d76",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_4869_00_usd",
-            "type": "tuition",
-            "amount": "4869.00",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "non_eu",
-            "condition": "nadian students International students Master of Science per term $2,164.00 CAD $4,869.00 CAD Student fees In addition to tuition above, students also pay fees for progr",
-            "source_id": "src_792be9d99d76",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_1",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_1"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD23000/year(international)"
   },
   {
@@ -184,35 +137,12 @@
           "source_id": "src_b6900729bcc3",
           "verification_status": "extracted"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_1879_00_usd",
-            "type": "tuition",
-            "amount": "1879.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "$1,879.00 CAD January 1 - April 30, 2027 $1,879.00 CAD May 1 - August 31, 2027 $1,879.00 CAD Total per academic year $5,637.00 CAD Student feesIn addition to tuition ab",
-            "source_id": "src_b6900729bcc3",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_5637_00_usd",
-            "type": "tuition",
-            "amount": "5637.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "027 $1,879.00 CAD May 1 - August 31, 2027 $1,879.00 CAD Total per academic year $5,637.00 CAD Student feesIn addition to tuition above, students also pay fees for progra",
-            "source_id": "src_b6900729bcc3",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": []
       }
     ],
-    "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; fee:USD1879.00/total(international)"
+    "status": "inactive",
+    "verification_status": "needs_review",
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_biochemistry_microbiology_immunology",
@@ -250,63 +180,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) A minimum overall TOEFL score of 4.5 is required with a minimum score of 4.0 in each area, or a minimum overall IELTS score of 6.5 with a minimum score of 6.5 in each area, or another approved test as outlined in the College of Graduate and Postdoctoral Studies Academic Policies .",
+            "source_id": "src_ca27_usask_3",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_4c783b655c9b",
-          "verification_status": "extracted"
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_3",
+          "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_4279_00_usd",
-            "type": "tuition",
-            "amount": "4279.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "pril 30, 2027 $1,902.00 CAD $4,279.00 CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In additi",
-            "source_id": "src_4c783b655c9b",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_5706_00_usd",
-            "type": "tuition",
-            "amount": "5706.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In addition to tuition above, students also pay",
-            "source_id": "src_4c783b655c9b",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_12837_00_usd",
-            "type": "tuition",
-            "amount": "12837.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "gust 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In addition to tuition above, students also pay fees for progr",
-            "source_id": "src_4c783b655c9b",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_1879_00_usd",
-            "type": "tuition",
-            "amount": "1879.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "$1,879.00 CAD January 1 - April 30, 2027 $1,879.00 CAD May 1 - August 31, 2027 $1,879.00 CAD Total per academic year $5,637.00 CAD Student fees In addition to tuition a",
-            "source_id": "src_4c783b655c9b",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_3",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_3"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; lang:IELTS 6.5; fee:USD4279.00/total(international)"
   },
   {
@@ -340,63 +235,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) a cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) a four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study；Master of Engineering (M.Eng.) a cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) a four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_4",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_37681bcb4ff5",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_4",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_18000_usd",
-            "type": "tuition",
-            "amount": "18000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ng assistantships). Some typical funding levels are: Stipends and scholarships: $18,000-$20,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (empl",
-            "source_id": "src_37681bcb4ff5",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_20000_usd",
-            "type": "tuition",
-            "amount": "20000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "tantships). Some typical funding levels are: Stipends and scholarships: $18,000-$20,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (employment g",
-            "source_id": "src_37681bcb4ff5",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_22000_usd",
-            "type": "tuition",
-            "amount": "22000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "cal funding levels are: Stipends and scholarships: $18,000-$20,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (employment governed by the PSAC a",
-            "source_id": "src_37681bcb4ff5",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_25000_usd",
-            "type": "tuition",
-            "amount": "25000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ing levels are: Stipends and scholarships: $18,000-$20,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (employment governed by the PSAC agreement",
-            "source_id": "src_37681bcb4ff5",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_4",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_4"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD18000/year(international)"
   },
   {
@@ -430,63 +290,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Engineering (M.Eng.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study Demonstrated ability for independent thought, advanced study, and research；Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study Demonstrated ability for independent thought, advanced study, and research",
+            "source_id": "src_ca27_usask_5",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_8eb43e86f5be",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_5",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_14000_usd",
-            "type": "tuition",
-            "amount": "14000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ng assistantships). Some typical funding levels are: Stipends and scholarships: $14,000-$18,000/year (M.Sc.) $18,000-$22,000/year (Ph.D.) College of Engineering awards",
-            "source_id": "src_8eb43e86f5be",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_18000_usd",
-            "type": "tuition",
-            "amount": "18000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "tantships). Some typical funding levels are: Stipends and scholarships: $14,000-$18,000/year (M.Sc.) $18,000-$22,000/year (Ph.D.) College of Engineering awards: Averag",
-            "source_id": "src_8eb43e86f5be",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_22000_usd",
-            "type": "tuition",
-            "amount": "22000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ing levels are: Stipends and scholarships: $14,000-$18,000/year (M.Sc.) $18,000-$22,000/year (Ph.D.) College of Engineering awards: Average of $3,500/student/year (10%",
-            "source_id": "src_8eb43e86f5be",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_3500_usd",
-            "type": "tuition",
-            "amount": "3500",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "(M.Sc.) $18,000-$22,000/year (Ph.D.) College of Engineering awards: Average of $3,500/student/year (10% of students receive awards) Graduate students at USask can re",
-            "source_id": "src_8eb43e86f5be",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_5",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_5"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD14000/year(international)"
   },
   {
@@ -521,29 +346,26 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Business Administration (M.B.A.) A cumulative weighted average of at least a 70% (U of S grade system equivalent) in the last two years of study (i.e. 60 credit units). A four-year degree, or equivalent, from a recognized college or university. Applicants with three-year degrees may be considered for admission.；Master of Professional Accounting program. An applicant holds a PMI issued PMP, or a recognized Canadian professional designation, namely, CPA, CFA, CPHR, and PEng. An applicant is currently enrolled in the University of Saskatchewan’s",
+            "source_id": "src_ca27_usask_6",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_c619c8213023",
-          "verification_status": "extracted"
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_6",
+          "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_1634_60_usd",
-            "type": "tuition",
-            "amount": "1634.60",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "international",
-            "condition": "national students Master of Business Administration per credit unit $726.50 CAD $1,634.60 CAD Additional tuition for Optional Internship Part I, Part II, and Part III (M",
-            "source_id": "src_c619c8213023",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单"
+        ],
+        "material_source_id": "src_ca27_usask_6",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_6"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD1634.60/unknown(international)"
   },
   {
@@ -577,63 +399,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Engineering (M. Eng.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study；Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_7",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_d0fa070d8170",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_7",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_18000_usd",
-            "type": "tuition",
-            "amount": "18000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ng assistantships). Some typical funding levels are: Stipends and scholarships: $18,000-$22,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (empl",
-            "source_id": "src_d0fa070d8170",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_22000_usd",
-            "type": "tuition",
-            "amount": "22000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "tantships). Some typical funding levels are: Stipends and scholarships: $18,000-$22,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (employment g",
-            "source_id": "src_d0fa070d8170",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_25000_usd",
-            "type": "tuition",
-            "amount": "25000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ing levels are: Stipends and scholarships: $18,000-$22,000/year (M.Sc.) $22,000-$25,000/year (Ph.D.) Teaching assistantships (employment governed by the PSAC agreement",
-            "source_id": "src_d0fa070d8170",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_2500_usd",
-            "type": "tuition",
-            "amount": "2500",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "Teaching assistantships (employment governed by the PSAC agreement): Average of $2,500/student/year (50% of students receive teaching assistantships) College of Engin",
-            "source_id": "src_d0fa070d8170",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_7",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_7"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD18000/year(international)"
   },
   {
@@ -652,30 +439,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "month",
-            "date": "2026-09",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_dac13ffb49b5",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_month_2026_09"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-06-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_dac13ffb49b5",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2026_06_15"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
@@ -690,34 +454,32 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "化学风险评估硕士：科学相关四年制学位或同等学历，或符合博洛尼亚条件的相关三年制第一周期学位。最近两年加权平均至少 70%。",
+            "source_id": "src_ca27_usask_8",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_dac13ffb49b5",
+          "notes": "仅记录现行项目门槛；官网仅显示 2026 年 9 月入学并注明每两年招生一次，未证实 2027 秋季开放。",
+          "source_id": "src_ca27_usask_8",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_1031_60_usd",
-            "type": "tuition",
-            "amount": "1031.60",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "international",
-            "condition": "ational students Master of Chemical Risk Assessment per credit unit $458.50 CAD $1,031.60 CAD Student fees In addition to tuition above, students who are taking traditio",
-            "source_id": "src_dac13ffb49b5",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "意向书",
+          "简历"
+        ],
+        "material_source_id": "src_ca27_usask_8",
+        "material_verification_status": "needs_review",
+        "source_id": "src_ca27_usask_8",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "teaching_language": [
       "English"
     ],
-    "notes": "from official page; deadline:month:2026-09; fee:USD1031.60/unknown(international)"
+    "notes": "官网仅列 2026 年 9 月入学且每两年招生一次，不能沿用其日期。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_chemistry",
@@ -751,62 +513,27 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study Demonstrated ability for independent thought, advanced study, and research",
+            "source_id": "src_ca27_usask_9",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_61a4ac10df8c",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_9",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_4279_00_usd",
-            "type": "tuition",
-            "amount": "4279.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "pril 30, 2027 $1,902.00 CAD $4,279.00 CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In additi",
-            "source_id": "src_61a4ac10df8c",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_5706_00_usd",
-            "type": "tuition",
-            "amount": "5706.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In addition to tuition above, students also pay",
-            "source_id": "src_61a4ac10df8c",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_12837_00_usd",
-            "type": "tuition",
-            "amount": "12837.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "gust 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In addition to tuition above, students also pay fees for progr",
-            "source_id": "src_61a4ac10df8c",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_1879_00_usd",
-            "type": "tuition",
-            "amount": "1879.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "$1,879.00 CAD January 1 - April 30, 2027 $1,879.00 CAD May 1 - August 31, 2027 $1,879.00 CAD Total per academic year $5,637.00 CAD Student fees In addition to tuition a",
-            "source_id": "src_61a4ac10df8c",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_9",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_9"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD4279.00/total(international)"
   },
   {
@@ -840,63 +567,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Engineering (M.Eng.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study Demonstrated ability for independent thought, advanced study, and research；Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study Demonstrated ability for independent thought, advanced study, and research",
+            "source_id": "src_ca27_usask_10",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_29b80c7ada38",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_10",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_14000_usd",
-            "type": "tuition",
-            "amount": "14000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ng assistantships). Some typical funding levels are: Stipends and scholarships: $14,000-$18,000/year (M.Sc.) $18,000-$22,000/year (Ph.D.) Teaching assistantships (empl",
-            "source_id": "src_29b80c7ada38",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_18000_usd",
-            "type": "tuition",
-            "amount": "18000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "tantships). Some typical funding levels are: Stipends and scholarships: $14,000-$18,000/year (M.Sc.) $18,000-$22,000/year (Ph.D.) Teaching assistantships (employment g",
-            "source_id": "src_29b80c7ada38",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_22000_usd",
-            "type": "tuition",
-            "amount": "22000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "ing levels are: Stipends and scholarships: $14,000-$18,000/year (M.Sc.) $18,000-$22,000/year (Ph.D.) Teaching assistantships (employment governed by the PSAC agreement",
-            "source_id": "src_29b80c7ada38",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_2500_usd",
-            "type": "tuition",
-            "amount": "2500",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "Teaching assistantships (employment governed by the PSAC agreement): Average of $2,500/student/year (50% of students receive teaching assistantships) College of Engin",
-            "source_id": "src_29b80c7ada38",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_10",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_10"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD14000/year(international)"
   },
   {
@@ -930,63 +622,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g.",
+            "source_id": "src_ca27_usask_11",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_3e007ef6d302",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_11",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_28000_usd",
-            "type": "tuition",
-            "amount": "28000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "students, but several conditions apply. The minimum stipend for PhD students is $ 28,000 /year for 4 years and the minimum stipend for MSc students is $24,000/ year for",
-            "source_id": "src_3e007ef6d302",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_24000_usd",
-            "type": "tuition",
-            "amount": "24000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "dents is $ 28,000 /year for 4 years and the minimum stipend for MSc students is $24,000/ year for 2 years. Students are expected to have their thesis areas align with",
-            "source_id": "src_3e007ef6d302",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_4279_00_usd",
-            "type": "tuition",
-            "amount": "4279.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "pril 30, 2027 $1,902.00 CAD $4,279.00 CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In additi",
-            "source_id": "src_3e007ef6d302",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_5706_00_usd",
-            "type": "tuition",
-            "amount": "5706.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In addition to tuition above, students also pay",
-            "source_id": "src_3e007ef6d302",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_11",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_11"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; fee:USD28000/year(international)"
   },
   {
@@ -1011,10 +668,20 @@
             "status": "required",
             "tests": [
               {
+                "name": "TOEFL",
+                "min_score": "4.5（单项 ≥ 4.0）"
+              },
+              {
                 "name": "IELTS",
-                "min_score": "7.0"
+                "min_score": "7.0（单项 ≥ 6.5）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120（单项 ≥ 115）"
               }
-            ]
+            ],
+            "source_id": "src_ca27_usask_12",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1025,63 +692,30 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) Requirements are as follows: a minimum TOEFL score of 4.5 (no score below 4.0); or a minimum IELTS score of 7.0 (no score below 6.5); or a minimum DuoLingo score of 120 (no score lower than 115). A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g.",
+            "source_id": "src_ca27_usask_12",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_cf270b851528",
-          "verification_status": "extracted"
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_12",
+          "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_18000_usd",
-            "type": "tuition",
-            "amount": "18000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "a rate that covers the tuition/year at the time of admission plus an additional $18,000/year. Specifically, in the first 12 months of the program, they will receive en",
-            "source_id": "src_cf270b851528",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_12000_usd",
-            "type": "tuition",
-            "amount": "12000",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "non_eu",
-            "condition": "will receive enough to cover 8 months of tuition at the time of admission plus $12,000. Even though International Master's tuition rates are higher than domestic tuit",
-            "source_id": "src_cf270b851528",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_20000_usd",
-            "type": "tuition",
-            "amount": "20000",
-            "currency": "USD",
-            "period": "year",
-            "applicant_group": "international",
-            "condition": "t a rate that covers the cost of tuition per year at the time of admission plus $20,000/year. Some sources of funding require that the student have a GPA of at least 8",
-            "source_id": "src_cf270b851528",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_4279_00_usd",
-            "type": "tuition",
-            "amount": "4279.00",
-            "currency": "USD",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "pril 30, 2027 $1,902.00 CAD $4,279.00 CAD May 1 - August 31, 2027 $1,902.00 CAD $4,279.00 CAD Total per academic year $5,706.00 CAD $12,837.00 CAD Student fees In additi",
-            "source_id": "src_cf270b851528",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明",
+          "简历",
+          "研究陈述"
+        ],
+        "material_source_id": "src_ca27_usask_12",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_12"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "from official page; lang:IELTS 7.0; fee:USD18000/year(international)"
   },
   {
@@ -1116,13 +750,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Arts (M.A.) Please note, the Graduate Record Examination (GRE) requirement is currently paused. Applicants to the 2026 and 2027 admission cycles are not required to provide the GRE. Graduate Record Examination (GRE): Submission of the GRE is recommended for all applicants. Applicants who have not earned a degree from Canada or the USA are required to submit a GRE.",
+            "source_id": "src_ca27_usask_13",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_13",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_13",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_13"
       }
     ],
     "status": "active",
@@ -1170,9 +814,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_educational_administration_catalog_listing",
@@ -1206,13 +850,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Education (M.Ed.) - Course-based A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g. 60 credit units) A four-year bachelor’s degree or equivalent from a recognized college or university；Master of Education (M.Ed.) - Thesis-based A four-year bachelor’s degree or equivalent from a recognized college or university A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g. 60 credit units) Submission of a statement/letter of intent outlining research interest",
+            "source_id": "src_ca27_usask_15",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_15",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_15",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_15"
       }
     ],
     "status": "active",
@@ -1251,13 +905,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Education (M.Ed.) Bachelor of Education (B.Ed.) from a recognized college or university or documented and approved equivalency A cumulative weighted average of at least 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units)",
+            "source_id": "src_ca27_usask_16",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_16",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_16",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_16"
       }
     ],
     "status": "active",
@@ -1305,9 +969,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_educational_technology_design_catalog_listing",
@@ -1341,13 +1005,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Education (M.Ed.) Bachelor of Education (B.Ed.) or equivalent degree from a recognized college or university A cumulative weighted average of at least a 70% (U of S grade system equivalent) in the last two years of study (e.g. 60 credit units) Three letters of permission",
+            "source_id": "src_ca27_usask_18",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_18",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_18",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_18"
       }
     ],
     "status": "active",
@@ -1386,13 +1060,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Engineering (M.Eng.) a cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g. 60 credit units) a four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study；Master of Science (M.Sc.) a cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g. 60 credit units) a four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_19",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_19",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_19",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_19"
       }
     ],
     "status": "active",
@@ -1440,9 +1124,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_environment_sustainability_catalog_listing",
@@ -1476,13 +1160,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Environment and Sustainability (M.E.S.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (e.g.",
+            "source_id": "src_ca27_usask_21",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_21",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_21",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_21"
       }
     ],
     "status": "active",
@@ -1530,9 +1224,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_gender_sexualities_and_social_justice_catalog_listing",
@@ -1566,13 +1260,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Arts (M.A.) A completed on-line application, the application fee and all supporting application documents A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_23",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_23",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_23",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_23"
       }
     ],
     "status": "active",
@@ -1611,13 +1315,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) a cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) a four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_24",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_24",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_24",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_24"
       }
     ],
     "status": "active",
@@ -1656,13 +1370,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Laws (LL.M.) * A Juris Doctor (J.D.) or Bachelor of Laws degree, or equivalent, from a recognized college or university A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e.；Master of Laws program achieve greater than the minimums, a TOEFL (IBT) overall score of 90, or IELTS overall score of 7; or Duolingo (DET) overall score of 115 with no less than 95 in each area.",
+            "source_id": "src_ca27_usask_25",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_25",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_25",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_25"
       }
     ],
     "status": "active",
@@ -1701,13 +1425,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) A cumulative weighted average of at least 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honors degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_26",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_26",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_26",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_26"
       }
     ],
     "status": "active",
@@ -1746,13 +1480,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Engineering (M.Eng.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e.；Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e.",
+            "source_id": "src_ca27_usask_27",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_27",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_27",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_27"
       }
     ],
     "status": "active",
@@ -1791,13 +1535,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Nursing (M.N.) - Thesis or Professional Practice Language Proficiency Requirements: All applicants who completed a three year undergraduate degree (minimum of 90 credit units) or masters or PhD degree at an institution in Canada or the United States where English was the exclusive language of instruction , do not need to write an English proficiency exam.；Master of Nursing (M.N.) - Nurse Practitioner A Bachelor’s degree in Nursing from a recognized college or university A cumulative weighted average of at least 75% (USask grade system equivalent) over the final 60cu of BSN or approved BSN post- secondary courses 3600 hours of clinical practice in Canada as a RN in the past five years Current licensure as a RN in a Canadian province or territory Equivalent of…",
+            "source_id": "src_ca27_usask_28",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_28",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_28",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_28"
       }
     ],
     "status": "active",
@@ -1836,13 +1590,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Physical Therapy (M.P.T.) A four-year Undergraduate degree (120 credits) or equivalent, from a recognized college or university in any academic field of study A cumulative weighted average of at least 75% or higher in the most recent 60 graded credit units, at the time of application Please note that these requirements are higher than the minimum required by the College of Graduate and Postdoctoral…；Master of Physical Therapy program are as follows: Must maintain current certification in Cardiopulmonary Resuscitation (CPR) throughout their time in the program. See the CPR Certification Requirements on the SRS Policies and Forms website. Must comply with the mandatory immunization requirements . Students must also be Respirator Fit Mask tested while in the program.",
+            "source_id": "src_ca27_usask_29",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_29",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_29",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_29"
       }
     ],
     "status": "active",
@@ -1881,13 +1645,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Physician Assistant Studies (M.P.A.S.) A four year undergraduate degree, or equivalent, from a recognized college or university awarded prior to entry into the program A cumulative weighted average of at least a 75% (USask grade system equivalent) in the last two years of study (e.g., 60 credit units) Must be a Canadian citizen or permanent resident of Canada Language Proficiency Requirement : Proof…；Master of Physician Assistant Studies (MPAS) program. These standards ensure that all candidates possess the necessary attributes to successfully complete the program and excel in their roles as competent and compassionate Physician Assistants.",
+            "source_id": "src_ca27_usask_30",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_30",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_30",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_30"
       }
     ],
     "status": "active",
@@ -1926,13 +1700,22 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_31",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_31",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单"
+        ],
+        "material_source_id": "src_ca27_usask_31",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_31"
       }
     ],
     "status": "active",
@@ -1971,13 +1754,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Science (M.Sc.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e.",
+            "source_id": "src_ca27_usask_32",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_32",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_32",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_32"
       }
     ],
     "status": "active",
@@ -2016,13 +1809,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Arts (M.A.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study",
+            "source_id": "src_ca27_usask_33",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_33",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_33",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_33"
       }
     ],
     "status": "active",
@@ -2045,7 +1848,30 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [],
+        "timelines": [
+          {
+            "timeline_id": "ca27_application_deadline_0",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "round": "MPH",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_usask_34",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "MPH",
+            "applicant_group": "international",
+            "source_id": "src_ca27_usask_34",
+            "verification_status": "needs_review"
+          }
+        ],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -2061,13 +1887,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Public Health (M.P.H.) A cumulative weighted average of at least a 70% (USask grade system equivalent) in the last two years of study (i.e. 60 credit units) A four-year honours degree, or equivalent, from a recognized college or university in an academic discipline relevant to the proposed field of study；Master of Public Health The M.P.H. Program at the USask is a highly competitive program. Meeting admission requirements does not guarantee entry to the program. The",
+            "source_id": "src_ca27_usask_34",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_34",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_34",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_34"
       }
     ],
     "status": "active",
@@ -2106,13 +1942,23 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "项目公布的申请条件（节选，未单独标明入学年份）：Master of Public Policy (M.P.P.) A minimum overall TOEFL score of 4.5 is required with a minimum score of 4.0 in each area, or a minimum overall IELTS score of 6.5 with a minimum score of 6.0 in each area, or another approved test as outlined in the College of Graduate and Postdoctoral Studies Academic Policies .",
+            "source_id": "src_ca27_usask_35",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_5bd53bd0496a",
+          "notes": "按学位分别适用，更多先修课、导师和申请材料见项目页。",
+          "source_id": "src_ca27_usask_35",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "成绩单",
+          "适用时提交英语水平证明"
+        ],
+        "material_source_id": "src_ca27_usask_35",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_usask_35"
       }
     ],
     "status": "active",
@@ -2160,9 +2006,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_social_economy_cooperatives_and_the_non_profit_sector_catalog_listing",
@@ -2205,9 +2051,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_university_of_saskatchewan_main_sustainable_water_management_catalog_listing",
@@ -2250,8 +2096,8 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "官网仅列博士或研究生证书，停止作为硕士项目展示。"
   }
 ]

@@ -1,5 +1,7 @@
 """Regression tests for deterministic data cleaning rules."""
 from __future__ import annotations
+from datetime import date
+from unittest.mock import patch
 
 from scraper.clean_data import (
     canonical_material,
@@ -45,6 +47,7 @@ def test_admission_title_with_specific_program_is_recovered():
     assert clean_program_title("Admission to the Master's programme in Banking and Finance (MBF)") == "Banking and Finance (MBF)"
 
 
+@patch("scraper.programs.normalize.TODAY", date(2026, 10, 1))
 def test_deadline_applicant_group_is_classified():
     # Explicit applicant groups are preserved when valid.
     explicit = normalize_deadlines([
@@ -77,7 +80,9 @@ def test_deadline_applicant_group_is_classified():
     ]
 
 
+@patch("scraper.programs.normalize.TODAY", date(2026, 11, 1))
 def test_deadline_cleanup_filters_past_dates_and_sorts():
+    # 固定在第一轮当天，验证当天被保留、过去的日期被过滤。
     cleaned = normalize_deadlines([
         {"round": "Old", "date": "2025-01-01"},
         {"round": "Round 2", "date": "15 December 2026"},

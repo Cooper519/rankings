@@ -31,7 +31,7 @@ SECTION_KINDS = {
 ENTRY_TERMS = {"fall", "spring", "summer", "rolling"}
 CYCLE_STATUSES = {"current", "historical"}
 ENTITY_STATUSES = {"active", "inactive", "archived"}
-REVIEW_ENTITY_TYPES = {"project", "cycle", "timeline", "requirements", "fee"}
+REVIEW_ENTITY_TYPES = {"project", "cycle", "timeline", "requirements", "fee", "materials"}
 ID_RE = re.compile(r"^[a-z0-9]+(?:[_-][a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MONTH_RE = re.compile(r"^\d{4}-\d{2}$")
@@ -141,34 +141,45 @@ def _parse_status(fields: Dict[str, str], key: str, section: Section) -> str:
     return value
 
 
-def _parse_date_fields(fields: Dict[str, str], section: Section) -> Dict[str, Optional[str]]:
+def validate_timeline(date_type: str, start: Optional[str], end: Optional[str], before_date: bool = False) -> None:
+    """TXT 和手工 JSON 共用同一组日期精度、日历和区间约束。"""
+    if not isinstance(date_type, str) or date_type not in DATE_TYPES:
+        raise PackageError("未知的日期类型")
+    if not isinstance(before_date, bool) or (before_date and date_type not in ("exact", "range")):
+        raise PackageError("before_date 必须是布尔值，只有明确日期或区间才能标注须提前提交")
+    if date_type != "range" and end is not None:
+        raise PackageError("仅 range 允许填写 date_end")
+    if date_type in {"rolling", "tba", "unknown"}:
+        if start is not None:
+            raise PackageError("滚动、待公布、未知日期不可附带具体日期")
+        return
+    pattern = MONTH_RE if date_type == "month" else DATE_RE
+    if not isinstance(start, str) or not pattern.fullmatch(start):
+        raise PackageError("日期与声明的精度不符")
+    if date_type == "range" and (not isinstance(end, str) or not DATE_RE.fullmatch(end)):
+        raise PackageError("区间必须包含精确的起止日期")
+    try:
+        start_day = date.fromisoformat(start + "-01" if date_type == "month" else start)
+        end_day = date.fromisoformat(end) if end else None
+    except ValueError as exc:
+        raise PackageError("日历中不存在该日期") from exc
+    if end_day and end_day < start_day:
+        raise PackageError("结束日期早于开始日期")
+
+
+def _parse_date_fields(fields: Dict[str, str], section: Section) -> Dict[str, object]:
     date_type = _required(fields, "date_type", section).lower()
-    if date_type not in DATE_TYPES:
-        raise PackageError("line {}: date_type must be one of {}".format(section.line, sorted(DATE_TYPES)))
     start = _optional(fields, "date")
     end = _optional(fields, "date_end")
-    if date_type == "exact" and (not start or not DATE_RE.fullmatch(start)):
-        raise PackageError("line {}: exact dates must use YYYY-MM-DD".format(section.line))
-    if date_type == "month" and (not start or not MONTH_RE.fullmatch(start)):
-        raise PackageError("line {}: month dates must use YYYY-MM".format(section.line))
-    if date_type == "range":
-        if not start or not DATE_RE.fullmatch(start) or not end or not DATE_RE.fullmatch(end):
-            raise PackageError("line {}: range timelines require date and date_end".format(section.line))
-    if date_type in {"rolling", "tba", "unknown"} and (start or end):
-        raise PackageError("line {}: {} timelines cannot contain dates".format(section.line, date_type))
+    before = fields.get("before_date", "false").lower()
+    if before not in ("true", "false"):
+        raise PackageError(f"第 {section.line} 行：before_date 只能填 true 或 false")
     try:
-        if date_type == "exact":
-            date.fromisoformat(start or "")
-        elif date_type == "month":
-            date.fromisoformat("{}-01".format(start))
-        elif date_type == "range":
-            start_date = date.fromisoformat(start or "")
-            end_date = date.fromisoformat(end or "")
-            if end_date < start_date:
-                raise PackageError("line {}: date_end cannot be before date".format(section.line))
-    except ValueError as exc:
-        raise PackageError("line {}: timeline contains an invalid calendar date".format(section.line)) from exc
-    return {"date_type": date_type, "date": start, "date_end": end}
+        validate_timeline(date_type, start, end, before == "true")
+    except PackageError as exc:
+        raise PackageError(f"第 {section.line} 行：{exc}") from exc
+    return {"date_type": date_type, "date": start, "date_end": end,
+            **({"before_date": True} if before == "true" else {})}
 
 
 def _validate_url(value: str, label: str) -> str:
@@ -264,6 +275,12 @@ def build_package(sections: Sequence[Section], input_name: str) -> Dict[str, obj
     if not sources:
         raise PackageError("TXT must contain at least one [source SOURCE_ID] section")
 
+    def verification(section: Section, key: str = "verification_status") -> str:
+        value = _optional(section.fields, key, "needs_review")
+        if value not in VERIFICATION_STATUSES:
+            raise PackageError(f"第 {section.line} 行：无效的 {key}")
+        return value
+
     project_sections = list(_only_sections(sections, "project"))
     if not project_sections:
         raise PackageError("TXT must contain at least one [project PROJECT_ID] section")
@@ -306,6 +323,7 @@ def build_package(sections: Sequence[Section], input_name: str) -> Dict[str, obj
             "official_url": official_url,
             "admission_cycles": [],
             "status": project_status,
+            "verification_status": verification(section),
             "notes": _optional(section.fields, "notes", "") or "",
         }
         project_map[project_id] = project
@@ -331,8 +349,10 @@ def build_package(sections: Sequence[Section], input_name: str) -> Dict[str, obj
             raise PackageError(
                 "line {}: cycle_id must match academic_year, for example 27fall for 2027".format(section.line)
             )
-        entry_term = _optional(section.fields, "entry_term", "fall")
+        entry_term = _optional(section.fields, "entry_term", cycle_match.group(2))
         cycle_status = _optional(section.fields, "status", "historical")
+        if entry_term != cycle_match.group(2) or not 2000 <= int(academic_year) <= 2200:
+            raise PackageError(f"第 {section.line} 行：学年或学期与周期不符")
         if entry_term not in ENTRY_TERMS:
             raise PackageError("line {}: entry_term must be one of {}".format(section.line, sorted(ENTRY_TERMS)))
         if cycle_status not in CYCLE_STATUSES:
@@ -342,10 +362,23 @@ def build_package(sections: Sequence[Section], input_name: str) -> Dict[str, obj
             "academic_year": int(academic_year),
             "entry_term": entry_term,
             "status": cycle_status,
+            "verification_status": verification(section),
             "timelines": [],
             "requirements": {},
             "fees": [],
         }
+        for field in ("source_id", "material_source_id"):
+            reference = _optional(section.fields, field)
+            if reference:
+                if reference not in source_ids:
+                    raise PackageError(f"第 {section.line} 行：{field} 未找到对应来源")
+                cycle[field] = reference
+        materials = _split_list(section.fields.get("materials", ""))
+        if materials:
+            if not cycle.get("material_source_id") or len(set(materials)) != len(materials):
+                raise PackageError(f"第 {section.line} 行：材料清单需提供来源且不能重复")
+            cycle["materials"] = materials
+            cycle["material_verification_status"] = verification(section, "material_verification_status")
         cycle_map[key] = cycle
         project_map[project_id]["admission_cycles"].append(cycle)
 
@@ -463,6 +496,7 @@ def build_package(sections: Sequence[Section], input_name: str) -> Dict[str, obj
     known_review_entities = {
         "project": set(project_map),
         "cycle": {"{}/{}".format(project_id, cycle_id) for project_id, cycle_id in cycle_map},
+        "materials": {f"{p}/{c}" for (p, c), row in cycle_map.items() if row.get("materials")},
         "timeline": {
             "{}/{}/{}".format(project_id, cycle_id, timeline_id)
             for (project_id, cycle_id), ids in timeline_ids.items()
@@ -616,12 +650,19 @@ study_mode = full_time
 teaching_language = English
 official_url = https://www.example.edu/programmes/msc-computer-science
 status = active
+verification_status = needs_review
 notes =
 
 [cycle u_example_university_main_cs_msc 27fall]
 academic_year = 2027
 entry_term = fall
 status = current
+verification_status = needs_review
+source_id = src_admissions
+# 仅填写官方来源明确要求的申请材料，多个材料用分号分隔。
+materials =
+material_source_id =
+material_verification_status = needs_review
 
 [timeline u_example_university_main_cs_msc 27fall deadline_1]
 event = deadline

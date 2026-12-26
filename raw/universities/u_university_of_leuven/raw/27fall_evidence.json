@@ -1,0 +1,886 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_university_of_leuven",
+  "captured_at": "2026-12-26T11:00:18+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_university_of_leuven_main_ee",
+    "u_university_of_leuven_main_mech_eng",
+    "u_university_of_leuven_main_civil_eng",
+    "u_university_of_leuven_main_biomedical_eng",
+    "u_university_of_leuven_main_chemical_eng",
+    "u_university_of_leuven_main_materials_eng",
+    "u_university_of_leuven_main_mathematics",
+    "u_university_of_leuven_main_biology",
+    "u_university_of_leuven_main_physics",
+    "u_university_of_leuven_main_chemistry",
+    "u_university_of_leuven_main_philosophy",
+    "u_university_of_leuven_main_economics",
+    "u_university_of_leuven_main_architecture",
+    "u_university_of_leuven_main_statistics",
+    "u_university_of_leuven_main_comp_sci",
+    "u_university_of_leuven_main_ai",
+    "u_university_of_leuven_main_psychology",
+    "u_university_of_leuven_main_political_sci",
+    "u_university_of_leuven_main_law",
+    "u_university_of_leuven_main_sociology",
+    "u_university_of_leuven_main_history",
+    "u_university_of_leuven_main_theology"
+  ],
+  "issues": [
+    "只列有证据的条件；通用入学要求未标学年时须核对适用周期。无明确年份的日期不启动倒计时。",
+    "仅确认目录及专业页的条目不代表录取要求已公布；方向与学年按项目备注复核。"
+  ],
+  "pages": [
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58923895/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:40:26+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58923895/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Electrical Engineering (Programme for students started in 2026-2027 or later) (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_ee_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:e549522f6b3dd2edcc4b64ba592ba49ee62a066b097e2b2e8a7a7d407571595d",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … - Bachelor of science programme of minimum 3 years (180 ECTS credit points) in electrical engine … required to submit a GRE test. Students who obtained a … EEA countries, the UK, or Switzerland are exempted from … Two letters of recommendation are required. Compulsory … Compulsory screening tests: Applicants must complete a … short video (2–3 minutes) explaining their motivation. In",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "- Bachelor of science programme of minimum 3 years (180 ECTS credit points) in electrical engine",
+          "required to submit a GRE test. Students who obtained a",
+          "EEA countries, the UK, or Switzerland are exempted from",
+          "Two letters of recommendation are required. Compulsory",
+          "Compulsory screening tests: Applicants must complete a",
+          "short video (2–3 minutes) explaining their motivation. In"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_ee_req.html.gz"
+    },
+    {
+      "request_url": "https://www.kuleuven.be/english/application/requesteddocuments",
+      "retrieved_at": "2026-12-26T02:40:26+00:00",
+      "url": "https://www.kuleuven.be/english/apply/requested-documents",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Requested documents — Applications",
+      "source_id": "src_bnl27_kudoc",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:6b86d441c84bda48bf7fde30c81ef7eaa22c21173ffd7c73b6e05a71ab7631d3",
+      "evidence_text": "Diploma and transcripts of academic records of your higher education … English Proficiency Certificate More information on the … The identity page of your passport If you do not have a … Motivation letter (recommended length: one A4-page) … Curriculum Vitae (CV) Proof of payment of the application … Proof of payment of the application fee If you paid through",
+      "markers": {
+        "materials": [
+          "Diploma and transcripts of academic records of your higher education",
+          "English Proficiency Certificate More information on the",
+          "The identity page of your passport If you do not have a",
+          "Motivation letter (recommended length: one A4-page)",
+          "Curriculum Vitae (CV) Proof of payment of the application",
+          "Proof of payment of the application fee If you paid through"
+        ]
+      },
+      "locator": "正文：以 markers 内原文定位",
+      "file": "27fall/src_bnl27_kudoc.html.gz"
+    },
+    {
+      "request_url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students",
+      "retrieved_at": "2026-12-26T02:40:26+00:00",
+      "url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Prerequisites for degree-seeking students — Faculty of Engineering Science",
+      "source_id": "src_bnl27_kulang",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:57946627e7c0df40066d263353c14633cf4336292429be939a0114a9c71d9055",
+      "evidence_text": "minimum score required for IELTS is 7 (with no subscore … score is 94 (with no subscore below 22 ). For TOEFL iBT … score is 5 (with no subscore below 4.5 ). Cambridge English … no subscore below 4.5 ). Cambridge English Exam : the … subscore below 22 ). For TOEFL iBT tests taken on or after",
+      "markers": {
+        "language": [
+          "minimum score required for IELTS is 7 (with no subscore",
+          "score is 94 (with no subscore below 22 ). For TOEFL iBT",
+          "score is 5 (with no subscore below 4.5 ). Cambridge English",
+          "no subscore below 4.5 ). Cambridge English Exam : the",
+          "subscore below 22 ). For TOEFL iBT tests taken on or after"
+        ]
+      },
+      "locator": "正文：以 markers 内原文定位",
+      "file": "27fall/src_bnl27_kulang.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52354240/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:39:01+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52354240/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Mechanical Engineering (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_mechanical-engineering_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:e0140d499b5f8e955b849a43fea6392b137018275516f6837120c3b1ade8f18c",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor of Engineering: Mechanical Engineering … required to submit a GRE test. Students who obtained a … EEA countries, the UK, or Switzerland are exempted from",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor of Engineering: Mechanical Engineering",
+          "required to submit a GRE test. Students who obtained a",
+          "EEA countries, the UK, or Switzerland are exempted from"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_mechanical-engineering_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55799916/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:47+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55799916/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Civil Engineering (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_civil-engineering_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:49648e39f39ad7820331cef777cb8c88dc4a26a18ac7c51dde10059bd655c387",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Candidates can be admitted on the basis of a diploma that is equivalent to the Bachelor of Scien … required to submit a GRE test. Students who obtained a … EEA countries, the UK, or Switzerland are exempted from",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Candidates can be admitted on the basis of a diploma that is equivalent to the Bachelor of Scien",
+          "required to submit a GRE test. Students who obtained a",
+          "EEA countries, the UK, or Switzerland are exempted from"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_civil-engineering_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55911729/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:37+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55911729/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Biomedical Engineering (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_biomedical-engineering_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:897e12ae82f85b677749977b5697198c6b3e3d5c7ea2d262c57d9b232e646df3",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor (or Master) of Engineering: Biomedical Engineering … required to submit a GRE test. Students who obtained a … EEA countries, the UK, or Switzerland are exempted from",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor (or Master) of Engineering: Biomedical Engineering",
+          "required to submit a GRE test. Students who obtained a",
+          "EEA countries, the UK, or Switzerland are exempted from"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_biomedical-engineering_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51370066/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:41+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51370066/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Chemical Engineering (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_chemical-engineering_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:c52ff580b074acd98fdaf871c713ec6f379da6bba73fe7e56f4f0df21b8f26f2",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor of Engineering: Chemical Engineering (or equivalent diploma) … required to submit a GRE test. Students who obtained a … EEA countries, the UK, or Switzerland are exempted from",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor of Engineering: Chemical Engineering (or equivalent diploma)",
+          "required to submit a GRE test. Students who obtained a",
+          "EEA countries, the UK, or Switzerland are exempted from"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_chemical-engineering_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52927450/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:56+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52927450/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Materials Engineering (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_materials-engineering_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:e9978e998686ddeb53729a38e8cbc15d0797ba63402fa9a119450346e7664a0e",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor of Engineering (or equivalent diploma) … exempted from submitting GRE scores, but it might still be",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor of Engineering (or equivalent diploma)",
+          "exempted from submitting GRE scores, but it might still be"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_materials-engineering_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51958514/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:59+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51958514/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Mathematics (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_mathematics_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:6921b87ff8bd19c0451a795040508d2008da0024edd63b321633bb06db020455",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Degrees obtained outside the Flemish community will be admitted on individual basis. … minimum overall score of 7.0, with minimum subscores of 6.5 … 6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and … overall score of 94, with minimum subscores of 19 for … overall score of 4.5, with minimum subscores of 4 for … course description for the courses that you deem most",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Degrees obtained outside the Flemish community will be admitted on individual basis.",
+          "minimum overall score of 7.0, with minimum subscores of 6.5",
+          "6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and",
+          "overall score of 94, with minimum subscores of 19 for",
+          "overall score of 4.5, with minimum subscores of 4 for",
+          "course description for the courses that you deem most"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_mathematics_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53589946/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:34+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53589946/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Biology (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_biology_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:25d696b133927b5b5f1dcf310bc11b520bd96d5b6f61354160f9c4cde1f7a641",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor of Biology, Bachelor of Biochemistry, Bachelor degrees with minor Biology, Life science … minimum overall score of 7.0, with minimum subscores of 6.5 … 6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and … overall score of 94, with minimum subscores of 19 for … overall score of 4.5, with minimum subscores of 4 for … course description for the courses that you deem most",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor of Biology, Bachelor of Biochemistry, Bachelor degrees with minor Biology, Life science",
+          "minimum overall score of 7.0, with minimum subscores of 6.5",
+          "6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and",
+          "overall score of 94, with minimum subscores of 19 for",
+          "overall score of 4.5, with minimum subscores of 4 for",
+          "course description for the courses that you deem most"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_biology_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53281871/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:39:07+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53281871/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Physics (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_physics_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:b2ba12305584fe125b6f84a4379c156a15fd27ed3484ef5e60339285c90ac57a",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor of Physics, bachelor degrees with a minor Physics, Astronomy, obtained outside the Flem … minimum overall score of 7.0, with minimum subscores of 6.5 … 6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and … overall score of 94, with minimum subscores of 19 for … overall score of 4.5, with minimum subscores of 4 for … course description for the courses that you deem most",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor of Physics, bachelor degrees with a minor Physics, Astronomy, obtained outside the Flem",
+          "minimum overall score of 7.0, with minimum subscores of 6.5",
+          "6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and",
+          "overall score of 94, with minimum subscores of 19 for",
+          "overall score of 4.5, with minimum subscores of 4 for",
+          "course description for the courses that you deem most"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_physics_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_54544224/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:38:44+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_54544224/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Chemistry (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_chemistry_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:0b95148269db23ebe162e6fd5ba789d2104a3c7484ce92e71888b0a80c250c1d",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Bachelor of Chemistry Bachelor of Biochemistry and Biotechnology, Minor Subject Chemistry … minimum overall score of 7.0, with minimum subscores of 6.5 … 6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and … overall score of 94, with minimum subscores of 19 for … overall score of 4.5, with minimum subscores of 4 for … course description for the courses that you deem most",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Bachelor of Chemistry Bachelor of Biochemistry and Biotechnology, Minor Subject Chemistry",
+          "minimum overall score of 7.0, with minimum subscores of 6.5",
+          "6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and",
+          "overall score of 94, with minimum subscores of 19 for",
+          "overall score of 4.5, with minimum subscores of 4 for",
+          "course description for the courses that you deem most"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_chemistry_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016821/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T02:39:05+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016821/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Philosophy (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_philosophy_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:b3bc75e8f0c2b4f83e4af8520fa8339f7e7bcdf3b85f76e02e4df417186b95ae",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Students with a Bachelor (of Arts) in Philosophy from a recognised university or the equivalent  … writing sample for applications to the Master of Philosophy … Minimum score: 7.0 (with no subscore below 6.0) - ESOL … 100 overall (with no subscore below 20, or equivalent",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Students with a Bachelor (of Arts) in Philosophy from a recognised university or the equivalent ",
+          "writing sample for applications to the Master of Philosophy",
+          "Minimum score: 7.0 (with no subscore below 6.0) - ESOL",
+          "100 overall (with no subscore below 20, or equivalent"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_philosophy_req.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51007574/toelatingsvoorwaarden?tabs=2027",
+      "retrieved_at": "2026-12-26T02:38:50+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51007574/toelatingsvoorwaarden?tabs=2027",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Economics (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_bnl27_ku_economics_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:7e2de954fbb57b85ee1e1c837e5ed3e6818504cde7b6097abcbba63ec70aa39d",
+      "evidence_text": "2027 - 2028 Lifelong learning Intranet Archive Home Master … Applicants should hold a university Bachelor's degree in Economics or Business Economics compara … minimum score for IELTS is 7, for the TOEFL internet based … minimum score of 162 on quantitative reasoning is required. … GMAT 10th Edition a minimum score of 48 on the quantitative … Focus Edition a minimum score of 80 on the quantitative … global top 200 in the most recent edition of the THE or QS … course description of all relevant courses by filling in",
+      "markers": {
+        "academic": [
+          "2027 - 2028 Lifelong learning Intranet Archive Home Master",
+          "Applicants should hold a university Bachelor's degree in Economics or Business Economics compara",
+          "minimum score for IELTS is 7, for the TOEFL internet based",
+          "minimum score of 162 on quantitative reasoning is required.",
+          "GMAT 10th Edition a minimum score of 48 on the quantitative",
+          "Focus Edition a minimum score of 80 on the quantitative",
+          "global top 200 in the most recent edition of the THE or QS",
+          "course description of all relevant courses by filling in"
+        ]
+      },
+      "locator": "2027-content > admissionint2027",
+      "file": "27fall/src_bnl27_ku_economics_req.html.gz"
+    },
+    {
+      "request_url": "https://www.kuleuven.be/programmes/master-architecture/index.html",
+      "retrieved_at": "2026-12-26T02:37:45+00:00",
+      "url": "https://www.kuleuven.be/programmes/master-architecture/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Architecture — KU Leuven degree programmes",
+      "source_id": "src_bnlm_ku_architecture",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:f75b00a5e73b10aef0551294a9bef2312e9b76dce2efc25aca2c511b5790cc37",
+      "evidence_text": "Master of Architecture — KU Leuven degree programmes",
+      "markers": {
+        "program": [
+          "Master of Architecture — KU Leuven degree programmes"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_ku_architecture.html.gz"
+    },
+    {
+      "request_url": "https://www.kuleuven.be/programmes/master-statistics-data-science/index.html",
+      "retrieved_at": "2026-12-26T02:37:34+00:00",
+      "url": "https://www.kuleuven.be/programmes/master-statistics-data-science/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Statistics and Data Science — KU Leuven degree programmes",
+      "source_id": "src_bnlm_ku_statistics_data_science",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:4e3cff03b82ddb5245f95befcdc5576a180e1143209477b0ae4c1ec3c3f2b222",
+      "evidence_text": "Master of Statistics and Data Science — KU Leuven degree programmes",
+      "markers": {
+        "program": [
+          "Master of Statistics and Data Science — KU Leuven degree programmes"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_ku_statistics_data_science.html.gz"
+    },
+    {
+      "request_url": "https://www.kuleuven.be/programmes/master-engineering-computer-science/index.html",
+      "retrieved_at": "2026-12-26T07:12:54+00:00",
+      "url": "https://www.kuleuven.be/programmes/master-engineering-computer-science/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Engineering: Computer Science — KU Leuven degree programmes",
+      "source_id": "src_rbnl_ku_cs",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:d92661235a9b5a2b461e320ab68b866362531a52335b89ce103eb5159869f47b",
+      "evidence_text": "Master of Engineering: Computer Science — KU Leuven degree programmes",
+      "markers": {
+        "program": [
+          "Master of Engineering: Computer Science — KU Leuven degree programmes"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_rbnl_ku_cs.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52364422/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T07:13:43+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52364422/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Engineering: Computer Science (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_rbnl_kureq",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:31da5c35c04b1aee43046d0247acdb4eacfb0329b8328c4754801a127465ea4e",
+      "evidence_text": "outside the Flemish Community … Engineering Science with strong components in computer science and mathematics … Informatics or Computer Science with a strong component of mathematics … Summary of Key Application Data … Selftest … applicants are required to submit their GRE score … EEA countries, the UK, or Switzerland are exempted from providing GRE scores",
+      "markers": {
+        "academic": [
+          "outside the Flemish Community",
+          "Engineering Science with strong components in computer science and mathematics",
+          "Informatics or Computer Science with a strong component of mathematics",
+          "Summary of Key Application Data",
+          "Selftest",
+          "applicants are required to submit their GRE score",
+          "EEA countries, the UK, or Switzerland are exempted from providing GRE scores"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_rbnl_kureq.html.gz"
+    },
+    {
+      "request_url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students",
+      "retrieved_at": "2026-12-26T07:17:10+00:00",
+      "url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Prerequisites for degree-seeking students — Faculty of Engineering Science",
+      "source_id": "src_rbnl_ku_eng",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:bbd5c7c47e2cb0809f52cffdb84c833faa4ec2a6fbb190de57a8a5eced7939d6",
+      "evidence_text": "minimum score required for IELTS is 7 (with no subscore under 6.5 … minimum required overall score is 94 (with no subscore below 22 … 21 January 2026 … minimum required overall score is 5 (with no subscore below 4.5 … 185 (with no subscore below 176 … entire study was completed in English",
+      "markers": {
+        "language": [
+          "minimum score required for IELTS is 7 (with no subscore under 6.5",
+          "minimum required overall score is 94 (with no subscore below 22",
+          "21 January 2026",
+          "minimum required overall score is 5 (with no subscore below 4.5",
+          "185 (with no subscore below 176",
+          "entire study was completed in English"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_rbnl_ku_eng.html.gz"
+    },
+    {
+      "request_url": "https://www.kuleuven.be/opleidingen/master-ingenieurswetenschappen-artificiele-intelligentie/index.html",
+      "retrieved_at": "2026-12-26T07:18:52+00:00",
+      "url": "https://www.kuleuven.be/opleidingen/master-ingenieurswetenschappen-artificiele-intelligentie/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master in de ingenieurswetenschappen: artificiële intelligentie — KU Leuven opleidingsaanbod",
+      "source_id": "src_rbnl_ku_ai_detail",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:15a77dadc64f2f08b09e11bdb089af6dd14a5a191992df1a8388e1931a9a39c4",
+      "evidence_text": "Master in de ingenieurswetenschappen: artificiële intelligentie — KU Leuven opleidingsaanbod",
+      "markers": {
+        "program": [
+          "Master in de ingenieurswetenschappen: artificiële intelligentie — KU Leuven opleidingsaanbod"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_rbnl_ku_ai_detail.html.gz"
+    },
+    {
+      "request_url": "https://eng.kuleuven.be/studeren/opleidingen/artificiele-intelligentie/ai-studentenportaal",
+      "retrieved_at": "2026-12-26T07:17:57+00:00",
+      "url": "https://eng.kuleuven.be/studeren/opleidingen/artificiele-intelligentie/ai-studentenportaal",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Artificiële intelligentie - Studentenportaal — Faculteit Ingenieurswetenschappen KU Leuven",
+      "source_id": "src_rbnl_ku_ai_nl",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:0268384183ca69b1f1a08cd7056a4c81312f794d526e6309f41abfc077e9675c",
+      "evidence_text": "tweejarige Nederlandstalige masteropleiding … De Advanced Master in AI is een eenjarige Engelstalige opleiding … Via een verbredingsmodule en/of een voorbereidingsprogramma … bachelor ingenieurswetenschappen, bachelor of informatica, bachelor wiskunde, en master industriële wetenschappen",
+      "markers": {
+        "academic": [
+          "tweejarige Nederlandstalige masteropleiding",
+          "De Advanced Master in AI is een eenjarige Engelstalige opleiding",
+          "Via een verbredingsmodule en/of een voorbereidingsprogramma",
+          "bachelor ingenieurswetenschappen, bachelor of informatica, bachelor wiskunde, en master industriële wetenschappen"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_rbnl_ku_ai_nl.html.gz"
+    },
+    {
+      "request_url": "https://arch.kuleuven.be/english/studying/programmes/master-of-architecture-original/how-to-apply",
+      "retrieved_at": "2026-12-26T07:58:17+00:00",
+      "url": "https://arch.kuleuven.be/english/studying/programmes/master-of-architecture-original/how-to-apply",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "HOW TO APPLY — Faculty of Architecture",
+      "source_id": "src_ebnl_ku_arch",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:9574882f69f5737a689c64a965444c6e376e8581be61f613831f5e1aade07d03",
+      "evidence_text": "bachelor's degree, or equivalent degree, in the same field of study … your original college/university diploma(s) and transcript(s) … digital portfolio … 20 slides … Hard copies will not be accepted … signed recommendation letter … personal motivation letter … a language certificate … a diploma of Secondary Education obtained in Flanders",
+      "markers": {
+        "academic": [
+          "bachelor's degree, or equivalent degree, in the same field of study",
+          "your original college/university diploma(s) and transcript(s)",
+          "digital portfolio",
+          "20 slides",
+          "Hard copies will not be accepted",
+          "signed recommendation letter",
+          "personal motivation letter",
+          "a language certificate",
+          "a diploma of Secondary Education obtained in Flanders"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_ebnl_ku_arch.html.gz"
+    },
+    {
+      "request_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58938898/toelatingsvoorwaarden",
+      "retrieved_at": "2026-12-26T08:04:15+00:00",
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58938898/toelatingsvoorwaarden",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Statistics and Data Science (on campus) (Programme for students started in 2026-2027 or later) (Leuven) - Admission requirements | KU Leuven",
+      "source_id": "src_ebnl_ku_stat_new",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:ba490a2c5929037428d20f05e0bcc244bee5ec737648986040fc3276e8318ddb",
+      "evidence_text": "Programme for students started in 2026-2027 or later … outside the Flemish Community … academic bachelor’s degree with at least two courses in introductory statistics … minimum overall score of 94 … 19 for Reading, 18 for Listening, 19 for Speaking and 21 for Writing … minimum overall score of 4.5 … 4 for Reading, 4 for Listening, 3.5 for Speaking, 4,5 for Writing … IELTS Academic test: minimum overall score of 7.0 … 6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and 6.0 for Writing … minimum score of 185, with at least 176 for reading and 169 for listening, speaking and writing … exempted from submitting an English proficiency certificate",
+      "markers": {
+        "academic": [
+          "Programme for students started in 2026-2027 or later",
+          "outside the Flemish Community",
+          "academic bachelor’s degree with at least two courses in introductory statistics",
+          "minimum overall score of 94",
+          "19 for Reading, 18 for Listening, 19 for Speaking and 21 for Writing",
+          "minimum overall score of 4.5",
+          "4 for Reading, 4 for Listening, 3.5 for Speaking, 4,5 for Writing",
+          "IELTS Academic test: minimum overall score of 7.0",
+          "6.5 for Reading, 6.0 for Listening, 6.0 for Speaking and 6.0 for Writing",
+          "minimum score of 185, with at least 176 for reading and 169 for listening, speaking and writing",
+          "exempted from submitting an English proficiency certificate"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_ebnl_ku_stat_new.html.gz"
+    },
+    {
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_57915935/toelatingsvoorwaarden",
+      "content_hash": "sha256:f74aa26fa2fd9873b106e62fba44a4cde995fcbcf180e6b651f90d99add578fb",
+      "retrieved_at": "2026-12-26T09:01:22+00:00",
+      "source_id": "src_map27_re_nku60",
+      "requested_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_57915935/toelatingsvoorwaarden",
+      "content_type": "text/html; charset=utf-8",
+      "markers": {
+        "programme": [
+          "master in de psychologie master of science",
+          "bachelor in de onderwijskunde",
+          "bachelor in de psychologie",
+          "professionele bachelor in de toegepaste psychologie",
+          "2027 - 2028 studenten",
+          "voldoende inhoudelijke overeenkomst",
+          "nederlandse taalvaardigheid is b2 van het erk",
+          "minstens 1 jaar secundaire of hogere studies"
+        ]
+      },
+      "project_ids": [
+        "u_university_of_leuven_main_psychology"
+      ],
+      "raw_file": "27fall/src_map27_re_nku60.html.gz",
+      "title": "Master in de psychologie (programma voor studenten gestart in 2025-2026 of later) (Leuven) - Toelatingsvoorwaarden | KU Leuven"
+    },
+    {
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_57938024/toelatingsvoorwaarden",
+      "content_hash": "sha256:0e67c04e3324e1233d9f3234c899536da5db24ce37950abd78338d0cf9fc26a1",
+      "retrieved_at": "2026-12-26T09:04:10+00:00",
+      "source_id": "src_map27_re_kpol1",
+      "requested_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_57938024/toelatingsvoorwaarden",
+      "content_type": "text/html; charset=utf-8",
+      "markers": {
+        "programme": [
+          "master in de politieke wetenschappen master of science",
+          "bachelor in de politieke wetenschappen en de sociologie",
+          "afstudeerrichting politieke wetenschappen",
+          "andere academische bachelors en masters kunnen uitzonderlijk",
+          "2027 - 2028 studenten",
+          "voldoende inhoudelijke overeenkomst",
+          "nederlandse taalvaardigheid is b2 van het erk",
+          "minstens 1 jaar secundaire of hogere studies"
+        ]
+      },
+      "project_ids": [
+        "u_university_of_leuven_main_political_sci"
+      ],
+      "raw_file": "27fall/src_map27_re_kpol1.html.gz",
+      "title": "Master in de politieke wetenschappen (programma voor studenten gestart in 2024-2025 of later) (Leuven) - Toelatingsvoorwaarden | KU Leuven"
+    },
+    {
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_51016786/toelatingsvoorwaarden",
+      "content_hash": "sha256:3d5d70d1c3c5c0fa59d44ec2bc7b54a74a9d807ae7812c36a3b66faee0de8d32",
+      "retrieved_at": "2026-12-26T09:04:12+00:00",
+      "source_id": "src_map27_re_kllm1",
+      "requested_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_51016786/toelatingsvoorwaarden",
+      "content_type": "text/html; charset=utf-8",
+      "markers": {
+        "programme": [
+          "master in de rechten master of laws",
+          "bachelor in de rechten",
+          "schakelprogramma (86 studiepunten)",
+          "afstudeerrichting rechtspraktijk",
+          "2027 - 2028 studenten",
+          "voldoende inhoudelijke overeenkomst",
+          "nederlandse taalvaardigheid is b2 van het erk",
+          "minstens 1 jaar secundaire of hogere studies"
+        ]
+      },
+      "project_ids": [
+        "u_university_of_leuven_main_law"
+      ],
+      "raw_file": "27fall/src_map27_re_kllm1.html.gz",
+      "title": "Master in de rechten (Leuven) - Toelatingsvoorwaarden | KU Leuven"
+    },
+    {
+      "url": "https://onderwijsaanbod.kuleuven.be/2026/opleidingen/e/SC_55283576/toelatingsvoorwaarden",
+      "content_hash": "sha256:3b26245af46c517b718aa1e2a8cfe81cff9974c318d5de4ebcac74c920912c53",
+      "retrieved_at": "2026-12-26T09:04:05+00:00",
+      "source_id": "src_map27_re_ksoc1",
+      "requested_url": "https://onderwijsaanbod.kuleuven.be/2026/opleidingen/e/SC_55283576/toelatingsvoorwaarden",
+      "content_type": "text/html; charset=utf-8",
+      "markers": {
+        "programme": [
+          "master of sociology master of science",
+          "2027 - 2028 students",
+          "culture and society",
+          "economy and society",
+          "any bachelor’s degree in the field of sociology",
+          "quantitative analysis and social data science",
+          "minimum of 12 ects",
+          "at least one core course in sociology",
+          "100 (for internet-based test)",
+          "minimum score required is 7.0-7.5",
+          "minimum score of 184",
+          "fully english-taught academic programme",
+          "degree obtained outside the eea",
+          "an academic paper",
+          "a brief course description"
+        ]
+      },
+      "project_ids": [
+        "u_university_of_leuven_main_sociology"
+      ],
+      "raw_file": "27fall/src_map27_re_ksoc1.html.gz",
+      "title": "Master of Sociology (Leuven) - Admission requirements | KU Leuven"
+    },
+    {
+      "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_54301052/toelatingsvoorwaarden",
+      "content_hash": "sha256:aca73d7901265b86f27e69decd59ec8f708001a9d3ddaf56a5075577c612acde",
+      "retrieved_at": "2026-12-26T09:04:14+00:00",
+      "source_id": "src_map27_re_khist20",
+      "requested_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_54301052/toelatingsvoorwaarden",
+      "content_type": "text/html; charset=utf-8",
+      "markers": {
+        "programme": [
+          "master of history master of arts",
+          "2027 - 2028 students",
+          "a bachelor degree in history",
+          "history as a major or minor",
+          "band 7.5",
+          "minimum score required for 'writing' is 7.0",
+          "100 with a minimum writing score of 27",
+          "minimum overall score of 190",
+          "a cv or a detailed survey",
+          "academic transcript",
+          "750-1000 words",
+          "a sample of your historical or archival research"
+        ]
+      },
+      "project_ids": [
+        "u_university_of_leuven_main_history"
+      ],
+      "raw_file": "27fall/src_map27_re_khist20.html.gz",
+      "title": "Master of History (Leuven) - Admission requirements | KU Leuven"
+    },
+    {
+      "url": "https://www.arts.kuleuven.be/english/education/history/history",
+      "content_hash": "sha256:0a86aab55890abb2d4a48931c26640a32ed0d27ecab795c960480e16916b4659",
+      "retrieved_at": "2026-12-26T08:55:44+00:00",
+      "source_id": "src_map27_re_kulhist1",
+      "requested_url": "https://www.arts.kuleuven.be/english/education/history/history",
+      "content_type": "text/html;charset=utf-8",
+      "markers": {
+        "programme": [
+          "master of arts in history",
+          "one-year history programme"
+        ]
+      },
+      "project_ids": [
+        "u_university_of_leuven_main_history"
+      ],
+      "raw_file": "27fall/src_map27_re_kulhist1.html.gz",
+      "title": "Master of Arts in History — Master of History"
+    },
+    {
+      "request_url": "https://theo.kuleuven.be/en/education/graduate/objectives_ma",
+      "retrieved_at": "2026-12-26T10:59:05+00:00",
+      "url": "https://theo.kuleuven.be/en/education/graduate/objectives_ma",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Objectives - Master of Theology and Religious Studies — Faculty of Theology and Religious Studies",
+      "source_id": "src_dbx_kuobj",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:329041b6871032085a2fea712a16c9aa6a854fdd2f0341ca1aa658599d44878c",
+      "evidence_text": "Objectives - Master of Theology and Religious Studies … initial formation offered in the Bachelor’s programme",
+      "markers": {
+        "program": [
+          "Objectives - Master of Theology and Religious Studies",
+          "initial formation offered in the Bachelor’s programme"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_dbx_kuobj.html.gz",
+      "project_ids": [
+        "u_university_of_leuven_main_theology"
+      ]
+    },
+    {
+      "request_url": "https://theo.kuleuven.be/en/prospective_students/studying/studying_index.html",
+      "retrieved_at": "2026-12-26T10:57:32+00:00",
+      "url": "https://theo.kuleuven.be/en/prospective_students/studying/studying_index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Study Programmes — Faculty of Theology and Religious Studies",
+      "source_id": "src_dbx_kuth",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:0e8822f5548794ed2fa70f55ab19a9e4a24b13e0f2635e401d3f2683dd2f2c6f",
+      "evidence_text": "Master of Theology and Religious Studies (60 study points)",
+      "markers": {
+        "program": [
+          "Master of Theology and Religious Studies (60 study points)"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_dbx_kuth.html.gz",
+      "project_ids": [
+        "u_university_of_leuven_main_theology"
+      ]
+    },
+    {
+      "request_url": "https://theo.kuleuven.be/en/prospective_students/admissions",
+      "retrieved_at": "2026-12-26T11:00:18+00:00",
+      "url": "https://theo.kuleuven.be/en/prospective_students/admissions",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Admissions — Faculty of Theology and Religious Studies",
+      "source_id": "src_dbx_kucond",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:ed03d410226df2ec50754e870208ed7a4cb6252692d7d0b2937981cf6372a978",
+      "evidence_text": "allowed to submit an application file without including a TOEFL/IELTS test … 79-80 for the Internet-based TOEFL test … 550 for the paper version … 213 for the computer version … IELTS score of 6.5-7 … PDF scans of your diploma(s) … intermediate transcripts … registered translator … identity page of your passport … Three letters of recommendation … sample of their best written work … English motivation letter, CV and sample of work … proof of payment of the application fee",
+      "markers": {
+        "language": [
+          "allowed to submit an application file without including a TOEFL/IELTS test",
+          "79-80 for the Internet-based TOEFL test",
+          "550 for the paper version",
+          "213 for the computer version",
+          "IELTS score of 6.5-7"
+        ],
+        "materials": [
+          "PDF scans of your diploma(s)",
+          "intermediate transcripts",
+          "registered translator",
+          "identity page of your passport",
+          "Three letters of recommendation",
+          "sample of their best written work",
+          "English motivation letter, CV and sample of work",
+          "proof of payment of the application fee"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_dbx_kucond.html.gz",
+      "project_ids": [
+        "u_university_of_leuven_main_theology"
+      ]
+    },
+    {
+      "request_url": "https://theo.kuleuven.be/en/admissions",
+      "retrieved_at": "2026-12-26T10:59:02+00:00",
+      "url": "https://theo.kuleuven.be/en/admissions",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Admissions — Faculty of Theology and Religious Studies",
+      "source_id": "src_dbx_kuadm",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:7e39064d1d9e2ef5c68a4963f75969f5e701236a7580e0ae2e1330b5c6cd30ed",
+      "evidence_text": "Applying for the 2027-2028 academic year is possible from October 16, 2026 … March 1, 2027, for non-EEA citizens … June 1, 2027, for EEA citizens … September 1, 2027, for students with a recent KU Leuven degree … We also accept admission files that come in after the deadline",
+      "markers": {
+        "deadline": [
+          "Applying for the 2027-2028 academic year is possible from October 16, 2026",
+          "March 1, 2027, for non-EEA citizens",
+          "June 1, 2027, for EEA citizens",
+          "September 1, 2027, for students with a recent KU Leuven degree",
+          "We also accept admission files that come in after the deadline"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_dbx_kuadm.html.gz",
+      "project_ids": [
+        "u_university_of_leuven_main_theology"
+      ]
+    }
+  ],
+  "catalog_links": {
+    "u_university_of_leuven_main_psychology": {
+      "catalog_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n",
+      "previous_url": "https://www.kuleuven.be/english/",
+      "source_id": "src_map27_re_nku60"
+    },
+    "u_university_of_leuven_main_political_sci": {
+      "catalog_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n",
+      "previous_url": "https://www.kuleuven.be/english/",
+      "source_id": "src_map27_re_kpol1"
+    },
+    "u_university_of_leuven_main_law": {
+      "catalog_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/n",
+      "previous_url": "https://www.kuleuven.be/english/",
+      "source_id": "src_map27_re_kllm1"
+    },
+    "u_university_of_leuven_main_sociology": {
+      "catalog_url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e",
+      "previous_url": "https://www.kuleuven.be/english/",
+      "source_id": "src_map27_re_ksoc1"
+    },
+    "u_university_of_leuven_main_history": {
+      "catalog_url": "https://www.arts.kuleuven.be/english/education/history/history",
+      "previous_url": "https://www.kuleuven.be/english/",
+      "source_id": "src_map27_re_khist20"
+    }
+  }
+}

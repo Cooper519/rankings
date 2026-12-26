@@ -7,60 +7,77 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/computerscience",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_aucomp",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_aucomp",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_ee",
@@ -70,60 +87,47 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/electrical-engineering-msc-in-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
-          "language": {
+          "source_id": "src_n27_3_aun1",
+          "verification_status": "needs_review",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。",
+          "academic": {
             "status": "required",
+            "description": "国际及其他学历申请路径：须有本科或同等学历，专业先修为BSc 或 BEng，数学 20、物理 5、数字及模拟电子 30、通信系统或控制技术或数字信号处理 10，共 65 ECTS。",
+            "source_id": "src_n27_3_aun1",
+            "verification_status": "needs_review"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_03d4846458e0",
+            "source_id": "src_n27_3_aun1",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_aun1",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "现行要求，官网未单列 2027 秋；须复核。"
   },
   {
     "project_id": "u_aarhus_university_main_mech_eng",
@@ -133,60 +137,77 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/mechanicalengineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au2",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au2",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Mechanical Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_civil_eng",
@@ -322,60 +343,60 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/biomedicinskteknologi",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_n27_3_mau5",
+          "verification_status": "needs_review",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。",
+          "academic": {
+            "status": "required",
+            "description": "其他 BSc 或 BEng 路径需生物医学工程 60、数学 20（微积分、线代、概率与统计）、解剖学 5，共 85 ECTS。",
+            "source_id": "src_n27_3_mau5",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均至少 02（丹麦评分制）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，考试当日恰为分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau5",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "现行要求，官网未单列 2027 秋；须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。"
   },
   {
     "project_id": "u_aarhus_university_main_physics",
@@ -385,60 +406,77 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au6",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au6",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Physics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_chemistry",
@@ -448,60 +486,77 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au7",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au7",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Chemistry",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_biology",
@@ -511,60 +566,77 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au8",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au8",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Biology",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_mathematics",
@@ -574,60 +646,77 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au9",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au9",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Mathematics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_statistics",
@@ -637,60 +726,77 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/statistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au10",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "17300",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au10",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Statistics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_psychology",
@@ -700,7 +806,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/psykologi",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,51 +815,85 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau11",
+          "verification_status": "needs_review",
+          "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。心理学丹麦语成绩须达丹麦评分制平均 10 分，按专业页的特殊标准执行。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。",
+          "academic": {
+            "status": "required",
+            "description": "其他学历须由学校个案认定与丹麦心理学本科等效，并符合 EuroPsy 心理学本科标准。",
+            "source_id": "src_n27_3_mau11",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "均分至少 10，听说读写各项至少 7"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，考试当日恰为分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau11",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。心理学丹麦语成绩须达丹麦评分制平均 10 分，按专业页的特殊标准执行。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。"
   },
   {
     "project_id": "u_aarhus_university_main_economics",
@@ -763,60 +903,77 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics and Business",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分 ≥83、单项 ≥20；此日期后总分 ≥4.5、单项 ≥4.0"
+              }
+            ],
+            "source_id": "src_27_n3_aueng",
+            "verification_status": "extracted"
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_03d4846458e0",
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "学费为 2027/28 学年 60 ECTS 标准。申请时间页仅列常规月日，不推算年份；专业先修课请按官网国际学历入口核对。",
+          "source_id": "src_27_n3_au12",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区学生，按校方豁免条件执行。",
+            "source_id": "src_27_n3_aurates",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n3_au12",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n3_audocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "本科学位证书（未毕业者先提交在读阶段成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "非欧盟或欧洲经济区申请者提供申请费缴费凭证或适用的居留许可"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Economics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_business",
@@ -826,7 +983,7 @@
     "name": "MSc Business Administration",
     "degree": "MSc",
     "department": "Aarhus BSS",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,51 +992,89 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_aun13",
+          "verification_status": "needs_review",
+          "notes": "专业条件按现行招生页，须按当季复核。Business Administration（cand.soc.）硕士，含辅修路径，不是 cand.merc.。申请日期按 2027 年夏季入学。须满足学校英语要求；具有法定入学权的奥胡斯大学本科毕业生免除英语证明。",
+          "academic": {
+            "status": "required",
+            "description": "国际学历须等同丹麦 180 ECTS 学士。相关课程共 80 ECTS：方法 15（须含信息技术与统计），营销、金融、会计、组织与领导理论各 7.5，微观及宏观经济合计 10（两门均须修读），上述领域额外 25。双学科方向另须有高中教学科目的本科辅修 45 ECTS。",
+            "source_id": "src_n27_3_aun13",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_3_aun13",
+        "verification_status": "needs_review",
+        "materials": [
+          "非丹麦高校学士须完成并上传项目专用附表"
+        ],
+        "material_source_id": "src_n27_3_aun13",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "专业条件按现行招生页，须按当季复核。Business Administration（cand.soc.）硕士，含辅修路径，不是 cand.merc.。申请日期按 2027 年夏季入学。须满足学校英语要求；具有法定入学权的奥胡斯大学本科毕业生免除英语证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_finance",
@@ -889,60 +1084,47 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Aarhus BSS",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
-          "language": {
+          "source_id": "src_n27_3_au14",
+          "verification_status": "needs_review",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。",
+          "academic": {
             "status": "required",
+            "description": "国际及其他学历申请路径：须有本科或同等学历，专业先修为方法课 15（含定量方法或统计 10；数学最多抵 5），营销、金融、会计、组织领导各 7.5，微观经济学与运营管理各 5，上述领域另修 25，共 80 ECTS。",
+            "source_id": "src_n27_3_au14",
+            "verification_status": "needs_review"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_03d4846458e0",
+            "source_id": "src_n27_3_au14",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_au14",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "现行要求，官网未单列 2027 秋；须复核。"
   },
   {
     "project_id": "u_aarhus_university_main_accounting",
@@ -1078,7 +1260,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Aarhus BSS",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/marketing-analytics-and-strategy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,51 +1269,89 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "仅限 Marketing Analytics and Strategy；8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "仅限 Marketing Analytics and Strategy；非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "仅限 Marketing Analytics and Strategy；丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_aun17",
+          "verification_status": "needs_review",
+          "notes": "管理系在 MSc in Economics and Business Administration（cand.merc.）下列出 Marketing Analytics and Strategy，选拔单列营销与方法；仅对应此营销方向，不是另设的 MSc Marketing。申请日期适用 2027 年 8/9 月入学；专业条件按现行页面，须按当季复核。须满足学校英语要求，具有法定入学权的奥胡斯大学本科毕业生豁免。",
+          "academic": {
+            "status": "required",
+            "description": "仅限营销分析与战略方向、国际及其他学历申请人：须有相当于丹麦 180 ECTS 的学士或同等学历。专业先修共 80 ECTS：方法 15（含定量方法或统计 10，数学最多抵 5），营销、金融、会计、组织与领导理论各 7.5，微观经济学与运营管理各 5，另在上述领域修读 25。择优考虑本科学业、营销与方法成绩；这两个领域超出先修要求的学分每 ECTS 加 1 分，此项最高 15 分。",
+            "source_id": "src_n27_3_aun17",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_3_aun17",
+        "verification_status": "needs_review",
+        "materials": [
+          "非丹麦高校学士须填写并上传本方向申请附表。"
+        ],
+        "material_source_id": "src_n27_3_aun17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "管理系在 MSc in Economics and Business Administration（cand.merc.）下列出 Marketing Analytics and Strategy，选拔单列营销与方法；仅对应此营销方向，不是另设的 MSc Marketing。申请日期适用 2027 年 8/9 月入学；专业条件按现行页面，须按当季复核。须满足学校英语要求，具有法定入学权的奥胡斯大学本科毕业生豁免。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_law",
@@ -1141,7 +1361,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/jura",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,51 +1370,77 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau18",
+          "verification_status": "needs_review",
+          "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。",
+          "academic": {
+            "status": "required",
+            "description": "其他学历须经个案评估，知识、技能及能力应相当于丹麦法律本科。",
+            "source_id": "src_n27_3_mau18",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均至少 02（丹麦评分制）"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau18",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。"
   },
   {
     "project_id": "u_aarhus_university_main_education",
@@ -1267,60 +1513,47 @@
     "name": "MA English",
     "degree": "MA",
     "department": "School of Communication and Culture",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/english",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
-          "language": {
+          "source_id": "src_n27_3_au20",
+          "verification_status": "needs_review",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。",
+          "academic": {
             "status": "required",
+            "description": "国际及其他学历申请路径：须有本科或同等学历，专业先修为英语研究至少 90 ECTS，英语文学、英语语言学、英语国家历史社会文化三类中至少两类各 20，另须科学或研究方法 5，共 95 ECTS。",
+            "source_id": "src_n27_3_au20",
+            "verification_status": "needs_review"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_03d4846458e0",
+            "source_id": "src_n27_3_au20",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_au20",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "现行要求，官网未单列 2027 秋；须复核。"
   },
   {
     "project_id": "u_aarhus_university_main_history",
@@ -1330,7 +1563,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "School of Culture and Society",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/historie",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,51 +1572,85 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau21",
+          "verification_status": "needs_review",
+          "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。",
+          "academic": {
+            "status": "required",
+            "description": "其他学历申请 A 线：历史模块 45 ECTS，含丹麦及世界史、历史方法、专题历史各 10 ECTS。",
+            "source_id": "src_n27_3_mau21",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均至少 02（丹麦评分制）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，考试当日恰为分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau21",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。"
   },
   {
     "project_id": "u_aarhus_university_main_philosophy",
@@ -1393,7 +1660,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "School of Culture and Society",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/filosofi",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,51 +1669,85 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau22",
+          "verification_status": "needs_review",
+          "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。",
+          "academic": {
+            "status": "required",
+            "description": "其他学历申请 A 线须有哲学课程 30 ECTS。B 线须有哲学课程 100，加中学教学相关本科辅修 45，共 145 ECTS。",
+            "source_id": "src_n27_3_mau22",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均至少 02（丹麦评分制）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，考试当日恰为分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau22",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。"
   },
   {
     "project_id": "u_aarhus_university_main_political_sci",
@@ -1456,7 +1757,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Department of Political Science",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/statskundskab",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,51 +1766,85 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau23",
+          "verification_status": "needs_review",
+          "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。",
+          "academic": {
+            "status": "required",
+            "description": "其他学历须有政治学各领域基础 90、政治学或一般社会科学 50、定性与定量社会科学方法 20，共 160 ECTS。",
+            "source_id": "src_n27_3_mau23",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均至少 02（丹麦评分制）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前总分至少 83、单项至少 20；该日后总分至少 4.5、单项至少 4.0，考试当日恰为分界日须向校方确认"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau23",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。同时须具备丹麦高中英语 B 同等水平，享有法定入学权者免除此项。使用 IELTS 或 TOEFL 证明英语时，申请门户开放当天成绩不得超过两年；不接受 IELTS 单项重考或 TOEFL 拼分。"
   },
   {
     "project_id": "u_aarhus_university_main_sociology",
@@ -1582,7 +1917,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Faculty of Health",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/medicin",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,51 +1926,80 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau25",
+          "verification_status": "needs_review",
+          "notes": "专业条件按现行招生页，须按当季复核。奥胡斯校区临床医学硕士（cand.med.），全日制三年，申请日期为 2027 年 8/9 月入学。丹麦语须达 Dansk A，使用 Studieprøven 证明时有专业专属标准。",
+          "academic": {
+            "status": "required",
+            "description": "须有丹麦医学本科或经学校个案判定具备同等知识和能力的学位，最迟在医学本科毕业后三年内入读。",
+            "source_id": "src_n27_3_mau25",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均须至少 7 分"
+              }
+            ],
+            "source_id": "src_n27_3_mau25",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau25",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "专业条件按现行招生页，须按当季复核。奥胡斯校区临床医学硕士（cand.med.），全日制三年，申请日期为 2027 年 8/9 月入学。丹麦语须达 Dansk A，使用 Studieprøven 证明时有专业专属标准。",
+    "teaching_language": [
+      "Danish"
+    ]
   },
   {
     "project_id": "u_aarhus_university_main_dentistry",
@@ -1645,7 +2009,7 @@
     "name": "MSc Dentistry",
     "degree": "MSc",
     "department": "Faculty of Health",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/odontologi",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,51 +2018,81 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau26",
+          "verification_status": "needs_review",
+          "notes": "学术与语言条件按现行专业页，须按当季复核。临床牙医学职业硕士（Odontologi，正式英文学位 MSc in Dental Surgery），全日制两年，按 2027 年 8/9 月入学身份区分申请日期。丹麦语须达 Dansk A，Studieprøven 为证明途径之一。",
+          "academic": {
+            "status": "required",
+            "description": "奥胡斯大学或哥本哈根大学牙医学本科满足专业背景要求。其他学历须个案评估，具备与丹麦牙医学本科相当的知识、技能与能力。",
+            "source_id": "src_n27_3_mau26",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均须至少 02（丹麦评分制）"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau26",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "学术与语言条件按现行专业页，须按当季复核。临床牙医学职业硕士（Odontologi，正式英文学位 MSc in Dental Surgery），全日制两年，按 2027 年 8/9 月入学身份区分申请日期。丹麦语须达 Dansk A，Studieprøven 为证明途径之一。",
+    "teaching_language": [
+      "Danish"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aarhus_university_main_public_health",
@@ -1708,60 +2102,47 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Faculty of Health",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://www.au.dk/fileadmin/www.au.dk/efter-_og_videreuddannelse/uddannelsesoversigt_2009-10/master/2009101_master_of_public_health__mph_/ans-mph.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_cross27_intake_3_aumph10",
+          "verification_status": "needs_review",
+          "notes": "历史申请表显示奥胡斯大学曾招收 2010–2012 届公共卫生硕士（MPH）。未查到 2027 秋同一学位招生信息，不能套用公共卫生科学硕士的申请条件或日期。",
+          "academic": {
+            "status": "unknown",
+            "description": null,
+            "source_id": "src_cross27_intake_3_aumph10",
+            "verification_status": "needs_review"
+          },
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_03d4846458e0",
+            "source_id": "src_cross27_intake_3_aumph10",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_cross27_intake_3_aumph10",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "历史申请表显示奥胡斯大学曾招收 2010–2012 届公共卫生硕士（MPH）。未查到 2027 秋同一学位招生信息，不能套用公共卫生科学硕士的申请条件或日期。"
   },
   {
     "project_id": "u_aarhus_university_main_nursing",
@@ -1771,7 +2152,7 @@
     "name": "MSc Nursing",
     "degree": "MSc",
     "department": "Faculty of Health",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://kandidat.au.dk/sygepleje",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,51 +2161,77 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "round": "8/9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "非欧盟、欧洲经济区和瑞士公民且无丹麦永久居留或同等许可，23:59",
+            "applicant_group": "non_eu_eea",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline_eu",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "round": "丹麦、欧盟、欧洲经济区、瑞士公民或持丹麦永久居留等许可者，23:59",
+            "applicant_group": "eu_eea_or_permanent_residence",
+            "source_id": "src_n27_3_aufr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_3_mau28",
+          "verification_status": "needs_review",
+          "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。",
+          "academic": {
+            "status": "required",
+            "description": "境外护理学历路径：护理教育至少 180 ECTS，含科学方法 5、学术写作 10 ECTS。",
+            "source_id": "src_n27_3_mau28",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "Studieprøven（丹麦语）",
+                "min_score": "三项均至少 02（丹麦评分制）"
+              }
+            ],
+            "source_id": "src_n27_3_aulanguage",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_mau28",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "申请日期按 2027 年 8/9 月入学和居留身份区分；学术与语言要求按现行专业页，须复核。丹麦语须达 Dansk A。Studieprøven 是证明丹麦语水平的途径之一。"
   },
   {
     "project_id": "u_aarhus_university_main_agriculture",
@@ -1834,60 +2241,47 @@
     "name": "MSc Agrobiology",
     "degree": "MSc",
     "department": "Faculty of Technical Sciences",
-    "official_url": "https://www.au.dk/en/",
+    "official_url": "https://masters.au.dk/agrobiology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_n27_3_au29",
+          "verification_status": "needs_review",
+          "notes": "奥胡斯大学明确说明，农业生物学硕士最后一次招生为 2026 年，2027 年秋不再招生。校方推荐的动物科学和植物与土壤科学是两个不同的硕士项目。",
+          "academic": {
+            "status": "unknown",
+            "description": null,
+            "source_id": "src_n27_3_au29",
+            "verification_status": "needs_review"
+          },
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_03d4846458e0",
+            "source_id": "src_n27_3_au29",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_03d4846458e0",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_03d4846458e0",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_03d4846458e0",
+        "source_id": "src_n27_3_au29",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "奥胡斯大学明确说明，农业生物学硕士最后一次招生为 2026 年，2027 年秋不再招生。校方推荐的动物科学和植物与土壤科学是两个不同的硕士项目。"
   },
   {
     "project_id": "u_aarhus_university_main_environmental_sci",

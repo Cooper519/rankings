@@ -8,7 +8,7 @@
     "degree": "MBA",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://futurestudents.yorku.ca/graduate/programs/mba-in-tech-leadership",
+    "official_url": "https://schulich.yorku.ca/programs/tech-mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -17,32 +17,65 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-10-21",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "round": "第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_tech_mba",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27b_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-01-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_tech_mba",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-03",
+            "date_end": null,
+            "round": "第 3 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_tech_mba",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-26",
+            "date_end": null,
+            "round": "第 4 轮",
+            "applicant_group": "除目前不在加拿大且需学签或签证的国际申请人外",
+            "source_id": "src_ca27b_sb_tech_mba",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥ 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 100（单项 ≥ 23），该日后 5（单项 ≥ 4.5）"
+              }
+            ],
+            "source_id": "src_ca27b_sb_tech_mba",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -53,19 +86,32 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "认可院校本科学位，最后两年平均至少 B；至少两年毕业后相关全职工作经验，三年制学位需额外一年。",
+            "source_id": "src_ca27b_sb_tech_mba",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_e16a466b0644",
+          "notes": "国际申请人建议不晚于第 2 轮申请。此前非英语授课者须提供语言证明，豁免见项目说明。目前不在加拿大且需学签或签证的国际申请人须在第 3 轮截止前投递。",
+          "source_id": "src_ca27b_sb_tech_mba",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "书面及视频文书（含限时写作）",
+          "简历",
+          "两位推荐人",
+          "所有高等院校非正式成绩单",
+          "英语证明（如适用）"
+        ],
+        "material_source_id": "src_ca27b_sb_tech_mba",
+        "material_verification_status": "needs_review",
+        "source_id": "src_ca27b_sb_tech_mba",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_biotechnology_management",
@@ -85,21 +131,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_34a2e8ca4789",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_03_15"
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_york_1",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_york_1",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90-91 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_ca27_york_1",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -110,19 +182,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_1",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_34a2e8ca4789",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_1",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_1",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_1"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-03-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_business_administration",
@@ -133,7 +214,7 @@
     "degree": null,
     "subject": null,
     "study_mode": null,
-    "official_url": "https://futurestudents.yorku.ca/graduate/programs/business-administration",
+    "official_url": "https://schulich.yorku.ca/programs/mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,32 +223,65 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-10-21",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "round": "第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mba",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27b_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-01-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mba",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-03",
+            "date_end": null,
+            "round": "第 3 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mba",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-26",
+            "date_end": null,
+            "round": "第 4 轮",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27b_sb_mba",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥ 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 100（单项 ≥ 23），该日后 5（单项 ≥ 4.5）"
+              }
+            ],
+            "source_id": "src_ca27b_sb_mba",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -178,19 +292,32 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "认可院校本科学位，最后两年平均至少 B；至少两年相关的毕业后全职工作或生活经历，三年制学位另加一年工作经验。须提供 GMAT 或 GRE。",
+            "source_id": "src_ca27b_sb_mba",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_e043db1b396b",
+          "notes": "国际申请人建议不晚于第 2 轮申请。此前非英语授课者须提供语言证明，豁免见项目说明。国际申请人最终截止为第 3 轮。",
+          "source_id": "src_ca27b_sb_mba",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "书面及视频文书（含限时写作）",
+          "简历",
+          "两位推荐人",
+          "所有高等院校非正式成绩单",
+          "英语证明（如适用）"
+        ],
+        "material_source_id": "src_ca27b_sb_mba",
+        "material_verification_status": "needs_review",
+        "source_id": "src_ca27b_sb_mba",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_business_analytics",
@@ -208,30 +335,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -257,8 +361,8 @@
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_civil_engineering",
@@ -278,32 +382,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_2b7db8dfafb6",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-06-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2b7db8dfafb6",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_06_15"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_4",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "88 (for tests taken prior to January 2026) or 4.5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_ca27_york_4",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -315,18 +423,22 @@
           },
           "academic": {
             "status": "required",
-            "description": null
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_4",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_2b7db8dfafb6",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_4",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_4"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_design",
@@ -344,30 +456,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -393,8 +482,8 @@
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "官网注明下一学年不接受申请，未设置截止日。"
   },
   {
     "project_id": "u_york_university_main_disaster_and_emergency_management",
@@ -414,32 +503,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_c3b1ad2ca14d",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-12-01",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c3b1ad2ca14d",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_12_01"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_6",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_6",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -450,19 +543,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_6",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_c3b1ad2ca14d",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_6",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_6",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_6"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_economics",
@@ -482,32 +584,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_34d128b70189",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_15"
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_york_7",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27_application_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_34d128b70189",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "applicant_group": "international",
+            "source_id": "src_ca27_york_7",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90-91 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_ca27_york_7",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -518,19 +635,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_7",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_34d128b70189",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_7",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_7",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_7"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-02-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_education_language_culture_and_teaching",
@@ -550,32 +676,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
-            "date": "2027-01-15",
-            "date_end": "2027-02-15",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9b1c8db7b59a",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_range_2027_01_15"
-          },
-          {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2026-12-01",
+            "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9b1c8db7b59a",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_12_01"
+            "applicant_group": "仅全日制申请人",
+            "source_id": "src_ca27_york_8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "仅非全日制申请人",
+            "source_id": "src_ca27_york_8",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_8",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -586,19 +727,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_8",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_9b1c8db7b59a",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_8",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_8",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_8"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:range:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_electrical_engineering_and_computer_science",
@@ -616,19 +766,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-12-01",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f9f58f6fa268",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_12_01"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
@@ -646,16 +784,24 @@
             "status": "unknown",
             "description": null
           },
-          "notes": "",
-          "source_id": "src_f9f58f6fa268",
-          "verification_status": "extracted"
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。",
+          "source_id": "src_ca27_york_9",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封",
+          "补充信息表（SIF）"
+        ],
+        "material_source_id": "src_ca27_york_9",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_9"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2026-12-01"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_environmental_studies",
@@ -675,32 +821,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_a051282037a5",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a051282037a5",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_10",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_10",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -711,19 +861,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_10",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_a051282037a5",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_10",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_10",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_10"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-02-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_finance",
@@ -734,7 +893,7 @@
     "degree": null,
     "subject": null,
     "study_mode": null,
-    "official_url": "https://futurestudents.yorku.ca/graduate/programs/finance",
+    "official_url": "https://schulich.yorku.ca/programs/mf/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -743,32 +902,65 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-10-21",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "round": "第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mf",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27b_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-01-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mf",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-03",
+            "date_end": null,
+            "round": "第 3 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mf",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-26",
+            "date_end": null,
+            "round": "第 4 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mf",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥ 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 100（单项 ≥ 23），该日后 5（单项 ≥ 4.5）"
+              }
+            ],
+            "source_id": "src_ca27b_sb_mf",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -779,19 +971,32 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "认可院校本科学位，最后两年平均至少 B+；需扎实的定量基础，可用两门二年级及以上的 3 学分定量课程证明。三年制学位须有一年毕业后全职经验。GMAT 或 GRE 可按指定资格或课程成绩豁免。",
+            "source_id": "src_ca27b_sb_mf",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_936676dba98d",
+          "notes": "国际申请人建议不晚于第 2 轮申请。此前非英语授课者须提供语言证明，豁免见项目说明。",
+          "source_id": "src_ca27b_sb_mf",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "书面及视频文书（含限时写作）",
+          "简历",
+          "两位推荐人",
+          "所有高等院校非正式成绩单",
+          "英语证明（如适用）"
+        ],
+        "material_source_id": "src_ca27b_sb_mf",
+        "material_verification_status": "needs_review",
+        "source_id": "src_ca27b_sb_mf",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_financial_accountability",
@@ -811,43 +1016,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2026-07-15",
+            "date": "2027-06-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_63695252a1a8",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_07_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-10-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63695252a1a8",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_10_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-03-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63695252a1a8",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_03_15"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_12",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90-91 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_ca27_york_12",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -858,19 +1056,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_12",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_63695252a1a8",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_12",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_12",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_12"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2026-07-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_global_health",
@@ -888,19 +1095,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-12-01",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f8f222cd41da",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_12_01"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
@@ -925,9 +1120,9 @@
         "fees": []
       }
     ],
-    "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2026-12-01"
+    "status": "inactive",
+    "verification_status": "needs_review",
+    "notes": "仅列博士项目，停止作为硕士项目展示。"
   },
   {
     "project_id": "u_york_university_main_human_resources_management",
@@ -947,21 +1142,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_244cb808f9a3",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_15"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_14",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_14",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -972,19 +1182,23 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_14",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_244cb808f9a3",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_14",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_14"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-02-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_humanities",
@@ -1004,21 +1218,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_79aca6488bee",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_15",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_15",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1029,19 +1258,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_15",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_79aca6488bee",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_15",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_15",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_15"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_kinesiology_and_health_science",
@@ -1061,32 +1299,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_09c34448d044",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-11-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_09c34448d044",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_11_15"
+            "round": "MSc",
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_16",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_16",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1097,19 +1339,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "MSc 最低 GPA：B+",
+            "source_id": "src_ca27_york_16",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_09c34448d044",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。 仅适用于 MSc 秋季申请。语言豁免及其他可接受考试见项目页。",
+          "source_id": "src_ca27_york_16",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_16",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_16"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "verification_status": "needs_review",
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。"
   },
   {
     "project_id": "u_york_university_main_anthropology_social_catalog_listing",
@@ -1129,32 +1380,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "仅全日制申请人",
+            "source_id": "src_ca27_york_17",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_17",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1165,19 +1420,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_17",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_17",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_17",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_17"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_chemistry_catalog_listing",
@@ -1197,32 +1461,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_18",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "88 (for tests taken prior to January 2026) or 4.5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_ca27_york_18",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1233,19 +1501,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_18",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_18",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_18",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_18"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_health_catalog_listing",
@@ -1265,32 +1542,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_19",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_19",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1301,19 +1582,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_19",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_19",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_19",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_19"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_law_catalog_listing",
@@ -1333,32 +1623,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_20",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_20",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1369,19 +1663,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_20",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_20",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_20",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_20"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_law_professional_development_catalog_listing",
@@ -1392,7 +1695,7 @@
     "degree": null,
     "subject": null,
     "study_mode": null,
-    "official_url": "https://futurestudents.yorku.ca/graduate/programs/law-professional-development",
+    "official_url": "https://osgoodepd.ca/academic-programs/part-time-professional-llms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1401,32 +1704,40 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "非全日制 Professional LLM：行政法、商法",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_osg",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5（阅读、写作各 ≥7.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "5.5（旧制官网列 102–109，不接受 MyBest）"
+              },
+              {
+                "name": "CAEL",
+                "min_score": "70（各项 ≥60）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140（读写及表达各 ≥130）"
+              }
+            ],
+            "source_id": "src_gap27_oslang",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1437,19 +1748,33 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "行政法和商法两方向均接受三类申请：LLB、JD 或同等法律学位（两年以上法律实务或相关经验者优先）；其他研究生学位加相关经验；仅有大学学位者须成绩优秀且具丰富相关经验，属例外录取。",
+            "source_id": "src_gap27_osbiz",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅限非全日制行政法及商法方向，国际申请人建议 2027-01-15 前提交。 语言选项择一。认可大学全校仅以英语为官方教学语言、完成至少一年全日制或等量非全日制学习者可免考；加拿大执业满两年且以英语执业的律师可申请豁免。委员会可另要求考试。现行要求未单列学年，申请前复核。",
+          "source_id": "src_gap27_osadmin",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_ca27b_osg",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "写作样本",
+          "两位推荐人联系方式",
+          "成绩单",
+          "官方语言证明（如适用）",
+          "NCA 评估（如适用）"
+        ],
+        "material_source_id": "src_ca27b_osgb",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_management_catalog_listing",
@@ -1460,7 +1785,7 @@
     "degree": null,
     "subject": null,
     "study_mode": null,
-    "official_url": "https://futurestudents.yorku.ca/graduate/programs/management",
+    "official_url": "https://schulich.yorku.ca/programs/mmgt/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1469,55 +1794,105 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-10-21",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "round": "第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27b_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-01-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-03",
+            "date_end": null,
+            "round": "第 3 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-26",
+            "date_end": null,
+            "round": "第 4 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥ 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 100（单项 ≥ 23），该日后 5（单项 ≥ 4.5）"
+              }
+            ],
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "not_required",
+            "min_score": null,
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null
+            "status": "not_required",
+            "min_score": null,
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "认可院校非商科本科学位，最后两年平均至少 B+；本科毕业至入学工作经验不足两年，三年制学位另须至少一年毕业后全职经验。商科学位持有人不符合资格。",
+            "source_id": "src_ca27b_sb_mmgt",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "国际申请人建议不晚于第 2 轮申请。此前非英语授课者须提供语言证明，豁免见项目说明。",
+          "source_id": "src_ca27b_sb_mmgt",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "书面及视频文书（含限时写作）",
+          "简历",
+          "两位推荐人（一位须为学术推荐人）",
+          "所有高等院校非正式成绩单",
+          "英语证明（如适用）"
+        ],
+        "material_source_id": "src_ca27b_sb_mmgt",
+        "material_verification_status": "needs_review",
+        "source_id": "src_ca27b_sb_mmgt",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_management_practice_catalog_listing",
@@ -1537,32 +1912,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2027-05-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_york_23",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27_application_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "international",
+            "source_id": "src_ca27_york_23",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_23",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1573,19 +1963,23 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_23",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_23",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_23"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_marketing_catalog_listing",
@@ -1596,7 +1990,7 @@
     "degree": null,
     "subject": null,
     "study_mode": null,
-    "official_url": "https://futurestudents.yorku.ca/graduate/programs/marketing",
+    "official_url": "https://schulich.yorku.ca/programs/mmkg/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1605,55 +1999,105 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-10-21",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "round": "第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27b_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-01-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-03",
+            "date_end": null,
+            "round": "第 3 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-26",
+            "date_end": null,
+            "round": "第 4 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥ 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 100（单项 ≥ 23），该日后 5（单项 ≥ 4.5）"
+              }
+            ],
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "not_required",
+            "min_score": null,
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null
+            "status": "not_required",
+            "min_score": null,
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "认可院校本科学位，最后两年平均至少 B+；建议有工作经验，三年制学位须有一年毕业后全职经验。",
+            "source_id": "src_ca27b_sb_mmkg",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "国际申请人建议不晚于第 2 轮申请。此前非英语授课者须提供语言证明，豁免见项目说明。",
+          "source_id": "src_ca27b_sb_mmkg",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "书面及视频文书（含限时写作）",
+          "简历",
+          "两位推荐人（一位须为教授）",
+          "所有高等院校非正式成绩单",
+          "英语证明（如适用）"
+        ],
+        "material_source_id": "src_ca27b_sb_mmkg",
+        "material_verification_status": "needs_review",
+        "source_id": "src_ca27b_sb_mmkg",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。"
   },
   {
     "project_id": "u_york_university_main_mathematics_and_statistics_catalog_listing",
@@ -1673,32 +2117,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "MSc (Applied & Industrial)",
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_25",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "88 (for tests taken prior to January 2026) or 4.5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_ca27_york_25",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1709,19 +2157,23 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "MSc (Applied & Industrial) 最低 GPA：B",
+            "source_id": "src_ca27_york_25",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅适用于 MSc (Applied & Industrial) 秋季申请。语言豁免及其他可接受考试见项目页。",
+          "source_id": "src_ca27_york_25",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_ca27_york_25",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。"
   },
   {
     "project_id": "u_york_university_main_mechanical_engineering_catalog_listing",
@@ -1741,32 +2193,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2027-05-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_york_26",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "ca27_application_deadline_1",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-02-05",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "international",
+            "source_id": "src_ca27_york_26",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "88 (for tests taken prior to January 2026) or 4.5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_ca27_york_26",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1777,19 +2244,23 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B",
+            "source_id": "src_ca27_york_26",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_26",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_26"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_nursing_catalog_listing",
@@ -1809,32 +2280,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "MScN",
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_27",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_27",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1845,19 +2320,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "MScN 最低 GPA：B",
+            "source_id": "src_ca27_york_27",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。 仅适用于 MScN 秋季申请。语言豁免及其他可接受考试见项目页。",
+          "source_id": "src_ca27_york_27",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_27",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_27"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。"
   },
   {
     "project_id": "u_york_university_main_physics_and_astronomy_catalog_listing",
@@ -1877,32 +2361,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_28",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "88 (for tests taken prior to January 2026) or 4.5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_ca27_york_28",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1913,19 +2401,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_28",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_28",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_28",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_28"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_psychology_catalog_listing",
@@ -1945,32 +2442,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "仅全日制申请人",
+            "source_id": "src_ca27_york_29",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_29",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -1981,19 +2482,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_29",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_29",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_york_29",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_29"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_public_and_international_affairs_catalog_listing",
@@ -2013,32 +2523,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "仅全日制申请人",
+            "source_id": "src_ca27_york_30",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_30",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -2049,19 +2563,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_30",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_30",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_30",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_30"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_social_and_political_thought_catalog_listing",
@@ -2081,32 +2604,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27_application_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_31",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_31",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -2117,19 +2644,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "硕士最低 GPA：B+",
+            "source_id": "src_ca27_york_31",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。",
+          "source_id": "src_ca27_york_31",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_31",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_31"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 英语仅列常用考试，语言豁免、材料及附加条件以项目页为准。"
   },
   {
     "project_id": "u_york_university_main_social_work_catalog_listing",
@@ -2149,32 +2685,36 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
             "date_type": "exact",
-            "date": "2027-01-15",
+            "date": "2026-11-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-02-05",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9f393162a1be",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2027_02_05"
+            "round": "MSW (Advanced Standing) - Full-time & Part-time",
+            "applicant_group": "all",
+            "source_id": "src_ca27_york_32",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100 (for tests taken prior to January 2026) or 5 (January 2026 and after)"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "140"
+              }
+            ],
+            "source_id": "src_ca27_york_32",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -2185,19 +2725,28 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "MSW (Advanced Standing) - Full-time & Part-time 最低 GPA：B+",
+            "source_id": "src_ca27_york_32",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_01ecedfff44f",
+          "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。 仅适用于 MSW (Advanced Standing) - Full-time & Part-time 秋季申请。语言豁免及其他可接受考试见项目页。",
+          "source_id": "src_ca27_york_32",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_york_32",
+        "material_verification_status": "needs_review",
+        "verification_status": "needs_review",
+        "source_id": "src_ca27_york_32"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "仅采用项目页硕士秋季栏，不沿用本科通用日期或博士轮次。 页面含多个硕士方向，需按具体方向确认分数及日期。"
   },
   {
     "project_id": "u_york_university_main_international_scholarships_catalog_listing",

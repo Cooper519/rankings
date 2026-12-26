@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Electrical Engineering and Computer Science",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,51 +16,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kcomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kcomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kcomputer_science",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "180 ECTS 本科或同等学历。数学 28.5 ECTS，覆盖一元微积分、线性代数、概率统计和离散数学；计算机 22.5 ECTS，覆盖面向对象编程、算法与数据结构、算法复杂性进阶。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kcomputer_science_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kcomputer_science_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kcomputer_science_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kcomputer_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kcomputer_science_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "简历",
+          "动机信",
+          "推荐信两封"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_ee",
@@ -133,7 +190,7 @@
     "name": "MSc Embedded Systems",
     "degree": "MSc",
     "department": "School of Electrical Engineering and Computer Science",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/embedded-systems",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +199,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kembedded_systems",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kembedded_systems",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kembedded_systems",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "电气、计算机、信息通信等相关本科 180 ECTS；数学 ≥30 ECTS、电子或计算机相关课程 ≥60 ECTS、编程和计算机工程或体系结构各 ≥6 ECTS。需有数字设计基础。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kembedded_systems_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kembedded_systems_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kembedded_systems_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kembedded_systems",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kembedded_systems_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "简历",
+          "动机信",
+          "推荐信两封"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_mech_eng",
@@ -259,7 +373,7 @@
     "name": "MSc Civil and Architectural Engineering",
     "degree": "MSc",
     "department": "School of Architecture and the Built Environment",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/civil-and-architectural-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,51 +382,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km4",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km4",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km4",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "土木工程本科或同等学位，至少 180 ECTS；结构力学与结构工程 15，地质、岩土、建筑材料与建筑物理 21，数学或编程 20 ECTS。部分课程另有流体力学、水文学或编程要求。",
+            "status": "required",
+            "source_id": "src_27_n10_km4_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。",
+          "source_id": "src_27_n10_km4_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n10_km4_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n10_km4",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n10_km4_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "动机信"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Civil and Architectural Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_architecture",
@@ -322,7 +491,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "School of Architecture and the Built Environment",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +500,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km5",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km5",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km5",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "建筑学本科 180 ECTS 或同等学历，须提交展示建筑项目方法及独立实践能力的作品集。",
+            "status": "required",
+            "source_id": "src_27_n10_km5_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。",
+          "source_id": "src_27_n10_km5_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "642000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n10_km5_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n10_km5",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n10_km5_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "作品集"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Architecture",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_chemical_eng",
@@ -385,7 +608,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "School of Engineering Sciences in Chemistry, Biotechnology and Health",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/chemical-engineering-for-energy-and-environment",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,51 +617,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "round": "仅限 Chemical Engineering for Energy and Environment；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_newkm6",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "仅限 Chemical Engineering for Energy and Environment；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_newkm6",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "仅限 Chemical Engineering for Energy and Environment；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_newkm6",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_10_newkm6_entry",
+          "verification_status": "needs_review",
+          "notes": "仅限 KTH 化学、生物技术与健康学院的 Chemical Engineering for Energy and Environment 化工方向；学制两年、120 ECTS，授予理学硕士，非另设的 MSc Chemical Engineering。英语须达瑞典 English 6 / Level 2 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "仅限能源与环境化工方向：化学或密切相关学科本科 180 ECTS。化学、化工或密切相关课程至少 75 ECTS（其中化工至少 22.5），数学至少 20 ECTS，数值分析或计算机科学至少 9 ECTS。",
+            "source_id": "src_n27_10_newkm6_entry",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "仅适用于欧盟、欧洲经济区及瑞士以外且不符合豁免条件的学生。",
+            "source_id": "src_n27_10_newkm6_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_10_newkm6",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书、正式成绩单（使用 Ladok 的瑞典高校学生免交；应届按校方要求提交）",
+          "英语证明",
+          "身份证明",
+          "项目汇总表（通过项目指定链接提交）",
+          "英文简历",
+          "推荐信两封（非英文须附英译）"
+        ],
+        "material_source_id": "src_n27_10_newkm6_entry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "仅限 KTH 化学、生物技术与健康学院的 Chemical Engineering for Energy and Environment 化工方向；学制两年、120 ECTS，授予理学硕士，非另设的 MSc Chemical Engineering。英语须达瑞典 English 6 / Level 2 或同等水平。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_biotechnology",
@@ -511,7 +789,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "School of Engineering Sciences",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +798,82 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_km8",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_km8",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_10_umathjoin",
+          "verification_status": "needs_review",
+          "notes": "与斯德哥尔摩大学联办，入学要求由后者发布。英语须达到瑞典高中 English 6。联合项目页未单列 2027 秋，按现行条款记录，须复核。",
+          "academic": {
+            "status": "required",
+            "description": "相当于 180 ECTS 的本科学位。须已修相当于抽象代数（MM5020，7.5 ECTS）及数学分析基础（MM5021，7.5 ECTS）的课程。",
+            "source_id": "src_n27_10_umathjoin",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
+            "source_id": "src_n27_10_umathjoin",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "280000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_10_km8_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_10_km8",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文意向书（最多一页 A4）",
+          "联合项目汇总表（含数学课程、先修对应关系、两位学术推荐人姓名和联系方式）",
+          "完整大学成绩单，非英语须附译本",
+          "对应先修课程大纲 PDF，不接受链接",
+          "如修过本科论文须附论文，非英语或瑞典语另附摘要；在撰写者可附草稿"
+        ],
+        "material_source_id": "src_n27_10_umathjoin",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "与斯德哥尔摩大学联办，入学要求由后者发布。英语须达到瑞典高中 English 6。联合项目页未单列 2027 秋，按现行条款记录，须复核。"
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_physics",
@@ -637,7 +946,7 @@
     "name": "MSc Materials Science and Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering and Management",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/engineering-materials-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +955,90 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_km10b",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_km10b",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_10_km10b_entry",
+          "verification_status": "needs_review",
+          "notes": "官方名称 Engineering Materials Science，由材料科学与工程系协调。英语可用认可考试或既往学习证明。",
+          "academic": {
+            "status": "required",
+            "description": "材料工程相关工科或技术类本科学位 180 ECTS。相近理工学位须含数学、化学、物理、热力学、工程材料和固体力学等相关课程。",
+            "source_id": "src_n27_10_km10b_entry",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5（官网所列新制示例）"
+              }
+            ],
+            "source_id": "src_n27_10_km10b_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_10_km10b_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_10_km10b",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明及成绩单（已在 Ladok 登记的瑞典大学学生按规定豁免）",
+          "英语能力证明及身份证明",
+          "项目汇总表",
+          "英文简历、动机信及两封推荐信"
+        ],
+        "material_source_id": "src_n27_10_km10b_entry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "官方名称 Engineering Materials Science，由材料科学与工程系协调。英语可用认可考试或既往学习证明。"
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_env_eng",
@@ -763,7 +1111,7 @@
     "name": "MSc Energy Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering and Management",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/sustainable-energy-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,51 +1120,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "round": "仅可持续能源工程方向；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_newkm14",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "仅可持续能源工程方向；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_newkm14",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "仅可持续能源工程方向；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_10_newkm14",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_10_newkm14_entry",
+          "verification_status": "needs_review",
+          "notes": "仅限工业工程与管理学院的可持续能源工程硕士（Sustainable Energy Engineering，120 ECTS），授予理学硕士，非另设的 MSc Energy Engineering。与能源系统联合培养项目分开申请。英语须达瑞典 English 6 / Level 2 或同等水平，亦可按既往教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "仅限可持续能源工程：机械或化学工程方向的工程理学或技术学士，180 ECTS；相近专业也可能符合要求。须修技术热力学至少 6 ECTS、传热至少 4 ECTS、工程流体力学至少 6 ECTS、编程至少 4 ECTS。",
+            "source_id": "src_n27_10_newkm14_entry",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "仅适用于欧盟、欧洲经济区及瑞士以外且不符合豁免条件的学生。",
+            "source_id": "src_n27_10_newkm14_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_10_newkm14",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书、正式成绩单（使用 Ladok 的瑞典高校学生免交；应届按校方要求提交）",
+          "英语证明",
+          "身份证明",
+          "项目汇总表（通过项目指定链接提交，不上传至 University Admissions）",
+          "英文简历"
+        ],
+        "material_source_id": "src_n27_10_newkm14_entry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "仅限工业工程与管理学院的可持续能源工程硕士（Sustainable Energy Engineering，120 ECTS），授予理学硕士，非另设的 MSc Energy Engineering。与能源系统联合培养项目分开申请。英语须达瑞典 English 6 / Level 2 或同等水平，亦可按既往教育经历证明。"
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_industrial_mgmt",
@@ -826,7 +1228,7 @@
     "name": "MSc Industrial Management",
     "degree": "MSc",
     "department": "School of Industrial Engineering and Management",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/industrial-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,51 +1237,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kindustrial_management",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kindustrial_management",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kindustrial_management",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "技术方向工程本科或同等学历；须修过 6 ECTS 工业管理基础课程，至少涵盖财务会计基础。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kindustrial_management_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kindustrial_management_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kindustrial_management_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kindustrial_management",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kindustrial_management_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "简历",
+          "动机信"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Industrial Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_engineering_physics",
@@ -889,7 +1347,7 @@
     "name": "MSc Engineering Physics",
     "degree": "MSc",
     "department": "School of Engineering Sciences",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/engineering-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,51 +1356,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km14",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km14",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km14",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "本科 180 ECTS 或同等；数学与编程约 35 ECTS（含偏微分方程），物理约 45 ECTS（含量子力学）。",
+            "status": "required",
+            "source_id": "src_27_n10_km14_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。",
+          "source_id": "src_27_n10_km14_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n10_km14_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n10_km14",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n10_km14_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Engineering Physics",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_vehicle_eng",
@@ -952,7 +1464,7 @@
     "name": "MSc Vehicle Engineering",
     "degree": "MSc",
     "department": "School of Engineering Sciences",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/vehicle-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,51 +1473,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kvehicle_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kvehicle_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kvehicle_engineering",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "本科 180 ECTS 或同等学历；数学与编程约 25 ECTS，含偏微分方程；应用力学约 20 ECTS，含固体力学。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kvehicle_engineering_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kvehicle_engineering_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kvehicle_engineering_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kvehicle_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kvehicle_engineering_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Mechanical Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_aerospace_eng",
@@ -1015,7 +1581,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "School of Engineering Sciences",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/aerospace-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1590,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kaerospace_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kaerospace_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kaerospace_engineering",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "本科 180 ECTS；数学与编程约 25 ECTS，含控制理论与编程；应用力学约 20 ECTS，含固体和流体力学。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kaerospace_engineering_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kaerospace_engineering_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kaerospace_engineering_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kaerospace_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kaerospace_engineering_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Aerospace Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_nuclear_eng",
@@ -1078,7 +1698,7 @@
     "name": "MSc Nuclear Energy Engineering",
     "degree": "MSc",
     "department": "School of Engineering Sciences",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/nuclear-energy-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,51 +1707,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km17",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km17",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km17",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "本科 180 ECTS 或同等；数学与编程约 25 ECTS（含偏微分方程、编程），物理约 20 ECTS。",
+            "status": "required",
+            "source_id": "src_27_n10_km17_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。",
+          "source_id": "src_27_n10_km17_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n10_km17_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n10_km17",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n10_km17_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Nuclear Energy Engineering",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_media_tech",
@@ -1141,60 +1815,47 @@
     "name": "MSc Media Management",
     "degree": "MSc",
     "department": "School of Electrical Engineering and Computer Science",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/student/kurser/program/TMMTM/20212/genomforande?l=en",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_catalog27_intake_10_kmm21",
+          "verification_status": "needs_review",
+          "notes": "仅供查阅的历史培养方案。KTH 媒体管理硕士（TMMTM）目录中最近的招生学期为 2021 年秋；该届为两年制、120 学分。未见 2027 年秋招生信息，不沿用旧申请要求或日期。",
+          "academic": {
+            "status": "unknown",
+            "description": null,
+            "source_id": "src_catalog27_intake_10_kmm21",
+            "verification_status": "needs_review"
+          },
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
+            "source_id": "src_catalog27_intake_10_kmm21",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
+        "source_id": "src_catalog27_intake_10_kmm21",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "仅供查阅的历史培养方案。KTH 媒体管理硕士（TMMTM）目录中最近的招生学期为 2021 年秋；该届为两年制、120 学分。未见 2027 年秋招生信息，不沿用旧申请要求或日期。"
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_machine_learning",
@@ -1204,7 +1865,7 @@
     "name": "MSc Machine Learning",
     "degree": "MSc",
     "department": "School of Electrical Engineering and Computer Science",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/machine-learning",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,51 +1874,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kmachine_learning",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kmachine_learning",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kmachine_learning",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "180 ECTS 本科或等同，须具备相当于 KTH 的代数与几何、一元和多元微积分、概率统计、编程、算法与数据结构课程基础。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kmachine_learning_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kmachine_learning_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kmachine_learning_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kmachine_learning",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kmachine_learning_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "动机信",
+          "推荐信两封"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Machine Learning",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_cyber_security",
@@ -1267,7 +1984,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "School of Electrical Engineering and Computer Science",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/cybersecurity",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,51 +1993,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kcybersecurity",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kcybersecurity",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kcybersecurity",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "计算机科学、网络、软件工程、应用数学或同等本科 180 ECTS；一元微积分、线性代数、概率统计、离散结构、编程、算法与数据结构各至少 5 ECTS。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kcybersecurity_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kcybersecurity_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kcybersecurity_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kcybersecurity",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kcybersecurity_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "简历",
+          "动机信",
+          "推荐信两封"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Cybersecurity",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_transport_sys",
@@ -1330,7 +2104,7 @@
     "name": "MSc Transport Systems",
     "degree": "MSc",
     "department": "School of Architecture and the Built Environment",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/transport-and-geoinformation-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,51 +2113,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "round": "仅主项目中的交通系统方向；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_proof27_10_transport",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "仅主项目中的交通系统方向；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_proof27_10_transport",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "仅主项目中的交通系统方向；国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_proof27_10_transport",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_proof27_10_transport_adm",
+          "verification_status": "needs_review",
+          "notes": "KTH 建筑与建成环境学院明确将 Transport Systems 列为 Transport and Geoinformation Technology 硕士的选修方向。申请主项目后选课，授予理学硕士（120 ECTS），非独立交通系统学位。英语须达瑞典 English 6 / Level 2 或同等水平，亦可按既往教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "仅限交通与地理信息技术主项目：土木工程、城市规划、环境科学、大地测量、地理信息系统、计算机或其他明确相关学士，180 ECTS。交通工程与规划、测绘、物理、计算机、统计和数学领域合计至少 60 ECTS，含编程 3、含线性代数的数学 6、数理统计 3，以及地理信息系统、数据库技术或大地测量技术中至少 3 ECTS。",
+            "source_id": "src_proof27_10_transport_adm",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "仅适用于欧盟、欧洲经济区及瑞士以外且不符合豁免条件的学生。",
+            "source_id": "src_proof27_10_transport_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_proof27_10_transport",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书、正式成绩单（使用 Ladok 的瑞典高校学生免交；应届按校方要求提交）",
+          "英语证明",
+          "身份证明",
+          "项目汇总表（通过项目指定链接提交，不上传至 University Admissions）",
+          "英文简历",
+          "先修课大纲（英文或瑞典文，在汇总表中附链接或申请时上传）",
+          "英文动机信（少于 500 词）"
+        ],
+        "material_source_id": "src_proof27_10_transport_adm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "KTH 建筑与建成环境学院明确将 Transport Systems 列为 Transport and Geoinformation Technology 硕士的选修方向。申请主项目后选课，授予理学硕士（120 ECTS），非独立交通系统学位。英语须达瑞典 English 6 / Level 2 或同等水平，亦可按既往教育经历证明。"
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_real_estate",
@@ -1393,7 +2223,7 @@
     "name": "MSc Real Estate and Construction Management",
     "degree": "MSc",
     "department": "School of Architecture and the Built Environment",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/real-estate-and-construction-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,51 +2232,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km22",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km22",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n10_km22",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "建筑环境相关本科或同等，至少 180 ECTS；经济学、工商管理或统计学合计至少 15 ECTS。房地产开发与土地法系列课程另需瑞典语 3/B。",
+            "status": "required",
+            "source_id": "src_27_n10_km22_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。",
+          "source_id": "src_27_n10_km22_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n10_km22_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n10_km22",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n10_km22_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "动机信",
+          "推荐信两封",
+          "简历或工作证明（无法用职业推荐信或动机信说明工作经验时）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Real Estate and Construction Management",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_kth_royal_institute_of_technology_main_urban_planning",
@@ -1582,7 +2469,7 @@
     "name": "MSc Medical Engineering",
     "degree": "MSc",
     "department": "School of Engineering Sciences in Chemistry, Biotechnology and Health",
-    "official_url": "https://www.kth.se/en/",
+    "official_url": "https://www.kth.se/en/studies/master/medical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,50 +2478,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kmedical_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kmedical_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_kth_r_kmedical_engineering",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_kth_r_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "工程或自然科学本科 180 ECTS；数学、物理、计算机、电子学合计至少 60 ECTS，四项分别至少 25、15、10、5 ECTS。",
+            "status": "required",
+            "source_id": "src_27_kth_r_kmedical_engineering_entry",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7d6b48d1f4f7",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_7d6b48d1f4f7",
+          "notes": "英语可按校方条件通过既往学历证明。瑞典平台申请费 900 SEK（适用时），并非注册费。",
+          "source_id": "src_27_kth_r_kmedical_engineering_entry",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_7d6b48d1f4f7",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "385000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_kth_r_kmedical_engineering_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kth_r_kmedical_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_kth_r_kmedical_engineering_entry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "项目申请汇总表（按官网链接提交）",
+          "简历",
+          "推荐信两封"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Biomedical Engineering",
+    "teaching_language": [
+      "English"
+    ]
   }
 ]

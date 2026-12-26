@@ -7,7 +7,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "II. Institute of Physics",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www.uni-goettingen.de/en/594492.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_rgo0",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（搭配德语 C1）",
+                "min_score": "B2"
+              },
+              {
+                "name": "德语 CEFR（搭配英语 B2）",
+                "min_score": "C1"
+              },
+              {
+                "name": "仅英语路径 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,17 +59,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_rgo0",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "物理或相关专业至少三年制本科，共 180 学分以上。物理、数学、化学、生物、计算机合计至少 126 学分，其中物理 78，理论物理（量子和统计力学）至少 12。非欧盟申请人另须参加 GRE 物理专项考试。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_rgo0",
+          "verification_status": "needs_review",
+          "notes": "语言要求按官网非欧盟申请人材料清单：英语 C1 或英语 B2 加德语 C1。冬季常规截止：非欧盟 4 月 15 日，欧盟 6 月 15 日。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_rgo0",
+        "verification_status": "needs_review",
+        "materials": [
+          "非欧盟路径：德语或英语简历",
+          "经认证的德语或英文学士学位证明；尚未毕业且已获 150 学分者可交含平均分的成绩单",
+          "非德国大学毕业须附评分标准；无学分制须提供课程安排",
+          "GRE 物理专项正式成绩（学校代码 4056）",
+          "语言证书，最迟注册时补交"
+        ],
+        "material_source_id": "src_27_map_rgo0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +93,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Institute of Chemistry",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www2.uni-goettingen.de/de/659319.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +114,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_go1",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH（或等效）",
+                "min_score": "2"
+              },
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,16 +141,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_go1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "化学或相关本科，申请时须已修 150 ECTS。自然科学至少 126 ECTS，其中化学至少 63 ECTS，无机、有机、物理化学各至少 6 ECTS。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_go1",
+          "verification_status": "needs_review",
+          "notes": "按母语和本科教学语言核对德语、英语证明的适用情况。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_go1",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +166,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Molecular Biology",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www.uni-goettingen.de/en/664683.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,22 +175,23 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_818f2d506e9f",
+            "timeline_id": "tl_27_pgoapp_molbio",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2027-01-15",
+            "applicant_group": "哥廷根 Molecular Biology MSc/PhD 申请人",
+            "round": "2027 年秋季入学在线申请",
+            "source_id": "src_27_map_pgoapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_pgom",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -172,21 +206,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_pgom",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "分子生物科学、细胞生物学、生物化学、生物物理、生物技术或密切相关专业本科或同等学历。申请时至少修满 120 ECTS 或等值学分。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_pgom",
+          "verification_status": "needs_review",
+          "notes": "原记录院系为分子生物学，限哥廷根 Molecular Biology MSc/PhD 的硕士路径，完成论文后可获得 MSc。须有优秀英语能力，非母语者可用国际英语考试、英语授课本科或在英语国家长期居住经历证明。无德语要求。须经材料和面试选拔。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_pgom",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线填写个人背景和申请动机，上传相关证明材料",
+          "提交两位推荐人的联系方式以获取推荐信"
+        ],
+        "material_source_id": "src_27_map_pgom",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_universitat_gottingen_main_mathematics",
@@ -196,7 +240,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematical Institute",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www.uni-goettingen.de/de/594481.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -217,10 +261,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mgo3a",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "94"
+              },
+              {
+                "name": "德语 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -235,16 +296,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo3a",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "至少 180 ECTS 本科学历，其中数学至少 90：实分析 16、解析几何与线性代数 16、高阶纯数学 8、测度与概率 8、数值数学 8，另须更高阶数学 34。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo3",
+          "verification_status": "needs_review",
+          "notes": "英语或德语二选一，语言证明不得超过两年。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo3",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +384,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www.uni-goettingen.de/de/659848.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -343,10 +405,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mgo5",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "DSH",
+                "min_score": "3"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -361,16 +428,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本科或同等学历，申请时至少 150 ECTS。心理学至少 90，其中心理学史或科学理论 2、统计或定量 10、研究实习 5、诊断 8、普通心理 10；生物、差异、发展、社会心理各 5，临床、教育及经济心理各 6。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo5",
+          "verification_status": "needs_review",
+          "notes": "德语非母语者须提交语言证明。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo5",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +516,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www.uni-goettingen.de/de/91432.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -469,10 +537,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_rggol",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              },
+              {
+                "name": "TestDaF",
+                "min_score": "4"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,16 +564,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_rggol",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须在德国境外完成法学学业，至少 8 学期或相当于 240 ECTS。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_rggol",
+          "verification_status": "needs_review",
+          "notes": "面向境外法学毕业生的 LL.M.，注册时须证明德语能力，冬季常规截止 4 月 15 日。官网未明确 2027 年秋季的具体申请日，须复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_rggol",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +652,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www2.uni-goettingen.de/de/658567.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -595,10 +673,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mgo9",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "DSH",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -613,16 +696,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "历史或相关专业本科，申请时至少 150 ECTS。历史至少 51 学分，古代、中世纪、近代早期和近现代中至少两个时期各 6 学分。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo9",
+          "verification_status": "needs_review",
+          "notes": "德语非母语者须证明德语能力。论文登记前另有现代外语要求。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo9",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +721,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Institute of Philosophy",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www2.uni-goettingen.de/de/652974.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -658,10 +742,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo10",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -676,16 +760,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本科或同等学历，申请时至少 150 ECTS，其中哲学至少 50。须能阅读英语专业文献，非德语母语者须证明德语能力。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo10",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo10",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +785,7 @@
     "name": "MSc Agricultural Sciences",
     "degree": "MSc",
     "department": "Faculty of Agricultural Sciences",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www2.uni-goettingen.de/de/681439.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -721,10 +806,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo11",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -739,16 +824,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo11",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "农业或密切相关专业至少 6 学期且达到 180 ECTS，申请时至少 150。规定相关领域课程至少 90，其中农业、作物或畜牧至少 60。无德国入学资格且无德国高校本科或同等学历者须提供德语证明。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo11",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo11",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +849,7 @@
     "name": "MSc Forest Sciences",
     "degree": "MSc",
     "department": "Faculty of Forest Sciences",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www2.uni-goettingen.de/de/621334.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -784,10 +870,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mgo12",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "DSH",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -802,16 +893,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo12",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "相关本科或同等学历，申请时至少 150 ECTS。林业、环境、资源或生态系统管理、生命或经济领域至少 60 学分，其中林学至少 24。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo12",
+          "verification_status": "needs_review",
+          "notes": "官网专业名 Forstwissenschaften und Waldökologie，非德语母语者须证明德语能力。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo12",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +918,7 @@
     "name": "MSc Geosciences",
     "degree": "MSc",
     "department": "Department of Geosciences",
-    "official_url": "https://www.uni-goettingen.de/en/",
+    "official_url": "https://www2.uni-goettingen.de/de/38064.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -847,10 +939,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo13",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -865,16 +957,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_818f2d506e9f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgo13",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "地球科学或密切相关专业理学本科，须参加选拔面试。"
           },
-          "source_id": "src_818f2d506e9f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgo13",
+          "verification_status": "needs_review",
+          "notes": "官网常规截止日为 6 月 1 日，未指定年份。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_818f2d506e9f",
+        "source_id": "src_27_map_mgo13",
         "verification_status": "needs_review"
       }
     ],

@@ -70,7 +70,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Economics",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +91,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_hdpdf1",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,16 +118,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "经济学硕士要求本科至少 6 学期，成绩高于平均。经济类本科的经济学占比至少 40%；数学、物理、计算机或统计学本科的经济学辅修至少 35 ECTS。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_hdm1",
+          "verification_status": "needs_review",
+          "notes": "据官网项目页所附录取章程；外语译本及汇编仅供参考，须复核 2027 年冬季有效版本。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_hdm1",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +143,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/rechtswissenschaftjura/rechtswissenschaftjura-legum-magister-im-deutschen-und-europaeischen-recht",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -154,10 +164,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_rghdp",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "3"
+              },
+              {
+                "name": "TestDaF 总分",
+                "min_score": "19"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +191,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_rghdp",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须在德国境外高校取得与德国法律教育相当的法律专业毕业资格。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_rgheide",
+          "verification_status": "needs_review",
+          "notes": "法学 LL.M.（德国与欧洲法），限境外法学毕业生。TestDaF 写作、阅读、听力各 5，口语至少 4。另有其他认可证书，境外完成至少四年日耳曼学课程者可申请个案免考。冬季常规截止 7 月 15 日。官网未明确 2027 年秋季的具体申请日，须复核。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_rgheide",
+        "verification_status": "needs_review",
+        "materials": [
+          "高校学位证书的官方认证副本",
+          "按学期或学年列出单科成绩的认证成绩单"
+        ],
+        "material_source_id": "src_27_map_rghdp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +411,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Psychology",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.psychologie.uni-heidelberg.de/studium/master/aufbau/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -406,10 +432,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dhp",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -424,21 +450,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
+            "source_id": "src_27_map_dhp",
+            "verification_status": "needs_review",
             "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_dhp",
+          "verification_status": "needs_review",
+          "notes": "停止招生：海德堡大学原通用心理学 MSc（DCP 或 OBAC 方向）最后一届为 2022/23 冬季学期，不再接受新申请。临床心理与心理治疗、研究与应用心理学是两个新硕士，未套用其申请条件。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_map_dhp",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "停止招生：海德堡大学原通用心理学 MSc（DCP 或 OBAC 方向）最后一届为 2022/23 冬季学期，不再接受新申请。临床心理与心理治疗、研究与应用心理学是两个新硕士，未套用其申请条件。"
   },
   {
     "project_id": "u_heidelberg_main_education",
@@ -511,7 +539,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/philosophy/philosophy-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -532,10 +560,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf8",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -550,16 +578,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf8",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "哲学本科专业占比至少 50%，或内容基本一致的学位，学制至少三年或同等学历。要求成绩高于平均，德国制 2.0 或更好可作为评估依据；特殊情况下可考虑其他等效专业。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_hdm8",
+          "verification_status": "needs_review",
+          "notes": "据官网项目页所附录取章程；外语译本及汇编仅供参考，须复核 2027 年冬季有效版本。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_hdm8",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +603,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "History",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -595,10 +624,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf9",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -613,16 +642,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "历史学或内容基本一致的本科，学制至少三年或同等学历，成绩高于平均。120 LP 主修通常要求历史课程至少占本科的 50% 或 70 LP，例外情形可接受至少 20% 或 28 LP。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_hdm9",
+          "verification_status": "needs_review",
+          "notes": "据官网项目页所附录取章程；外语译本及汇编仅供参考，须复核 2027 年冬季有效版本。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_hdm9",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +667,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -658,10 +688,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mhpr10",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C2"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "115"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -676,16 +719,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "英语研究主修通常要求相关学士学位、至少 3 年，本科相关课程一般至少占 50% 或 70 LP；个别情况可放宽至 20% 或 28 LP。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mhd10",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_map_mhd10",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +933,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -910,10 +954,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf14",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -928,16 +972,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf14",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "化学本科 100% 主修、共 180 LP，或化学 50% 双主修且论文为化学、另一主修为自然科学或数学、化学相关课程至少 130 LP；其他同等化学资格由委员会审定。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_hdm14",
+          "verification_status": "needs_review",
+          "notes": "据官网项目页所附录取章程；外语译本及汇编仅供参考，须复核 2027 年冬季有效版本。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_hdm14",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +997,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -973,10 +1018,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr15",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -991,16 +1036,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr15",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "物理学本科，或数学、自然科学、工程学本科且物理相关内容至少占 50%；学制至少 6 学期，通常要求德国制成绩 2.9 或更好。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_evhdphy",
+          "verification_status": "needs_review",
+          "notes": "物理学院常规冬季截止：欧盟及欧洲经济区公民为 9 月 30 日，其他申请人为 7 月 15 日；未标明具体年份。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_map_mhd15",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1061,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1036,10 +1082,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr16",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1054,16 +1100,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr16",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "数学学士一般要求至少三年制、成绩高于平均，数学占比 100% 或同等。数学占比至少 50% 的另一途径还须有数学毕业论文、规定领域至少 90 LP 并满足章程中的课程分布要求。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mhd16",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_map_mhd16",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1125,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1099,10 +1146,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_hdpdf17",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1117,17 +1177,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf17",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "官网项目名为 Data and Computer Science。须有计算机、计算语言学、数学、物理或同等学位；计算机课程占比至少 50%，本科论文须完全属于计算机学科，德国制成绩 2.3 或更好。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_hdm17",
+          "verification_status": "needs_review",
+          "notes": "据官网项目页所附录取章程；外语译本及汇编仅供参考，须复核 2027 年冬季有效版本。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
-        "verification_status": "needs_review"
+        "source_id": "src_27_hdm17",
+        "verification_status": "needs_review",
+        "materials": [
+          "境外院校证书须附德语或英语认证译本",
+          "中国、印度、越南等适用地区须提交 APS 证明"
+        ],
+        "material_source_id": "src_27_hdpdf17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1208,7 @@
     "name": "MA Translation",
     "degree": "MA",
     "department": "Translation",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-communication-language-technology-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1162,10 +1229,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mhpr18",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "B 语及适用的 C 语 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1180,16 +1252,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr18",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "官网正式名称为 Translation, Communication, Language Technology。通常须有至少三年的翻译学或相近学位、成绩高于平均；B 语主动能力及所选 C 语被动能力原则上达到 C1。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mhd18",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_map_mhd18",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1277,7 @@
     "name": "MSc Scientific Computing",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/scientific-computing/scientific-computing-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1225,10 +1298,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_hdpdf19",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1243,16 +1321,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_hdpdf19",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "科学计算须有相关学位，数学、计算机各至少 24 LP，应用领域至少 16 LP。仅一类不足时，委员会可酌情认可另两类的进阶能力作为补偿。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_hdm19",
+          "verification_status": "needs_review",
+          "notes": "据官网项目页所附录取章程；外语译本及汇编仅供参考，须复核 2027 年冬季有效版本。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_hdm19",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +1346,7 @@
     "name": "MSc Geosciences",
     "degree": "MSc",
     "department": "Geosciences",
-    "official_url": "https://www.uni-heidelberg.de/en",
+    "official_url": "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1288,10 +1367,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr20",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1306,16 +1385,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_623612d62e34",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhpr20",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "地球科学本科至少 3 年，地球科学相关课程占比至少 50%，或同等学历；未达德国制 3.0 时须参加选拔面试。"
           },
-          "source_id": "src_623612d62e34",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mhd20",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_623612d62e34",
+        "source_id": "src_27_map_mhd20",
         "verification_status": "needs_review"
       }
     ],

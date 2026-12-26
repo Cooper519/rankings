@@ -70,7 +70,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.idsai.manchester.ac.uk/study/masters/msc-data-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,17 +83,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_man1_n4",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_ukremap_china_rts0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +110,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "Taught master's Entry requirements differ between courses but generally taught master's applicants with a bachelor's degree from a recognised good-quality Chinese university, with a minimum overall average grade of 80% or a minimum GPA of 3.0 (out of 4.0) will be considered for admission on to taught masters programmes. Please refer to the entrance requirements of individual programmes for further guidance.",
+            "source_id": "src_ukremap_china_rts0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_china_rts0",
+          "verification_status": "needs_review",
+          "notes": "仅限中国大陆学历的授课型硕士校级参考：获认可的优质中国大学学士学位，均分一般至少 80% 或 GPA 3.0/4.0，并须证明英语能力；分数及其他条件因项目而异。原名 MSc Data Science 是否于 2027 秋独立招生待核；目录另列 Data Science and Artificial Intelligence，未沿用其门槛或日期。"
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
+        "source_id": "src_ukremap_man1_n4",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +135,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +144,71 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-11-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "第 1 轮",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 2 轮",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-26",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 3 轮",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-21",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 4 轮",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +224,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We operate a selective staged admissions process. We give preference to students with the strongest grades from high-ranking institutions. Successful applicants typically hold a First-class honours degree (70% average) from a UK university, or the overseas equivalent, in a Computer Science degree with a minimum of 50% Computer Science content. We require that all applicants have a strong background in Computer Science reflected, for example, in solid programming and software development skills. We accept a range of qualifications, and welcome applications from overseas applicants. A typical successful offer-holder will evidence: China : a minimum of 85%, or equivalent of a First Class degree, in a 4-year bachelor's degree from a well-ranked institution.",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_artificial-intelligence",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Artificial Intelligence。英语考试可选 IELTS，单项与等效资格见官网：IELTS : overall score of 7.0 with no subskill below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "17600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "41400",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_artificial-intelligence",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_artificial-intelligence",
+        "verification_status": "needs_review",
+        "materials": [
+          "正式本科成绩单",
+          "已毕业者：学位证书"
+        ],
+        "material_source_id": "src_27_uk_manchester_artificial-intelligence",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +467,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "Mechanical",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/08025/msc-aerospace-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +476,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_aerospace-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +512,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "The standard academic entry requirement for this Master's course is a minimum Upper Second Class UK Honours degree or international equivalent in a relevant science or engineering discipline. Please note that we consider grades achieved in key relevant modules in your undergraduate degree as well as the overall degree result.",
+            "source_id": "src_27_uk_manchester_aerospace-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_aerospace-engineering",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Aerospace Engineering。英语考试可选 IELTS，单项与等效资格见官网：IELTS: overall score of 7.0 with no subskill below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "17100",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_aerospace-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "40300",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_aerospace-engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_aerospace-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "截至目前的成绩单",
+          "已毕业者：学位证书"
+        ],
+        "material_source_id": "src_27_uk_manchester_aerospace-engineering",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +566,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Chemical",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/12284/msc-by-research-chemical-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,17 +579,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_man_chemical_engineering",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_man_chemical_engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +611,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "The standard academic entry requirement for this MSc by Research is a lower second-class (2:2) honours degree in a discipline directly relevant to the MSc by Research (or international equivalent).",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_man_chemical_engineering"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_man_chemical_engineering",
+          "verification_status": "needs_review",
+          "notes": "2027 年 9 月入学，仅适用于研究型理学硕士。 Applicants who do not already possess an acceptable English Language qualification will need to take a recognised test and attain a minimum IELTS 6.5 overall with a minimum of 6 in writing and listening, and 5.5. in all other sub-tests. TOEFL iBT: At least 4.5 overall with no subskill below 4.5. We do not accept 'MyBestScore'."
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_man_chemical_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "Your research project title (i.e. the advertised project name or proposed project name) or area of research",
+          "Your proposed supervisor’s name",
+          "A supporting statement (see 'Advice to Applicants' for what to include)",
+          "Details of your previous university level study",
+          "Names and contact details of your two referees.",
+          "Certificates and transcripts: Certificates and final transcripts of any completed university-level qualifications and interim transcripts for qualifications in progress. If your transcripts are in a language other than English, you must provide an official English translation. If your current weighted average mark or GPA is not included on these documents, please also include an official document from your university verifying this information."
+        ],
+        "material_source_id": "src_ukremap_man_chemical_engineering",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +772,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02323/msc-by-research-physics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,17 +785,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_man_physics",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_man_physics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +817,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "The standard academic entry requirement for this MSc by Research is a upper second-class (2:1) honours degree in a discipline directly relevant to the MSc by Research (or international equivalent).",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_man_physics"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_man_physics",
+          "verification_status": "needs_review",
+          "notes": "2027 年 9 月入学，仅适用于研究型理学硕士。 Applicants who do not already possess an acceptable English Language qualification will need to take a recognised test and attain a minimum IELTS 6.5 overall with a minimum of 6 in writing and listening, and 5.5. in all other sub-tests. TOEFL iBT: At least 4.5 overall with no subskill below 4.5. We do not accept 'MyBestScore'."
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_man_physics",
+        "verification_status": "needs_review",
+        "materials": [
+          "Your research project title (i.e. the advertised project name or proposed project name) or area of research",
+          "Your proposed supervisor’s name",
+          "A supporting statement (see 'Advice to Applicants' for what to include)",
+          "Details of your previous university level study",
+          "Names and contact details of your two referees.",
+          "Certificates and transcripts: Certificates and final transcripts of any completed university-level qualifications and interim transcripts for qualifications in progress. If your transcripts are in a language other than English, you must provide an official English translation. If your current weighted average mark or GPA is not included on these documents, please also include an official document from your university verifying this information."
+        ],
+        "material_source_id": "src_ukremap_man_physics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +852,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/08492/msc-chemistry/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,21 +861,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_chemistry",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +897,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We require a UK bachelor's degree with an Upper Second (2:1) Class classification or the international equivalent in Chemistry. Candidates should demonstrate a background in organic, inorganic, physical and analytical/laboratory chemistry. When assessing your academic record we take into account the grades you have achieved, your academic references and the standing of the institution where you studied your qualification. If you have been out of education for more than two years, please contact us before applying to enquire about your eligibility for this course. Please also provide details of any relevant work experience since leaving education.",
+            "source_id": "src_27_uk_manchester_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_chemistry",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Chemistry。英语考试可选 IELTS，单项与等效资格见官网：IELTS: at least6.5 overall with no sub-test below 6.0."
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14900",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "38600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_chemistry",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_chemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "截至目前的成绩单",
+          "已毕业者：学位证书"
+        ],
+        "material_source_id": "src_27_uk_manchester_chemistry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1077,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/02362/msc-statistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1086,71 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-11-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "第 1 轮",
+            "source_id": "src_27_uk_manchester_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 2 轮",
+            "source_id": "src_27_uk_manchester_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-26",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 3 轮",
+            "source_id": "src_27_uk_manchester_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-21",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 4 轮",
+            "source_id": "src_27_uk_manchester_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_statistics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,17 +1166,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "Expected Background You are expected to have a first degree with a substantial amount of mathematics including Probability and Statistics. As a minimum you should have done Calculus or Mathematical Analysis, Linear Algebra, two courses in Probability and two courses in Statistics. A Mathematical Statistics course may count as one Probability and one Statistics course depending on the syllabus. If your course is called Advanced Mathematics, then we need to know how much calculus/linear algebra it contains. You can have a look at what Manchester students do in the first two years, or refer to the following list for a quick summary. Calculus or Mathematical Analysis (functions of a single and several variables, continuity, derivatives, integrals, Mean Value Theorem, Taylor series expansion, minimisation and maximisation, Lagrange multipliers) Linear Algebra (linear independence, determinant, inverse, eigenvalues and eigenvectors)",
+            "source_id": "src_27_uk_manchester_statistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_statistics",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Statistics。英语考试可选 IELTS，单项与等效资格见官网：IELTS: at least 6.5 overall with 6.5 in writing and no other sub-test less than 6.0."
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "17600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "39200",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_statistics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "已毕业者：学位证书",
+          "一封了解申请人学术能力的推荐人出具的推荐信"
+        ],
+        "material_source_id": "src_27_uk_manchester_statistics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1283,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Economics",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/01380/msc-economics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1292,71 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "第 1 轮",
+            "source_id": "src_27_uk_manchester_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 2 轮",
+            "source_id": "src_27_uk_manchester_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 3 轮",
+            "source_id": "src_27_uk_manchester_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 4 轮",
+            "source_id": "src_27_uk_manchester_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_economics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1372,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "A UK 2:1 honours degree (or overseas equivalent) in economics, finance, mathematics or a related subject with economic theory, mathematics and econometrics studied at a high level. When assessing your academic record, we consider the grades you have achieved and the standing of the institution where you studied your qualification.",
+            "source_id": "src_27_uk_manchester_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_economics",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Economics。英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic test score of 7 overall, including 7 in writing with no further component score below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "16600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "35300",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_economics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1427,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Business",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/entry-requirements/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1436,115 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_b5b99b97b905",
+            "applicant_group": "all",
+            "round": "第 1 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 2 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 3 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 4 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 5 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_6",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 6 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_7",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 7 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_8",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-09",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 8 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_9",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "英国或无须英国学生签证",
+            "round": "第 9 轮（英国时间 17:00）",
+            "source_id": "src_ukmore_manchester_apply",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_manchester_mba",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,16 +1560,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "At least three years' postgraduate work experience with strong career progression Leadership/management experience or potential A competitive Manchester Admissions Test (MAT), GMAT® or GRE® We require you to have a strong undergraduate degree result (UK bachelor or international equivalent as recognised by UK NARIC) from a recognised university. Qualifications vary by country and university; however, we normally look for the equivalent of a first class (1:1) or upper second-class (2:1) honours result in the UK system. We normally expect candidates to be in the top 25% of their class.",
+            "source_id": "src_ukmore_manchester_mba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_manchester_mba",
+          "verification_status": "needs_review",
+          "notes": "仅适用全日制 MBA。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS Academic or IELTS for UKVI Minimum 6.5 overall, with at least 6.0 in each section. Ideally, a minimum of 6.5 in Speaking. IELTS One Skill Retake is accepted."
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
+        "source_id": "src_ukmore_manchester_mba",
         "verification_status": "needs_review"
       }
     ],
@@ -1141,7 +1585,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/01383/msc-finance/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1594,82 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 1 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 2 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 3 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 4 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 5 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_6",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_ambs_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1685,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "Werequire a First or Upper Second class honours degree (2:1, with 60% average) from a UK university or the overseas equivalent. You need a degree in finance or economics. You must have taken a significant number of finance and quantitative courses during your degree (accounting is not considered to be finance), and you should achieve top-level results in any final year finance subjects. You must also demonstrate a solid background in quantitative skills, econometrics or maths. Applicants studying degrees in business administration can be considered but must be able to demonstrate a very strong background in finance throughout their degree. Applicants studying degrees in mathematics, statistics, physics, engineering, actuarial or decision sciences might wish to consider our MSc Quantitative Finance course. You will need to submit a new application for this programme online. A GMAT/GRE is not required to apply for this course but in some cases the admissions team may request this after the initial review of your application if your degree does not contain enough relevant quantitative modules.",
+            "source_id": "src_27_uk_manchester_finance",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_finance",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Finance。英语考试可选 IELTS，单项与等效资格见官网：IELTS >> 7.0 overall and no other element below 6.5 A GMAT/GRE is not required to apply for this course but in some cases the admissions team may request this after the initial review of your application if your degree does not contain enough relevant quantitative modules."
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "23700",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "39700",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_finance",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1740,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/08633/msc-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1749,82 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 1 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 2 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 3 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 4 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 5 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_6",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_ambs_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1840,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "Werequire a First or Upper Second class honours degree (2:1, with 60% average) from a UK university or the overseas equivalent. Covering all key elements of management; entrepreneurship, finance, marketing and human resources - this MSc provides a fast-track into business for those with no previous experience. When assessing your academic record, we take into account your grade average, position in class and the standing of the institution where you studied your qualification.",
+            "source_id": "src_27_uk_manchester_management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_management",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Management。英语考试可选 IELTS，单项与等效资格见官网：IELTS >> 7.0 overall and no other element below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "21000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_management",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_management",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1895,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/02247/msc-marketing/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1904,82 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 1 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 2 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 3 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 4 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 5 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_6",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_ambs_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,17 +1995,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We require a First or Upper Second class honours degree (2:1, with 60% average) from a UK university or the overseas equivalent. When assessing your academic record, we take into account your grade average, position in class and the standing of the institution where you studied your qualification.",
+            "source_id": "src_27_uk_manchester_marketing",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_marketing",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Marketing。英语考试可选 IELTS，单项与等效资格见官网：IELTS >> 7.0 overall and no other element below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "19300",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_marketing",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_marketing",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_marketing",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +2050,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/10867/msc-accounting/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +2059,82 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 1 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 2 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 3 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 4 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "AMBS 第 5 轮",
+            "source_id": "src_27_uk_ambs_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_6",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_ambs_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,17 +2150,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "You need a degree in accounting or overseas equivalent. Excellent results in accounting subjects are preferable, although a relevant and advanced UK professional accounting qualification (or overseas equivalent) will also be considered We also consider applicants studying degrees in business administration, business management or commerce or economics. Due to competition for places, we give preference to applicants with an undergraduate degree in accounting You need to demonstrate a very strong background in accounting throughout your degree, and a final year major or specialisation in accounting will also be considered. Applicants must have studied either Financial Accounting or Management Accounting as part of their undergraduate degree. A GMAT/GRE is not required to apply for this course but in some cases The Admissions Team may request this after the initial review of your application if your degree does not contain enough relevant quantitative modules.",
+            "source_id": "src_27_uk_manchester_accounting",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_accounting",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MSc Accounting。英语考试可选 IELTS，单项与等效资格见官网：IELTS >> 7.0 overall and no other element below 6.5 A GMAT/GRE is not required to apply for this course but in some cases The Admissions Team may request this after the initial review of your application if your degree does not contain enough relevant quantitative modules."
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "23700",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_accounting",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "39700",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_accounting",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_accounting",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1456,7 +2268,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/08446/llm-law/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +2277,71 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
+            "round": "第 1 轮",
+            "source_id": "src_27_uk_manchester_law",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 2 轮",
+            "source_id": "src_27_uk_manchester_law",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 3 轮",
+            "source_id": "src_27_uk_manchester_law",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "第 4 轮",
+            "source_id": "src_27_uk_manchester_law",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_5",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_law",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +2357,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We require a UK bachelor's degree with a First or Upper Second (2.1) classification or the overseas equivalent in Law. Candidates should demonstrate a strong background in Law modules relevant to the course, including Public Law and Contract Law and achieve scores of 2.1 or above in relevant modules. When assessing your academic record, we consider the grades you have achieved and the standing of the institution where you studied your qualification.",
+            "source_id": "src_27_uk_manchester_law",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_law",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：LLM Law。英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic test score of 7 overall, including 7 in writing with no further component score below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "17600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_law",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "32600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_law",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_law",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2412,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "Education",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://documents.manchester.ac.uk/display.aspx?DocID=11443",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1532,10 +2425,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "source_id": "src_ukcross_m12cs0",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
@@ -1563,11 +2457,12 @@
             "source_id": "src_b5b99b97b905",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukcross_m12cs0",
+          "verification_status": "needs_review",
+          "notes": "2012/13 学年旧版资料。曼彻斯特大学 2012 招生简章印刷页 65 将 Education MA 独立列为全日制和非全日制授课型学位，索引页 101 另列该名称。未将其与 International Education 或其他专项合并。未确认该学位 2027 年秋季是否招生，旧版申请条件和日期不适用。"
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
+        "source_id": "src_ukcross_m12cs0",
         "verification_status": "needs_review"
       }
     ],
@@ -1645,7 +2540,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Arts",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/01197/ma-history/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,21 +2549,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_history",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2585,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We normally expect students to have a First or Upper Second class honours degree with a focus on History.",
+            "source_id": "src_27_uk_manchester_history",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_history",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MA History。英语考试可选 IELTS，单项与等效资格见官网：An overall grade of IELTS 7.0 with 7.0 in writing and no skill below 6.5 is required or 100+ in the TOEFL iBT with a minimum writing score of 25 and no skill below 22."
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14400",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_history",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "29800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_history",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_history",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +2640,7 @@
     "name": "MA Politics",
     "degree": "MA",
     "department": "Social Sciences",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/01177/ma-politics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,21 +2649,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_politics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,17 +2685,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We require a UK bachelor's degree with a First or Upper Second classification or the overseas equivalent, in any discipline. When assessing your academic record we consider your degree subject, grades you have achieved and the standing of the institution where you studied your qualification.",
+            "source_id": "src_27_uk_manchester_politics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_politics",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MA Politics。英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic test score of 7 overall, including 7 in writing with no further component score below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "17100",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_politics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "30900",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_politics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_politics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1771,7 +2740,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Social Sciences",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/01317/ma-sociology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,21 +2749,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_sociology",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,17 +2785,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "When assessing your academic record we consider your degree subject, grades you have achieved and the standing of the institution where you studied your qualification.",
+            "source_id": "src_27_uk_manchester_sociology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_sociology",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MA Sociology。英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic test score of 7 overall, including 7 in writing with no further component score below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14400",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "28100",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_sociology",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_sociology",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1960,7 +2966,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Medicine",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/21021/mph-master-of-public-health-on-campus/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1973,17 +2979,27 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_manch_on26",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_ukremap_manch_on26",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1999,17 +3015,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "We require a minimum of an Upper Second honours degree or the overseas equivalent . If you have obtained a Lower Second class honours degree we may still consider your application if you have significant relevant research or professional experience. For example three years or more in a public health team. BSc Public Health students This course is available to you following successful completion of your BSc with an Upper Second classification.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_manch_on26"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_manch_on26",
+          "verification_status": "needs_review",
+          "notes": "仅限 2027 年 9 月一年全日制校内 MPH（21021），非同名线上项目（06002）。课程满额可提前关闭。 IELTS: 6.5 overall (with minimum of 6.0 in all components). TOEFL iBT: 90 overall (with minimum of 22 in each component)."
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_manch_on26",
+        "verification_status": "needs_review",
+        "materials": [
+          "An academic reference on letter headed paper or sent from a work email. A professional reference can be provided in instances where you have been out of university for more than 3 years. We do not contact referees directly so please inform them yourself.",
+          "Copies of official degree certificates (with translations if not in English) if you have already graduated.",
+          "Copies of official university transcripts (with translations if not in English).",
+          "A personal statement (approximately 300-500 words) about why you wish to take this course and how it will affect your personal and professional development. This statement should refer to your current role.",
+          "Full CV, including any voluntary experience.",
+          "Proof of English language proficiency (if required)."
+        ],
+        "material_source_id": "src_ukremap_manch_on26",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2149,7 +3176,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "Environment",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/09342/march-architecture/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2158,21 +3185,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_architecture",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2188,17 +3221,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "You will normally have at least an upper second class undergraduate UK honours degree in architecture from a RIBA School. You will also need to have completed at least six months work in an architectural practice or a related built environment design field. A portfolio of work should be submitted with your application. We also require a personal statement and two references in support of your application, one from an academic from your previous institution, the other a reference or references from your current/previous employer(s) confirming your six months of practical experience. Admission will normally be dependent on a successful application and possibly an interview.",
+            "source_id": "src_27_uk_manchester_architecture",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_architecture",
+          "verification_status": "needs_review",
+          "notes": "同校同学位对应的课程：MArch Architecture。英语考试可选 IELTS，单项与等效资格见官网：Overseas applicants will require IELTS with an overall score of 6.5 with no less than 6.5 in any category, or an equivalent accepted English qualification."
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_manchester_architecture",
+        "verification_status": "needs_review",
+        "materials": [
+          "作品集",
+          "约 500 字的个人陈述"
+        ],
+        "material_source_id": "src_27_uk_manchester_architecture",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2212,7 +3252,7 @@
     "name": "MSc Urban Design",
     "degree": "MSc",
     "department": "Environment",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/09915/msc-urban-design-and-international-planning/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2221,21 +3261,71 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukd_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-06",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_b5b99b97b905",
+            "applicant_group": "all",
+            "round": "第 1 轮",
+            "source_id": "src_ukremap_dr26",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 2 轮",
+            "source_id": "src_ukremap_dr26",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 3 轮",
+            "source_id": "src_ukremap_dr26",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 4 轮",
+            "source_id": "src_ukremap_dr26",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第 5 轮",
+            "source_id": "src_ukremap_dr26",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_mulang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2251,17 +3341,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "We require a UK Honours degree with a First or Upper Second (2.1) classification or the overseas equivalent, in any discipline. When assessing your academic record we take into account the grades you have achieved and the standing of the institution where you studied your qualification.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_dr26"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_dr26",
+          "verification_status": "needs_review",
+          "notes": "限 Urban Design Group 认可的联合专业 MSc Urban Design and International Planning（2027 年面授），非单独 Urban Design 授位。按五轮材料收齐日投递，最终轮后仅有空位时酌情考虑。直录语言以项目指定的学院要求为准，申请时须先符合直录或语言班条件。 IELTS 写作 6.5、其他各项 6.0。TOEFL iBT 旧制总分 90，写作 22、其余各项 20；六分制总分 4.5，写作和另一项 4.5、其余至少 4。"
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_dr26",
+        "verification_status": "needs_review",
+        "materials": [
+          "copies of official degree certificates and transcripts of your previous study, showing the subjects taken and grades obtained. If these documents are in languages other than English,please provide official translations;",
+          "copies of English Language Certification,e.g.IELTS, TOEFL or Pearson test score report, if available at the time of application;",
+          "your CV."
+        ],
+        "material_source_id": "src_ukremap_dr26",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2275,7 +3373,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Arts",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/01233/ma-linguistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2284,13 +3382,14 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
@@ -2314,17 +3413,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "We normally expect students to have a First or Upper Second class honours degree or its overseas equivalent, typically in a subject relevant to Linguistics or in Linguistics. The application form includes a personal statement section in which you must demonstrate your knowledge of and interest in the subject (no more than 500 words).",
+            "source_id": "src_27_uk_manchester_linguistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_linguistics",
+          "verification_status": "needs_review",
+          "notes": ""
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14400",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_linguistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "31400",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_linguistics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_linguistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2338,7 +3468,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Arts",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/10048/ma-philosophy/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2347,21 +3477,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_b5b99b97b905",
+            "source_id": "src_27_uk_man_docs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_manchester_philosophy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2377,17 +3513,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
+            "status": "required",
+            "description": "2:1 honours degree (or the overseas equivalent) in any subject.",
+            "source_id": "src_27_uk_manchester_philosophy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_manchester_philosophy",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic test score of 7 overall, including 7 in writing with no further component score below 6.5"
         },
-        "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "13800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_philosophy",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "29800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "International, including EU",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_manchester_philosophy",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_manchester_philosophy",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需学历证书或成绩单",
+          "英语非母语者：英语能力证明",
+          "非英语证书和成绩单须配官方认证英文译本"
+        ],
+        "material_source_id": "src_27_uk_man_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2401,7 +3568,7 @@
     "name": "MMus Music",
     "degree": "MMus",
     "department": "Arts",
-    "official_url": "https://www.manchester.ac.uk/",
+    "official_url": "https://www.manchester.ac.uk/study/masters/courses/list/10158/musm-music-musicology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2414,17 +3581,27 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_mancmum",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b5b99b97b905",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_ukremap_mancmum",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2440,17 +3617,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b5b99b97b905",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "We expect students to have a First or Upper Second class honours degree or its overseas equivalent in Musicology/music theory or analysis.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_mancmum"
           },
-          "source_id": "src_b5b99b97b905",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_mancmum",
+          "verification_status": "needs_review",
+          "notes": "学校的音乐硕士正式写作 Master of Music（MusM），仅核实 2027 年 9 月 Music (Musicology) 音乐学方向。其他方向另有要求。申请时至少已满足语言班门槛（IELTS 总分和各项均不低于 6.0），不等同于直录。 An overall grade of IELTS 7.0 with 7.0 in writing and no skill below 6.5 is required or 100+ in the TOEFL iBTwith a minimum writing score of 25 and no skill below 22."
         },
         "fees": [],
-        "source_id": "src_b5b99b97b905",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_mancmum",
+        "verification_status": "needs_review",
+        "materials": [
+          "You must also submit an academic writing sample of 2,000–3,000 words demonstrating your engagement with and understanding of musicological study.",
+          "Please use the Portfolio option in the Supporting Documents section of the application form to upload your 2,000-3,000 word academic-standard writing sample.",
+          "The Programme Director will assess each application on academic merit and relevance to the course, as well as the personal statement and academic-standard writing sample."
+        ],
+        "material_source_id": "src_ukremap_mancmum",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

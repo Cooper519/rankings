@@ -133,7 +133,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.imt-atlantique.fr/en/",
+    "official_url": "https://www.imt-atlantique.fr/en/study/masters/msc/it-ds",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,47 +142,76 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_round_2",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ed210e19c563",
+            "applicant_group": "round_2",
+            "round": "2027 年 9 月入学 · 第 2 轮（共 4 轮）",
+            "source_id": "src_c12_cimtd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ed210e19c563",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（官网列分，新制换算另核）"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEIC",
+                "min_score": "750"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_c12_cimtd",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ed210e19c563",
+            "source_id": "src_bnlm_mapmapimt168",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ed210e19c563",
+            "source_id": "src_bnlm_mapmapimt168",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ed210e19c563",
+            "status": "required",
+            "description": "仅 IT/Data Science 方向。计算机、数学或其他定量领域（如统计、工程、经济等）至少三年制学士；须以课程或项目、工作经历证明计算机或数学基础，并说明补齐缺口的计划。最低 GPA 3.0 或同等水平。",
+            "source_id": "src_c12_cimtd",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ed210e19c563",
-          "verification_status": "needs_review"
+          "source_id": "src_c12_cimtd",
+          "verification_status": "needs_review",
+          "notes": "官网仅核实 2027 年 9 月入学第二轮截止，不代表最终截止。非英语母语者通常须交英语测试成绩。另接受 Cambridge，未列最低分。Free movers 申请总页说明，全英授课学士可免英语测试；评审还考察实践经历与职业计划。"
         },
         "fees": [],
-        "source_id": "src_ed210e19c563",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapmapimt168",
+        "verification_status": "needs_review",
+        "material_source_id": "src_c12_cimta",
+        "materials": [
+          "简历",
+          "动机信",
+          "大学成绩单",
+          "学士学位证复印件",
+          "英语测试成绩（适用时）",
+          "推荐信两封"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +225,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.imt-atlantique.fr/en/",
+    "official_url": "https://www.imt-atlantique.fr/en/study/masters/msc/it-cybersecurity",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,47 +234,77 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_round_2",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ed210e19c563",
+            "applicant_group": "round_2",
+            "round": "2027 年 9 月入学 · 第 2 轮（共 4 轮）",
+            "source_id": "src_c12_cimtc",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ed210e19c563",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（官网列分，新制换算另核）"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEIC",
+                "min_score": "750"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_c12_cimtc",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ed210e19c563",
+            "source_id": "src_bnlm_mapmapimt167",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ed210e19c563",
+            "source_id": "src_bnlm_mapmapimt167",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ed210e19c563",
+            "status": "required",
+            "description": "仅 IT/Cybersecurity 方向。M1 须本科或同等学历；最低 GPA 3.0 或同等水平，选拔审查既往课程大纲、成绩及推荐意见。",
+            "source_id": "src_c12_cimtc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ed210e19c563",
-          "verification_status": "needs_review"
+          "source_id": "src_c12_cimtc",
+          "verification_status": "needs_review",
+          "notes": "官网仅核实 2027 年 9 月入学第二轮截止，不代表最终截止。非英语母语者通常须交英语测试成绩。另接受 Cambridge，未列最低分。Free movers 申请总页说明，全英授课学士可免英语测试；评审还考察实践经历与职业计划。"
         },
         "fees": [],
-        "source_id": "src_ed210e19c563",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapmapimt167",
+        "verification_status": "needs_review",
+        "material_source_id": "src_c12_cimta",
+        "materials": [
+          "简历",
+          "动机信",
+          "大学成绩单",
+          "学士学位证复印件",
+          "英语测试成绩（适用时）",
+          "推荐信两封",
+          "课程大纲（网络安全方向选拔审查）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +759,7 @@
     "name": "MSc Nuclear Engineering",
     "degree": "MSc",
     "department": "Department of Energy",
-    "official_url": "https://www.imt-atlantique.fr/en/",
+    "official_url": "https://www.imt-atlantique.fr/en/study/masters/msc/ne-nepia",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,47 +768,77 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_nepia",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ed210e19c563",
-            "verification_status": "needs_review"
+            "applicant_group": "nepia",
+            "round": "NE/NEPIA 常规申请",
+            "source_id": "src_c12_cimtn",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ed210e19c563",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（官网列分，新制换算另核）"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEIC",
+                "min_score": "750"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_c12_cimtn",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ed210e19c563",
+            "source_id": "src_bnlm_mapmapimt165",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_ed210e19c563",
+            "source_id": "src_bnlm_mapmapimt165",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ed210e19c563",
+            "status": "required",
+            "description": "仅 NE/NEPIA 方向。M1 至少须有理学学士；M2 至少完成四年科学类大学课程（如四年制学士或硕士一年级）。核工程、物理、电气和机械工程背景优先。工作经历非硬性要求。",
+            "source_id": "src_c12_cimtn",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ed210e19c563",
-          "verification_status": "needs_review"
+          "source_id": "src_c12_cimtn",
+          "verification_status": "needs_review",
+          "notes": "2027 年 9 月 NE/NEPIA 入学须在 4 月 30 日前申请，无需法语。项目要求英语证书或其他证明。另接受 Cambridge，未列最低分。Free movers 申请总页说明，全英授课学士可免英语测试；评审还考察实践经历与职业计划。"
         },
         "fees": [],
-        "source_id": "src_ed210e19c563",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapmapimt165",
+        "verification_status": "needs_review",
+        "material_source_id": "src_c12_cimta",
+        "materials": [
+          "简历",
+          "动机信",
+          "大学成绩单",
+          "学士学位证复印件",
+          "英语测试成绩（适用时）",
+          "推荐信两封"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

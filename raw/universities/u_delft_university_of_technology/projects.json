@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Electrical Engineering, Mathematics and Computer Science",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/non-eu-efta-applicants-with-an-international-bachelor-degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,48 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：1 月 15 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnl27_ddoc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +67,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "非 EU/EFTA 且持国际本科学历：计算机科学或密切相关工程本科，核心科目成绩良好，按批次排名录取。",
+            "source_id": "src_bnl27_d_computer-science_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_computer-science_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_computer-science_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信",
+          "GRE General Test"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +127,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Faculty of Electrical Engineering, Mathematics and Computer Science",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/dsait/msc-data-science-and-artificial-intelligence-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,47 +136,77 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，23:59 CET",
+            "source_id": "src_cb9_cat14163",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，23:59 CEST",
+            "source_id": "src_cb9_cat14163",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 6.5；仅非荷兰学历，豁免另核）"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnl27_ddoc",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_mapmapdelft71",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "计算机或近似工程本科，计算机相关至少 120 EC，CGPA 至少 75%；指定六领域至少 100 EC：数学 15、软件 30（团队 15）、系统 10、基础 15、信息 15、研究 15。",
+            "source_id": "src_bnlx_xb_mapmapdelft71",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_mapmapdelft71",
+          "verification_status": "needs_review",
+          "notes": "官网专业：MSc Data Science and Artificial Intelligence Technology。官网先修条件未单独标年，申请 2027 秋前须核对。非荷兰学历校级一般 CGPA 至少 75%，学历国另有规定。Study in NL 的 2027 年 9 月入学表与 TU Delft 国际学历日历日期相符；分组按校方 EU/EFTA 口径。语言要求以校方为准。国际学历申请该项目须交 GRE General；校方列出竞争力参考分数为语文 154、数学 163、写作 4.0，本专业无正式最低线。材料按国际学历清单；EU/EFTA 公民如未申请奖学金且按时交齐其他材料，可至 7 月 1 日补交英语证明；其余须随申请提交（豁免除外）。"
         },
         "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapmapdelft71",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学士学位证或学校出具的在读证明（非英荷语须附合规翻译）",
+          "完整或最新官方成绩单及 CGPA 证明，含评分制同一 PDF；非英荷语须附合规翻译",
+          "英语证明（适用时）",
+          "英文动机信 1,000 至 1,500 词",
+          "英文简历至多 3 页",
+          "有效护照或合资格的欧洲身份证件；在荷居住者按需附居留许可",
+          "申请学校所列奖学金时另交一封英文或荷兰文推荐信",
+          "GRE General 成绩（考场或 Home Edition）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +220,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Faculty of Electrical Engineering, Mathematics and Computer Science",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/ee/msc-electrical-engineering/admission-and-application/non-eu-efta-applicants-with-an-international-bachelor-degree-1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +229,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：1 月 15 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +280,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "非 EU/EFTA 且持国际本科学历：电气工程或近似工程本科，按数学等关键科目的学分和成绩审核。",
+            "source_id": "src_bnl27_d_electrical-engineering_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_electrical-engineering_int",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_electrical-engineering_int",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +339,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Mechanical Engineering",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/me/msc-mechanical-engineering/admission-and-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +348,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +399,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "数学、数值方法和编程、固体力学与动力学、流体、热力与传热、材料、系统与控制基础。",
+            "source_id": "src_bnl27_d_mechanical-engineering_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_mechanical-engineering_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_mechanical-engineering_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +458,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Faculty of Civil Engineering and Geosciences",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/cie/msc-civil-engineering/admission-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +467,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +518,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "境外相关本科逐案评估，不提供国际学历桥梁课程。",
+            "source_id": "src_bnl27_d_civil-engineering_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_civil-engineering_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_civil-engineering_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +577,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Faculty of Applied Sciences",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/cheme/msc-chemical-engineering/admission-and-application/international-applicants",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +586,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +637,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "化学工程或同等本科，GPA 至少 75%，印度学历另有更严条件。",
+            "source_id": "src_bnl27_d_chemical-engineering_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_chemical-engineering_int",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_chemical-engineering_int",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +696,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Faculty of Mechanical Engineering",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/bme/msc-biomedical-engineering/admission-and-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +705,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +756,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "非荷兰本科仅限机械、电气、物理、应用物理或（生物）医学工程；须具数学、编程、力学、电子、信号与控制基础和工程设计经历。",
+            "source_id": "src_bnl27_d_biomedical-engineering_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_biomedical-engineering_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_biomedical-engineering_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +815,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Faculty of Applied Sciences",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/mse/msc-materials-science-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,47 +824,76 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，23:59 CEST",
+            "source_id": "src_cb9_cat826",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，23:59 CEST",
+            "source_id": "src_cb9_cat826",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 6.5；仅非荷兰学历，豁免另核）"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_d_materials_science_engineering",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_d_materials_science_engineering",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "国外相关本科含材料、化学、高分子、陶瓷、应用力学、冶金等，院系评审能力。",
+            "source_id": "src_bnlx_d_materials_science_engineering_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_d_materials_science_engineering_req",
+          "verification_status": "needs_review",
+          "notes": "官网专业：MSc Materials Science and Engineering。官网先修条件未单独标年，申请 2027 秋前须核对。非荷兰学历校级一般 CGPA 至少 75%，学历国另有规定。Study in NL 的 2027 年 9 月入学表与 TU Delft 国际学历日历日期相符；分组按校方 EU/EFTA 口径。语言要求以校方为准。材料按国际学历清单；EU/EFTA 公民如未申请奖学金且按时交齐其他材料，可至 7 月 1 日补交英语证明；其余须随申请提交（豁免除外）。"
         },
         "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_d_materials_science_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学士学位证或学校出具的在读证明（非英荷语须附合规翻译）",
+          "完整或最新官方成绩单及 CGPA 证明，含评分制同一 PDF；非英荷语须附合规翻译",
+          "英语证明（适用时）",
+          "英文动机信 1,000 至 1,500 词",
+          "英文简历至多 3 页",
+          "有效护照或合资格的欧洲身份证件；在荷居住者按需附居留许可",
+          "申请学校所列奖学金时另交一封英文或荷兰文推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +907,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "Faculty of Architecture and the Built Environment",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,47 +916,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu_efta",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu_efta",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-15",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 6.5；仅非荷兰学历，豁免另核）"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_mapmapdelft101",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_mapmapdelft101",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "仅非荷兰学历：须提交一份数字作品集与反思，展示相关专业训练及经验。",
+            "source_id": "src_bnlx_xb_arch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_arch",
+          "verification_status": "needs_review",
+          "notes": "官网专业：MSc Architecture, Urbanism and Building Sciences 的 Architecture 方向。仅适用建筑学院所列方向及常规国际申请，奖学金另核。非荷兰学历校级一般 CGPA 至少 75%，学历国另有规定。材料按国际学历清单；EU/EFTA 公民如未申请奖学金且按时交齐其他材料，可至 7 月 1 日补交英语证明；其余须随申请提交（豁免除外）。"
         },
         "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapmapdelft101",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学士学位证或学校出具的在读证明（非英荷语须附合规翻译）",
+          "完整或最新官方成绩单及 CGPA 证明，含评分制同一 PDF；非英荷语须附合规翻译",
+          "英语证明（适用时）",
+          "英文动机信 1,000 至 1,500 词",
+          "英文简历至多 3 页",
+          "有效护照或合资格的欧洲身份证件；在荷居住者按需附居留许可",
+          "申请学校所列奖学金时另交一封英文或荷兰文推荐信",
+          "本方向规定的电子作品集"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +1022,7 @@
     "name": "MSc Urbanism",
     "degree": "MSc",
     "department": "Faculty of Architecture and the Built Environment",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,47 +1031,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu_efta",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu_efta",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-15",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，官网 23:59 CEST",
+            "source_id": "src_bnlx_xb_arch",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 6.5；仅非荷兰学历，豁免另核）"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_mapmapdelft122",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_bnlm_mapmapdelft122",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "仅非荷兰学历：须提交一份数字作品集与反思，展示相关专业训练及经验。",
+            "source_id": "src_bnlx_xb_arch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_arch",
+          "verification_status": "needs_review",
+          "notes": "官网专业：MSc Architecture, Urbanism and Building Sciences 的 Urbanism 方向。仅适用建筑学院所列方向及常规国际申请，奖学金另核。非荷兰学历校级一般 CGPA 至少 75%，学历国另有规定。材料按国际学历清单；EU/EFTA 公民如未申请奖学金且按时交齐其他材料，可至 7 月 1 日补交英语证明；其余须随申请提交（豁免除外）。"
         },
         "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapmapdelft122",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学士学位证或学校出具的在读证明（非英荷语须附合规翻译）",
+          "完整或最新官方成绩单及 CGPA 证明，含评分制同一 PDF；非英荷语须附合规翻译",
+          "英语证明（适用时）",
+          "英文动机信 1,000 至 1,500 词",
+          "英文简历至多 3 页",
+          "有效护照或合资格的欧洲身份证件；在荷居住者按需附居留许可",
+          "申请学校所列奖学金时另交一封英文或荷兰文推荐信",
+          "本方向规定的电子作品集"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1200,7 @@
     "name": "MSc Applied Mathematics",
     "degree": "MSc",
     "department": "Faculty of Electrical Engineering, Mathematics and Computer Science",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/am/msc-applied-mathematics/admission-and-application/non-eu-efta-applicants-with-an-international-bachelor-degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,21 +1209,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：1 月 15 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +1260,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "非 EU/EFTA 且持国际本科学历：数学、应用数学或近似专业本科；须满足官网列出的分析等核心课背景及成绩。",
+            "source_id": "src_bnl27_d_applied-mathematics_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_applied-mathematics_int",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_applied-mathematics_int",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1319,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "Faculty of Aerospace Engineering",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/ae/msc-aerospace-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,27 +1328,48 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：1 月 15 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "min_score": "语文 154、数学 163、写作 4.0",
+            "source_id": "src_bnl27_ddoc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -802,17 +1379,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "国际学历适用校级条件，另须 GRE，详见材料页；专业方向的选拔条件另核。",
+            "source_id": "src_bnl27_d_aerospace-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_aerospace-engineering",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_aerospace-engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信",
+          "GRE General Test"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1439,7 @@
     "name": "MSc Strategic Product Design",
     "degree": "MSc",
     "department": "Faculty of Industrial Design Engineering",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/spd/msc-strategic-product-design/admission-application-finances",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1448,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：1 月 15 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1499,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "设计或相关学历；兼顾人、技术和商业的设计能力，须交作品集。",
+            "source_id": "src_bnl27_d_strategic-product-design_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_strategic-product-design_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_strategic-product-design_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信",
+          "数字作品集"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1622,7 @@
     "name": "MSc Transport, Infrastructure and Logistics",
     "degree": "MSc",
     "department": "Faculty of Civil Engineering and Geosciences",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/til/msc-transport-infrastructure-and-logistics/admission-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,21 +1631,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,17 +1682,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "国际本科按校方通用条件申请，由遴选委员会逐案评估。",
+            "source_id": "src_bnl27_d_transport-infrastructure-and-logistics_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_transport-infrastructure-and-logistics_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_transport-infrastructure-and-logistics_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1741,7 @@
     "name": "MSc Applied Earth Sciences",
     "degree": "MSc",
     "department": "Faculty of Civil Engineering and Geosciences",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/ect/msc-earth-climate-and-technology/admission-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,47 +1750,84 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "非荷兰学士且非 EU/EFTA，23:59 CEST",
+            "source_id": "src_cb9_cat815",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "非荷兰学士且 EU/EFTA，23:59 CEST",
+            "source_id": "src_cb9_cat815",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              },
+              {
+                "name": "Cambridge C1 Advanced / C2 Proficiency",
+                "min_score": "185"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_dbx_dema",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_f92208332f96",
+            "source_id": "src_dbx_dema",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "境外学历：持有或正在攻读物理科学、工程等相关学士，须有地球科学、数学、物理及编程基础。委员会逐案评估文凭、成绩、动机信和相关工作经历。",
+            "source_id": "src_dbx_dema",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_dbx_dema",
+          "verification_status": "needs_review",
+          "notes": "原 Applied Earth Sciences 已更名为 Earth, Climate and Technology（MSc）。国际学历通常要求相当于荷兰研究型大学学士，申请时 CGPA 至少达满分 75%，不得四舍五入，另有国别规定的从其规定。英语成绩须在提交时两年内，部分申请人可豁免。荷兰 WO 学历按专业直录或补修，HBO 学历须读一年衔接课程。项目页仅列国际学历 4 月 1 日、荷兰学历 8 月 31 日，未标适用年份。Study in NL 的 2027 年 9 月入学表与 TU Delft 国际学历日历日期相符；分组按校方 EU/EFTA 口径。语言要求以校方为准。"
         },
         "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "source_id": "src_dbx_dema",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_source_id": "src_bnl27_ddoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1841,7 @@
     "name": "MSc Life Science and Technology",
     "degree": "MSc",
     "department": "Faculty of Applied Sciences",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/lst/msc-life-science-and-technology/admission-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1850,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_efta",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f92208332f96",
+            "applicant_group": "non_eu_efta",
+            "round": "国际学历且非 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_efta",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eu_efta",
+            "round": "国际学历且属 EU/EFTA：4 月 1 日；校级表未标年份，须复核",
+            "source_id": "src_bnl27_dtime",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f92208332f96",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 ≥6.5，接受 UKVI Academic）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 100（单项 ≥22）；新版 5（单项 ≥4.5）。须单次达标。"
+              }
+            ],
+            "source_id": "src_bnl27_dreq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1901,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "生化工程、生物化学、生物技术、化工、化学、分子生物学或同等学历。",
+            "source_id": "src_bnl27_d_life-science-and-technology_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_life-science-and-technology_req",
+          "verification_status": "needs_review",
+          "notes": "国际学历校级条件：相关研究型大学同等本科，CGPA 通常须达到满分 75%，以学历国专门要求为准，不得四舍五入。英语证明申请时不超过两年，部分国籍或学位国可豁免。"
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_institutional",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "institutional",
+            "condition": "2027/28 新生标准硕士院校费率；不适用于法定费率及过渡政策学生。",
+            "amount": "26479",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_life-science-and-technology_req",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ddoc",
+        "materials": [
+          "学位或在读证明",
+          "成绩单、均分及评分制说明",
+          "英语证明（适用时）",
+          "动机信",
+          "简历",
+          "身份证明",
+          "必要时附翻译；申请指定奖学金另交推荐信"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +2023,7 @@
     "name": "MSc Technical Medicine",
     "degree": "MSc",
     "department": "TU/e and Erasmus MC joint",
-    "official_url": "https://www.tudelft.nl/en/",
+    "official_url": "https://www.tudelft.nl/en/education/programmes/masters/tm/msc-technical-medicine/admission-and-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,10 +2036,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_f92208332f96",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
@@ -1243,16 +2063,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f92208332f96",
+            "status": "required",
+            "description": "荷兰大学临床技术本科，须掌握荷兰语及英语，临床训练使用荷兰语。",
+            "source_id": "src_bnl27_d_technical-medicine_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f92208332f96",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_d_technical-medicine_req",
+          "verification_status": "needs_review",
+          "notes": ""
         },
-        "fees": [],
-        "source_id": "src_f92208332f96",
+        "fees": [
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 法定学费，限符合条件的荷兰、EU/EEA、瑞士、苏里南籍或持合格居留者，第二学位另计。",
+            "amount": "2771",
+            "source_id": "src_bnl27_delf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_d_technical-medicine_req",
         "verification_status": "needs_review"
       }
     ],

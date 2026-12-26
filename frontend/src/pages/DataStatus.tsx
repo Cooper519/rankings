@@ -3,7 +3,7 @@ import { Database, ExternalLink, Search } from 'lucide-react'
 import type { CaptureSchool, CaptureStatus } from '../types'
 import { useData } from '../hooks/useData'
 import { useDrawer } from '../store/drawer'
-import Reveal from '../components/Reveal'
+import { fold, matches } from '../data/search'
 
 type StatusFilter = 'all' | CaptureStatus
 
@@ -15,7 +15,7 @@ const STATUS_META: Record<CaptureStatus, { label: string; note: string; classNam
   'needs-review': { label: '待核验 / 未抓取', note: '身份核验未完成或尚未进入 raw 抓取', className: 'review' },
   pending: { label: '未开始', note: '没有本地抓取证据', className: 'pending' },
 }
-const SOURCE_LABEL: Record<string, string> = { qs: 'QS', the: 'THE', arwu: 'ARWU', usnews: 'USN' }
+const SOURCE_LABEL: Record<string, string> = { qs: 'QS', the: 'THE', arwu: 'ARWU', usnews: 'U.S. News', csrankings:'CS Rankings' }
 const FIELD_LABEL: Record<string, string> = {
   requirements: '要求',
   deadline: '截止',
@@ -39,7 +39,8 @@ function rankLabel(school: CaptureSchool): string {
 }
 
 export default function DataStatus() {
-  const { captureReport, dataManifest, ready } = useData()
+  const { captureReport, dataManifest, uniquePrograms, feature2Summary, schoolSearch } = useData()
+  const { quality } = dataManifest
   const { open } = useDrawer()
   const [filter, setFilter] = useState<StatusFilter>('all')
   const [query, setQuery] = useState('')
@@ -52,20 +53,20 @@ export default function DataStatus() {
     [captureReport.schools],
   )
   const filtered = useMemo(() => {
-    const needle = query.trim().toLocaleLowerCase()
+    const needle = fold(query)
     return captureReport.schools
       .filter((school) => {
         if (filter !== 'all' && school.captureStatus !== filter) return false
         if (hideMainlandChina && school.mainlandChina) return false
         if (country && school.country !== country) return false
-        if (needle && !`${school.name} ${school.country}`.toLocaleLowerCase().includes(needle)) return false
+        if (needle && !matches(fold(school.name+' '+school.country)+' '+(schoolSearch[school.canonicalId] || ''),needle)) return false
         return true
       })
       .sort((a, b) => {
         const statusDelta = STATUS_ORDER.indexOf(a.captureStatus) - STATUS_ORDER.indexOf(b.captureStatus)
         return statusDelta || a.name.localeCompare(b.name)
       })
-  }, [captureReport.schools, country, filter, hideMainlandChina, query])
+  }, [captureReport.schools, country, filter, hideMainlandChina, query, schoolSearch])
 
   const summary = captureReport.summary
   const reviewCount = summary.statusCounts['needs-review'] || 0
@@ -74,53 +75,42 @@ export default function DataStatus() {
   return (
     <div className="wrap data-status-page">
       <section className="data-status-intro">
-        <Reveal>
-          <div className="eyebrow" style={{ marginBottom: 22 }}>06 / 数据状态 · 离线快照</div>
-          <h1>先看证据,<br /><em>再看覆盖。</em></h1>
-          <p>
-            四大榜单前 500 去重后的 {ready ? summary.schools.toLocaleString() : '-'} 所学校。状态来自本地 raw manifest 与项目证据，官方目录 URL 不会被当作申请要求完成。
-            中国大陆学校保留历史本地记录，但不会进入新的学校网站访问队列。
-          </p>
-        </Reveal>
-        <Reveal delay={0.06}>
-          <div className="capture-stats">
-            {STATUS_ORDER.map((status) => (
-              <button
-                key={status}
-                className={`capture-stat${filter === status ? ' active' : ''}`}
-                data-cursor
-                onClick={() => { setFilter(filter === status ? 'all' : status); setLimit(80) }}
-              >
-                <span>{STATUS_META[status].label}</span>
-                <b className="num">{summary.statusCounts[status] || 0}</b>
-              </button>
-            ))}
-          </div>
-        </Reveal>
+        <div>
+          <h1>数据状态</h1>
+          <p>当前周期共 {quality.currentPrograms.toLocaleString()} 条项目记录，折叠重复的空目录项后展示 {uniquePrograms.length.toLocaleString()} 个，其中 {uniquePrograms.filter(p => p.verified).length} 个已人工核验。</p>
+          {!!quality.excludedPrograms && <p>已隔离 {quality.excludedPrograms} 条非硕士或非项目页面记录，不参与申请提醒。</p>}
+          <h2>榜单更新</h2>
+          <div className="refresh-list">{Object.entries(dataManifest.rankingRefresh?.sources || {}).map(([key,state]) =>
+            <div key={key}>
+              <b>{SOURCE_LABEL[key] || key}</b><time dateTime={state.checkedAt}>{state.checkedAt.slice(0,10)}</time>
+              {state.fallback ? <details><summary>沿用上次有效版本</summary>{state.reason}</details>
+                : <span>{state.status === 'candidate' ? '新版待核对，仍显示原版' : '与现有快照一致'}</span>}
+            </div>
+          )}</div>
+        </div>
       </section>
 
       <section className="data-status-section capture-contract">
-        <Reveal>
+        <div>
           <div className="sec-head" style={{ marginBottom: 22 }}>
             <div className="l">
-              <span className="no">00 / 标准化主库</span>
-              <h2>SQLite <em>真实覆盖</em></h2>
+              <h2>当前周期的申请信息</h2>
             </div>
             <p className="note">
-              数据源 {dataManifest.sourceOfTruth || '-'} · 版本 {dataManifest.corpusHash ? dataManifest.corpusHash.slice(0, 12) : '-'} · 更新 {dataManifest.dataTimestamp ? dataManifest.dataTimestamp.slice(0, 10) : '-'}
+              按去重前的项目记录统计 · 更新于 {dataManifest.dataTimestamp.slice(0,10)}
             </p>
           </div>
-        </Reveal>
+        </div>
         <div className="contract-grid">
           <div>
-            <span>标准化项目</span>
-            <b className="num">{dataManifest.counts.projects.toLocaleString()}</b>
+            <span>当前项目</span>
+            <b className="num">{quality.currentPrograms.toLocaleString()}</b>
             <small>{dataManifest.counts.data_packages.toLocaleString()} 个院校包</small>
           </div>
           <div>
             <span>有截止日期</span>
             <b className="num">{dataManifest.quality.programsWithDeadline.toLocaleString()}</b>
-            <small>未知 timeline {dataManifest.quality.unknownTimelinePercent}%</small>
+            <small>投递日或明确区间终点</small>
           </div>
           <div>
             <span>有结构化要求</span>
@@ -128,35 +118,54 @@ export default function DataStatus() {
             <small>缺失不解释为无要求</small>
           </div>
           <div>
+            <span>有材料清单</span>
+            <b className="num">{quality.programsWithMaterials.toLocaleString()}</b>
+            <small>按项目勾选进度</small>
+          </div>
+          <div>
+            <span>有明确费用</span>
+            <b className="num">{quality.programsWithFeeAmount.toLocaleString()}</b>
+            <small>至少一项已知金额</small>
+          </div>
+          <div>
             <span>待治理问题</span>
             <b className="num">{dataManifest.counts.validation_issues.toLocaleString()}</b>
             <small>{dataManifest.quality.issuesBySeverity.error || 0} 错误 · {dataManifest.quality.issuesBySeverity.warning || 0} 警告</small>
           </div>
         </div>
+        <p className="subtle">主库 {dataManifest.sourceOfTruth} · 版本 {dataManifest.corpusHash.slice(0,12)} · 全库时间记录中 {quality.unknownTimelinePercent}% 日期未知</p>
       </section>
 
       <section className="data-status-section">
-        <Reveal>
+        <div>
           <div className="sec-head" style={{ marginBottom: 28 }}>
             <div className="l">
-              <span className="no">01 / 学校队列</span>
-              <h2>逐所核对<em>当前状态</em></h2>
+              <h2>历史采集明细 · {captureReport.generatedAt.slice(0,10)}</h2>
             </div>
-            <p className="note">已抓取 {summary.rawProgramCaptured.toLocaleString()} / {summary.rawProgramCandidates.toLocaleString()} 个 raw 项目候选。当前页面不启动网络请求。</p>
+            <p className="note">四榜前 500 去重后共 {summary.schools.toLocaleString()} 所院校。已抓取 {summary.rawProgramCaptured.toLocaleString()} / {summary.rawProgramCandidates.toLocaleString()} 个候选页面。</p>
           </div>
-        </Reveal>
+        </div>
 
-        <Reveal delay={0.04}>
+        <p className="subtle">当时的目录审计覆盖 {feature2Summary.schools} 所学校，其中 {feature2Summary.coveredSchools} 所找到了官方入口。找到入口不代表项目已核验。</p>
+        <div className="capture-stats">
+          {STATUS_ORDER.map(status => (
+            <button key={status} className={`capture-stat${filter === status ? ' active' : ''}`} aria-pressed={filter === status}
+              onClick={() => {setFilter(filter === status ? 'all' : status); setLimit(80)}}>
+              <span>{STATUS_META[status].label}</span><b className="num">{summary.statusCounts[status] || 0}</b>
+            </button>
+          ))}
+        </div>
+        <div>
           <div className="toolbar">
             <div className="data-search">
               <Search size={14} />
-              <input className="field" placeholder="搜索学校 / 国家" value={query} onChange={(event) => { setQuery(event.target.value); setLimit(80) }} />
+              <input className="field" aria-label="搜索历史采集院校" placeholder="搜索学校 / 国家" value={query} onChange={(event) => { setQuery(event.target.value); setLimit(80) }} />
             </div>
-            <select className="field" value={filter} onChange={(event) => { setFilter(event.target.value as StatusFilter); setLimit(80) }}>
+            <select className="field" aria-label="采集状态" value={filter} onChange={(event) => { setFilter(event.target.value as StatusFilter); setLimit(80) }}>
               <option value="all">全部状态</option>
               {STATUS_ORDER.map((status) => <option key={status} value={status}>{STATUS_META[status].label}</option>)}
             </select>
-            <select className="field" value={country} onChange={(event) => { setCountry(event.target.value); setLimit(80) }}>
+            <select className="field" aria-label="采集国家和地区" value={country} onChange={(event) => { setCountry(event.target.value); setLimit(80) }}>
               <option value="">全部国家</option>
               {countries.map((value) => <option key={value} value={value}>{value}</option>)}
             </select>
@@ -164,17 +173,18 @@ export default function DataStatus() {
               <Database size={13} /> {hideMainlandChina ? '已隐藏中国大陆' : '显示中国大陆'}
             </button>
           </div>
-        </Reveal>
+        </div>
 
         <div className="capture-list">
           {visible.map((school, idx) => {
             const meta = STATUS_META[school.captureStatus]
             const sourceCoverage = school.engineeringAudit.coverage
+            const available = !!schoolSearch[school.canonicalId]
             return (
-              <article className="capture-row" key={`${school.canonicalId}-${idx}`} data-cursor onClick={() => open(school.canonicalId)}>
+              <article className="capture-row" key={`${school.canonicalId}-${idx}`} onClick={available ? () => open(school.canonicalId) : undefined}>
                 <div className="capture-main">
                   <div className="capture-title-line">
-                    <h3>{school.name}</h3>
+                    <h3>{available ? <button>{school.name}</button> : school.name+'（仅历史记录）'}</h3>
                     <span className={`capture-badge ${meta.className}`}>{meta.label}</span>
                     {school.mainlandChina && <span className="capture-badge policy">中国大陆跳过新访问</span>}
                   </div>
@@ -200,7 +210,7 @@ export default function DataStatus() {
                     </span>
                   ))}
                 </div>
-                <ExternalLink size={14} className="capture-open" aria-hidden="true" />
+                {available && <ExternalLink size={14} className="capture-open" aria-hidden="true" />}
               </article>
             )
           })}
@@ -216,15 +226,14 @@ export default function DataStatus() {
       </section>
 
       <section className="data-status-section capture-contract">
-        <Reveal>
+        <div>
           <div className="sec-head" style={{ marginBottom: 22 }}>
             <div className="l">
-              <span className="no">02 / 字段契约</span>
-              <h2>申请证据<em>仍需校对</em></h2>
+              <h2>历史申请证据覆盖率</h2>
             </div>
             <p className="note">工程/CS 项目审计只统计有项目 raw 的记录；空白字段是待补证据，不是“无要求”。</p>
           </div>
-        </Reveal>
+        </div>
         <div className="contract-grid">
           {Object.entries(summary.applicationAudit?.coverage || {}).map(([key, value]) => (
             <div key={key}>

@@ -70,7 +70,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Computing and Informatics",
-    "official_url": "https://www.uonbi.ac.ke/",
+    "official_url": "https://application.uonbi.ac.ke/index.php/CourseApplication/viewdetailslogin?deg_code=SCS61",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +83,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e5a8bdaf8992",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -109,21 +110,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e5a8bdaf8992",
+            "status": "required",
+            "description": "校级境外学历认定：持肯尼亚境外院校文凭或学位者，须由肯尼亚大学教育委员会（CUE）认定学历等值并将结果上传招生系统。非 KCSE 中学证书须经 KNEC 认定，IGCSE、GCE 和乌干达 O/A Level 除外。",
+            "source_id": "src_catalog27_africa_1_keinst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e5a8bdaf8992",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_rtkenhome",
+          "verification_status": "needs_review",
+          "notes": "招生门户专业代码 SCS61。校方尚未上传专业录取条件，已列申请材料。2027 年 9 月批次（SCS61）门户标示的申请截止日 2027-09-26 晚于报到日 2027-08-30，时间冲突。请提前向院系确认，不按该日安排投递。招生门户所附 2023 年 3 月版申请手册要求上传 PDF 材料并付费，未成功付费不算提交。境外学历认定为校级手续，2027 年专业录取条件另行确认。"
         },
         "fees": [],
-        "source_id": "src_e5a8bdaf8992",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_rtkenscs61",
+        "verification_status": "needs_review",
+        "materials": [
+          "KCSE 或 O-level 证书",
+          "经认证的本科学位证及成绩单副本",
+          "KNEC 成绩为 C plain 或 C- 者另交经认证的 KNEC 文凭副本"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_rtkenscs61"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_university_of_nairobi_main_medicine",
@@ -196,7 +205,7 @@
     "name": "MSc Nursing",
     "degree": "MSc",
     "department": "School of Nursing Sciences",
-    "official_url": "https://www.uonbi.ac.ke/",
+    "official_url": "https://application.uonbi.ac.ke/index.php/CourseApplication/viewdetailslogin?deg_code=HNS6",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,10 +218,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e5a8bdaf8992",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_ke_50",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -235,17 +245,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e5a8bdaf8992",
+            "status": "required",
+            "description": "校级境外学历认定：持肯尼亚境外院校文凭或学位者，须由肯尼亚大学教育委员会（CUE）认定学历等值并将结果上传招生系统。非 KCSE 中学证书须经 KNEC 认定，IGCSE、GCE 和乌干达 O/A Level 除外。",
+            "source_id": "src_catalog27_africa_1_keinst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e5a8bdaf8992",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_rtkenhome",
+          "verification_status": "needs_review",
+          "notes": "校方招生系统现行材料清单，2027 秋季适用情况待确认。2027 年 9 月批次（HNS6）门户标示的申请截止日 2027-09-26 晚于报到日 2027-08-30，时间冲突。请提前向院系确认，不按该日安排投递。招生门户所附 2023 年 3 月版申请手册要求上传 PDF 材料并付费，未成功付费不算提交。境外学历认定为校级手续，2027 年专业录取条件另行确认。"
         },
         "fees": [],
-        "source_id": "src_e5a8bdaf8992",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_ke_50",
+        "verification_status": "needs_review",
+        "materials": [
+          "KCSE/O-level certificate",
+          "Certified copies of undergraduate degree certificate and transcripts",
+          "KNEC C plain applicants to attach certified copy of diploma from KNEC in addition to i and ii.",
+          "KNEC C- applicants to attach certified copy of diploma from KNEC in addition to i and ii."
+        ],
+        "material_source_id": "src_ukmap_ke_50",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +404,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "School of Law",
-    "official_url": "https://www.uonbi.ac.ke/",
+    "official_url": "https://application.uonbi.ac.ke/index.php/CourseApplication/viewdetailslogin?deg_code=GPR6",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,10 +417,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e5a8bdaf8992",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_ke_61",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -424,17 +444,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e5a8bdaf8992",
+            "status": "required",
+            "description": "校级境外学历认定：持肯尼亚境外院校文凭或学位者，须由肯尼亚大学教育委员会（CUE）认定学历等值并将结果上传招生系统。非 KCSE 中学证书须经 KNEC 认定，IGCSE、GCE 和乌干达 O/A Level 除外。",
+            "source_id": "src_catalog27_africa_1_keinst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e5a8bdaf8992",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_rtkenhome",
+          "verification_status": "needs_review",
+          "notes": "校方招生系统现行材料清单，2027 秋季适用情况待确认。2027 年 9 月批次（GPR6）门户标示的申请截止日 2027-09-26 晚于报到日 2027-08-30，时间冲突。请提前向院系确认，不按该日安排投递。招生门户所附 2023 年 3 月版申请手册要求上传 PDF 材料并付费，未成功付费不算提交。境外学历认定为校级手续，2027 年专业录取条件另行确认。"
         },
         "fees": [],
-        "source_id": "src_e5a8bdaf8992",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_ke_61",
+        "verification_status": "needs_review",
+        "materials": [
+          "KCSE/O-level certificate",
+          "Certified copies of undergraduate degree certificate and transcripts",
+          "KNEC C plain applicants to attach certified copy of diploma from KNEC in addition to i and ii.",
+          "KNEC C- applicants to attach certified copy of diploma from KNEC in addition to i and ii."
+        ],
+        "material_source_id": "src_ukmap_ke_61",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +477,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "School of Business",
-    "official_url": "https://www.uonbi.ac.ke/",
+    "official_url": "https://application.uonbi.ac.ke/index.php/CourseApplication/viewdetailslogin?deg_code=D61",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,10 +490,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e5a8bdaf8992",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_ke_30",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -487,17 +517,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e5a8bdaf8992",
+            "status": "required",
+            "description": "Holders of at least Upper Second Class Honours degree. Holders of Lower Second Class Honours degree with at least two years of work experience after graduation. Holders of qualifications deemed to be equivalent to any of the above.",
+            "source_id": "src_ukmap_ke_30",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e5a8bdaf8992",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_ke_30",
+          "verification_status": "needs_review",
+          "notes": "校方招生系统现行材料清单，2027 秋季适用情况待确认。官网现行项目条件，2027 年秋季适用情况待确认。"
         },
         "fees": [],
-        "source_id": "src_e5a8bdaf8992",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_ke_30",
+        "verification_status": "needs_review",
+        "materials": [
+          "KCSE/O-level certificate",
+          "Certified copies of undergraduate degree certificate and transcripts",
+          "KNEC C plain applicants to attach certified copy of diploma from KNEC in addition to i and ii.",
+          "KNEC C- applicants to attach certified copy of diploma from KNEC in addition to i and ii."
+        ],
+        "material_source_id": "src_ukmap_ke_30",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +550,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "School of Economics",
-    "official_url": "https://www.uonbi.ac.ke/",
+    "official_url": "https://application.uonbi.ac.ke/index.php/CourseApplication/viewdetailslogin?deg_code=CEC62",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -524,10 +563,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e5a8bdaf8992",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -550,21 +590,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e5a8bdaf8992",
+            "status": "required",
+            "description": "校级境外学历认定：持肯尼亚境外院校文凭或学位者，须由肯尼亚大学教育委员会（CUE）认定学历等值并将结果上传招生系统。非 KCSE 中学证书须经 KNEC 认定，IGCSE、GCE 和乌干达 O/A Level 除外。",
+            "source_id": "src_catalog27_africa_1_keinst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e5a8bdaf8992",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_rtkenhome",
+          "verification_status": "needs_review",
+          "notes": "招生门户专业代码 CEC62。校方尚未上传专业录取条件，已列申请材料。2027 年 9 月批次（CEC62）门户标示的申请截止日 2027-10-24 晚于报到日 2027-08-30，时间冲突。请提前向院系确认，不按该日安排投递。招生门户所附 2023 年 3 月版申请手册要求上传 PDF 材料并付费，未成功付费不算提交。境外学历认定为校级手续，2027 年专业录取条件另行确认。"
         },
         "fees": [],
-        "source_id": "src_e5a8bdaf8992",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_rtkencec62",
+        "verification_status": "needs_review",
+        "materials": [
+          "KCSE 或 O-level 证书",
+          "经认证的本科学位证及成绩单副本",
+          "KNEC 成绩为 C plain 或 C- 者另交经认证的 KNEC 文凭副本"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_rtkencec62"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_university_of_nairobi_main_education",
@@ -574,7 +622,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "School of Education",
-    "official_url": "https://www.uonbi.ac.ke/",
+    "official_url": "https://application.uonbi.ac.ke/index.php/CourseApplication/viewdetailslogin?deg_code=E6",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,10 +635,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e5a8bdaf8992",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_ke_60",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -613,17 +662,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e5a8bdaf8992",
+            "status": "required",
+            "description": "校级境外学历认定：持肯尼亚境外院校文凭或学位者，须由肯尼亚大学教育委员会（CUE）认定学历等值并将结果上传招生系统。非 KCSE 中学证书须经 KNEC 认定，IGCSE、GCE 和乌干达 O/A Level 除外。",
+            "source_id": "src_catalog27_africa_1_keinst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e5a8bdaf8992",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_rtkenhome",
+          "verification_status": "needs_review",
+          "notes": "校方招生系统现行材料清单，2027 秋季适用情况待确认。2027 年 9 月批次（E6）门户标示的申请截止日 2027-09-26 晚于报到日 2027-08-30，时间冲突。请提前向院系确认，不按该日安排投递。招生门户所附 2023 年 3 月版申请手册要求上传 PDF 材料并付费，未成功付费不算提交。境外学历认定为校级手续，2027 年专业录取条件另行确认。"
         },
         "fees": [],
-        "source_id": "src_e5a8bdaf8992",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_ke_60",
+        "verification_status": "needs_review",
+        "materials": [
+          "KCSE/O-level certificate",
+          "Certified copies of undergraduate degree certificate and transcripts",
+          "KNEC C plain applicants to attach certified copy of diploma from KNEC in addition to i and ii.",
+          "KNEC C- applicants to attach certified copy of diploma from KNEC in addition to i and ii."
+        ],
+        "material_source_id": "src_ukmap_ke_60",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

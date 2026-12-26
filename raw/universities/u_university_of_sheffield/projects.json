@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/computer-science-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_computer-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +74,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a non-computing subject.",
+            "source_id": "src_27_uk_sheffield_computer-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_computer-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_computer-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +107,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +116,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_data-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +174,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in any subject.",
+            "source_id": "src_27_uk_sheffield_data-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_data-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_data-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +207,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +216,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_artificial-intelligence",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +274,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in any subject with relevant modules. We may also consider Economics, Mathematics or Physics-based degrees with at least one Mathematics module and one programming module (eg Python, Java, C++ or MATLAB).",
+            "source_id": "src_27_uk_sheffield_artificial-intelligence",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_artificial-intelligence",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_artificial-intelligence",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +307,7 @@
     "name": "MSc Electrical and Electronic Engineering",
     "degree": "MSc",
     "department": "Department of Electronic and Electrical Engineering",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/electronic-and-electrical-engineering-msceng",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +316,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ukd_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6827df78baca",
+            "applicant_group": "all",
+            "round": "校级标准开放日",
+            "source_id": "src_ukremap_shddl",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-26",
+            "date_end": null,
+            "applicant_group": "需英国留学签证者",
+            "round": "校级标准",
+            "source_id": "src_ukremap_shddl",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "总截止 17:00 英国夏令时，需签证者适用更早期限",
+            "source_id": "src_ukremap_shddl",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_dr317",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,16 +374,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject with relevant modules. Subject requirements We accept degrees in the following subject areas: Computer Science Electronic and/or Electrical Engineering Mechanical Physics Robotics Systems Telecommunications You should have studied at least one Mathematics module and one module from the following areas: Analogue Circuits Analogue Electronic Technology Communications Electronics Digital Circuits Digital Electronic Technologies Digital Signal Processing Electromagnetics Optoelectronics Principles of Communications Semiconductors Signals and Systems We may also consider other related modules",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_dr317"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_dr317",
+          "verification_status": "needs_review",
+          "notes": "校方正式名称为 Electronic and Electrical Engineering MSc(Eng)，与原院系一致。日期为 2027 年 9 月校级标准，若项目或录取信指定不同时间以其为准。 IELTS 6.5 (with 6 in each component) or University equivalent"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
+        "source_id": "src_ukremap_dr317",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +525,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/aerospace-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +534,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_aerospace-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +592,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject with relevant modules. Subject requirements We accept degrees in the following subject areas: Aerospace Engineering Electronic and/or Electrical Engineering Mechanical Engineering We may also consider degrees in related engineering fields. Module requirements You should have studied at least one Mathematics-related module and one module from the following areas: Circuits Dynamics Heat Transfer Mechanics Mechatronics",
+            "source_id": "src_27_uk_sheffield_aerospace-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_aerospace-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_aerospace-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +688,7 @@
     "name": "MSc Materials Science and Engineering",
     "degree": "MSc",
     "department": "Department of Materials Science and Engineering",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/materials-science-and-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +697,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_materials-science-and-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +755,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject with relevant modules. Subject requirements We accept degrees in the following subject areas: Aerospace Engineering Biochemistry Bioengineering / Biomedical Engineering Biology Biomedicine / Bioscience Chemical Engineering Chemistry Civil Engineering General Engineering Materials Engineering / Materials Processing / Materials Science Mechanical Engineering Metals / Metallics / Metallurgy New Energy Materials and Devices Physics Polymers We may also consider other science or engineering subjects. Module requirements You should have studied at least one Mathematics module from the following list Calculus Linear Algebra Mathematics (or any other module with Mathematics in the title)",
+            "source_id": "src_27_uk_sheffield_materials-science-and-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_materials-science-and-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_materials-science-and-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +788,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/biomedical-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,21 +797,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_biomedical-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +855,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:2 undergraduate honours degree in a relevant subject with relevant modules. Subject requirements We accept degrees in the following subject areas: Astronomy Bioengineering Biomedical Engineering Chemistry Control Engineering Earth Sciences Electrical Engineering General Engineering Geology Materials Science and Engineering Mathematics Mechanical Engineering Meteorology New Energy Materials and Devices Physics Polymers Statistics Module requirements You should have studied at least one module from each of the two areas below: Area 1 Any module containing the word ‘Maths’ or ‘Mathematics’ Calculus Differential Equations Linear Algebra Area 2 Biomechanics Engineering Mechanics Fluid Mechanics Physics Structural Mechanics",
+            "source_id": "src_27_uk_sheffield_biomedical-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_biomedical-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_biomedical-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +888,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/physics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +897,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_physics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +955,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in Physics or any degree where Physics is a named component, with relevant modules. Module requirements You should have studied at least four modules from the following list: Dynamics Electromagnetism Mechanics Physics Quantum Mechanics Relativity",
+            "source_id": "src_27_uk_sheffield_physics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_physics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_physics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +988,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/chemistry-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,21 +997,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_chemistry",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +1055,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject. Subject requirements We accept degrees in the following subject areas: Chemistry Analytical Chemistry Industrial Chemistry Materials Science We may consider degrees in Chemical or Materials Engineering depending on the amount of Chemistry modules studied. Degrees primarily focused on Metallurgy, Mining Engineering, Petroleum Engineering, Manufacturing Engineering, or Chemistry Education are normally not considered suitable.",
+            "source_id": "src_27_uk_sheffield_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_chemistry",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_chemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1151,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "School of Mathematics and Statistics",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/mathematics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1160,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1218,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in Mathematics.",
+            "source_id": "src_27_uk_sheffield_mathematics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_mathematics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_mathematics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1377,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/economics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1386,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_economics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1444,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in economics or a degree which meets the module requirements below. Module requirements You should have studied one module from each of the following four module areas: Macroeconomics Microeconomics Mathematics Statistics or Econometrics",
+            "source_id": "src_27_uk_sheffield_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_economics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,30 +1477,24 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Sheffield University Management School",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/mba-master-business-administration-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6827df78baca",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_sheffield_mba3",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1510,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2.2 undergraduate honours degree. At least three years’ full time postgraduate work experience. This should include appropriate management experience and show good career progression. We assess each application on the basis of the applicant’s preparation and achievement as a whole. We may accept applicants whose qualifications don’t meet the published entry criteria but have other experience relevant to the course.",
+            "source_id": "src_ukmore_sheffield_mba3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_sheffield_mba3",
+          "verification_status": "needs_review",
+          "notes": "申请初审通过后须参加线上面试。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS 6.5 (with 6 in each component) or University equivalent"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_sheffield_mba3",
+        "verification_status": "needs_review",
+        "material_source_id": "src_ukmore_sheffield_mbaapply",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "在线申请表",
+          "申请陈述（按官网四道问题逐题作答，每题 200 英文词；保留题干）"
+        ]
       }
     ],
     "status": "active",
@@ -1141,7 +1541,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Sheffield University Management School",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/finance-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1550,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_finance",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1608,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in Economics or a degree which meets the module requirements below. Module requirements You should have studied one module from each of the following four module areas: Macroeconomics Microeconomics Mathematics Statistics or Econometrics",
+            "source_id": "src_27_uk_sheffield_finance",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_finance",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1641,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Sheffield University Management School",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1650,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1708,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in any subject.",
+            "source_id": "src_27_uk_sheffield_management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_management",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1804,7 @@
     "name": "MSc Human Resource Management",
     "degree": "MSc",
     "department": "Sheffield University Management School",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/human-resource-management-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +1813,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_human-resource-management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,17 +1871,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in any subject.",
+            "source_id": "src_27_uk_sheffield_human-resource-management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_human-resource-management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_human-resource-management",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1393,7 +1904,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "School of Law",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/llm-sheffield-llm-llm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,21 +1913,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ukd_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6827df78baca",
+            "applicant_group": "all",
+            "round": "校级标准开放日",
+            "source_id": "src_ukremap_shfd0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-26",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "需要英国留学签证者，校级标准",
+            "source_id": "src_ukremap_shfd0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "总截止 17:00 英国夏令时，需签证者适用更早期限",
+            "source_id": "src_ukremap_shfd0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_sheffield_r0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,16 +1971,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject. Subject requirements We accept degrees in the following subject areas: Accounting Banking Business Criminal Justice Criminology Economics Finance Government Human Rights (non-law) International Relations Jurisprudence Law Legal Political Science Politics Public Administration / Policy Social Policy Any Management Degree in one of the acceptable subject areas above We may also consider Philosophy, Sociology and other Management Degrees. We assess each application on the basis of the applicant’s preparation and achievement as a whole. We may accept applicants whose qualifications don’t meet the published entry criteria but have other experience relevant to the course. If required degree subjects and modules are listed, these are indicative only. Sometimes we may accept subjects or modules that aren’t listed, and sometimes we may not accept subjects or modules that are listed, depending on the content studied.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_sheffield_r0"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_sheffield_r0",
+          "verification_status": "needs_review",
+          "notes": "2027 年谢菲尔德通用法学硕士，可不选专门方向。 IELTS 6.5 (with 6 in each component) or University equivalent. 投递日期为 2027 年 9 月校级标准，项目或录取信另有规定时以其为准。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
+        "source_id": "src_ukremap_sheffield_r0",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1996,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "School of Education",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/education-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +2005,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_education",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +2063,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in any subject.",
+            "source_id": "src_27_uk_sheffield_education",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_education",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_education",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2096,7 @@
     "name": "MA English Literature",
     "degree": "MA",
     "department": "School of English",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/english-literature-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,21 +2105,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_english-literature",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1558,17 +2163,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject. Subject requirements We accept degrees in the following subject areas: English Language English Literature History Linguistics Modern Languages Philosophy We may consider related Arts and Humanities subjects.",
+            "source_id": "src_27_uk_sheffield_english-literature",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_english-literature",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 7.5 (with 7 in each component) or University equivalent We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. You will be required to provide a portfolio submission of written work from your undergraduate degree level study, such as a dissertation or essay on an English topic. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_english-literature",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1582,7 +2196,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/history-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,21 +2205,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_history",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,17 +2263,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in a relevant subject. Subject requirements Your degree should be in an Arts and Humanities or Social Sciences subject. View an indicative list of degree titles we would consider",
+            "source_id": "src_27_uk_sheffield_history",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_history",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 7 (with 6.5 in each component) or University equivalent. We will not ask for a formal supporting statement, although the application form will ask you to propose some initial ideas for your MA Dissertation which match the school’s research strengths. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_history",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2296,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/philosophy-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,21 +2305,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-26",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "需英国学习签证",
+            "round": "标准轮次",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "applicant_group": "无需英国学习签证",
+            "round": "标准轮次 · 17:00 BST",
+            "source_id": "src_27_uk_sheff_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheff_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_philosophy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2363,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 undergraduate honours degree in any subject.",
+            "source_id": "src_27_uk_sheffield_philosophy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_philosophy",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 7 (with 6.5 in each component) or University equivalent. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme. 以下为学校标准申请期，项目可能提早关闭。材料仅列校级通用项，另核对项目特定要求。"
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_philosophy",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1897,7 +2585,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "School of Architecture",
-    "official_url": "https://www.sheffield.ac.uk/",
+    "official_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/architecture-march",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1906,21 +2594,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-20",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_6827df78baca",
+            "source_id": "src_27_uk_sheffield_architecture",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6827df78baca",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_sheffield_architecture",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1936,17 +2630,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6827df78baca",
+            "status": "required",
+            "description": "Minimum 2:1 BA Architecture degree from a RIBA/ARB-approved institution with nine months in practice.",
+            "source_id": "src_27_uk_sheffield_architecture",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6827df78baca",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_sheffield_architecture",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 (with 6 in each component) or University equivalent. We will ask to see your design portfolio. We will not ask you to provide references or referee details as part of your application. We do not require a supporting statement for this programme."
         },
         "fees": [],
-        "source_id": "src_6827df78baca",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_sheffield_architecture",
+        "verification_status": "needs_review",
+        "materials": [
+          "通常需成绩单及证书；在读者提交最新成绩单",
+          "英国以外学历：评分制度说明",
+          "非英语证书及成绩单：经认证的官方英文译件",
+          "国际申请人：英语能力证明"
+        ],
+        "material_source_id": "src_27_uk_sheff_materials",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

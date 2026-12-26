@@ -133,7 +133,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "School of Business",
-    "official_url": "https://www.adu.ac.ae/",
+    "official_url": "https://www.adu.ac.ae/academics/program-finder/programdetail/master-of-business-administration-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +155,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_01104a38adcc",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL ITP",
+                "min_score": "550"
+              }
+            ],
+            "source_id": "src_27_gulf_d5",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +185,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_01104a38adcc",
+            "status": "required",
+            "description": "须持学士学位，通常累计 GPA 至少 3.0/4.0，2.5 起可能获有条件录取。申请时至少三年相关工作经验。非商科背景须修四门先修课，本科同等课程达到 C 或以上可申请免修。",
+            "source_id": "src_27_gulf_d5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_01104a38adcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_d5",
+          "verification_status": "needs_review",
+          "notes": "语言成绩须在两年内取得。有条件录取可能接受雅思 5.5、托福 iBT 71 或 ITP 530。达到最低要求者将按背景及匹配情况受邀面试。 官网申请流程列申请费 420 迪拉姆，费用表列未税 400 迪拉姆，须以支付页面为准。"
         },
         "fees": [],
-        "source_id": "src_01104a38adcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_d5",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：经认证的本科文凭、成绩单及证书",
+          "国际生：有效期至少六个月的护照副本及无犯罪记录证明",
+          "国际生：境外学历须阿联酋教育部门等效认证函"
+        ],
+        "material_source_id": "src_27_gulf_d5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-informatik.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,22 +16,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_ethcs",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,17 +63,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_ethcs",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_ethcs",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +120,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-elektrotechnik.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,22 +129,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth38",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +176,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth38",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth38",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE（本科院校位于 EU/EFTA以外者须交）；预期 A 3.5、Q 165、V 155，另见官网百分位",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +234,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-maschinenbau.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,22 +243,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth49",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +290,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth49",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth49",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE（本科院校位于 EU/EFTA以外者须交）；预期 A 4.5、Q 168、V 158，另见官网百分位",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +348,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil Engineering",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-bauingenieurwissenschaften.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,22 +357,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth64",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -235,17 +404,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth64",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth64",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +462,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://chab.ethz.ch/en/studies/master/msc-chemical-and-bioengineering.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,22 +471,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_chemeng_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_chemeng_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_meth4r",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（申请截止前）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +518,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_reth4p",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "化工本科申请路径：化学工程学士至少 180 ECTS 或同等学历，按总计 123 学分的学科先修课程框架评估。非 ETH 或 EPFL 院校的化工学士如需补修超过 30 学分，或第 1 部分超过 12 学分，则不能录取。"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_reth4",
+          "verification_status": "needs_review",
+          "notes": "化学工程对应院系正式学位 Chemical and Bioengineering；院系明确以化工培养为核心。所列条件为国际大学化工本科申请常规硕士，不含直博。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_reth4",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科院校持博士学位及以上教师推荐信一封",
+          "按指定模板概述全部课程（含未出分科目），注明实验内容及规模",
+          "一页 A4 左右英文动机信",
+          "申请截止前提交英语 C1 证明"
+        ],
+        "material_source_id": "src_27_map_meth4r",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +551,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Department of Materials",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-materialwissenschaft.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,22 +560,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth48",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -361,17 +607,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth48",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth48",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE 非必需；非 EU/EFTA 本科申请人建议提交",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +666,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-physik.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,22 +675,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth39",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -424,17 +722,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth39",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth39",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +780,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-chemie.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,22 +789,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth37",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,17 +836,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth37",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth37",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "推荐信 1 封",
+          "课程内容说明（模板及豁免按项目要求）",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +894,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-biologie.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,22 +903,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth55",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -550,17 +950,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth55",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth55",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE（本科院校位于 EU/EFTA以外者须交）",
+          "相关实习或实践证明（如有）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +1010,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-mathematik.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,22 +1019,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth59",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -613,17 +1066,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth59",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth59",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +1124,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "Department of Architecture",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-architektur.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,22 +1133,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth36",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -676,17 +1180,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth36",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth36",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "德语 C1 证明（符合豁免条件者除外）",
+          "至少 6 个月实习证明",
+          "课程内容说明（模板及豁免按项目要求）",
+          "数字作品集（PDF，不超过 15 MB）"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1238,7 @@
     "name": "MSc Environmental Engineering",
     "degree": "MSc",
     "department": "Department of Civil Engineering",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-umweltingenieurwissenschaften.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,22 +1247,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth65",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -739,17 +1294,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth65",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth65",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE（本科院校位于 EU/EFTA 和英国以外者须交）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1353,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Department of Health Sciences",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-bme.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,22 +1362,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth40",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -802,17 +1409,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth40",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth40",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE（本科院校位于 EU/EFTA以外者须交）；预期 A 3.5、Q 165、V 155，另见官网百分位",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1467,7 @@
     "name": "MSc Agricultural Sciences",
     "degree": "MSc",
     "department": "Department of Agricultural Sciences",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-agrarwissenschaften.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,22 +1476,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth70",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -865,17 +1523,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth70",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth70",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1581,7 @@
     "name": "MSc Food Science",
     "degree": "MSc",
     "department": "Department of Health Sciences",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-lebensmittelwissenschaften.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,22 +1590,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth75",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -928,17 +1637,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth75",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth75",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1694,7 @@
     "name": "MSc Earth Sciences",
     "degree": "MSc",
     "department": "Department of Earth Sciences",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-erdwissenschaften.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,22 +1703,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth73",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -991,17 +1750,52 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth73",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth73",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE 非必需；非 EU/EFTA 本科申请人建议提交",
+          "课程内容说明（模板及豁免按项目要求）",
+          "动机信",
+          "推荐信 2 封"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1809,7 @@
     "name": "MSc Environmental Sciences",
     "degree": "MSc",
     "department": "Department of Environmental Systems",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-umweltnaturwissenschaften.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,22 +1818,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth74",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1054,17 +1865,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth74",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth74",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "课程内容说明（模板及豁免按项目要求）",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1923,7 @@
     "name": "MSc Energy Science",
     "degree": "MSc",
     "department": "Department of Energy",
-    "official_url": "https://ethz.ch/en.html",
+    "official_url": "https://ethz.ch/en/studies/master/application/master-mest.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,22 +1932,39 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cde1e0498327",
+            "timeline_id": "tl_27_ethd_1",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2026-11-30",
+            "applicant_group": "全部申请人；境外本科及 ESOP 必须在本轮",
+            "round": "第一轮，11:59 CET 截止（上午）",
+            "source_id": "src_dach_27_ethd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_ethd_2",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "仅瑞士本科，首轮被拒者不可重申同一项目",
+            "round": "第二轮，11:59 CEST 截止（上午）",
+            "source_id": "src_dach_27_ethd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_eth47",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_cde1e0498327",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（国际大学本科）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1117,17 +1979,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cde1e0498327",
+            "source_id": "src_dach_27_eth5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "国际大学本科通用条件：认可院校学士或同等学历，至少三年全日制或 180 ECTS，须有直接升读相应硕士资格、符合项目先修要求且成绩良好至优秀。"
+          },
+          "source_id": "src_dach_27_eth47",
+          "verification_status": "needs_review",
+          "notes": "学术、语言及材料按国际大学本科申请人列出；瑞士及应用科学大学学历请查对应分栏。第一轮所有人可申请，境外本科和 ESOP 申请人须在此轮提交完整材料。首轮被拒不得在次轮重申同一项目。"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_ethff_730",
+            "type": "tuition",
+            "amount": "730",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "符合第一组条件者",
+            "condition": "现行学费，瑞士、列支敦士登公民及符合居留等条件者；不含学期杂费。",
+            "source_id": "src_dach_27_ethff",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cde1e0498327",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_cde1e0498327",
-        "verification_status": "needs_review"
+          {
+            "fee_id": "tuition_ethff_2190",
+            "type": "tuition",
+            "amount": "2190",
+            "currency": "CHF",
+            "period": "semester",
+            "applicant_group": "不符合第一组条件者",
+            "condition": "现行三倍学费，不含学期杂费；过渡政策按校方审定。",
+            "source_id": "src_dach_27_ethff",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_eth47",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际大学本科：所有大学正式成绩单、在读证明或毕业证书，适用时附文凭补充文件",
+          "连续完整简历、中学毕业证书、护照或适用身份证明、签署的同意书",
+          "英语 C1 证明（符合豁免条件者除外）",
+          "GRE（本科院校位于 EU/EFTA以外者须交）；预期 A 3.5、Q 165、V 155，另见官网百分位",
+          "推荐信 2 封",
+          "动机信"
+        ],
+        "material_source_id": "src_dach_27_eth9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

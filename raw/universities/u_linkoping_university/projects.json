@@ -7,7 +7,7 @@
     "name": "Masters Programme in Ethics, Science and Policy",
     "degree": "MA",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/f7mep",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,51 +16,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_11_liunf7mep",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_11_liunf7mep",
+          "verification_status": "needs_review",
+          "notes": "英语瑞典高中 6 级或等级 2。",
+          "academic": {
+            "status": "required",
+            "description": "须有等同瑞典 Kandidatexamen 的本科学位。",
+            "source_id": "src_n27_11_liunf7mep",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_590a83af3bdb",
+            "source_id": "src_n27_11_liunf7mep",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "214800",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_11_liunf7mep",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_11_liunf7mep",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语瑞典高中 6 级或等级 2。"
   },
   {
     "project_id": "u_linkoping_university_main_child_studies",
@@ -70,7 +95,7 @@
     "name": "Masters Programme in Child Studies",
     "degree": "MA",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/f7mch",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,51 +104,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n11_li_child",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n11_li_child",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "人文、社会或行为科学相关方向本科或同等学历。远程授课，含三次必到环节。",
+            "status": "required",
+            "source_id": "src_27_n11_li_child",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
+          "notes": "仅记录国际第一轮。",
+          "source_id": "src_27_n11_li_child",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "214800",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n11_li_child",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n11_li_child",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_linko_ldocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "先修课证明（必要时附课程大纲）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Child Studies",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_linkoping_university_main_computer_science",
@@ -133,7 +213,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Science and Engineering",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/6mics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +222,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_l6mics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_l6mics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "计算机科学、信息技术、软件工程、计算机工程或相近专业本科；相关辅修路径至少 60 ECTS 计算机课程。数学至少 24 ECTS，含离散数学、线性代数和微积分。",
+            "status": "required",
+            "source_id": "src_27_linko_l6mics",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
+          "notes": "国际学历申请材料；瑞典平台申请费 900 SEK（适用时）。仅记录第一轮。",
+          "source_id": "src_27_linko_l6mics",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "332000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_linko_l6mics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_linko_l6mics",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_linko_ldocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "先修课证明（必要时附课程大纲）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_linkoping_university_main_electrical_eng",
@@ -196,7 +331,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Faculty of Science and Engineering",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/6mele",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +340,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_11_liun6mele",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "第一轮（国际申请）",
+            "applicant_group": "all",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_11_liun6mele",
+          "verification_status": "needs_review",
+          "notes": "正式项目为 Electronics Engineering，明确授予主修 Electrical Engineering 的理学硕士，120 学分。第一轮代码 LIU-91126，非本地学历申请者按所在国要求补充材料，无需意向信或推荐信。英语对应瑞典高中英语 6 或级别 2，免瑞典语。",
+          "academic": {
+            "status": "required",
+            "description": "须具备相当于瑞典 Kandidatexamen 的学士学位。须主修电气工程或同等领域；须有 20 ECTS 与本项目相关的数学、应用数学或数学应用课程（含线性代数），另修一门变换方法、信号与系统、线性系统或电路理论课程。",
+            "source_id": "src_n27_11_liun6mele",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "332000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免条件另计。",
+            "source_id": "src_n27_11_liun6mele",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_11_liun6mele",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书或应届生在读证明",
+          "完整成绩单（含转入学分对应的原始成绩单）",
+          "英语能力证明",
+          "护照副本",
+          "成绩单未明确列出先修科目时，补交相应课程大纲等证明"
+        ],
+        "material_source_id": "src_n27_11_liun6mele",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "正式项目为 Electronics Engineering，明确授予主修 Electrical Engineering 的理学硕士，120 学分。第一轮代码 LIU-91126，非本地学历申请者按所在国要求补充材料，无需意向信或推荐信。英语对应瑞典高中英语 6 或级别 2，免瑞典语。",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_linkoping_university_main_mechanical_eng",
@@ -259,7 +449,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Science and Engineering",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/6mmec",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,51 +458,76 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_11_liun6mmec",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_11_liun6mmec",
+          "verification_status": "needs_review",
+          "notes": "英语瑞典高中 6 级或等级 2。",
+          "academic": {
+            "status": "required",
+            "description": "机械工程主修或同等本科，数学、应用数学或本专业相关数学应用 30 ECTS，并修过基础编程。",
+            "source_id": "src_n27_11_liun6mmec",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_590a83af3bdb",
+            "source_id": "src_n27_11_liun6mmec",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "332000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_11_liun6mmec",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_11_liun6mmec",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "英语瑞典高中 6 级或等级 2。"
   },
   {
     "project_id": "u_linkoping_university_main_biomedical_eng",
@@ -322,7 +537,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Faculty of Science and Engineering",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/6mbme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +546,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n11_li_bio",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_n11_li_bio",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "生物医学工程、电气工程、应用物理、工程生物、计算机、电子、物理等相关本科。数学 30 ECTS（含线代和数理统计）及物理 10 ECTS。",
+            "status": "required",
+            "source_id": "src_27_n11_li_bio",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
+          "notes": "仅记录国际第一轮。",
+          "source_id": "src_27_n11_li_bio",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "332000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_n11_li_bio",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n11_li_bio",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_linko_ldocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "先修课证明（必要时附课程大纲）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Biomedical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_linkoping_university_main_environmental_science",
@@ -385,7 +655,7 @@
     "name": "MSc Environmental Science",
     "degree": "MSc",
     "department": "Faculty of Science and Engineering",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/f7msu",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,51 +664,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_11_liunf7msu",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "第一轮（国际申请）",
+            "applicant_group": "all",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_11_liunf7msu",
+          "verification_status": "needs_review",
+          "notes": "正式项目为 Science for Sustainable Development，明确授予主修 Environmental Science 的理学硕士，120 学分。第一轮代码 LIU-91005，非本地学历申请者按所在国要求补充材料，无需意向信或推荐信。英语对应瑞典高中英语 6 或级别 2，免瑞典语。",
+          "academic": {
+            "status": "required",
+            "description": "须具备相当于瑞典 Kandidatexamen 的学士学位。",
+            "source_id": "src_n27_11_liunf7msu",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "320400",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免条件另计。",
+            "source_id": "src_n27_11_liunf7msu",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_11_liunf7msu",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书或应届生在读证明",
+          "完整成绩单（含转入学分对应的原始成绩单）",
+          "英语能力证明",
+          "护照副本"
+        ],
+        "material_source_id": "src_n27_11_liunf7msu",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "正式项目为 Science for Sustainable Development，明确授予主修 Environmental Science 的理学硕士，120 学分。第一轮代码 LIU-91005，非本地学历申请者按所在国要求补充材料，无需意向信或推荐信。英语对应瑞典高中英语 6 或级别 2，免瑞典语。",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_linkoping_university_main_economics",
@@ -448,60 +772,62 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.liu.se/en/education",
+    "official_url": "https://liu.se/en/education/program/f7mna",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_n27_11_liunf7mna",
+          "verification_status": "needs_review",
+          "notes": "英语瑞典高中 6 级或等级 2。另须瑞典语 3 级。",
+          "academic": {
+            "status": "required",
+            "description": "经济学本科，或相关社会或行为科学本科且经济学 60 ECTS。",
+            "source_id": "src_n27_11_liunf7mna",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_590a83af3bdb",
+            "source_id": "src_n27_11_liunf7mna",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_590a83af3bdb",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_590a83af3bdb",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_590a83af3bdb",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "214800",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_11_liunf7mna",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_11_liunf7mna",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "Swedish"
+    ],
+    "notes": "英语瑞典高中 6 级或等级 2。另须瑞典语 3 级。"
   },
   {
     "project_id": "u_linkoping_university_main_international_business",
@@ -565,5 +891,239 @@
     ],
     "status": "active",
     "verification_status": "needs_review"
+  },
+  {
+    "project_id": "u_linkoping_university_main_data_science_information_engineering",
+    "university_id": "u_linkoping_university",
+    "campus_id": "main",
+    "normalized_program_code": "data_science_information_engineering",
+    "name": "Data Science and Information Engineering",
+    "degree": "MSc",
+    "status": "active",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "source_id": "src_27_linko_l6mdsi",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_linko_ldocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "先修课证明（必要时附课程大纲）"
+        ],
+        "timelines": [
+          {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_l6mdsi",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_l6mdsi",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
+          }
+        ],
+        "requirements": {
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "电气、计算机工程、计算机科学、应用物理、数学或同等本科，数学 30 ECTS 含线代和概率论，并修读编程基础。",
+            "status": "required",
+            "source_id": "src_27_linko_l6mdsi",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "国际学历申请材料；瑞典平台申请费 900 SEK（适用时）。仅记录第一轮。",
+          "source_id": "src_27_linko_l6mdsi",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "332000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_linko_l6mdsi",
+            "verification_status": "extracted"
+          }
+        ]
+      }
+    ],
+    "subject": "Data Science",
+    "official_url": "https://liu.se/en/education/program/6mdsi",
+    "teaching_language": [
+      "English"
+    ],
+    "verification_status": "extracted",
+    "study_mode": "full_time"
+  },
+  {
+    "project_id": "u_linkoping_university_main_statistics_machine_learning",
+    "university_id": "u_linkoping_university",
+    "campus_id": "main",
+    "normalized_program_code": "statistics_machine_learning",
+    "name": "Statistics and Machine Learning",
+    "degree": "MSc",
+    "status": "active",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "source_id": "src_27_linko_lf7mml",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_linko_ldocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "先修课证明（必要时附课程大纲）"
+        ],
+        "timelines": [
+          {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_lf7mml",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_lf7mml",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（国际申请）",
+            "source_id": "src_27_linko_sedates",
+            "verification_status": "extracted"
+          }
+        ],
+        "requirements": {
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_linko_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "统计、数学、应用数学、计算机科学、工程或同等本科；通过微积分、线代、统计、编程课程。",
+            "status": "required",
+            "source_id": "src_27_linko_lf7mml",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "国际学历申请材料；瑞典平台申请费 900 SEK（适用时）。仅记录第一轮。",
+          "source_id": "src_27_linko_lf7mml",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "328600",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_linko_lf7mml",
+            "verification_status": "extracted"
+          }
+        ]
+      }
+    ],
+    "subject": "Machine Learning",
+    "official_url": "https://liu.se/en/education/program/f7mml",
+    "teaching_language": [
+      "English"
+    ],
+    "verification_status": "extracted",
+    "study_mode": "full_time"
   }
 ]

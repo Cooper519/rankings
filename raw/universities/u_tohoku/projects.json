@@ -70,7 +70,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Engineering",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.eng.tohoku.ac.jp/english/academics/studies/graduate/electrical.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +83,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_ee_27fall_unknown"
           }
         ],
         "requirements": {
@@ -109,13 +110,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -142,22 +144,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_mech_eng_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-01-06",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "机械与航空工程 IMAC-G 境外居住者通道 · 2027 年 10 月入学，日本时间 09:00 开放、16:00 截止",
+            "source_id": "src_27_tohmech_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_mech_eng_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-01-14",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "机械与航空工程 IMAC-G 境外居住者通道 · 2027 年 10 月入学，日本时间 09:00 开放、16:00 截止",
+            "source_id": "src_27_tohmech_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79（2026-01-21 前）或 4.0（此日起）"
+              },
+              {
+                "name": "TOEIC 听读公开考试",
+                "min_score": "730"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_tohmech_alias",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +199,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在海外大学接受教育，或以留学生身份在日本接受大学教育，并在 2027 年 9 月前满足学历资格之一，如完成境外 16 年学制或至少三年制境外本科取得同等学士学位。仅限居住在日本境外者。按指南用本科学分成绩折算的评价点须达 2.30。",
+            "source_id": "src_27_tohmech_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohmech_alias",
+          "verification_status": "extracted",
+          "notes": "机械与航空工程 IMAC-G 境外居住者通道。英语成绩须在入试前两年内取得，英语母语者申请免交须在 2026-12-18 前咨询。须取得拟申请导师的接收函。"
         },
-        "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_tohoku_main_mech_eng_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "condition": "机械与航空工程 IMAC-G 境外居住者通道；按简章列示，最终金额可能调整。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohmech_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_tohoku_main_mech_eng_27fall_tuition",
+            "type": "tuition",
+            "amount": "900000",
+            "currency": "JPY",
+            "period": "per_year",
+            "condition": "机械与航空工程 IMAC-G 境外居住者通道；按简章列示，最终金额可能调整。仅限持留学在留资格的国际学生。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohmech_alias",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_tohmech_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表及简历",
+          "本科正式成绩单、毕业或预计毕业及学位证明",
+          "英语成绩",
+          "准考证及照片表",
+          "拟申请导师出具的接收函"
+        ],
+        "material_source_id": "src_27_tohmech_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -205,22 +265,34 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_civil_eng_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-11-18",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "土木与环境工程 I-CEEC · 日本时间 09:00 开放、16:00 截止",
+            "source_id": "src_27_tohcivp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_civil_eng_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-11-26",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "土木与环境工程 I-CEEC · 日本时间 09:00 开放、16:00 截止",
+            "source_id": "src_27_tohcivp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohcivp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -235,17 +307,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在海外大学接受教育，或以留学生身份在日本接受大学教育，并在 2027 年 9 月前满足学历资格之一，如完成境外 16 年学制或至少三年制境外本科取得同等学士学位。",
+            "source_id": "src_27_tohcivp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohcivp_alias",
+          "verification_status": "extracted",
+          "notes": "土木与环境工程 I-CEEC。须提交英语成绩。按简章折算的评价点 2.30、TOEFL iBT 65 或新制 3.5、TOEIC 听读 650 或 IELTS Academic 5.5 均为建议值。英语母语者欲免交须提前联系。"
         },
-        "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_tohoku_main_civil_eng_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "condition": "土木与环境工程 I-CEEC；按简章列示，最终金额可能调整。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohcivp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_tohoku_main_civil_eng_27fall_tuition",
+            "type": "tuition",
+            "amount": "900000",
+            "currency": "JPY",
+            "period": "per_year",
+            "condition": "土木与环境工程 I-CEEC；按简章列示，最终金额可能调整。仅限持留学在留资格的国际学生。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohcivp_alias",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_tohcivp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表及简历",
+          "本科正式成绩单、毕业或预计毕业及学位证明",
+          "英语成绩",
+          "准考证及照片表",
+          "拟申请导师的接收函",
+          "推荐人直接电邮提交推荐信"
+        ],
+        "material_source_id": "src_27_tohcivp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -259,7 +365,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Engineering",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.eng.tohoku.ac.jp/english/academics/studies/graduate/chme.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,10 +378,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_chemical_27fall_unknown"
           }
         ],
         "requirements": {
@@ -298,13 +405,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -331,22 +439,34 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_materials_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-01-06",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "材料科学与工程 IMSE · 2027 年 10 月入学，日本时间 09:00 开放、16:00 截止",
+            "source_id": "src_27_tohmatp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_materials_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-01-14",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "材料科学与工程 IMSE · 2027 年 10 月入学，日本时间 09:00 开放、16:00 截止",
+            "source_id": "src_27_tohmatp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohmatp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -361,17 +481,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在海外大学接受教育，或以留学生身份在日本接受大学教育，并在 2027 年 9 月前满足学历资格之一，如完成境外 16 年学制或至少三年制境外本科取得同等学士学位。",
+            "source_id": "src_27_tohmatp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohmatp_alias",
+          "verification_status": "extracted",
+          "notes": "材料科学与工程 IMSE。须由拟申请导师提供指定格式推荐信。英语接受 TOEFL iBT 或 TOEIC 听读公开考试，成绩须在入试前两年内取得。母语为英语者请先咨询教务。"
         },
-        "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_tohoku_main_materials_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "condition": "材料科学与工程 IMSE；按简章列示，最终金额可能调整。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohmatp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_tohoku_main_materials_27fall_tuition",
+            "type": "tuition",
+            "amount": "900000",
+            "currency": "JPY",
+            "period": "per_year",
+            "condition": "材料科学与工程 IMSE；按简章列示，最终金额可能调整。仅限持留学在留资格的国际学生。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohmatp_alias",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_tohmatp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表及简历",
+          "本科正式成绩单、毕业或预计毕业及学位证明",
+          "英语成绩",
+          "准考证及照片表",
+          "拟申请导师按指定表格出具的推荐信",
+          "在日本居留超过 90 天的外籍申请者附住民票"
+        ],
+        "material_source_id": "src_27_tohmatp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -394,28 +548,40 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_physics_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-11-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "物理 IGPAS · 独立硕士正式申请",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_physics_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-11-30",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "物理 IGPAS · 独立硕士正式申请",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohigpd_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohigpd_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -424,17 +590,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须先取得导师同意。通常须在 2027-09-30 前完成 16 年教育；三年制学士、15 年制或同等资格另按指南审查。",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohigp_alias",
+          "verification_status": "extracted",
+          "notes": "物理 IGPAS。2026-10-01 至 11-15 预申请。英语证明可用 TOEFL iBT、IELTS 或英语授课证明，均无时按清单选交两类替代证明。"
         },
         "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tohigp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "申请表、申请理由、研究计划、过往研究摘要",
+          "推荐人名单，至少一封由推荐人直送的推荐信",
+          "正式成绩单及毕业或预毕业证明",
+          "学术能力证明（可用 GRE 成绩）、英语能力证明",
+          "简历、护照或国籍证明、导师同意邮件"
+        ],
+        "material_source_id": "src_27_tohigpd_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -457,28 +633,40 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_chemistry_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-11-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "化学 IGPAS · 独立硕士正式申请",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_chemistry_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-11-30",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "化学 IGPAS · 独立硕士正式申请",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohigpd_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohigpd_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -487,17 +675,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须先取得导师同意。通常须在 2027-09-30 前完成 16 年教育；三年制学士、15 年制或同等资格另按指南审查。",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohigp_alias",
+          "verification_status": "extracted",
+          "notes": "化学 IGPAS。2026-10-01 至 11-15 预申请。英语证明可用 TOEFL iBT、IELTS 或英语授课证明，均无时按清单选交两类替代证明。"
         },
         "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tohigp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "申请表、申请理由、研究计划、过往研究摘要",
+          "推荐人名单，至少一封由推荐人直送的推荐信",
+          "正式成绩单及毕业或预毕业证明",
+          "学术能力证明（可用 GRE 成绩）、英语能力证明",
+          "简历、护照或国籍证明、导师同意邮件"
+        ],
+        "material_source_id": "src_27_tohigpd_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -583,28 +781,40 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_math_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-11-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "数学 IGPAS · 独立硕士正式申请",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_math_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-11-30",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "数学 IGPAS · 独立硕士正式申请",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohigpd_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tohigpd_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -613,17 +823,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须先取得导师同意。通常须在 2027-09-30 前完成 16 年教育；三年制学士、15 年制或同等资格另按指南审查。",
+            "source_id": "src_27_tohigp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohigp_alias",
+          "verification_status": "extracted",
+          "notes": "数学 IGPAS。2026-10-01 至 11-15 预申请。英语证明可用 TOEFL iBT、IELTS 或英语授课证明，均无时按清单选交两类替代证明。"
         },
         "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tohigp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "申请表、申请理由、研究计划、过往研究摘要",
+          "推荐人名单，至少一封由推荐人直送的推荐信",
+          "正式成绩单及毕业或预毕业证明",
+          "学术能力证明（可用 GRE 成绩）、英语能力证明",
+          "简历、护照或国籍证明、导师同意邮件"
+        ],
+        "material_source_id": "src_27_tohigpd_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -637,7 +857,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Medicine",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.med.tohoku.ac.jp/wp-content/uploads/2026/04/r8_binran.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +870,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_medicine_27fall_unknown"
           }
         ],
         "requirements": {
@@ -676,13 +897,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "仅对应医科学专攻的研究型硕士课程，不是医学博士或医师执业资格。 入学资格依据东北大学大学院通则第 11 条。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -700,7 +922,7 @@
     "name": "MSc Dentistry",
     "degree": "MSc",
     "department": "Dentistry",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.dent.tohoku.ac.jp/examinate/mastar/index.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +935,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_dentistry_27fall_unknown"
           }
         ],
         "requirements": {
@@ -739,13 +962,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "接受口腔卫生、公共卫生、理工、农学、食品营养等多种专业背景；外国留学生特别选拔以笔试考查专业基础，以外部考试考查英语阅读，并综合面试、志愿理由书和成绩单。",
+            "source_id": "src_direct27_tohoku_wddto23",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_tohoku_wddto23",
+          "verification_status": "needs_review",
+          "notes": "仅对应齿学、口腔科学研究型修士，非牙医执业项目。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -763,7 +987,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Pharmaceutical Sciences",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.pharm.tohoku.ac.jp/general/graduate_policy/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,17 +1000,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_pharmacy_27fall_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_6ed65c67e2f5",
+            "source_id": "src_faculty27_tohoku_wtoph1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,13 +1027,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "外国留学生特别选拔以笔试考查药学专业知识，以口试考查研究计划和研究意愿，尤其重视研究意愿；另以外部考试核查英语能力。",
+            "source_id": "src_faculty27_tohoku_wtoph1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_faculty27_tohoku_wtoph1",
+          "verification_status": "needs_review",
+          "notes": "仅指药学研究科博士前期两年授予的修士（薬科学），非临床执业路径。国际生一般须先取得拟入实验室教授预接收，以非学位研究生身份研修六个月，再通过入学考试。2027 年秋季简章待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -826,7 +1052,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.law.tohoku.ac.jp/eng/admissions-graduate/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,10 +1065,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_law_27fall_unknown"
           }
         ],
         "requirements": {
@@ -865,13 +1092,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -898,22 +1126,87 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_tohoku_main_economics_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "经济与管理 GPEM 外国学生通道 · 第1轮，日本时间 16:00 截止",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_economics_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-01-29",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "经济与管理 GPEM 外国学生通道 · 第1轮，日本时间 16:00 截止",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_economics_27fall_application_open_2",
+            "event": "application_open",
+            "date": "2027-02-12",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "经济与管理 GPEM 外国学生通道 · 第2轮，日本时间 16:00 截止",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_economics_27fall_application_deadline_2",
+            "event": "application_deadline",
+            "date": "2027-02-26",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "经济与管理 GPEM 外国学生通道 · 第2轮，日本时间 16:00 截止",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_economics_27fall_application_open_3",
+            "event": "application_open",
+            "date": "2027-03-17",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "经济与管理 GPEM 外国学生通道 · 第3轮，日本时间 16:00 截止",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_tohoku_main_economics_27fall_application_deadline_3",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "经济与管理 GPEM 外国学生通道 · 第3轮，日本时间 16:00 截止",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -928,17 +1221,51 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "限非日本籍，须在 2027-09-30 前满足学历路径之一，如完成境外 16 年学制或取得同等学士学位。",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tohecop_alias",
+          "verification_status": "extracted",
+          "notes": "经济与管理 GPEM 外国学生通道。正式申请前必须完成预申请（2026-12-01 至 2027-02-15 日本时间 16:00）。GRE General 与 GMAT 必交其一。正式申请须通过 TAO 提交并缴费。"
         },
-        "fees": [],
-        "source_id": "src_6ed65c67e2f5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_tohoku_main_economics_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "condition": "经济与管理 GPEM 外国学生通道；按简章列示，最终金额可能调整。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_tohoku_main_economics_27fall_tuition",
+            "type": "tuition",
+            "amount": "900000",
+            "currency": "JPY",
+            "period": "per_year",
+            "condition": "经济与管理 GPEM 外国学生通道；按简章列示，最终金额可能调整。仅限持留学在留资格的国际学生。",
+            "applicant_group": "international",
+            "source_id": "src_27_tohecop_alias",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_tohecop_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "正式成绩单及毕业或预计毕业证明",
+          "适用的中国学历或学籍验证报告",
+          "研究计划",
+          "英语成绩",
+          "GRE General 或 GMAT 成绩",
+          "承诺书、证件照及按情况提交的奖学金与居住证明"
+        ],
+        "material_source_id": "src_27_tohecop_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -952,7 +1279,7 @@
     "name": "MSc Education",
     "degree": "MSc",
     "department": "Education",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.sed.tohoku.ac.jp/graduate/education.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,10 +1292,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_education_27fall_unknown"
           }
         ],
         "requirements": {
@@ -991,13 +1319,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -1015,7 +1344,7 @@
     "name": "MA Letters",
     "degree": "MA",
     "department": "Letters",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.sal.tohoku.ac.jp/en/admission/grad/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,10 +1357,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_letters_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1054,13 +1384,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -1078,7 +1409,7 @@
     "name": "MSc Agricultural Science",
     "degree": "MSc",
     "department": "Agricultural Science",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.agri.tohoku.ac.jp/jp/education/graduate/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1091,10 +1422,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_agriculture_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1117,13 +1449,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",
@@ -1141,7 +1474,7 @@
     "name": "MSc Environmental Science",
     "degree": "MSc",
     "department": "Environmental Science",
-    "official_url": "https://www.tohoku.ac.jp/en/",
+    "official_url": "https://www.kankyo.tohoku.ac.jp/about.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1154,10 +1487,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_6ed65c67e2f5",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_tohoku_main_env_sci_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1180,13 +1514,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6ed65c67e2f5",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。符合资格后仍须通过规定的选拔。",
+            "source_id": "src_evidence27_tohoku_wetohnew22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6ed65c67e2f5",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_tohoku_wetohnew22",
+          "verification_status": "needs_review",
+          "notes": "以上为《东北大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_6ed65c67e2f5",

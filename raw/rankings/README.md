@@ -1,5 +1,7 @@
 # 榜单规范输入
 
+使用 `python -m scraper.rankings.refresh` 检查五榜。默认只记录状态与候选，正式输入须经本地显式批准。详见[五榜检查与批准](../../docs/rankings-refresh.md)。
+
 每个榜单的当前 500 条快照位于 `raw/rankings/<source>/normalized.json`。
 支持 `qs`、`the`、`arwu`、`usnews` 和 `csrankings`。
 `frontend/public/data/rankings/*.json` 是流水线生成的展示数据，不能手改或作为抓取状态。

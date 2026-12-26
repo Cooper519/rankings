@@ -196,7 +196,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.nus.edu.sg/",
+    "official_url": "https://www.ece.nus.edu.sg/education/graduate/MSc.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,13 +205,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_5797da92bfea",
+            "source_id": "src_27_nus_nuelect",
             "verification_status": "needs_review"
           }
         ],
@@ -240,16 +241,18 @@
             "source_id": "src_5797da92bfea",
             "verification_status": "needs_review"
           },
-          "source_id": "src_5797da92bfea",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nus_nuelect",
+          "verification_status": "needs_review",
+          "notes": "新加坡国立大学电气与计算机工程系课程说明，确认电气工程理学硕士学位。该页未注明适用学年，2027 秋季入学资格和日期待当届公告确认。"
         },
         "fees": [],
-        "source_id": "src_5797da92bfea",
+        "source_id": "src_27_nus_nuelect",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_national_university_of_singapore_main_mech_eng",
@@ -1456,7 +1459,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.nus.edu.sg/",
+    "official_url": "https://law1a.nus.edu.sg/admissions/coursework_deg.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1468,46 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_5797da92bfea",
+            "applicant_group": "all",
+            "round": "2027 年 8 月入学",
+            "source_id": "src_27_nus_nulawproc",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月入学",
+            "source_id": "src_27_nus_nulawproc",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_5797da92bfea",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5"
+              }
+            ],
+            "source_id": "src_27_nus_nulawadm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,21 +1523,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_5797da92bfea",
+            "status": "required",
+            "description": "持成绩良好的法学学士学位。应届生可凭在读成绩单申请，须于 2027 年 6 月 30 日前满足学历条件并补齐证明。",
+            "source_id": "src_27_nus_nulawadm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_5797da92bfea",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nus_nulaw",
+          "verification_status": "needs_review",
+          "notes": "2027 年 8 月入学，申请截止为新加坡时间 23:59。澳、加、爱尔兰、新西兰、新加坡、英国、美国英语授课院校本科生可免英语成绩；其他英语授课者可凭官方证明申请豁免。英语成绩须在开放日两年有效期内；托福须为单次成绩（可家考），不接受拼分或雅思单项重考。成绩单原件须按清单于 2026 年 10 月 15 日前邮寄，推荐人须在 10 月 29 日前网上提交报告。录取后须在 2027 年 6 月 30 日前送达认证成绩单和学位证。个人陈述非必需。"
         },
         "fees": [],
-        "source_id": "src_5797da92bfea",
-        "verification_status": "needs_review"
+        "source_id": "src_27_nus_nulaw",
+        "verification_status": "needs_review",
+        "materials": [
+          "新加坡身份证正面、永久居民再入境许可或国际申请者护照资料页",
+          "个人简历（列明工作年限和主要职责）",
+          "法学本科及适用的其他法律学位成绩单，附必要的英文译本",
+          "累计绩点及满分或加权平均分、评分体系（如成绩单未列）",
+          "学位证及必要译本，未毕业者以注明预计毕业日期的在读证明替代",
+          "适用的托福或雅思正式成绩单，或英语授课豁免证明",
+          "两份由推荐人在线提交的学术或工作推荐报告，至少一位授课教师为佳",
+          "非全日制海商法另交雇主支持信",
+          "中国内地申请国际商法者另须按华东政法大学要求提交材料"
+        ],
+        "material_source_id": "src_27_nus_nulawpdf",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_national_university_of_singapore_main_public_policy",
@@ -1708,7 +1751,7 @@
     "name": "MNurs Nursing",
     "degree": "MNurs",
     "department": "Alice Lee Centre for Nursing Studies",
-    "official_url": "https://www.nus.edu.sg/",
+    "official_url": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/accredited-nursing-programmes/programme-leading-to-the-certification-of-apn/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1721,10 +1764,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
             "source_id": "src_5797da92bfea",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "t27_1"
           }
         ],
         "requirements": {
@@ -1753,15 +1797,17 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_5797da92bfea",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "新加坡护理局（SNB）认可新加坡国立大学护理学硕士为高级执业护士认证课程，所附校方链接仅指向护理中心。该记录并非招生公告，未列校方项目专页、2027 年秋季入学要求或申请日期。"
         },
         "fees": [],
-        "source_id": "src_5797da92bfea",
+        "source_id": "src_27_nus_awsnapn",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "新加坡护理局（SNB）认可新加坡国立大学护理学硕士为高级执业护士认证课程，所附校方链接仅指向护理中心。该记录并非招生公告，未列校方项目专页、2027 年秋季入学要求或申请日期。"
   },
   {
     "project_id": "u_national_university_of_singapore_main_dentistry",
@@ -1897,7 +1943,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "Department of Architecture",
-    "official_url": "https://www.nus.edu.sg/",
+    "official_url": "https://www.boa.gov.sg/register/recognised-schools/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1910,10 +1956,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
             "source_id": "src_5797da92bfea",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "t27_1"
           }
         ],
         "requirements": {
@@ -1942,15 +1989,17 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_5797da92bfea",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "新加坡建筑师管理局（BOA）在注册认可名单中列出新加坡国立大学建筑学硕士。该记录并非招生公告，未列校方项目专页、2027 年秋季入学要求或申请日期。"
         },
         "fees": [],
-        "source_id": "src_5797da92bfea",
+        "source_id": "src_27_nus_nuarchreg",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "新加坡建筑师管理局（BOA）在注册认可名单中列出新加坡国立大学建筑学硕士。该记录并非招生公告，未列校方项目专页、2027 年秋季入学要求或申请日期。"
   },
   {
     "project_id": "u_national_university_of_singapore_main_industrial_design",
@@ -2086,7 +2135,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Saw Swee Hock School of Public Health",
-    "official_url": "https://www.nus.edu.sg/",
+    "official_url": "https://isomer-user-content.by.gov.sg/77/f6a3b0cf-e341-4213-b3af-132607a711e9/List%20of%20Displayable%20Additional%20Qualifications.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2099,10 +2148,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
             "source_id": "src_5797da92bfea",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "t27_1"
           }
         ],
         "requirements": {
@@ -2131,15 +2181,17 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_5797da92bfea",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "新加坡医务委员会（SMC）将新加坡国立大学公共卫生硕士列为医生可申请展示的附加资历（名单第 11 项），不代表取得执业资格。该记录并非招生公告，未列校方项目专页、2027 年秋季入学要求或申请日期。"
         },
         "fees": [],
-        "source_id": "src_5797da92bfea",
+        "source_id": "src_27_nus_awsmc",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "新加坡医务委员会（SMC）将新加坡国立大学公共卫生硕士列为医生可申请展示的附加资历（名单第 11 项），不代表取得执业资格。该记录并非招生公告，未列校方项目专页、2027 年秋季入学要求或申请日期。"
   },
   {
     "project_id": "u_national_university_of_singapore_main_environmental_mgmt",

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,14 +29,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "5.0（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 6.5、写 6.5、说 6.5、听 6.5）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130（读 120、写 130、说 120、听 120）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_computer_science",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_science_computer_science",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +63,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_computer_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_computer_science",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_computer_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_computer_science",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +94,7 @@
     "name": "MEng Electrical Engineering",
     "degree": "MEng",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-electrical-computer-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -133,7 +157,7 @@
     "name": "MEng Mechanical Engineering",
     "degree": "MEng",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -196,7 +220,7 @@
     "name": "MEng Civil Engineering",
     "degree": "MEng",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-civil-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -259,7 +283,7 @@
     "name": "MEng Chemical Engineering",
     "degree": "MEng",
     "department": "Department of Chemical and Biological Engineering",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-chemical-biological-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -322,7 +346,7 @@
     "name": "MEng Materials Engineering",
     "degree": "MEng",
     "department": "Department of Materials Engineering",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-applied-science/master-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,17 +359,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_12ee2fc70e08",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_rca_ubc_calendar_eng",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,16 +386,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "应用科学学院 MEng 通用要求：工程或相关领域四年制学士同等学历。北美以外学历总均分至少 76%（UBC 等值）；北美学历高年级课程均分至少 76%，或拟修领域至少 12 学分高年级课程达到 80% 且其余高年级课程至少 74%。",
+            "source_id": "src_rca_ubc_calendar_eng",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_rca_ubc_calendar_eng",
+          "verification_status": "needs_review",
+          "notes": "招生待核：温哥华校历列有材料工程方向，但工程学院当前 MEng 招生目录未列该方向。申请 2027 秋前请先向学院确认是否开放。仅列 MEng 通用条件，不沿用 MASc、MSc 的分数及日期。持四年制学士且有足够正规训练和工作经验，获方向研究生导师推荐和学院批准，可例外考虑。加拿大境外非英语主授课院校的申请人须证明英语能力，具体分数由方向确定且不低于学校研究生最低要求。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
+        "source_id": "src_rca_ubc_calendar_eng",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +411,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,14 +433,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "90（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读 6.0、写 6.0、说 6.0、听 6.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 115、写 120、说 120、听 115）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_physics",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_science_physics",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -424,17 +467,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_physics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_physics",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_physics",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_physics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +498,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +507,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ca27_application_open_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_12ee2fc70e08",
+            "applicant_group": "all",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_2",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_3",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_5",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_6",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "92（读 23、写 22、说 22、听 23）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读 6.0、写 6.0、说 6.0、听 6.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 115、写 120、说 120、听 115）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +621,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_chemistry",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_chemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_chemistry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +715,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,14 +737,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "5.0（读 5.0、写 4.5、说 4.5、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 7.0、写 6.5、说 7.0、听 7.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130（读 130、写 130、说 130、听 130）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_science_mathematics",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -613,17 +771,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_mathematics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_mathematics",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_mathematics",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_mathematics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +802,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Statistics",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-statistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,27 +811,111 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ca27_application_open_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_12ee2fc70e08",
+            "applicant_group": "all",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_2",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_3",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_5",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_6",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "5.0（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 6.5、写 6.5、说 6.5、听 6.5）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130（读 120、写 130、说 120、听 120）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -676,17 +925,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_statistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_statistics",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_statistics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +956,7 @@
     "name": "MA Psychology",
     "degree": "MA",
     "department": "Department of Psychology",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -722,8 +978,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "90（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读 6.0、写 6.0、说 6.0、听 6.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 115、写 120、说 120、听 115）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_arts_psychology",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +1012,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_arts_psychology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_arts_psychology",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_arts_psychology",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_arts_psychology",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1043,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,27 +1052,111 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ca27_application_open_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_12ee2fc70e08",
+            "applicant_group": "all",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_2",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-01-10",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_3",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-01-10",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-04",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_5",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-01-10",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_6",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-01-10",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "93（读 22、写 22、说 22、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读 6.0、写 6.0、说 6.0、听 6.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 115、写 120、说 120、听 115）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -802,17 +1166,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_arts_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_arts_economics",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_arts_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_arts_economics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1197,7 @@
     "name": "MMgt Management",
     "degree": "MMgt",
     "department": "Sauder School of Business",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.sauder.ubc.ca/master-management/application-process/master-management-admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1206,75 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-08-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_12ee2fc70e08",
+            "round": "早鸟轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_ubdd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-06",
+            "date_end": null,
+            "round": "第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_ubdd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-08",
+            "date_end": null,
+            "round": "第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_ubdd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-02",
+            "date_end": null,
+            "round": "第 3 轮（国际最终）",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_ubdd",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-04",
+            "date_end": null,
+            "round": "最终轮",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27b_ubdd",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "5.0/6 或 100/120"
+              }
+            ],
+            "source_id": "src_ca27b_ubdre",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1290,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "认可院校三或四年制学士，平均 B+ 或同等水平（三年制有地区限制）。不得已有工商管理、商科或管理学学位或辅修，课程重叠达到 21 学分或 7 门也不符合资格。毕业后全职工作经验不得超过两年。",
+            "source_id": "src_ca27b_ubdre",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_ubdre",
+          "verification_status": "needs_review",
+          "notes": "GRE 语文与数学分别至少 155，或 GMAT 至少 515 且三项均不低于第 50 百分位，或获得豁免；旧版 GMAT 另见官网。页面部分考试时效说明仍为 2026 年，须复核。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_ubdre",
+        "verification_status": "needs_review",
+        "materials": [
+          "两位推荐人（在线填表）"
+        ],
+        "material_source_id": "src_ca27b_ubdre",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1320,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Peter A. Allard School of Law",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/llm-master-of-laws",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -911,14 +1342,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "5.0（读 5.0、写 5.0、说 4.5、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 25、写 25、说 25、听 25）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 7.0、写 7.0、说 7.0、听 7.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130（读 130、写 145、说 130、听 125）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_llm_master_of_laws",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_llm_master_of_laws",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -928,17 +1376,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_llm_master_of_laws",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_llm_master_of_laws",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_llm_master_of_laws",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_llm_master_of_laws",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1533,7 @@
     "name": "MNurs Nursing",
     "degree": "MNurs",
     "department": "School of Nursing",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-nursing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1100,14 +1555,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "5.0（读 4.5、写 5.0、说 4.5、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 6.5、写 6.5、说 7.0、听 7.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130（读 125、写 140、说 135、听 130）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_nursing",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_science_nursing",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1117,17 +1589,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_nursing",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_nursing",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_nursing",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_nursing",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1620,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "School of Population and Public Health",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1163,14 +1642,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 6.5、写 6.5、说 6.5、听 6.5）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 120、写 130、说 120、听 120）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_public_health",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_public_health",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1180,17 +1676,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_public_health",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_public_health",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_public_health",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_public_health",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1707,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "Faculty of Health Sciences",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-social-work",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1226,14 +1729,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "90（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读 6.0、写 6.0、说 6.0、听 6.0）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 115、写 120、说 120、听 115）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_social_work",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_social_work",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1243,17 +1763,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_social_work",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_social_work",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_social_work",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：2 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_social_work",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1857,7 @@
     "name": "MSc Forestry",
     "degree": "MSc",
     "department": "Faculty of Forestry",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-forestry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,27 +1866,111 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ca27_application_open_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_12ee2fc70e08",
+            "applicant_group": "all",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_2",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_3",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-02-10",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_5",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_6",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-02-10",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "5.0（读 4.5、写 5.0、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 23、写 24、说 22、听 23）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 6.5、写 6.5、说 6.5、听 6.5）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "130（读 125、写 140、说 125、听 125）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1369,17 +1980,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_science_forestry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_science_forestry",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_science_forestry",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_science_forestry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1456,7 +2074,7 @@
     "name": "MLA Landscape Architecture",
     "degree": "MLA",
     "department": "Faculty of Land and Food Systems",
-    "official_url": "https://www.ubc.ca/",
+    "official_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-landscape-architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,27 +2083,111 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ca27_application_open_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_12ee2fc70e08",
+            "applicant_group": "all",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_2",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_3",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "domestic",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_application_deadline_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_transcript_deadline_5",
+            "event": "transcript_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27_reference_deadline_6",
+            "event": "reference_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_12ee2fc70e08",
+            "tests": [
+              {
+                "name": "TOEFL（2026-01-21 起）",
+                "min_score": "4.5（读 4.5、写 4.5、说 4.0、听 5.0）"
+              },
+              {
+                "name": "TOEFL（2026-01-21 前）",
+                "min_score": "100（读 22、写 21、说 21、听 22）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（读 6.5、写 6.5、说 6.5、听 6.5）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125（读 115、写 120、说 120、听 115）"
+              }
+            ],
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_12ee2fc70e08",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1495,17 +2197,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_12ee2fc70e08",
+            "status": "required",
+            "description": "校级通用要求：通常整体平均成绩至少在 B+ 区间（UBC 为 76%）。国际学历按授予国家或地区换算，项目可另设更高门槛。",
+            "source_id": "src_ca27_ubc_master_of_landscape_architecture",
             "verification_status": "needs_review"
           },
-          "source_id": "src_12ee2fc70e08",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+          "verification_status": "needs_review",
+          "notes": "英语考试按适用情形择一；申请与成绩单、推荐信期限分开计算。未列日期时须另查院系。"
         },
         "fees": [],
-        "source_id": "src_12ee2fc70e08",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_ubc_master_of_landscape_architecture",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育阶段成绩单",
+          "推荐信：3 封"
+        ],
+        "material_source_id": "src_ca27_ubc_master_of_landscape_architecture",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

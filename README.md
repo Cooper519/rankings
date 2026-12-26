@@ -18,7 +18,11 @@
     npm install
     npm run dev
 
-浏览器打开 Vite 输出的本地地址，通常是 http://localhost:5173。
+浏览器打开 Vite 输出的本地地址，默认是 http://localhost:5173/rankings/ 。
+
+试试在首页搜索 **KTH 计算机**，进入 MSc Computer Science，收藏项目并勾选材料。到「硕士项目」勾选「有清单」即可查看本次补录项目。学校和项目可以分别收藏，每次最多对比四所院校或四个项目。
+
+「申请看板」按院校记录进度，单独收藏的项目不必先收藏学校。收藏、进度和材料保存在当前浏览器，换设备前请用「备份收藏」导出 JSON；导入需要确认替换。CSV 是表格，不能用来恢复备份。浏览器提醒需要授权并打开网站；离线提醒可将 ICS 文件导入日历。
 
 构建静态文件：
 
@@ -278,7 +282,7 @@ requirements 属于 admission cycle，第一版只结构化四组信息：
 
 ### fee
 
-第一版只支持两类：
+费用区分两类：
 
     tuition
     registration
@@ -355,6 +359,8 @@ review 的 entity_id 使用稳定路径：project 使用 project_id；cycle 和 
 
 QS、THE、ARWU（软科）、U.S. News 和 CS Rankings 均使用独立 adapter。adapter 在本地维护流程或 GitHub Actions 中调用接口，不在 GitHub Pages 浏览器运行。
 
+在仓库根目录运行 `python -m scraper.rankings.refresh` 检查公开来源。命令只生成候选和状态，失败时继续使用原快照；批准、更换与回滚见[五榜更新](docs/rankings-refresh.md)。院校官网变化检测独立运行，见[27fall 采集批次](docs/27fall-data.md)。
+
 榜单更新规则：
 
 - 接口请求当前最新 edition。
@@ -412,10 +418,15 @@ CS Rankings 提供的官方院系 URL 优先于未核验的项目入口。若某
 
 3. 转换到 raw/universities/u_tu_delft/。
 4. 检查生成的 manifest.json、projects.json、sources.json、reviews.json 和 raw/ 中的输入副本。
-5. 运行转换器测试和前端构建：
+5. 重建主库、离线复放证据并运行回归。提交前按[发布规则](docs/DATA_CONTRACT.md#14-发布规则)安装增量校验依赖。
 
-    python -m unittest tools.test_txt_to_package -v
+    python -m pip install "jsonschema[format-nongpl]>=4.18,<5" pypdf==7.4.2
+    python -m tools.check_schemas --base HEAD
+    python -m tools.data_pipeline all --strict
+    python -m scraper.programs.monitor_admissions
+    python run_all_tests.py
     cd frontend
+    npm test
     npm run build
     cd ..
 
@@ -427,7 +438,7 @@ CS Rankings 提供的官方院系 URL 优先于未核验的项目入口。若某
 7. 提交并推送：
 
     git add raw/universities/u_tu_delft
-    git commit -m "data: add TU Delft master programme package"
+    git commit -m "数据：补充代尔夫特理工大学硕士项目包"
     git push origin data/u_tu_delft
 
 8. 在 GitHub 上从你的分支创建 Pull Request，目标仓库为上游项目的 main 分支。PR 描述中写明：
@@ -465,45 +476,31 @@ CS Rankings 提供的官方院系 URL 优先于未核验的项目入口。若某
     cd frontend
     npm run build
 
-frontend/dist/ 可以部署到静态 Server。临时用 Python 查看构建结果：
+将 `frontend/dist/` 部署到静态服务器的 `/rankings/` 子路径。临时查看生产构建：
 
-    python -m http.server 4173 -d frontend/dist
+    cd frontend
+    npm run preview
 
 当前 GitHub Pages 部署使用 `/rankings/` Vite base、HashRouter 和 `.github/workflows/pages.yml`。推送到 main 后会自动构建并发布 `frontend/dist/`。部署到其他仓库名或根域 Server 时，需要同步修改 Vite base。
 
-## 当前实现边界
+## 27fall 数据覆盖（2026-12-26）
 
-已实现：
+- 五榜各 500 条，按明确的院校 ID 和别名关联到 1,042 所上榜院校。榜单版本按来源独立展示，部分学校尚未关联全部别名。
+- [原 5,034 条只有校址的记录](raw/admissions/27fall/mapping.csv)：2,219 条已定位，2,815 条仍待确认。入口包括 1,874 条院校或招生平台原件、60 条政府学位登记、51 条政府课程目录、16 条法定专业认证、4 条法定资历认可和 214 条官方目录直链。1,209 条有专业或方向要求，725 条仅查到院系、学校或平台通用要求。632 条有精确投递日，其中 613 条也有要求，469 条的要求具体到专业或方向。
+- [原 6,861 条双缺记录追踪表](raw/admissions/27fall/followup.csv)包含以上队列，不能相加。按有学术条件或具体考试政策的口径，1,000 条两项都有，2,355 条仅有要求，19 条仅有精确投递日，3,487 条仍缺两项。按“投递日期状态”区分过期、滚动申请和待公布，再核对申请人组、轮次及原文。
+- 704 个原始包共 9,192 条项目记录。扣除 62 条停用记录、288 条非硕士记录和 141 条信息页，当前周期导出 8,701 条；折叠空目录项后，项目库显示 8,420 条。统计按项目 ID，包含同校旧目录别名。
+- [项目明细与缺口](raw/admissions/27fall/projects.csv)：5,172 条有学术条件或具体考试政策，1,810 条有投递截止日或申请窗口终点，3,188 条有材料，1,125 条有学费金额。547 条四项都有。
+- [院校采集结果](raw/admissions/27fall/schools.csv)列出 343 个规范院校 ID。320 个有可复查的项目或学校来源，共 7,323 份归档。校级说明与项目条件分开展示。适用范围与例外见[采集说明](docs/27fall-data.md)。尚无整项人工核验，空白不代表免交或没有门槛。
 
-- TXT 到院校原始包的转换。
-- 单向数据主流水线：`raw/` → `normalized/rankingselect.sqlite` → `generated/` → 前端 JSON。
-- 五榜标准化快照与院校别名表均从 `raw/` 导入 SQLite，不再把前端输出作为输入。
-- 对缺文件、重复 ID、来源冲突等问题进行隔离并输出 `validation_issues.json`。
-- manifest、project、cycle、timeline、requirements、fee、source 的结构化校验。
-- 原始包 JSON Schema、数据契约文档和目录骨架。
-- 原始 TXT 副本和生成 notes 的保存。
-- 转换器与数据流水线的可重复构建测试。
-- React + Vite 静态前端和现有排名/项目快照。
-- GitHub Pages 构建前自动重建数据并运行 Python 回归测试。
+维护时看[质量报告](generated/data-manifest.json)及[问题清单](generated/validation_issues.json)。运行 `python -m tools.review_queue list --kind timeline` 查看待核对的时间事件，加 `--include-gaps` 查看尚需补证的记录。审核、冲突处理和学年切换见[数据契约](docs/DATA_CONTRACT.md)。
 
-当前数据快照（2026-08-31）：
-
-- 704 个规范院校包，8,738 个项目。
-- 5 个榜单各 500 条，共 2,500 条榜单记录。
-- 24 个重复 ID/来源错误已治理，严格校验为 0 error。
-- 剩余 346 条均为数据完整性 warning，不阻断构建。
-
-后续治理：
-
-- 五个榜单 adapter 的统一接口实现。
-- 按 `generated/validation_issues.json` 继续消化缺失项目文件、空项目包和非规范院校 ID warning。
-- 优先补齐高价值项目的 deadline、requirements 与人工 verified 状态。
+Pull Request 执行增量 Schema 检查、严格重建、证据复放、Python 回归、五榜前端一致性检查和生产构建，不发布。每周官网和榜单检查只上传候选与报告，不会替维护者批准或修改分支。
 
 ## 导出前端数据
 
 抓取或新增院校包后，重新生成前端 JSON：
 
-    python -m tools.data_pipeline all
+    python -m tools.data_pipeline all --strict
 
 分步排查时可以执行：
 
@@ -513,7 +510,7 @@ frontend/dist/ 可以部署到静态 Server。临时用 Python 查看构建结�
     python -m tools.data_pipeline export
 
 输入只来自 `raw/universities/`、`raw/rankings/*/normalized.json` 和
-`raw/university_aliases.json`。主库写入 `normalized/rankingselect.sqlite`；完整关系导出、
+`raw/university_aliases.json` 及其配套的来源元数据。另读取 `raw/rankings/refresh-status.json` 展示刷新状态。主库写入 `normalized/rankingselect.sqlite`；完整关系导出、
 质量报告和构建身份写入 `generated/`；前端兼容视图写入
 `frontend/public/data/`。旧命令 `python -m tools.build_frontend_data` 仍可使用，但内部也会
 强制执行完整主流水线。

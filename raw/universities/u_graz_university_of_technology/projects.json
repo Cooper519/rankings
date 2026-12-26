@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Institute of Information Systems",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,17 +63,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_gr3",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校计算机科学、信息与计算机工程、软件工程与管理本科满足学术要求。2027/28 冬季起，欧盟、欧洲经济区、瑞士或英国符合规定的学位可免选拔。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gr3",
+          "verification_status": "needs_review",
+          "notes": "本校本科毕业生及符合指定条件者免选拔，须另查入学手续。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gr3",
+        "verification_status": "needs_review",
+        "materials": [
+          "须参加选拔者：学历证明（已取得时）、成绩单、课程大纲",
+          "英文动机信（最多两页 A4）",
+          "简历、护照或身份证、近期证件照"
+        ],
+        "material_source_id": "src_27_gr15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +95,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Institute of Electrical",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/electrical-and-electronics-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +116,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +151,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgr1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关本科。本校的电气与电子工程、声学及音乐与信息工程、数字工程、信息与计算机工程和生物医学工程本科可无条件录取，外校学历须按课程规定评估。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgr1",
+          "verification_status": "needs_review",
+          "notes": "校方正式项目名称 Electrical and Electronics Engineering；区别于音频或商科交叉方向。申请材料按境外学历路径列示。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mgr1",
+        "verification_status": "needs_review",
+        "materials": [
+          "奥地利境外学历：入学申请表、学士学位证明及成绩单",
+          "授课语言能力证明",
+          "护照或身份证、近期证件照",
+          "按签发国及文件语言附认证与译文"
+        ],
+        "material_source_id": "src_27_gr17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +184,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Institute of Mechanical",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -154,10 +205,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_grde",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（正式入学）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +228,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_gr6",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校机械工程、机械工程与商业经济学等所列本科满足学术要求。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gr6",
+          "verification_status": "needs_review",
+          "notes": "材料清单针对奥地利境外学历，部分国家需额外审核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gr6",
+        "verification_status": "needs_review",
+        "materials": [
+          "奥地利境外学历：入学申请表、学士学位证明及成绩单",
+          "授课语言能力证明",
+          "护照或身份证、近期证件照",
+          "按签发国及文件语言附认证与译文"
+        ],
+        "material_source_id": "src_27_gr17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +324,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Institute of Chemical",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/chemical-and-process-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,22 +333,40 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_494c5dbf76cd",
+            "timeline_id": "tl_27_rgr4ad_sel",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-15",
+            "date_end": "2026-12-15",
+            "applicant_group": "须参加选拔的申请人（不含校方豁免者）",
+            "round": "2027/28 学年线上注册并上传文件",
+            "source_id": "src_27_map_rgr4ad",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +381,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgr4",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校化学与过程工程本科直接满足学术条件。其他学历按课程规定评估。需参加选拔者按动机信及专业能力评分，总分 25，低于 14 分淘汰。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgr4",
+          "verification_status": "needs_review",
+          "notes": "校方正式名称为 Chemical and Process Engineering。TU Graz 毕业生及格拉茨大学 NAWI Graz 学生可免选拔。所列窗口为须参加选拔者注册及上传材料时间。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mgr4",
+        "verification_status": "needs_review",
+        "materials": [
+          "近期证件照、简历、动机信",
+          "填写已修课程 PDF 表、成绩单及培养计划",
+          "护照或身份证",
+          "已取得时可提交学士学位证明",
+          "非德语或英语文件须附官方译文"
+        ],
+        "material_source_id": "src_27_map_rgr4ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +415,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Institute of Biomedical",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/biomedical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -343,10 +436,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -361,17 +471,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_gr2",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校生物医学工程本科满足学术要求。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gr2",
+          "verification_status": "needs_review",
+          "notes": "本校本科毕业生及符合指定条件者免选拔，须另查入学手续。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gr2",
+        "verification_status": "needs_review",
+        "materials": [
+          "须参加选拔者：学历证明（已取得时）、成绩单、课程大纲",
+          "英文动机信（最多两页 A4）",
+          "简历、护照或身份证、近期证件照"
+        ],
+        "material_source_id": "src_27_gr15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +566,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Institute of Physics",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -469,10 +587,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,17 +622,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_gr7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校或格拉茨大学物理本科满足学术要求。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gr7",
+          "verification_status": "needs_review",
+          "notes": "材料清单针对奥地利境外学历，部分国家需额外审核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gr7",
+        "verification_status": "needs_review",
+        "materials": [
+          "奥地利境外学历：入学申请表、学士学位证明及成绩单",
+          "授课语言能力证明",
+          "护照或身份证、近期证件照",
+          "按签发国及文件语言附认证与译文"
+        ],
+        "material_source_id": "src_27_gr17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +655,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Institute of Mathematics",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -532,10 +676,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -550,17 +711,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_gr5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校或格拉茨大学数学本科满足学术要求。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gr5",
+          "verification_status": "needs_review",
+          "notes": "材料清单针对奥地利境外学历，部分国家需额外审核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gr5",
+        "verification_status": "needs_review",
+        "materials": [
+          "奥地利境外学历：入学申请表、学士学位证明及成绩单",
+          "授课语言能力证明",
+          "护照或身份证、近期证件照",
+          "按签发国及文件语言附认证与译文"
+        ],
+        "material_source_id": "src_27_gr17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +807,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Institute of Materials",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/advanced-materials-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,22 +816,40 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_494c5dbf76cd",
+            "timeline_id": "tl_27_rgr10ad_sel",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-15",
+            "date_end": "2026-12-15",
+            "applicant_group": "须参加选拔的申请人（不含校方豁免者）",
+            "round": "2027/28 学年线上注册并上传文件",
+            "source_id": "src_27_map_rgr10ad",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_gr14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "95"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "76"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -676,17 +864,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mgr10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校或格拉茨大学所列生物医学工程、化学与过程工程、化学、数字工程、电气与电子工程、物理、机械工程等本科满足学术条件。其他学历按课程规定评估。需参加选拔者按动机信及专业能力评分，总分 25，低于 14 分淘汰。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mgr10",
+          "verification_status": "needs_review",
+          "notes": "校方正式名称为 Advanced Materials Science。TU Graz 毕业生及格拉茨大学 NAWI Graz 学生可免选拔。所列窗口为须参加选拔者注册及上传材料时间。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mgr10",
+        "verification_status": "needs_review",
+        "materials": [
+          "近期证件照、简历、动机信",
+          "填写已修课程 PDF 表、成绩单及培养计划",
+          "护照或身份证",
+          "已取得时可提交学士学位证明",
+          "非德语或英语文件须附官方译文"
+        ],
+        "material_source_id": "src_27_map_rgr10ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +898,7 @@
     "name": "MSc Geodesy",
     "degree": "MSc",
     "department": "Institute of Geodesy",
-    "official_url": "https://www.tugraz.at/en/",
+    "official_url": "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/geodesy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -721,10 +919,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_grde",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（正式入学）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -739,17 +942,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_494c5dbf76cd",
-            "verification_status": "needs_review"
+            "source_id": "src_27_gr4",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须完成相关专业本科。本校测地学本科及所列院校的指定学位符合条件。"
           },
-          "source_id": "src_494c5dbf76cd",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gr4",
+          "verification_status": "needs_review",
+          "notes": "材料清单针对奥地利境外学历，部分国家需额外审核。"
         },
         "fees": [],
-        "source_id": "src_494c5dbf76cd",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gr4",
+        "verification_status": "needs_review",
+        "materials": [
+          "奥地利境外学历：入学申请表、学士学位证明及成绩单",
+          "授课语言能力证明",
+          "护照或身份证、近期证件照",
+          "按签发国及文件语言附认证与译文"
+        ],
+        "material_source_id": "src_27_gr17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

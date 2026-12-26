@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -34,9 +34,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_441aa302ff60",
+            "source_id": "src_27_us_c44x24",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -51,12 +51,18 @@
             "source_id": "src_441aa302ff60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c44x24",
+          "verification_status": "needs_review",
+          "notes": "仅秋季入学，名额满后可能提前关闭。GRE 不收审。分批审理节点为 11 月 30 日、12 月 31 日、2 月 28 日和 6 月 15 日，未逐项标注年份。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c44x24",
+        "verification_status": "needs_review",
+        "materials": [
+          "至少两封推荐信（强烈建议三封）"
+        ],
+        "material_source_id": "src_27_us_c44x24",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +76,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,27 +85,37 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c44x25_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-26",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_441aa302ff60",
+            "applicant_group": "all",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c44x25",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_441aa302ff60",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_us_c44x25",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_441aa302ff60",
+            "source_id": "src_27_us_c44x25",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -114,12 +130,19 @@
             "source_id": "src_441aa302ff60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c44x25",
+          "verification_status": "needs_review",
+          "notes": "ECE 硕士申请选择 EE 方向，非 MSIT。TOEFL 换标日当天的要求需向院系确认。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c44x25",
+        "verification_status": "needs_review",
+        "materials": [
+          "至少三封推荐信",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us_c44x25",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +156,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://catalogs.northwestern.edu/tgs/mechanical-engineering/mechanical-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +178,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_441aa302ff60",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Michigan English Test",
+                "min_score": "54"
+              }
+            ],
+            "source_id": "src_supp27_29",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,16 +212,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_441aa302ff60",
+            "status": "required",
+            "description": "须持认可院校的美国学士学位或相当的境外学位。",
+            "source_id": "src_supp27_32",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p19x7",
+          "verification_status": "needs_review",
+          "notes": "TGS 硕士通用英语底线，国际申请者除获项目豁免外须提交；2027 秋成绩应为 2025 年 9 月或以后取得，院系可另设门槛。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
+        "source_id": "src_27_mapus_p19x7",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +237,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,27 +246,48 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c44x7_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_441aa302ff60",
+            "applicant_group": "all",
+            "round": "建议提交（滚动录取）",
+            "source_id": "src_27_us_c44x7",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c44x7_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "最终截止（可能提前满额）",
+            "source_id": "src_27_us_c44x7",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_441aa302ff60",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "85"
+              }
+            ],
+            "source_id": "src_27_us_c44x7",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_441aa302ff60",
+            "source_id": "src_27_us_c44x7",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -240,12 +302,23 @@
             "source_id": "src_441aa302ff60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c44x7",
+          "verification_status": "needs_review",
+          "notes": "依据土木与环境工程系 MS。滚动录取，建议 4 月 15 日前提交，满额可能提前关闭；6 月 30 日是申请及费用硬截止。GRE 不用于评审。英语成绩有效期段落仍写 2026 秋季，须另核 2027 有效期及分数。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c44x7",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单扫描件",
+          "至少两封推荐信",
+          "学术陈述",
+          "个人陈述（约 125 至 250 词）",
+          "简历（强烈建议）",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us_c44x7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +395,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://catalogs.northwestern.edu/tgs/physics/physics-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +417,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_441aa302ff60",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Michigan English Test",
+                "min_score": "54"
+              }
+            ],
+            "source_id": "src_supp27_29",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,16 +451,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_441aa302ff60",
+            "status": "required",
+            "description": "须持认可院校的美国学士学位或相当的境外学位。",
+            "source_id": "src_supp27_32",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p19x8",
+          "verification_status": "needs_review",
+          "notes": "TGS 硕士通用英语底线，国际申请者除获项目豁免外须提交；2027 秋成绩应为 2025 年 9 月或以后取得，院系可另设门槛。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
+        "source_id": "src_27_mapus_p19x8",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +476,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://catalogs.northwestern.edu/undergraduate/arts-sciences/chemistry/chemistry-ba-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -424,16 +515,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_441aa302ff60",
+            "status": "required",
+            "description": "前三年成绩突出，对化学有职业兴趣；至大三末应完成几乎所有 300 级和 Weinberg 学院要求，并有至少一学期独立研究。",
+            "source_id": "src_map27_pru_nuchemb",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_pru_nuchemb",
+          "verification_status": "needs_review",
+          "notes": "仅本校化学 BA/MS 衔接；距本科毕业要求不超过四门课时申请。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
+        "source_id": "src_map27_pru_nuchemb",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +792,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Kellogg School of Management",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -710,13 +802,36 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "path27_1",
+            "date_type": "exact",
+            "date": "2026-09-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_441aa302ff60",
-            "verification_status": "needs_review"
+            "round": "两年制全日制 MBA 第 1 轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_nmba"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "path27_2",
+            "date_type": "exact",
+            "date": "2027-01-06",
+            "date_end": null,
+            "round": "两年制全日制 MBA 第 2 轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_nmba"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "path27_3",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "round": "两年制全日制 MBA 第 3 轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_nmba"
           }
         ],
         "requirements": {
@@ -739,17 +854,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_441aa302ff60",
+            "status": "required",
+            "description": "入学时须持认可院校学士或等同学位。除一年制外，不要求商科或经济学基础。须交五年内单次 GMAT 或 GRE，不拼分，无最低分。",
+            "source_id": "src_27_mapus_z19m",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_z19m",
+          "verification_status": "needs_review",
+          "notes": "本表仅列 2027 年 9 月入学的两年制 MBA。 Kellogg 常规全日制 MBA 强烈建议入学前有至少两年全职经验。视频问答须在申请截止后 96 小时内交。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s19m",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "各校成绩单",
+          "GMAT 或 GRE",
+          "两封推荐信",
+          "书面和视频文书",
+          "国际申请人按适用条件提交 TOEFL、IELTS 或 Duolingo"
+        ],
+        "material_source_id": "src_27_mapus_z19m",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1015,7 @@
     "name": "MS Journalism",
     "degree": "MS",
     "department": "Medill School of Journalism, Media and Integrated Marketing Communications",
-    "official_url": "https://www.northwestern.edu/",
+    "official_url": "https://www.medill.northwestern.edu/journalism/graduate-journalism/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -899,13 +1025,36 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "path27_1",
+            "date_type": "exact",
+            "date": "2026-11-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_441aa302ff60",
-            "verification_status": "needs_review"
+            "round": "新闻学 MS 第 1 轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_nmj"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "path27_2",
+            "date_type": "exact",
+            "date": "2027-01-18",
+            "date_end": null,
+            "round": "新闻学 MS 第 2 轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_nmj"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "path27_3",
+            "date_type": "exact",
+            "date": "2027-03-29",
+            "date_end": null,
+            "round": "新闻学 MS 第 3 轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_nmj"
           }
         ],
         "requirements": {
@@ -916,9 +1065,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_441aa302ff60",
+            "source_id": "src_27_mapus_z19ja",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -928,17 +1077,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_441aa302ff60",
+            "status": "required",
+            "description": "开学前须取得四年制学士。美国以外取得学位者申请时须提交 NACES 认可机构的逐课评估及学位等值认证。",
+            "source_id": "src_27_mapus_z19ja",
             "verification_status": "needs_review"
           },
-          "source_id": "src_441aa302ff60",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_s19mj",
+          "verification_status": "needs_review",
+          "notes": "非英语母语国际生须提交两年内的 TOEFL 或 Duolingo，无豁免，不接受 IELTS，未设最低分。 所有方向于 2027 年 9 月入学。申请时须选择一个新闻学方向，材料不齐不进入审理，逾期仅个案处理。"
         },
         "fees": [],
-        "source_id": "src_441aa302ff60",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s19mj",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "适用的考试成绩",
+          "推荐信",
+          "申请费",
+          "必交文书"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_ptu_nmj"
       }
     ],
     "status": "active",

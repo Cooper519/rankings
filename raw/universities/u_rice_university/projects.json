@@ -7,7 +7,7 @@
     "name": "MCS Computer Science",
     "degree": "MCS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/computer-science/computer-science-mcs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,67 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "faculty_292_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_adc1c2d90971",
+            "round": "常规",
+            "applicant_group": "校内 MCS 国际生",
+            "source_id": "src_usfaculty_fa17",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "faculty_292_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-15",
+            "date_end": null,
+            "round": "最终",
+            "applicant_group": "在线 MCS 全部申请人",
+            "source_id": "src_usfaculty_fa17",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "faculty_292_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "round": "常规",
+            "applicant_group": "校内 MCS 本土生",
+            "source_id": "src_usfaculty_fa17",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_adc1c2d90971",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_usreq_mrrice"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_adc1c2d90971",
+            "source_id": "src_usfaculty_fa17",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +86,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "校内 MCS 申请说明列出本科 GPA 3.0 及以上，GRE 建议但非必交。",
+            "source_id": "src_uscross_fa16",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_uscross_fa16",
+          "verification_status": "needs_review",
+          "notes": "外籍或母语非英语申请人可凭认可美国中学或大学学历，或已完成、预计完成的合资格英语授课高等教育学位证明语言能力。托福新制自 2026-01-21 起。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。 校内 MCS 将继续滚动审理。2 月 10 日（校内）和 5 月 1 日（在线）是奖学金优先考虑节点，不作为常规投递日。 学士学位须来自美国地区认证院校或所在国教育主管机构正式认可的境外院校，等效性由研究生院评定；HND 不等同于学士。 在线 MCS 须有学士学位，理工背景优先但不限专业；要求具备编程经验，含静态类型语言、基本数据结构和算法，以及微积分水平的数学。在线项目理想本科 GPA 为 3.0 及以上，工作经历、其他学历、推荐信等可支持例外录取；低于 2.9 时强烈建议提供 GRE、相关工作经历或有力推荐信。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
-        "verification_status": "needs_review"
+        "source_id": "src_uscross_fa16",
+        "verification_status": "needs_review",
+        "materials": [
+          "网申及 85 美元申请费（极少数可豁免）",
+          "至少三封推荐信",
+          "各就读高校成绩单电子版（录取后交正式版）",
+          "目的陈述 PDF",
+          "简历 PDF"
+        ],
+        "material_source_id": "src_usfaculty_fa17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +183,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/mechanical-engineering/mechanical-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,14 +205,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_adc1c2d90971",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_usreq_mrrice"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_adc1c2d90971",
+            "source_id": "src_uscross_hrmeapp",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -172,17 +239,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "入学前须取得工程相关领域本科学位，GPA 至少 3.0（B）或同等成绩。",
+            "source_id": "src_uscross_hrmeapp",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_uscross_hrmeapp",
+          "verification_status": "needs_review",
+          "notes": "外籍或母语非英语申请人可凭认可美国中学或大学学历，或已完成、预计完成的合资格英语授课高等教育学位证明语言能力。托福新制自 2026-01-21 起。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。 学士学位须来自美国地区认证院校或所在国教育主管机构正式认可的境外院校，等效性由研究生院评定；HND 不等同于学士。 GRE 普通考试建议但非必交，提交时须为五年内成绩，由 ETS 直送。系里列出秋季研究型 MS 常规截止日为 12 月 15 日，迟交可到次年 1 月 15 日；未注明具体年度。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
-        "verification_status": "needs_review"
+        "source_id": "src_uscross_hrmeapp",
+        "verification_status": "needs_review",
+        "materials": [
+          "线上申请，选择至多两个研究方向",
+          "申请费 85 美元",
+          "所有本科及研究生阶段成绩单，初审可用电子版；非英语成绩单和学位证明须附正式翻译",
+          "至少三封能评价学业表现的推荐信",
+          "按适用条件提交语言证明"
+        ],
+        "material_source_id": "src_uscross_hrmeapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +336,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "Department of Chemical and Biomolecular Engineering",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/chemical-biomolecular-engineering/chemical-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,9 +358,26 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_adc1c2d90971",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_usreq_mrrice"
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +392,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "须取得学士学位或同等资格。系里通常期望本科 GPA 至少 3.0（B）或同等水平，综合评估课程、成绩、推荐和目的陈述。",
+            "source_id": "src_uscross_hrch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_uscross_hrch",
+          "verification_status": "needs_review",
+          "notes": "外籍或母语非英语申请人可凭认可美国中学或大学学历，或已完成、预计完成的合资格英语授课高等教育学位证明语言能力。托福新制自 2026-01-21 起。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。 学士学位须来自美国地区认证院校或所在国教育主管机构正式认可的境外院校，等效性由研究生院评定；HND 不等同于学士。 需要签证或母语非英语者须提供语言证明，英语授课学位可按规定申请豁免；不接受 TOEFL MyBest 拼分。系里列出秋季研究型 MS 的常规截止日为 12 月 1 日，不收迟交；未在该日期旁注明年份。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
-        "verification_status": "needs_review"
+        "source_id": "src_uscross_hrch",
+        "verification_status": "needs_review",
+        "materials": [
+          "线上申请及硕士申请费 85 美元",
+          "全部本科和研究生阶段就读院校的非正式成绩单",
+          "至少三封来自教师或导师的推荐信",
+          "按适用条件提交语言成绩或豁免依据",
+          "目的陈述：报读化工与选择本系的理由、相关经历、完成学业的准备及长期职业目标"
+        ],
+        "material_source_id": "src_uscross_hrch",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +426,7 @@
     "name": "MS Materials Science",
     "degree": "MS",
     "department": "Department of Materials Science and Engineering",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/materials-science-nanoengineering/materials-science-nanoengineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,14 +448,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_adc1c2d90971",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_usreq_mrrice"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_adc1c2d90971",
+            "source_id": "src_uscross_hrma",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -361,17 +482,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "须有学士或同等本科学位，GPA 至少 3.0/4.0 或同等成绩。",
+            "source_id": "src_uscross_hrma",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_uscross_hrma",
+          "verification_status": "needs_review",
+          "notes": "外籍或母语非英语申请人可凭认可美国中学或大学学历，或已完成、预计完成的合资格英语授课高等教育学位证明语言能力。托福新制自 2026-01-21 起。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。 学士学位须来自美国地区认证院校或所在国教育主管机构正式认可的境外院校，等效性由研究生院评定；HND 不等同于学士。 GRE 建议但非必交。系里列出 2026 年 12 月 4 日美国中部时间 23:59 为优先审理及资助节点，迟交至 12 月 31 日；秋、春共列，未明确标注 2027 秋。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
-        "verification_status": "needs_review"
+        "source_id": "src_uscross_hrma",
+        "verification_status": "needs_review",
+        "materials": [
+          "线上申请，常规申请费 85 美元",
+          "两页以内目的陈述：研究经历、深造动机和目标、选择本系的理由及拟合作导师",
+          "拟选方向和意向教师的研究兴趣",
+          "各本科及研究生院校成绩单，初审可用电子版；非英语成绩单及学位证明须附正式翻译",
+          "个人简历",
+          "至少三封能评价学业成果和潜力的推荐信",
+          "按适用条件提交语言成绩"
+        ],
+        "material_source_id": "src_uscross_hrma",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +518,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://physics.rice.edu/ms-degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -424,16 +557,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "仅面向物理与天文学系博士在读生，不单独招收只读硕士的申请人。",
+            "source_id": "src_uscross_hrp",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_uscross_hrp",
+          "verification_status": "needs_review",
+          "notes": "博士在读期间可申请非论文型物理 MS，须与导师及研究生项目委员会主席确定授予学科。未将博士申请日作为硕士截止日。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
+        "source_id": "src_uscross_hrp",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +708,7 @@
     "name": "MA Psychology",
     "degree": "MA",
     "department": "Department of Psychology",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://psychology.rice.edu/graduate/current-students/masters-degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,16 +747,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "本系在读博士培养中的论文型心理学 MA，原有相关硕士论文和学位经审批可免除此培养要求。",
+            "source_id": "src_usproof_ppv5x39",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_ppv5x39",
+          "verification_status": "needs_review",
+          "notes": "非独立招生。已持相关研究型硕士可依导师、研究组和研究生主管审批获得例外；不混入两个职业硕士。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
+        "source_id": "src_usproof_ppv5x39",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +772,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://ga.rice.edu/programs-study/departments-programs/social-sciences/economics/economics-concentration-quantitative-phd/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -676,16 +811,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "一般不单独录取经济学 MA。经济学在读博士可在培养中取得，统计学博士也可按协调课程路径修读。",
+            "source_id": "src_usproof_pv0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_pv0",
+          "verification_status": "needs_review",
+          "notes": "课程成绩和研究要求是授位条件，不作为申请条件。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
+        "source_id": "src_usproof_pv0",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +836,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Jones Graduate School of Business",
-    "official_url": "https://www.rice.edu/",
+    "official_url": "https://ga.rice.edu/programs-study/departments-programs/business/business/business-administration-mba-full-time/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +845,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "faculty_288_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_adc1c2d90971",
+            "round": "第 1 轮",
+            "applicant_group": "常规全日制 MBA",
+            "source_id": "src_usev_eexo8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "faculty_288_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-06",
+            "date_end": null,
+            "round": "第 2 轮",
+            "applicant_group": "常规全日制 MBA",
+            "source_id": "src_usev_eexo8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "faculty_288_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "round": "第 3 轮",
+            "applicant_group": "常规全日制 MBA",
+            "source_id": "src_usev_eexo8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "faculty_288_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "round": "第 4 轮",
+            "applicant_group": "仅美国公民或永久居民",
+            "source_id": "src_usev_eexo8",
             "verification_status": "needs_review"
           }
         ],
@@ -739,17 +909,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_adc1c2d90971",
+            "status": "required",
+            "description": "全日制 MBA 须有学士学位及职业经验。",
+            "source_id": "src_usev_eexo8q2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_adc1c2d90971",
-          "verification_status": "needs_review"
+          "source_id": "src_usev_eexo8q2",
+          "verification_status": "needs_review",
+          "notes": "接受 GMAT、GRE 或 EA，符合条件可申请豁免。 须交一封职业推荐信（最多两封），申请时上传所有已取得及在读学位的非正式成绩单；入学时非美国院校须完成第三方认证。 全日制 MBA 常规申请截止为美国中部时间 23:59；第 4 轮限美国公民或永久居民，依名额滚动审理，联合申请另有日程。"
         },
         "fees": [],
-        "source_id": "src_adc1c2d90971",
-        "verification_status": "needs_review"
+        "source_id": "src_usev_eexo8q2",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "文书",
+          "推荐信",
+          "标化成绩或获批豁免"
+        ],
+        "material_source_id": "src_usev_eexo8q2",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

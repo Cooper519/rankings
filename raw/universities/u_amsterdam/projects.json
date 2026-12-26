@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Informatics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,13 +16,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_vu_visa",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "vu_visa",
+            "round": "VU/UvA 联合硕士国际学历 · 非欧盟/EEA、需签证或居留许可",
+            "source_id": "src_rbnl_vu_app",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_vu_nonvisa",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "vu_nonvisa",
+            "round": "VU/UvA 联合硕士国际学历 · 欧盟/EEA 或无需 VU 代办签证居留",
+            "source_id": "src_rbnl_vu_app",
             "verification_status": "needs_review"
           }
         ],
@@ -30,33 +42,41 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam80",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam80",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam80",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 VU/UvA 联合硕士国际学历路径：相当于荷兰研究型大学三年制学士，计算机或密切相关专业，计算机科目至少 120 ECTS，其中数学、计算机基础、软件开发、计算机系统、数据与信息系统等核心科目合计至少 90 ECTS。",
+            "source_id": "src_rbnl_vu_cs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_vu_cs",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Computer Science (joint degree) - University of Amsterdam。仅联合项目国际学历，经 VU 申请。免 GRE 和 GMAT，国际学历申请费 €100，不退；住房另有较早建议日，荷兰学历日期另核。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapuvam80",
+        "verification_status": "needs_review",
+        "materials": [
+          "入学时有效的护照扫描件（EEA 可用身份证）",
+          "硕士申请表及表内列出的专业材料",
+          "已取得的英语能力证明"
+        ],
+        "material_source_id": "src_rbnl_vu_cs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +90,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Informatics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/data-science/application-and-admission/international-prior-education-foldout-menu",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,17 +103,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（各项 6.5）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_data_science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +135,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "国际学历：仅 Information Studies 的数据科学方向：本科，学术技能 6 EC、编程 12 EC、数据库与数据结构算法 6 EC、统计 6 EC、数学 6 EC；后四项须有正式高校学分。GPA 至少荷兰制 6.5 或美制 3.0。",
+            "source_id": "src_bnl2_ud_data_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ud_data_science",
+          "verification_status": "needs_review",
+          "notes": "官网未注明要求适用学年，须复核 2027 年秋季政策。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnl2_ud_data_science",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +160,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Informatics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission/international-prior-education-foldout-menu",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,17 +173,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（各项 6.5）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_artificial_intelligence",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +205,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "国际学历：与人工智能或计算机科学相当的学历，计算机基础和编程各至少 12 EC，微积分、线代、概率统计各至少 6 EC。GPA 至少相当于荷兰 6.5 或美国 3.0，毕业用时不得超过正常学制三年以上。",
+            "source_id": "src_bnl2_ud_artificial_intelligence",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ud_artificial_intelligence",
+          "verification_status": "needs_review",
+          "notes": "官网未注明要求适用学年，须复核 2027 年秋季政策。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ud_artificial_intelligence",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文动机信（本人撰写，最多 500 词）",
+          "英文简历（含高中等全部教育经历）",
+          "本科成绩单、毕业证或官方毕业证明（原文及指定语言版本）",
+          "两名推荐人的电子邮箱"
+        ],
+        "material_source_id": "src_bnl2_ud_artificial_intelligence",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +238,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,43 +251,61 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapuvam244",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0）"
+              }
+            ],
+            "source_id": "src_bnlm_ui_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam244",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam244",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 Theoretical Physics 方向，国际学历：物理、应用物理、天文学或相当领域的研究型大学学士。未设固定 GPA 下限，建议美国 3.0、英国二等一或 ECTS C 及以上。",
+            "source_id": "src_p11_p11phys_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_p11_p11phys_int",
+          "verification_status": "needs_review",
+          "notes": "理学院语言表明确列出本专业；豁免与其他英语考试另查。未标注适用学年，2027 年秋季须复核。背景和材料仅限 Theoretical Physics 方向国际学历申请。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapuvam244",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11phys_int",
+        "materials": [
+          "本人撰写的英文动机信（至多 500 词）",
+          "英文简历（含高中及后续全部教育经历）",
+          "成绩单、学位证或官方毕业证明（原文及荷、英、德、法任一版本）",
+          "在读者加交毕业年课程清单",
+          "英文毕业论文或项目摘要（如适用）",
+          "两位推荐人邮箱；推荐信须在提交申请后两周内收到，且不得晚于申请截止时间",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +319,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,43 +332,61 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_un_chemistry",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0）"
+              }
+            ],
+            "source_id": "src_bnlm_ui_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_chemistry",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_chemistry",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 Analytical Sciences 方向，国际学历：化学学士或同等学位，须达到荷兰大学学士水平。未设固定 GPA 下限，建议美国 3.0、英国二等一或 ECTS C 及以上。",
+            "source_id": "src_p11_p11chem_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_p11_p11chem_int",
+          "verification_status": "needs_review",
+          "notes": "理学院语言表明确列出本专业；豁免与其他英语考试另查。未标注适用学年，2027 年秋季须复核。背景和材料仅限 Analytical Sciences 方向国际学历申请。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_un_chemistry",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11chem_int",
+        "materials": [
+          "本人撰写的英文动机信（至多 500 词）",
+          "英文简历（含高中及后续全部教育经历）",
+          "成绩单、学位证或官方毕业证明（原文及荷、英、德、法任一版本）",
+          "在读者加交毕业年课程清单，逐门注明当地学分",
+          "英文毕业论文或项目摘要（如适用）",
+          "两位推荐人邮箱；推荐信须在提交申请后两周内收到，且不得晚于申请截止时间",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +400,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Biology",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/biological-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,43 +413,61 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_un_biological_sciences",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 6.5）"
+              }
+            ],
+            "source_id": "src_bnlm_ui_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_biological_sciences",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_biological_sciences",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 General Biology 方向，国际学历：入学前获生物学学士或同等学位，具备本科二、三年级生物学专业知识，完成至少 12 EC 的相关实验或田野研究毕业论文。未设固定 GPA 下限，建议美国 3.0、英国二等一或 ECTS C 及以上。",
+            "source_id": "src_p11_p11bio_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_p11_p11bio_int",
+          "verification_status": "needs_review",
+          "notes": "理学院语言表明确列出本专业；豁免与其他英语考试另查。未标注适用学年，2027 年秋季须复核。背景和材料仅限 General Biology 方向国际学历申请。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_un_biological_sciences",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11bio_int",
+        "materials": [
+          "本人撰写的英文动机信（至多 500 词）",
+          "英文简历（含高中及后续全部教育经历）",
+          "成绩单、学位证或官方毕业证明（原文及荷、英、德、法任一版本）",
+          "在读者加交毕业年课程清单",
+          "英文毕业论文或项目摘要（如适用）",
+          "一位推荐人邮箱；推荐信须在提交申请后两周内收到，且不得晚于申请截止时间",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +481,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/mathematics/application-and-admission/international-prior-education-foldout-menu",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,17 +494,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各项 6.0）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +526,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "国际学历：研究型大学数学本科。无 180 EC 数学本科者，可凭正式证明展示本科二、三年级基于公理、定理和形式证明的数学课程。无硬性 GPA 最低分，建议美制 3.0 或英制 2:1。",
+            "source_id": "src_bnl2_ud_mathematics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ud_mathematics",
+          "verification_status": "needs_review",
+          "notes": "官网未注明要求适用学年，须复核 2027 年秋季政策。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ud_mathematics",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文动机信（本人撰写，最多 500 词）",
+          "英文简历（含高中等全部教育经历）",
+          "本科成绩单、毕业证或官方毕业证明（原文及指定语言版本）",
+          "两名推荐人的电子邮箱"
+        ],
+        "material_source_id": "src_bnl2_ud_mathematics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +559,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/stochastics-and-financial-mathematics/study-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,43 +572,81 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_pbx_uva_sf",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5，单项至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "120 分制：92，单项至少 22；6 分制：4.5，听 5.0、读 4.5、写 4.5、说 4.0"
+              },
+              {
+                "name": "Cambridge C1 Advanced",
+                "min_score": "175，单项至少 170"
+              },
+              {
+                "name": "Cambridge C2 Proficiency",
+                "min_score": "未另设总分或单项下限"
+              },
+              {
+                "name": "LanguageCert Academic",
+                "min_score": "70，单项至少 65"
+              },
+              {
+                "name": "Pearson PTE Academic",
+                "min_score": "71，单项至少 65"
+              }
+            ],
+            "source_id": "src_pbx_uvaen",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_pbx_uva_sf",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_pbx_uva_sf",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "国际学历须达到荷兰研究型大学数学学士同等水平。计量经济学、统计学等学士须有充足的数学基础，包括测度与积分理论、概率和统计。综合评估成绩，无固定最低 GPA；建议美国 3.0、英国二等一或 ECTS C 及以上。",
+            "source_id": "src_pbx_uvaint",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_pbx_uvaint",
+          "verification_status": "needs_review",
+          "notes": "Korteweg-de Vries 数学所 MSc Stochastics and Financial Mathematics 正式方向 Data Analysis and Statistics；先在 Studielink 申请主项目，再在 SIS 选方向。国际学历申请须上传 PDF；国际学士通常须缴 100 欧元不可退申请费，豁免情形见官网。英语成绩须在申请截止前提交，通常有效两年，剑桥英语例外；仅接受考场考试，不收 IELTS 单项重考、TOEFL 家考或拼分。荷兰大学学士、符合规定的英语地区完整学位等可豁免。申请页未标学年，2027 秋须复核：10 月 1 日开放，非 EU/EEA 截至 1 月 31 日 23:59 CET，EU/EEA 及荷兰高校在读本科或硕士生截至 6 月 30 日 23:59 CET，奖学金另有期限。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_pbx_uva_sf",
+        "verification_status": "needs_review",
+        "material_source_id": "src_pbx_uvaint",
+        "materials": [
+          "本人撰写的英文动机信（至多 500 词）",
+          "英文简历（含高中及此后全部教育经历）",
+          "学士成绩单（原文及荷、英、德、法任一版本）",
+          "学士学位证或官方毕业证明（同样语言要求；在读者附毕业年课程清单）",
+          "英文毕业论文或项目摘要（如适用）",
+          "两位推荐人邮箱；推荐信须在提交申请后两周内收到，且不得晚于申请截止时间",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +660,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Psychology",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,13 +669,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "eu_eea",
+            "round": "仅 Behavioural Data Science · EU/EEA · 23:59 CET",
+            "source_id": "src_cb9_cat6767",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "仅 Behavioural Data Science · 非 EU/EEA · 23:59 CET",
+            "source_id": "src_cb9_cat6767",
             "verification_status": "needs_review"
           }
         ],
@@ -534,32 +695,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_psychology",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_psychology",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_psychology",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 Behavioural Data Science 方向：先修课成绩至少 5.5，心理基础 5 EC，方法与统计 24 EC（含定量 21 EC）；补足路径另核。",
+            "source_id": "src_bnlx_xb_un_psychology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_un_psychology",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Psychology - University of Amsterdam。官网先修条件未单独标年，申请 2027 秋前须核对。截止日期按 Study in NL 的 2027 年 9 月入学表，时间见本方向官网。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_psychology",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +736,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Economics",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/economics/application-and-admission/international-applicants",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,47 +745,186 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_scholarship_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eu_scholarship_studielink",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · Studielink",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_scholarship_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_scholarship_sis",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · SIS",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_studielink",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_sis",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "eu_housing_studielink",
+            "round": "国际学历、EU/EEA、申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_housing_sis",
+            "round": "国际学历、EU/EEA、申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_studielink",
+            "round": "国际学历、EU/EEA、不申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_sis",
+            "round": "国际学历、EU/EEA、不申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "dutch_standard_studielink",
+            "round": "荷兰学历常规申请 · Studielink",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "dutch_standard_sis",
+            "round": "荷兰学历常规申请 · SIS",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "dutch_visa_studielink",
+            "round": "荷兰学历、需新签证或居留许可 · Studielink",
+            "source_id": "src_bnl2_u_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "dutch_visa_sis",
+            "round": "荷兰学历、需新签证或居留许可 · SIS",
+            "source_id": "src_bnl2_u_economics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读听各 6.0，说写各 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 92（各 22）；新版 4.5（读听说写 4.5/5/4/4.5）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_economics",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "min_score": "数学 155",
+            "source_id": "src_bnl2_ui_economics",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "optional",
+            "min_score": "Focus 585 且数学 79；旧版 620 且数学 45",
+            "source_id": "src_bnl2_ui_economics",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "2027 年 9 月入学，非荷兰学历：经济学、计量经济学或主修经济学的学术学士或硕士，具备中级微观、宏观、数学及统计基础。数学、统计、物理等数量学科申请人需修过中级微观和宏观。不设固定 GPA 门槛。",
+            "source_id": "src_bnl2_ui_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ui_economics",
+          "verification_status": "needs_review",
+          "notes": "国际学历以 GRE 为主，已有另一考试成绩或短期内难以报考时可申请替代；协议高校可能豁免。英语考试须于 2025-09-01 起且在申请截止前参加，可后补成绩；豁免另查。时间按学历、国籍与服务需求分组，须先注册 Studielink 再完成 SIS。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ui_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "英语证明（适用时）",
+          "GRE 成绩（替代及豁免见备注）",
+          "动机信（最多一页 A4）"
+        ],
+        "material_source_id": "src_bnl2_ui_economics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +938,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Business",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://abs.uva.nl/programmes/mba/the-amsterdam-mba/application-and-admission",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -647,20 +948,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "map27_0",
+            "date_type": "exact",
+            "date": "2027-06-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "round": "全日制 MBA 最终轮",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_re_nuva0"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_map27_re_nuva0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +987,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "认可的研究型大学学士、硕士或博士学位，至少 3 年毕业后全职工作经验。分析能力可选 GMAT、GRE 或校内测评；GMAT Focus 建议不低于 565，并非硬性门槛。",
+            "source_id": "src_map27_re_nuva0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_nuva0",
+          "verification_status": "needs_review",
+          "notes": "仅 2027 年 9 月全日制 MBA。符合条件的商科或量化硕士可由委员会审核豁免分析测试。英语母语、具三年国际工作经验或有全英授课本科或硕士等情况可申请语言豁免。荷兰应用科学大学学历须先完成预科。3 月 1 日是学费优惠节点。"
         },
-        "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "mba_tuition",
+            "type": "tuition",
+            "amount": "52000",
+            "currency": "EUR",
+            "period": "per_program",
+            "applicant_group": "all",
+            "condition": "全日制 12 个月，已含 5,200 欧元不可退占位费，未减优惠。",
+            "source_id": "src_map27_re_nuva0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_map27_re_nuva0",
+        "verification_status": "needs_review",
+        "materials": [
+          "一页简历",
+          "最高学位证及成绩单（非荷兰语、非英语成绩单附认证英译）",
+          "每篇 250 词短文：申请动机与目标、多元化观点，第三篇个人经历可选",
+          "GMAT 或 GRE、托福或雅思成绩（如适用）",
+          "两位职业推荐人联系方式"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_nuva0"
       }
     ],
     "status": "active",
@@ -700,7 +1033,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/finance/application-and-admission/international-applicants",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,47 +1042,188 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_scholarship_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eu_scholarship_studielink",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · Studielink",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_scholarship_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_scholarship_sis",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · SIS",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_studielink",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_sis",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "eu_housing_studielink",
+            "round": "国际学历、EU/EEA、申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_housing_sis",
+            "round": "国际学历、EU/EEA、申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_studielink",
+            "round": "国际学历、EU/EEA、不申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_sis",
+            "round": "国际学历、EU/EEA、不申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "dutch_standard_studielink",
+            "round": "荷兰学历常规申请 · Studielink",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "dutch_standard_sis",
+            "round": "荷兰学历常规申请 · SIS",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "dutch_visa_studielink",
+            "round": "荷兰学历、需新签证或居留许可 · Studielink",
+            "source_id": "src_bnl2_u_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "dutch_visa_sis",
+            "round": "荷兰学历、需新签证或居留许可 · SIS",
+            "source_id": "src_bnl2_u_finance",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读听各 6.0，说写各 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 92（各 22）；新版 4.5（读听说写 4.5/5/4/4.5）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_finance",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "optional",
+            "min_score": "数学 155",
+            "source_id": "src_bnl2_ui_finance",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "min_score": "Focus 585；旧版 620",
+            "source_id": "src_bnl2_ui_finance",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "2027 年 9 月入学，非荷兰学历：金融或金融专门方向相关学术学位，至少 15 ECTS 金融课，含中级投资、公司金融、计量经济以及衍生品或风险管理。金融核心课及计量 GPA 目标 7.0，低于此分仍可提交审核。",
+            "source_id": "src_bnl2_ui_finance",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ui_finance",
+          "verification_status": "needs_review",
+          "notes": "国际学历以 GMAT 为主，已有另一考试成绩或短期内难以报考时可申请替代；协议高校可能豁免。英语考试须于 2025-09-01 起且在申请截止前参加，可后补成绩；豁免另查。时间按学历、国籍与服务需求分组，须先注册 Studielink 再完成 SIS。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ui_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "英语证明（适用时）",
+          "GMAT 成绩（替代及豁免见备注）",
+          "动机信（最多一页 A4）",
+          "先修课程说明",
+          "GPA 计算表"
+        ],
+        "material_source_id": "src_bnl2_ui_finance",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1237,7 @@
     "name": "MSc Accountancy",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/accountancy-and-control/application-and-admission/international-applicants",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,47 +1246,186 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_scholarship_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eu_scholarship_studielink",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · Studielink",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_scholarship_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_scholarship_sis",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · SIS",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_studielink",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_sis",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "eu_housing_studielink",
+            "round": "国际学历、EU/EEA、申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_housing_sis",
+            "round": "国际学历、EU/EEA、申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_studielink",
+            "round": "国际学历、EU/EEA、不申请校方住房 · Studielink",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_sis",
+            "round": "国际学历、EU/EEA、不申请校方住房 · SIS",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "dutch_standard_studielink",
+            "round": "荷兰学历常规申请 · Studielink",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "dutch_standard_sis",
+            "round": "荷兰学历常规申请 · SIS",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "dutch_visa_studielink",
+            "round": "荷兰学历、需新签证或居留许可 · Studielink",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "dutch_visa_sis",
+            "round": "荷兰学历、需新签证或居留许可 · SIS",
+            "source_id": "src_bnl2_u_accountancy_and_control_accountancy",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读听各 6.0，说写各 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 92（各 22）；新版 4.5（读听说写 4.5/5/4/4.5）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_acc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "optional",
+            "min_score": "数学 152",
+            "source_id": "src_bnl2_ui_acc",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "min_score": "Focus 535；旧版 560",
+            "source_id": "src_bnl2_ui_acc",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "2027 年 9 月入学，非荷兰学历：仅 Accountancy 方向：各专业均须修过中级管理会计、中级财务会计、入门金融及中级定量研究方法。不设固定 GPA 门槛。",
+            "source_id": "src_bnl2_ui_acc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ui_acc",
+          "verification_status": "needs_review",
+          "notes": "国际学历以 GMAT 为主，已有另一考试成绩或短期内难以报考时可申请替代；协议高校可能豁免。英语考试须于 2025-09-01 起且在申请截止前参加，可后补成绩；豁免另查。时间按学历、国籍与服务需求分组，须先注册 Studielink 再完成 SIS。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ui_acc",
+        "verification_status": "needs_review",
+        "materials": [
+          "英语证明（适用时）",
+          "GMAT 成绩（替代及豁免见备注）",
+          "动机信（最多一页 A4）"
+        ],
+        "material_source_id": "src_bnl2_ui_acc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1439,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/business-administration-leadership-and-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,46 +1448,174 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_scholarship_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eu_scholarship_studielink",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · Studielink",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_scholarship_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_scholarship_sis",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · SIS",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_studielink",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · Studielink",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_sis",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · SIS",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "eu_housing_studielink",
+            "round": "国际学历、EU/EEA、申请校方住房 · Studielink",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_housing_sis",
+            "round": "国际学历、EU/EEA、申请校方住房 · SIS",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_studielink",
+            "round": "国际学历、EU/EEA、不申请校方住房 · Studielink",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_sis",
+            "round": "国际学历、EU/EEA、不申请校方住房 · SIS",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "dutch_standard_studielink",
+            "round": "荷兰学历常规申请 · Studielink",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "dutch_standard_sis",
+            "round": "荷兰学历常规申请 · SIS",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "dutch_visa_studielink",
+            "round": "荷兰学历、需新签证或居留许可 · Studielink",
+            "source_id": "src_bnlm_mapuvam206_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "dutch_visa_sis",
+            "round": "荷兰学历、需新签证或居留许可 · SIS",
+            "source_id": "src_bnlm_mapuvam206_ad",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（听读各 6.0，说写各 6.5）"
+              }
+            ],
+            "source_id": "src_bnlm_mapuvaba",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam206",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "min_score": "Focus 535，旧版 560",
+            "source_id": "src_bnlm_mapuvaba",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "Master's Leadership and Management (Business Administration) - University of Amsterdam，仅非荷兰学历：工商管理、经济或相关商科的学术本科或硕士；研究类至少 15 ECTS（定量研究至少 10），中高级商科课至少 15 ECTS 且覆盖至少两个指定领域。GPA 至少荷兰制 7.0。",
+            "source_id": "src_bnlm_mapuvaba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapuvaba",
+          "verification_status": "needs_review",
+          "notes": "仅对应工商管理硕士的该方向。已有 GRE 或难以及时报考 GMAT 时可申请用 GRE 数学 152 或以上替代。英语与标化成绩豁免另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_mapuvam206",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +1630,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/business-administration-consumer-marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,46 +1639,174 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_scholarship_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eu_scholarship_studielink",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · Studielink",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_scholarship_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_scholarship_sis",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · SIS",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_studielink",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · Studielink",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_sis",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · SIS",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "eu_housing_studielink",
+            "round": "国际学历、EU/EEA、申请校方住房 · Studielink",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_housing_sis",
+            "round": "国际学历、EU/EEA、申请校方住房 · SIS",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_studielink",
+            "round": "国际学历、EU/EEA、不申请校方住房 · Studielink",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_sis",
+            "round": "国际学历、EU/EEA、不申请校方住房 · SIS",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "dutch_standard_studielink",
+            "round": "荷兰学历常规申请 · Studielink",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "dutch_standard_sis",
+            "round": "荷兰学历常规申请 · SIS",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "dutch_visa_studielink",
+            "round": "荷兰学历、需新签证或居留许可 · Studielink",
+            "source_id": "src_bnlm_mapuvam85_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "dutch_visa_sis",
+            "round": "荷兰学历、需新签证或居留许可 · SIS",
+            "source_id": "src_bnlm_mapuvam85_ad",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（听读各 6.0，说写各 6.5）"
+              }
+            ],
+            "source_id": "src_bnlm_mapuvaba",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam85",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "min_score": "Focus 535，旧版 560",
+            "source_id": "src_bnlm_mapuvaba",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "Master's Consumer Marketing (Business Administration) - University of Amsterdam，仅非荷兰学历：工商管理、经济或相关商科的学术本科或硕士；研究类至少 15 ECTS（定量研究至少 10），中高级商科课至少 15 ECTS 且覆盖至少两个指定领域。GPA 至少荷兰制 7.0。",
+            "source_id": "src_bnlm_mapuvaba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapuvaba",
+          "verification_status": "needs_review",
+          "notes": "仅对应工商管理硕士的该方向。已有 GRE 或难以及时报考 GMAT 时可申请用 GRE 数学 152 或以上替代。英语与标化成绩豁免另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_mapuvam85",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1821,7 @@
     "name": "MSc Business Analytics",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/data-science-and-business-analytics/application-and-admission/international-applicants",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,47 +1830,186 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_scholarship_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eu_scholarship_studielink",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · Studielink",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_scholarship_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "non_eu_scholarship_sis",
+            "round": "国际学历、非 EU/EEA、申请奖学金 · SIS",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_studielink",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · Studielink",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_visa_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_visa_housing_sis",
+            "round": "国际学历、非 EU/EEA、需签证或申请校方住房 · SIS",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "eu_housing_studielink",
+            "round": "国际学历、EU/EEA、申请校方住房 · Studielink",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu_housing_sis",
+            "round": "国际学历、EU/EEA、申请校方住房 · SIS",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_studielink",
+            "round": "国际学历、EU/EEA、不申请校方住房 · Studielink",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu_no_housing_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "eu_no_housing_sis",
+            "round": "国际学历、EU/EEA、不申请校方住房 · SIS",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "dutch_standard_studielink",
+            "round": "荷兰学历常规申请 · Studielink",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_standard_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "dutch_standard_sis",
+            "round": "荷兰学历常规申请 · SIS",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-30",
+            "date_end": null,
+            "applicant_group": "dutch_visa_studielink",
+            "round": "荷兰学历、需新签证或居留许可 · Studielink",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_dutch_visa_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "dutch_visa_sis",
+            "round": "荷兰学历、需新签证或居留许可 · SIS",
+            "source_id": "src_bnl2_ua_data_science_and_business_analytics_business_analytics_and_artificial_intelligence",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（读听各 6.0，说写各 6.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 92（各 22）；新版 4.5（读听说写 4.5/5/4/4.5）"
+              }
+            ],
+            "source_id": "src_bnl2_ui_ba",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "min_score": "数学 155",
+            "source_id": "src_bnl2_ui_ba",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "optional",
+            "min_score": "Focus 585 且数学 79；旧版 620 且数学 45",
+            "source_id": "src_bnl2_ui_ba",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "2027 年 9 月入学，非荷兰学历：仅 Business Analytics and Artificial Intelligence 方向：商业分析、计量经济学或密切相关学科的学术学士或硕士。要求高级概率和数理统计、线代、微积分、数据科学与编程、运筹优化、计量经济学。不设固定 GPA 门槛。",
+            "source_id": "src_bnl2_ui_ba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ui_ba",
+          "verification_status": "needs_review",
+          "notes": "国际学历以 GRE 为主，已有另一考试成绩或短期内难以报考时可申请替代；协议高校可能豁免。英语考试须于 2025-09-01 起且在申请截止前参加，可后补成绩；豁免另查。时间按学历、国籍与服务需求分组，须先注册 Studielink 再完成 SIS。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ui_ba",
+        "verification_status": "needs_review",
+        "materials": [
+          "英语证明（适用时）",
+          "GRE 成绩（替代及豁免见备注）",
+          "动机信（最多一页 A4，选交）"
+        ],
+        "material_source_id": "src_bnl2_ui_ba",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +2086,7 @@
     "name": "MSc Education",
     "degree": "MSc",
     "department": "Social Sciences",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/educational-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1091,42 +2099,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_un_educational_sciences",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_educational_sciences",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_educational_sciences",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_educational_sciences",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "境外学历至少相当于荷兰大学三年学习，知识与学术技能须达到对应 UvA 本科水平。荷兰师范、应用教育学等指定背景可先申请不超过 60 ECTS 的桥梁课程，另有数学要求。",
+            "source_id": "src_ebnl_uva_edur",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_uva_edur",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Educational Sciences - University of Amsterdam。官网先修条件未单独标年，申请 2027 秋前须核对。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_educational_sciences",
         "verification_status": "needs_review"
       }
     ],
@@ -1141,7 +2151,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/literary-studies-english-literature-and-culture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,13 +2160,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "国际学历、需签证或申请校方住房 · SIS 23:59 CET",
+            "source_id": "src_bnlm_mapuvam118_ad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "国际学历、无需签证且不申请校方住房 · SIS 23:59 CET",
+            "source_id": "src_bnlm_mapuvam118_ad",
             "verification_status": "needs_review"
           }
         ],
@@ -1164,32 +2186,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam118",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam118",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_mapuvam118",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅文学研究硕士英语文学与文化方向：认可研究型大学的指定语言文化等学术本科，英美文学至少 15 ECTS；一般人文社科路径要求英美文学研究至少 30 ECTS。",
+            "source_id": "src_bnlm_mapuvam118_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapuvam118_ad",
+          "verification_status": "needs_review",
+          "notes": "限国际学历 SIS 申请；荷兰学历及奖学金路径另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_mapuvam118",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +2227,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/history",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,13 +2236,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "American Studies · 国际学历需签证或申请校方住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_history",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "American Studies · 国际学历无需签证且不申请住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_history",
             "verification_status": "needs_review"
           }
         ],
@@ -1227,32 +2262,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_history",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_history",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_history",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅限American Studies方向：认可研究型大学人文社科或博雅路径需 30 ECTS 历史或美国研究。",
+            "source_id": "src_bnlx_xb_un_history",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_un_history",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's History - University of Amsterdam。下列日期仅限该方向国际学历 SIS 完整申请，荷兰学历、奖学金另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_history",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +2303,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/philosophy/application-and-admission",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,13 +2312,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "国际学历、需签证或申请校方住房 · SIS 23:59 CET",
+            "source_id": "src_bnl2_u_philosophy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "国际学历、无需签证且不申请校方住房 · SIS 23:59 CET",
+            "source_id": "src_bnl2_u_philosophy",
             "verification_status": "needs_review"
           }
         ],
@@ -1306,16 +2354,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "认可研究型大学学术本科：哲学本科或符合规定的其他学位。跨学科申请人可凭至少 60 ECTS 哲学课程，涵盖至少两个哲学分支，且高级课程超过 12 ECTS；需另交证明。",
+            "source_id": "src_bnl2_u_philosophy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_u_philosophy",
+          "verification_status": "needs_review",
+          "notes": "国际学历按 SIS 完整申请截止，建议至少提前七天完成 Studielink。奖学金与荷兰学历另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnl2_u_philosophy",
         "verification_status": "needs_review"
       }
     ],
@@ -1330,7 +2379,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Political Science",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/political-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,13 +2388,69 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eea_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eea_studielink",
+            "round": "非 EEA 国籍（含申请奖学金者） · Studielink",
+            "source_id": "src_bnlx_xb_un_political_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eea_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "applicant_group": "non_eea_sis",
+            "round": "非 EEA 国籍（含申请奖学金者） · SIS",
+            "source_id": "src_bnlx_xb_un_political_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_no_wo_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-05",
+            "date_end": null,
+            "applicant_group": "eea_no_wo_studielink",
+            "round": "EEA 国籍、无荷兰 WO 本科 · Studielink",
+            "source_id": "src_bnlx_xb_un_political_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_no_wo_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "applicant_group": "eea_no_wo_sis",
+            "round": "EEA 国籍、无荷兰 WO 本科 · SIS",
+            "source_id": "src_bnlx_xb_un_political_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_wo_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-22",
+            "date_end": null,
+            "applicant_group": "eea_wo_studielink",
+            "round": "EEA 国籍（含荷兰）、有荷兰 WO 本科 · Studielink",
+            "source_id": "src_bnlx_xb_un_political_science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_wo_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-02",
+            "date_end": null,
+            "applicant_group": "eea_wo_sis",
+            "round": "EEA 国籍（含荷兰）、有荷兰 WO 本科 · SIS",
+            "source_id": "src_bnlx_xb_un_political_science",
             "verification_status": "needs_review"
           }
         ],
@@ -1353,32 +2458,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_political_science",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_political_science",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_political_science",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 Comparative Politics 方向：政治学至少 30 ECTS，社会科学研究方法至少 20 ECTS。",
+            "source_id": "src_bnlx_xb_un_political_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_un_political_science",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Political Science - University of Amsterdam。截止时间仅限 Comparative Politics，须先在 Studielink 注册再在 SIS 递交，23:59 CET。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_political_science",
         "verification_status": "needs_review"
       }
     ],
@@ -1393,7 +2499,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Social Science",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/sociology/application-and-admission",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,13 +2508,69 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eea_studielink",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "non_eea_studielink",
+            "round": "非 EEA 国籍（含申请奖学金者） · Studielink",
+            "source_id": "src_bnl2_u_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eea_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "applicant_group": "non_eea_sis",
+            "round": "非 EEA 国籍（含申请奖学金者） · SIS",
+            "source_id": "src_bnl2_u_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_no_wo_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-05",
+            "date_end": null,
+            "applicant_group": "eea_no_wo_studielink",
+            "round": "EEA 国籍、无荷兰 WO 本科 · Studielink",
+            "source_id": "src_bnl2_u_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_no_wo_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "applicant_group": "eea_no_wo_sis",
+            "round": "EEA 国籍、无荷兰 WO 本科 · SIS",
+            "source_id": "src_bnl2_u_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_wo_studielink",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-22",
+            "date_end": null,
+            "applicant_group": "eea_wo_studielink",
+            "round": "EEA 国籍（含荷兰）、有荷兰 WO 本科 · Studielink",
+            "source_id": "src_bnl2_u_sociology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea_wo_sis",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-02",
+            "date_end": null,
+            "applicant_group": "eea_wo_sis",
+            "round": "EEA 国籍（含荷兰）、有荷兰 WO 本科 · SIS",
+            "source_id": "src_bnl2_u_sociology",
             "verification_status": "needs_review"
           }
         ],
@@ -1432,16 +2594,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "社会学或密切相关社科本科，社会学理论和社会科学研究方法合计至少 60 ECTS，均衡分配。荷兰学术型社会学本科视为符合该项。",
+            "source_id": "src_bnl2_u_sociology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_u_sociology",
+          "verification_status": "needs_review",
+          "notes": "须先在 Studielink 注册再在 SIS 递交，截止时间为官网所列 23:59 CET。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnl2_u_sociology",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +2619,7 @@
     "name": "MA Media Studies",
     "degree": "MSc",
     "department": "Communication",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/media-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,13 +2628,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "Cultural Data & AI · 国际学历需签证或申请校方住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_media_studies",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "Cultural Data & AI · 国际学历无需签证且不申请住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_media_studies",
             "verification_status": "needs_review"
           }
         ],
@@ -1479,32 +2654,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_media_studies",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_media_studies",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_media_studies",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅限Cultural Data & AI方向：媒体文化、媒体信息或人文社科本科，媒体文化信息至少 60 ECTS，含基础阶段不超过 12 ECTS。",
+            "source_id": "src_bnlx_xb_un_media_studies",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_un_media_studies",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Media Studies - University of Amsterdam。下列日期仅限该方向国际学历 SIS 完整申请，荷兰学历、奖学金另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_media_studies",
         "verification_status": "needs_review"
       }
     ],
@@ -1519,7 +2695,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/archaeology/application-and-admission",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,13 +2704,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "国际学历、需签证或申请校方住房 · SIS 23:59 CET",
+            "source_id": "src_bnl2_u_archaeology",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "国际学历、无需签证且不申请校方住房 · SIS 23:59 CET",
+            "source_id": "src_bnl2_u_archaeology",
             "verification_status": "needs_review"
           }
         ],
@@ -1558,16 +2746,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "认可研究型大学学术本科：考古学本科；地质考古、古代研究、人类学或历史本科须修满考古学 30 ECTS。数字考古与遗产方向另需 GIS、三维建模和数据库等实践。",
+            "source_id": "src_bnl2_u_archaeology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_u_archaeology",
+          "verification_status": "needs_review",
+          "notes": "国际学历按 SIS 完整申请截止，建议至少提前七天完成 Studielink。奖学金与荷兰学历另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnl2_u_archaeology",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +2771,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/linguistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,13 +2780,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "General Linguistics · 国际学历需签证或申请校方住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_linguistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "General Linguistics · 国际学历无需签证且不申请住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_linguistics",
             "verification_status": "needs_review"
           }
         ],
@@ -1605,32 +2806,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_linguistics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_linguistics",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_linguistics",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅限General Linguistics方向：人文社科学术本科，语言学至少 30 ECTS；习得课须专门围绕语言学分支方可计入。",
+            "source_id": "src_bnlx_xb_un_linguistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_un_linguistics",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Linguistics - University of Amsterdam。下列日期仅限该方向国际学历 SIS 完整申请，荷兰学历、奖学金另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_linguistics",
         "verification_status": "needs_review"
       }
     ],
@@ -1645,7 +2847,7 @@
     "name": "MA Arts and Culture",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/arts-and-culture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,13 +2856,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international_visa_housing",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_51721b8abdeb",
+            "applicant_group": "international_visa_housing",
+            "round": "Comparative Cultural Analysis · 国际学历需签证或申请校方住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_arts_and_culture",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_international_other",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "international_other",
+            "round": "Comparative Cultural Analysis · 国际学历无需签证且不申请住房，SIS 23:59 CET",
+            "source_id": "src_bnlx_xb_un_arts_and_culture",
             "verification_status": "needs_review"
           }
         ],
@@ -1668,32 +2882,33 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_arts_and_culture",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_arts_and_culture",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_arts_and_culture",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅限Comparative Cultural Analysis方向：文学研究或人文社科学术本科，文化分析或理论 30 ECTS。",
+            "source_id": "src_bnlx_xb_un_arts_and_culture",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_un_arts_and_culture",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's Arts and Culture - University of Amsterdam。下列日期仅限该方向国际学历 SIS 完整申请，荷兰学历、奖学金另查。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_bnlm_un_arts_and_culture",
         "verification_status": "needs_review"
       }
     ],
@@ -1771,7 +2986,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Medicine",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/master/masteropleidingen/geneeskunde",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1784,42 +2999,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_ebnl_uvamedf",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_ebnl_uvamedf",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_ebnl_uvamedf",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_ebnl_uvamedf",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "荷兰或境外高等教育学士，须证明知识、技能与语言能力达到 UvA 医学本科水平。UvA 医学本科及完成校方医学衔接并获准入证明者优先；其他合格者需获得录取凭证且有空余名额。",
+            "source_id": "src_ebnl_uvamedr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_uvamedr",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Geneeskunde，荷兰语三年制医学硕士。官网先修条件未单独标年，申请 2027 秋前须核对。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
+        "source_id": "src_ebnl_uvamedf",
         "verification_status": "needs_review"
       }
     ],
@@ -1834,7 +3051,7 @@
     "name": "MSc Biomedical Sciences",
     "degree": "MSc",
     "department": "Medicine",
-    "official_url": "https://www.uva.nl/en",
+    "official_url": "https://www.uva.nl/en/masters/masters-programmes/biomedical-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1847,43 +3064,61 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_51721b8abdeb",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_un_biomedical_sciences",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_51721b8abdeb",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（单项 6.5）"
+              }
+            ],
+            "source_id": "src_bnlm_ui_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_biomedical_sciences",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_51721b8abdeb",
+            "source_id": "src_bnlm_un_biomedical_sciences",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_51721b8abdeb",
+            "status": "required",
+            "description": "仅 Medical Biology 方向，国际学历：生物医学、心理生物学或同等学士，荷兰制加权均分至少 6.5；精通生理学、分子及细胞生物学，具备基础实验技能；须独立完成至少 15 EC 的基础生物医学研究项目并提交英文报告，学士学位取得至多延期一年。",
+            "source_id": "src_p11_p11biomed_int",
             "verification_status": "needs_review"
           },
-          "source_id": "src_51721b8abdeb",
-          "verification_status": "needs_review"
+          "source_id": "src_p11_p11biomed_int",
+          "verification_status": "needs_review",
+          "notes": "理学院语言表明确列出本专业；豁免与其他英语考试另查。未标注适用学年，2027 年秋季须复核。背景和材料仅限 Medical Biology 方向国际学历申请。"
         },
         "fees": [],
-        "source_id": "src_51721b8abdeb",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_un_biomedical_sciences",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11biomed_int",
+        "materials": [
+          "本人撰写的英文动机信（至多 500 词）",
+          "英文简历（含高中及后续全部教育经历）",
+          "成绩单、学位证或官方毕业证明（原文及荷、英、德、法任一版本）",
+          "在读者加交毕业年课程清单",
+          "英文毕业论文或项目摘要（如适用）",
+          "两位推荐人邮箱；推荐信须在提交申请后两周内收到，且不得晚于申请截止时间",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

@@ -7,7 +7,7 @@
     "name": "MAcc Accounting",
     "degree": "MAcc",
     "department": "College of Business",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://wertheim.fsu.edu/macc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,34 +29,55 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "2026-01-21 起 5.0；此前纸笔 600"
+              },
+              {
+                "name": "PTE",
+                "min_score": "66"
+              }
+            ],
+            "source_id": "src_us27x_f121",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f121",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f121",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "本科高年级课程 GPA 至少 3.0；入学前需满足指定会计先修课程。",
+            "source_id": "src_us27x_f121",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f121",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。 英语成绩仅适用于须提交语言证明的国际申请人。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f121",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请陈述",
+          "简历",
+          "三封推荐信"
+        ],
+        "material_source_id": "src_us27x_f121",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +91,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "College of Business",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://wertheim.fsu.edu/mba/accelerated-full-time",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,34 +113,59 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "iBT 100（页面使用旧量表）"
+              },
+              {
+                "name": "PTE",
+                "min_score": "66"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f149",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f149",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f149",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "加速全日制 MBA 综合评估既往学业、工作经历和推荐信。",
+            "source_id": "src_us27x_f149",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f149",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。 英语成绩仅适用于须提交语言证明的国际申请人。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f149",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请陈述",
+          "简历",
+          "两封雇主或原高校教授推荐信"
+        ],
+        "material_source_id": "src_us27x_f149",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +179,7 @@
     "name": "MS Finance",
     "degree": "MS",
     "department": "College of Business",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://wertheim.fsu.edu/msf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -160,15 +206,15 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_27_mapus_p23x1",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_27_mapus_p23x1",
             "verification_status": "needs_review"
           },
           "academic": {
@@ -177,12 +223,19 @@
             "source_id": "src_2f1614057904",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p23x1",
+          "verification_status": "needs_review",
+          "notes": "官网明确为夏季入学，不能用作秋季申请日期。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p23x1",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校正式成绩单（FSU 校友及在校生免交本校成绩单）",
+          "国际生：NACES 正式逐课成绩认证"
+        ],
+        "material_source_id": "src_27_mapus_p23x1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +438,7 @@
     "name": "MS Risk Management and Insurance",
     "degree": "MS",
     "department": "College of Business",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://wertheim.fsu.edu/msrmi",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,34 +460,55 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "2026-01-21 起 5.0；此前纸笔 600"
+              },
+              {
+                "name": "PTE",
+                "min_score": "66"
+              }
+            ],
+            "source_id": "src_us27x_f368",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f368",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f368",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "线上风险管理与保险硕士综合评估学业背景、工作经历和推荐信。",
+            "source_id": "src_us27x_f368",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f368",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。 英语成绩仅适用于须提交语言证明的国际申请人。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f368",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请陈述",
+          "简历",
+          "至少两封推荐信，其中一封须由直属上司提供"
+        ],
+        "material_source_id": "src_us27x_f368",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +522,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://www.cs.fsu.edu/admissions/graduate-admissions/graduate-admission-requirements/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +544,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，此后含当日 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_g0x13",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,16 +574,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "应具备计算机或相关领域认可本科或研究生学历，成绩至少 B（3.0/4.0）更有竞争力；非计算机本科须在研究生毕业前补足指定先修课。",
+            "source_id": "src_us27x_g0x13",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_g0x13",
+          "verification_status": "needs_review",
+          "notes": "硕士 GRE 豁免只明示至 2026 年底，不推断为整个 2027 秋季豁免。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_g0x13",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +599,7 @@
     "name": "MS Data Science",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +621,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,16 +655,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Data Science。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +680,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://eng.famu.fsu.edu/ece/graduate/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +702,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f249",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +736,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "电气工程或紧密相关学科理学学士或同等资格；本科 60 学分之后课程 GPA 至少 3.0。",
+            "source_id": "src_us27x_f249",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f249",
+          "verification_status": "needs_review",
+          "notes": "工程学院仅明示 GRE 豁免至 2026 秋季，未按 2027 秋季免试处理。适用时语言成绩按 FSU 路径。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f249",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信 3 封"
+        ],
+        "material_source_id": "src_us27x_f249",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +766,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://eng.famu.fsu.edu/mae/graduate/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +788,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f317",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +822,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "机械或其他工程学士，或院系所列理科专业学士；本科高年级或研究生 GPA 至少 3.0，非本专业可能须补课。",
+            "source_id": "src_us27x_f317",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f317",
+          "verification_status": "needs_review",
+          "notes": "工程学院仅明示 GRE 豁免至 2026 秋季，未按 2027 秋季免试处理。适用时语言成绩按 FSU 路径。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f317",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信 3 封"
+        ],
+        "material_source_id": "src_us27x_f317",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +852,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://eng.famu.fsu.edu/cee/graduate/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -722,8 +874,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f168",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +908,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "土木、环境工程或相关工程及科学学士，最近就读院校学业表现良好，本科 60 学分之后 GPA 至少 3.0。",
+            "source_id": "src_us27x_f168",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f168",
+          "verification_status": "needs_review",
+          "notes": "工程学院仅明示 GRE 豁免至 2026 秋季，未按 2027 秋季免试处理。适用时语言成绩按 FSU 路径。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f168",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信 3 封",
+          "研究兴趣表",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_us27x_f168",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +941,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://eng.famu.fsu.edu/cbe/graduate-admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -785,8 +963,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f162",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +997,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "化工、生物医学工程或相关领域学士；本科高年级或研究生 GPA 至少 3.0，可能须补课。",
+            "source_id": "src_us27x_f162",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f162",
+          "verification_status": "needs_review",
+          "notes": "工程学院仅明示 GRE 豁免至 2026 秋季，未按 2027 秋季免试处理。适用时语言成绩按 FSU 路径。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f162",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信 2 封"
+        ],
+        "material_source_id": "src_us27x_f162",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1027,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://eng.famu.fsu.edu/cbe/graduate-admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -848,8 +1049,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f162",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1083,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "化工、生物医学工程或相关领域学士；本科高年级或研究生 GPA 至少 3.0，可能须补课。",
+            "source_id": "src_us27x_f162",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f162",
+          "verification_status": "needs_review",
+          "notes": "工程学院仅明示 GRE 豁免至 2026 秋季，未按 2027 秋季免试处理。适用时语言成绩按 FSU 路径。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f162",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信 2 封"
+        ],
+        "material_source_id": "src_us27x_f162",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1113,7 @@
     "name": "MS Industrial Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://eng.famu.fsu.edu/ime/graduate/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -911,8 +1135,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_af281",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,16 +1169,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "仅论文方向：工业工程、理科或数学学士，大学高年级课程 GPA 至少 3.0/4.0。",
+            "source_id": "src_us27x_af281",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_af281",
+          "verification_status": "needs_review",
+          "notes": "工程学院仅明示 GRE 豁免至 2026 秋季，未按 2027 秋季免试处理。适用时语言成绩按 FSU 路径。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_af281",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1194,7 @@
     "name": "MS Materials Science and Engineering",
     "degree": "MS",
     "department": "FAMU-FSU College of Engineering",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -974,8 +1216,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,16 +1250,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Materials Science。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1275,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://www.physics.fsu.edu/graduate/how-apply",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1037,8 +1297,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（旧量表）"
+              }
+            ],
+            "source_id": "src_us27x_f354",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,16 +1319,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "本科三、四年级课程平均 GPA 至少 3.0，物理 GRE 专项可选。",
+            "source_id": "src_us27x_f354",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f354",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_f354",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1344,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://www.chem.fsu.edu/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1100,14 +1366,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_af163",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1117,17 +1400,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "院系建议 GPA 3.1，大学最低 3.0。",
+            "source_id": "src_us27x_af163",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_af163",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_af163",
+        "verification_status": "needs_review",
+        "materials": [
+          "至少三位推荐人的联系信息"
+        ],
+        "material_source_id": "src_us27x_af163",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1430,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1163,8 +1452,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,16 +1486,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Biological Science。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1511,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://mathematics.fsu.edu/graduate/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1226,14 +1533,19 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（旧量表）"
+              }
+            ],
+            "source_id": "src_us27x_f314",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f314",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1243,17 +1555,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "本科高年级课程 GPA 至少 3.0。",
+            "source_id": "src_us27x_f314",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f314",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f314",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "三封推荐信"
+        ],
+        "material_source_id": "src_us27x_f314",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1586,7 @@
     "name": "MS Statistics",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://stat.fsu.edu/graduate/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1289,14 +1608,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（不申请资助，旧量表）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（不申请资助）"
+              }
+            ],
+            "source_id": "src_us27x_f385",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f385",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1306,16 +1634,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "认可学士或同等学位且本科高年级 GPA 至少 3.0，或持认可研究生学位。",
+            "source_id": "src_us27x_f385",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f385",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_f385",
         "verification_status": "needs_review"
       }
     ],
@@ -1393,7 +1722,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "College of Social Sciences and Public Policy",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1415,8 +1744,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,16 +1778,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Economics。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1803,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://english.fsu.edu/graduate-studies/info-prospective-students",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,27 +1812,45 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "us27x_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_2f1614057904",
+            "applicant_group": "all",
+            "source_id": "src_us27x_f250",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f250",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1500,12 +1865,22 @@
             "source_id": "src_2f1614057904",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f250",
+          "verification_status": "needs_review",
+          "notes": "语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f250",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请目的陈述",
+          "简历",
+          "写作样本（按方向）",
+          "三封推荐信",
+          "各大学非正式成绩单"
+        ],
+        "material_source_id": "src_us27x_f250",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +1894,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://history.fsu.edu/graduate/how-apply",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1541,8 +1916,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1558,16 +1950,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "认可学士学位，本科高年级 GPA 至少 3.3/4.0，历史课至少 18 学期学分。",
+            "source_id": "src_us27x_f276",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f276",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_f276",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +1975,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://philosophy.fsu.edu/graduate/graduate-maphd-admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1604,8 +1997,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,16 +2031,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "大学最低 GPA 3.0。哲学系说明录取者通常哲学背景扎实，GPA 达 3.8 或更高（并非硬性要求）。",
+            "source_id": "src_us27x_af348",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_af348",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_af348",
         "verification_status": "needs_review"
       }
     ],
@@ -1645,7 +2056,7 @@
     "name": "MA Political Science",
     "degree": "MA",
     "department": "College of Social Sciences and Public Policy",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1667,8 +2078,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,16 +2112,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Political Science。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -1708,7 +2137,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "College of Social Sciences and Public Policy",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1730,8 +2159,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,16 +2193,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Sociology。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -1834,7 +2281,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "College of Law",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://law.fsu.edu/academics/academic-programs/llm-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1873,16 +2320,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "适用于持有首个法律学位（JD、LLB 或同等学历）者，具体方向对授予学位的国家另有规定。",
+            "source_id": "src_us27x_f306",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f306",
+          "verification_status": "needs_review",
+          "notes": "院系页现行要求未逐项标明年份，须按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_f306",
         "verification_status": "needs_review"
       }
     ],
@@ -1960,7 +2408,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "College of Social Work",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://csw.fsu.edu/academics/master-of-social-work/admissions-information",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1969,27 +2417,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "us27x_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2f1614057904",
+            "round": "优先轮",
+            "applicant_group": "international",
+            "source_id": "src_us27x_f375",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "us27x_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "Tallahassee 校区常规与 Advanced Standing",
+            "applicant_group": "all",
+            "source_id": "src_us27x_f375",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f375",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1999,17 +2476,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "本科高年级 GPA 至少 3.0，低于要求须提交例外申请，已获硕士学位者豁免。",
+            "source_id": "src_us27x_f375",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f375",
+          "verification_status": "needs_review",
+          "notes": "语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f375",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "简历",
+          "三封推荐信",
+          "成绩单"
+        ],
+        "material_source_id": "src_us27x_f375",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2023,7 +2509,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "College of Medicine",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://ss.bulletin.fsu.edu/ss-bulletin/ph",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2062,16 +2548,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "本校本科专业不限，FSU GPA 至少 3.0（优先 3.5 以上），已修 90 学分（荣誉生 60），其中在 FSU 至少两学期且修满 24 学分。",
+            "source_id": "src_map27_fau_fsupub",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_fau_fsupub",
+          "verification_status": "needs_review",
+          "notes": "仅 FSU 本科生 BS/MPH 衔接申请。可衔接最多 12 学分，获准衔接不代表录取 MPH，仍须另申；不可再申请或参加城市区域规划与公共卫生联合路径。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_map27_fau_fsupub",
         "verification_status": "needs_review"
       }
     ],
@@ -2086,7 +2573,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "College of Nursing",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://nursing.fsu.edu/academics/master-science-nursing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2095,27 +2582,45 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "us27x_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2f1614057904",
+            "round": "BSN 转 MSN",
+            "applicant_group": "all",
+            "source_id": "src_us27x_f339",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_2f1614057904",
+            "source_id": "src_us27x_f339",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -2125,17 +2630,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "BSN 转 MSN：认可护理学学士，高年级 GPA 至少 3.0，须持美国有效 RN 执照或于第一学期结束前取得。",
+            "source_id": "src_us27x_f339",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f339",
+          "verification_status": "needs_review",
+          "notes": "语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
-        "verification_status": "needs_review"
+        "source_id": "src_us27x_f339",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "简历",
+          "就读的所有院校正式成绩单"
+        ],
+        "material_source_id": "src_us27x_f339",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2149,7 +2662,7 @@
     "name": "MM Music",
     "degree": "MM",
     "department": "College of Music",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://music.fsu.edu/study/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2171,8 +2684,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，含当日及之后 4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_us27x_f335",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2193,11 +2719,12 @@
             "source_id": "src_2f1614057904",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_f335",
+          "verification_status": "needs_review",
+          "notes": "仅列音乐学院硕士国际申请人英语要求。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_f335",
         "verification_status": "needs_review"
       }
     ],
@@ -2212,7 +2739,7 @@
     "name": "MFA Art",
     "degree": "MFA",
     "department": "College of Fine Arts",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2234,8 +2761,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2251,16 +2795,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：MFA in Studio Art。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -2275,7 +2820,7 @@
     "name": "MFA Theatre",
     "degree": "MFA",
     "department": "College of Fine Arts",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2297,8 +2842,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2314,16 +2876,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：MFA in Directing。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -2338,7 +2901,7 @@
     "name": "MFA Film",
     "degree": "MFA",
     "department": "College of Motion Picture Arts",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2360,8 +2923,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2377,16 +2957,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Motion Picture Arts。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -2401,7 +2982,7 @@
     "name": "MPA Public Administration",
     "degree": "MPA",
     "department": "College of Social Sciences and Public Policy",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2423,8 +3004,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2440,16 +3038,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Public Administration。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],
@@ -2464,7 +3063,7 @@
     "name": "MSP Urban and Regional Planning",
     "degree": "MSP",
     "department": "College of Social Sciences and Public Policy",
-    "official_url": "https://www.fsu.edu/",
+    "official_url": "https://gradschool.fsu.edu/degrees-and-programs/degree-programs/masters-degree-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2486,8 +3085,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2f1614057904",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，当日及之后 4.0"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "125"
+              },
+              {
+                "name": "PTE",
+                "min_score": "55"
+              }
+            ],
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -2503,16 +3119,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2f1614057904",
+            "status": "required",
+            "description": "校级学历要求：认可学士或国际同等学位且本科高年级 GPA 至少 3.0/4.0，或持认可研究生学位或国际同等学位。",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2f1614057904",
-          "verification_status": "needs_review"
+          "source_id": "src_us27x_fsu",
+          "verification_status": "needs_review",
+          "notes": "硕士目录匹配：Urban and Regional Planning。只录入学校底线；学位正式缩写、方向、学期是否开放及院系附加要求须向项目方核实。 语言成绩为非英语母语国际申请人的校级最低要求，部分申请人可获豁免；院系可能另有更高标准。"
         },
         "fees": [],
-        "source_id": "src_2f1614057904",
+        "source_id": "src_us27x_fsu",
         "verification_status": "needs_review"
       }
     ],

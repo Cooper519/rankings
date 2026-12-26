@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_ie_university",
+  "captured_at": "2026-12-26T11:29:39+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_ie_university_main_mba",
+    "u_ie_university_main_management",
+    "u_ie_university_main_finance",
+    "u_ie_university_main_digital_marketing",
+    "u_ie_university_main_international_rel",
+    "u_ie_university_main_architecture",
+    "u_ie_university_main_law",
+    "u_ie_university_main_public_policy",
+    "u_ie_university_main_international_law"
+  ],
+  "issues": [
+    "金额表只标月份，未按年度推算学费；管理和金融项目未明示 TOEFL 新旧分制映射。",
+    "官网明确滚动受理，未公布单独的 2027 秋季截止日。",
+    "法学硕士全年滚动，具体批次可能提前关闭。",
+    "公共政策硕士在专属问答中说明滚动申请，未公布固定截止日。"
+  ],
+  "pages": [
+    {
+      "url": "https://www.ie.edu/business-school/programs/full-time/international-mba/admissions-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T02:39:48+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/business-school/programs/mba/international-mba/admissions-fees/",
+      "source_id": "src_27_south_ie_mba",
+      "title": "International MBA Tuition Fees & Aid | IE Business School",
+      "content_hash": "sha256:9947b45e2eea89652e2d947249c2db3ad2222fba088c229041bb8ea6c2a4ed8f",
+      "raw_file": "27fall/src_27_south_ie_mba.html.gz",
+      "anchor": "",
+      "locator": "Admissions process / Steps 1–2 / FAQ",
+      "markers": {
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "Executive Assesment (EA)",
+          "at least three years of professional experience"
+        ],
+        "language": [
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "A certificate is not required if you are a native speaker",
+          "100 on the previous scale or 5 for tests taken after January 21, 2026"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV/Resume",
+          "Contact information of two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "Application fee: 150€",
+          "Personal statement"
+        ],
+        "dates": [
+          "rolling admissions process"
+        ]
+      },
+      "text_snippet": "Bachelor degree from an accredited university · Executive Assesment (EA) · at least three years of professional experience · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · A certificate is not required if you are a native speaker · 100 on the previous scale or 5 for tests taken after January 21, 2026 · Official university transcripts · 1 page CV/Resume · Contact information of two relevant academic or professional references · Photocopy of current passport Passport size picture · Application fee: 150€ · Personal statement · rolling admissions process",
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.ie.edu/business-school/programs/masters/master-in-management/admissions-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T02:39:44+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/business-school/programs/masters/master-in-management/admissions-fees/",
+      "source_id": "src_27_south_ie_ad",
+      "title": "MiM Admissions & Financing - Start Your Journey at IE Business School",
+      "content_hash": "sha256:774f1a253c7f744d8e2f2b71c42b81ad056d7f986a2a0726faf6e8d9fd307c59",
+      "raw_file": "27fall/src_27_south_ie_ad.html.gz",
+      "anchor": "",
+      "locator": "Admissions process / Steps 1–2 / FAQ",
+      "markers": {
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "GMAT or GRE tests"
+        ],
+        "language": [
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "A certificate is not required if you are a native speaker"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV/Resume",
+          "Contact information of two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "Application fee: 150€",
+          "Personal statement"
+        ],
+        "dates": [
+          "rolling admissions process"
+        ]
+      },
+      "text_snippet": "Bachelor degree from an accredited university · GMAT or GRE tests · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · A certificate is not required if you are a native speaker · Official university transcripts · 1 page CV/Resume · Contact information of two relevant academic or professional references · Photocopy of current passport Passport size picture · Application fee: 150€ · Personal statement · rolling admissions process",
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.ie.edu/business-school/programs/masters/master-in-finance/admissions-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T02:39:52+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/business-school/programs/masters/master-in-finance/admissions-fees/",
+      "source_id": "src_27_south_ie_fi",
+      "title": "Admission Process & Fees - Master in Finance | IE Business School",
+      "content_hash": "sha256:05eff9bf950f988b13926ed4aaf3e50f02f6ac9759ddaef7ceb1743c6f936ca4",
+      "raw_file": "27fall/src_27_south_ie_fi.html.gz",
+      "anchor": "",
+      "locator": "Admissions process / Steps 1–2 / FAQ",
+      "markers": {
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "GRE, GMAT, CFA level I, or CAIA level I"
+        ],
+        "language": [
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "A certificate is not required if you are a native speaker"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV/Resume",
+          "Contact information of two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "Application fee: 150€"
+        ],
+        "dates": [
+          "rolling admissions process"
+        ]
+      },
+      "text_snippet": "Bachelor degree from an accredited university · GRE, GMAT, CFA level I, or CAIA level I · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · A certificate is not required if you are a native speaker · Official university transcripts · 1 page CV/Resume · Contact information of two relevant academic or professional references · Photocopy of current passport Passport size picture · Application fee: 150€ · rolling admissions process",
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.ie.edu/business-school/programs/masters/master-in-digital-marketing/admissions-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T05:00:49+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/business-school/programs/masters/master-in-digital-marketing/admissions-fees/",
+      "source_id": "src_27_south_ie_dig",
+      "title": "Admissions & Fees - Master in Digital Marketing | IE Business School",
+      "content_hash": "sha256:401959b0bc9e81dd996ae2df5f69dfe6aa6fbe9801220d944d100b4f49f2ba6a",
+      "raw_file": "27fall/src_27_south_ie_dig.html.gz",
+      "anchor": "",
+      "locator": "招生流程步骤一、二及申请截止常见问题",
+      "markers": {
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "GMAT or GRE tests",
+          "ieGAT"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV/Resume",
+          "Personal statement",
+          "Contact information of two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "Application fee: 150€"
+        ],
+        "language": [
+          "TOEFL (minimum score of 100",
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "A certificate is not required if you are a native speaker"
+        ],
+        "dates": [
+          "rolling admissions"
+        ]
+      },
+      "text_snippet": "Bachelor degree from an accredited university · GMAT or GRE tests · ieGAT · Official university transcripts · 1 page CV/Resume · Personal statement · Contact information of two relevant academic or professional references · Photocopy of current passport Passport size picture · Application fee: 150€ · TOEFL (minimum score of 100 · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · A certificate is not required if you are a native speaker · rolling admissions",
+      "class": "concrete_program"
+    },
+    {
+      "url": "https://www.ie.edu/school-politics-economics-global-affairs/programs/master-in-international-relations/admissions-and-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T05:02:39+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/school-politics-economics-global-affairs/programs/master-in-international-relations/admissions-and-fees/",
+      "source_id": "src_27_south_ie_irely",
+      "title": "Admissions and Fees - Master in International Relations | IE",
+      "content_hash": "sha256:14ec076da04b42b1754a355144f4e527eab6a8d9ad5788da18a89e33a82cc4f1",
+      "raw_file": "27fall/src_27_south_ie_irely.html.gz",
+      "anchor": "",
+      "locator": "招生流程步骤一、二及申请截止常见问题",
+      "markers": {
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "GMAT or GRE tests",
+          "ieGAT"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV/Resume",
+          "Personal statement",
+          "Contact information of two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "Application fee: 150€"
+        ],
+        "language": [
+          "TOEFL (minimum score of 100",
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "A certificate is not required if you are a native speaker"
+        ],
+        "dates": [
+          "rolling admissions"
+        ]
+      },
+      "text_snippet": "Bachelor degree from an accredited university · GMAT or GRE tests · ieGAT · Official university transcripts · 1 page CV/Resume · Personal statement · Contact information of two relevant academic or professional references · Photocopy of current passport Passport size picture · Application fee: 150€ · TOEFL (minimum score of 100 · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · A certificate is not required if you are a native speaker · rolling admissions",
+      "class": "concrete_program"
+    },
+    {
+      "url": "https://www.ie.edu/school-architecture-design/programs/master-in-architecture/admissions-and-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T05:02:35+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/school-architecture-design/programs/master-in-architecture/admissions-and-fees/",
+      "source_id": "src_27_south_ie_archy",
+      "title": "Master in Architecture Admissions & Fees | IE University",
+      "content_hash": "sha256:861d566196832def153c9f45481b8b57eb0b055de3a90b2933cbab9bb0a36609",
+      "raw_file": "27fall/src_27_south_ie_archy.html.gz",
+      "anchor": "",
+      "locator": "招生流程步骤一、二及申请截止常见问题",
+      "markers": {
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "GMAT or GRE tests",
+          "ieGAT"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV/Resume",
+          "Personal statement",
+          "Contact information of two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "Application fee: 150€"
+        ],
+        "language": [
+          "TOEFL (minimum score of 100",
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "A certificate is not required if you are a native speaker"
+        ],
+        "dates": [
+          "rolling admissions"
+        ]
+      },
+      "text_snippet": "Bachelor degree from an accredited university · GMAT or GRE tests · ieGAT · Official university transcripts · 1 page CV/Resume · Personal statement · Contact information of two relevant academic or professional references · Photocopy of current passport Passport size picture · Application fee: 150€ · TOEFL (minimum score of 100 · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · A certificate is not required if you are a native speaker · rolling admissions",
+      "class": "concrete_program"
+    },
+    {
+      "url": "https://www.ie.edu/masters/master-of-laws-llm/admissions-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:00:58+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/masters/master-of-laws-llm/admissions-fees/",
+      "source_id": "src_27_south_map_iellm",
+      "title": "Master of Laws Admissions and Fees | IE Law School",
+      "content_hash": "sha256:a30b60b50a19a3aaa9431420134cf5fd89ad712af028eba411ede6656779b9a3",
+      "raw_file": "27fall/src_27_south_map_iellm.html.gz",
+      "anchor": "",
+      "locator": "LL.M. 申请步骤 1–4",
+      "markers": {
+        "program": [
+          "Master of Laws (LL.M.)"
+        ],
+        "dates": [
+          "rolling basis",
+          "a few weeks before the start"
+        ],
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "ieGAT (IE Global Admission Test)",
+          "LSAT or LNAT"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV",
+          "Personal statement",
+          "two relevant academic or professional references",
+          "Photocopy of current passport",
+          "Passport size picture",
+          "Application fee: 150€"
+        ],
+        "language": [
+          "TOEFL (minimum score of 100",
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "Cambridge Advanced",
+          "two years from the date"
+        ]
+      },
+      "text_snippet": "Master of Laws (LL.M.) · rolling basis · a few weeks before the start · Bachelor degree from an accredited university · ieGAT (IE Global Admission Test) · LSAT or LNAT · Official university transcripts · 1 page CV · Personal statement · two relevant academic or professional references · Photocopy of current passport · Passport size picture · Application fee: 150€ · TOEFL (minimum score of 100 · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · Cambridge Advanced · two years from the date",
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.ie.edu/masters/master-in-public-policy/admissions-and-fees/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:16:42+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/masters/master-in-public-policy/admissions-and-fees/",
+      "source_id": "src_27_south_mt_iepa",
+      "title": "Admissions and Fees - Apply for MPP | SPEGA",
+      "content_hash": "sha256:ad77f3713f281e803c8d395db8732e07876b4f8d724e49af1a393cfbcf38be50",
+      "raw_file": "27fall/src_27_south_mt_iepa.html.gz",
+      "anchor": "",
+      "locator": "Master in Public Policy / 申请步骤与公共政策专属问答",
+      "markers": {
+        "program": [
+          "Master in Public Policy",
+          "intake September"
+        ],
+        "dates": [
+          "HOW DO I GET A MASTERS IN PUBLIC POLICY",
+          "IE uses a rolling admissions process",
+          "no single application deadline"
+        ],
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "ieGAT, GMAT or GRE"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "1 page CV",
+          "Personal statement",
+          "two relevant academic or professional references",
+          "Photocopy of current passport",
+          "Passport size picture",
+          "Application fee: 150€"
+        ],
+        "language": [
+          "TOEFL (minimum score of 100",
+          "IELTS (minimum score of 7",
+          "Duolingo English Test (minimum score 130)",
+          "Cambridge Advanced",
+          "two years from the date"
+        ]
+      },
+      "text_snippet": "Master in Public Policy · intake September · HOW DO I GET A MASTERS IN PUBLIC POLICY · IE uses a rolling admissions process · no single application deadline · Bachelor degree from an accredited university · ieGAT, GMAT or GRE · Official university transcripts · 1 page CV · Personal statement · two relevant academic or professional references · Photocopy of current passport · Passport size picture · Application fee: 150€ · TOEFL (minimum score of 100 · IELTS (minimum score of 7 · Duolingo English Test (minimum score 130) · Cambridge Advanced · two years from the date",
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.ie.edu/law-school/programs/master-in-international-legal-studies-llm/",
+      "retrieved_at": "2026-12-26T11:29:15+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/law-school/programs/master-in-international-legal-studies-llm/",
+      "source_id": "src_27_south_pieil",
+      "title": "LL.M. in International Legal Studies | IE Law School",
+      "content_hash": "sha256:d901b4dd097102ce6194f772bdda13726da261d025408f5ce9ae2a4de5d6ec59",
+      "raw_file": "27fall/src_27_south_pieil.html.gz",
+      "anchor": "",
+      "locator": "法学院国际法律研究 LL.M.，国际法方向与法学学历",
+      "markers": {
+        "program": [
+          "LL.M. in International Legal Studies",
+          "IE Law School",
+          "location Madrid intake September",
+          "different areas of comparative and international law",
+          "international economic law, human rights and environmental and energy law"
+        ],
+        "academic": [
+          "advanced postgraduate program for law graduates"
+        ]
+      },
+      "text_snippet": "LL.M. in International Legal Studies · IE Law School · location Madrid intake September · different areas of comparative and international law · international economic law, human rights and environmental and energy law · advanced postgraduate program for law graduates",
+      "class": "concrete_program",
+      "catalog_href": [
+        "https://my.ie.edu/en/applymas/?program=MILS"
+      ]
+    },
+    {
+      "url": "https://www.ie.edu/law-school/programs/master-in-international-legal-studies-llm/admissions-fees/",
+      "retrieved_at": "2026-12-26T11:29:39+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "requested_url": "https://www.ie.edu/law-school/programs/master-in-international-legal-studies-llm/admissions-fees/",
+      "source_id": "src_27_south_piead",
+      "title": "LL.M. in International Legal Studies Admissions and Fees | IE Law School",
+      "content_hash": "sha256:f741b1e58da76521e2e1015c4c8246ae210319089bf1f06246528edcf54e3893",
+      "raw_file": "27fall/src_27_south_piead.html.gz",
+      "anchor": "",
+      "locator": "国际法律研究 LL.M. 正式申请页 MILS、滚动录取、申请材料及考试",
+      "markers": {
+        "program": [
+          "LL.M. in International Legal Studies Admissions and Fees"
+        ],
+        "dates": [
+          "Admission is granted on a rolling basis",
+          "no deadline for applications",
+          "closed a few weeks before the start of each intake"
+        ],
+        "academic": [
+          "Bachelor degree from an accredited university",
+          "ieGAT (IE Global Admission Test), GMAT , GRE or LSAT or LNAT",
+          "ONLINE ASSESSMENT",
+          "PERSONAL INTERVIEW"
+        ],
+        "language": [
+          "TOEFL (minimum score of 100 but 105 recommended)",
+          "IELTS (minimum score of 7 but 7.5 recommended)",
+          "Duolingo English Test (minimum score 130)",
+          "Cambridge Advanced level",
+          "native speaker",
+          "two years from the date you took the exam"
+        ],
+        "materials": [
+          "Official university transcripts",
+          "certified translation into English or Spanish",
+          "1 page CV/Resume",
+          "Personal statement",
+          "two relevant academic or professional references",
+          "Photocopy of current passport Passport size picture",
+          "150€ (fee is not refundable)"
+        ]
+      },
+      "text_snippet": "LL.M. in International Legal Studies Admissions and Fees · Admission is granted on a rolling basis · no deadline for applications · closed a few weeks before the start of each intake · Bachelor degree from an accredited university · ieGAT (IE Global Admission Test), GMAT , GRE or LSAT or LNAT · ONLINE ASSESSMENT · PERSONAL INTERVIEW · TOEFL (minimum score of 100 but 105 recommended) · IELTS (minimum score of 7 but 7.5 recommended) · Duolingo English Test (minimum score 130) · Cambridge Advanced level · native speaker · two years from the date you took the exam · Official university transcripts · certified translation into English or Spanish · 1 page CV/Resume · Personal statement · two relevant academic or professional references · Photocopy of current passport Passport size picture · 150€ (fee is not refundable)",
+      "class": "official_admission",
+      "catalog_href": [
+        "https://my.ie.edu/en/applymas/?program=MILS"
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp53",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp53",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp53",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp53",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,21 +82,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "计算机相关本科或同等学历，电子工程、应用数学等相关专业另需适用的信息技术工作经验。",
+            "source_id": "src_27_city_cityp53",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp53",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp53",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_data_science",
@@ -70,7 +116,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p70",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +125,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_city",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_city",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_city",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_city_city",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,21 +191,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "工程、科学或相关学科学位或同等资格。",
+            "source_id": "src_27_city_city",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_city",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_city",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_ee",
@@ -196,7 +288,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-engineering/department-of-mechanical-engineering/p66",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +297,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp66",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp66",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp66",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp66",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,21 +363,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "工程学位或同等学历，须有机械或相关工程学术背景。",
+            "source_id": "src_27_city_cityp66",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp66",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp66",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_civil_eng",
@@ -259,7 +397,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.hkqr.gov.hk/HKQR/enquirePublishedQr.do?qr_reg_no=15/002969/L6&languageMode=en&action_type=exportDocx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,10 +410,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
             "source_id": "src_89e399beab4a",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "t27_1"
           }
         ],
         "requirements": {
@@ -304,15 +443,17 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "香港资历名册 15/002969/L6：城大自 2015/16 起登记的土木及建筑工程理学硕士（MSCAE1）列有土木工程分流。2027/28 招生页列土木基础设施工程，未证实两分流等同，不沿用其招生条件。仅核实学位或分流记录，未确认 2027 年秋季招生要求或日期。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
+        "source_id": "src_27_city_dcityuce",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "香港资历名册 15/002969/L6：城大自 2015/16 起登记的土木及建筑工程理学硕士（MSCAE1）列有土木工程分流。2027/28 招生页列土木基础设施工程，未证实两分流等同，不沿用其招生条件。仅核实学位或分流记录，未确认 2027 年秋季招生要求或日期。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_materials_science",
@@ -511,7 +652,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-science/department-of-chemistry/p67",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +661,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp67",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp67",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp67",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp67",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,21 +727,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "化学、材料科学、分子生物学等相关学科学位或同等资格；也接受学校认可的其他学术及专业成就。",
+            "source_id": "src_27_city_cityp67",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp67",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp67",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_biology",
@@ -700,7 +887,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "College of Business",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/college-of-business/p11",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,21 +896,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp11",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-30",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp11",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-30",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp11",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,21 +962,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "认可本科或同等资格，至 2027 年 9 月具两年毕业后全职工作经验者优先；申请时工作经验超过两年不要求 GMAT/GRE，不满两年可能附成绩条件。",
+            "source_id": "src_27_city_cityp11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp11",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp11",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_finance",
@@ -763,7 +996,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "College of Business",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-economics-and-finance/p04",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +1005,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp04",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp04",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp04",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp04",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,21 +1071,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "认可大学本科，优先考虑行业工作经验超过一年者。",
+            "source_id": "src_27_city_cityp04",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp04",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp04",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_accounting",
@@ -889,7 +1168,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "College of Business",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-marketing/p18",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1177,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp18",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-30",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp18",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-02",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp18",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp18",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,21 +1243,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "认可本科或同等资格，优先考虑超过两年商业经验者。",
+            "source_id": "src_27_city_cityp18",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp18",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp18",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_management",
@@ -1015,7 +1340,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "School of Law",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/school-of-law/school-of-law/p46",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1349,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp46",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-30",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp46",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp46",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "88"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_city_cityp46",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,21 +1415,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "法学荣誉学位、执业资格或官网列明的其他法律学历路径；个别方向另有条件。",
+            "source_id": "src_27_city_cityp46",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp46",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp46",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_education",
@@ -1141,7 +1512,7 @@
     "name": "MFA Creative Media",
     "degree": "MFA",
     "department": "School of Creative Media",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/school-of-creative-media/school-of-creative-media/p80",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1521,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp80",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp80",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp80",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp80",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,21 +1587,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "本科或同等资格，艺术、设计或创意行业经验优先。普通及游戏方向需作品集与创作声明；人机交互方向须提交网申后五个日历日内完成问卷。",
+            "source_id": "src_27_city_cityp80",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp80",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp80",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_english",
@@ -1204,7 +1621,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Department of English",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-liberal-arts-and-social-sciences/department-of-english/p40",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1630,46 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_rcityprograms2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_city_rcityprograms2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "102"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.5"
+              }
+            ],
+            "source_id": "src_27_city_rcityprograms2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,21 +1685,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "官网名称 MA English Studies。通常持英语、英语教学、专业传播、教育或相关专业本科或同等资格；其他专业也可能获考虑。",
+            "source_id": "src_27_city_rcityprograms2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_rcityprograms2",
+          "verification_status": "needs_review",
+          "notes": "入学学历非英语授课者须交申请期开始前两年内的成绩。滚动审理，满额可提前停止。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
+        "source_id": "src_27_city_rcityprograms2",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_social_work",
@@ -1267,7 +1711,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "Department of Social and Behavioural Sciences",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-liberal-arts-and-social-sciences/department-of-social-and-behavioural-sciences/p71",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1720,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp71",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-31",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp71",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-31",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp71",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp71",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,21 +1786,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "认可本科或同等资格，须通过入学面试。",
+            "source_id": "src_27_city_cityp71",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp71",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp71",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_city_university_of_hong_kong_main_public_health",
@@ -1330,7 +1820,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Department of Infectious Diseases",
-    "official_url": "https://www.cityu.edu.hk/",
+    "official_url": "https://www.cb.cityu.edu.hk/en/pg/programme/program-list/2027/jockey-club-college-of-veterinary-medicine-and-life-sciences/department-of-infectious-diseases-and-public-health/p96",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +1829,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_89e399beab4a",
+            "source_id": "src_27_city_cityp96",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp96",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_city_cityp96",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_89e399beab4a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_city_cityp96",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,20 +1895,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_89e399beab4a",
+            "status": "required",
+            "description": "生物、医学、兽医、环境、统计、管理、传播、食品科学等相关本科，具有科学背景者优先。",
+            "source_id": "src_27_city_cityp96",
             "verification_status": "needs_review"
           },
-          "source_id": "src_89e399beab4a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_city_cityp96",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学历请核对项目列出的语言证明途径，部分项目可用 CET6 等成绩。申请截止以香港当地日期计，名额有限。"
         },
         "fees": [],
-        "source_id": "src_89e399beab4a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_city_cityp96",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "含累计 GPA 或平均分的成绩单",
+          "适用时提供英语报告",
+          "内地学历按要求提交学信网认证报告"
+        ],
+        "material_source_id": "src_27_city_citysteps_and_procedures",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   }
 ]

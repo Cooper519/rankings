@@ -70,7 +70,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "University of Exeter Business School",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/online-courses/the-exeter-mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,17 +83,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_6a27a55ec290",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_remote_exeter",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6a27a55ec290",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_ex_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +115,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "To be considered for The Exeter MBA (Online), you will normally hold a degree equivalent to a minimum of 2:2 and have at least three years' management experience. If you do not hold a degree, significant management experience of five years or more will be considered.​ As part of the enrolment process, applicants will undertake a brief interview with our Student Recruitment team to verify programme eligibility. Interview responses will be recorded and retained in line with admissions procedures.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_remote_exeter"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_remote_exeter",
+          "verification_status": "needs_review",
+          "notes": "仅线上课程，以下条件不适用于线下项目，不能作为学生签证依据。限商学院 The Exeter MBA。当前申请入口为 2027 年 1、5 月；秋季开放及条件待核。 The required test scores for this course fall under Profile B1. Profile B1：IELTS 6.5，单项最低 5.5。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
+        "source_id": "src_ukremap_remote_exeter",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +140,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "University of Exeter Business School",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-finance/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,13 +149,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -172,17 +191,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "A 2:1 or above with honours in Accounting, Finance, Investment, Economics, Computer Science, Data Science, Statistics, Physics, Maths or related discipline. Evidence of mathematical/quantitative* ability is essential.",
+            "status": "required",
+            "source_id": "src_supp27_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_11",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "19900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_11",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "32600",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_11",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_11",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -196,7 +246,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "University of Exeter Business School",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,13 +255,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -235,17 +297,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "A 2:1 with honours or equivalent in any discipline. We do consider all applications where there is evidence of exceptional performance in modules relevant to the programme of study, significant relevant work experience or professional qualifications.",
+            "status": "required",
+            "source_id": "src_supp27_12",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_12",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_12",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -259,7 +329,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "University of Exeter Business School",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-marketing/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,13 +338,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -298,17 +380,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "A 2:2 Honours degree in any discipline. We do consider all applications where there is evidence of exceptional performance in modules relevant to the programme of study, significant relevant work experience or professional qualifications.",
+            "status": "required",
+            "source_id": "src_supp27_13",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_13",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_13",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -322,7 +412,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-computer-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,13 +421,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -361,17 +463,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Applicants are required to have at least a 2:2 degree in a non-related science undergraduate degree, or a 2:2 in any other degree subject and A Level Mathematics at Grade A or equivalent. Please note, this is a conversion course designed to allow students from a wide range of backgrounds to pursue a career in computer science.",
+            "status": "required",
+            "source_id": "src_supp27_8",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_8",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_8",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "30100",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_8",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_8",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -385,7 +518,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-data-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,13 +527,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -424,17 +569,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Applicants are required to have either a 2:2 in a non-related science undergraduate degree, OR a 2:2 in any other degree subject and A Level Mathematics at Grade A, or equivalent.",
+            "status": "required",
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_9",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_9",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "30100",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_9",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_9",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -448,7 +624,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-artificial-intelligence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,13 +633,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -487,17 +675,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Applicants are required to have at least a 2:2 degree in a non-related science undergraduate degree, or a 2:2 in any other degree subject and A Level Mathematics at Grade A or equivalent.",
+            "status": "required",
+            "source_id": "src_supp27_7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_7",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B3。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_7",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "30100",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_7",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -637,7 +856,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Engineering",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-mechanical-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,13 +865,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -676,17 +907,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "All applicants are considered individually on merit although we usually require a 2:2 honours degree (or equivalent) in a relevant science or engineering discipline.",
+            "status": "required",
+            "source_id": "src_supp27_15",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_15",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_15",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "31300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_15",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_15",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -700,7 +962,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-physics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +971,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -739,17 +1013,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Applicants are required to have at least a 2:1 degree in Physics. Applicants may be interviewed by video conference to assess their suitability for the course. We may consider applications with non-standard qualifications where there is evidence of exceptional performance in modules relevant to the programme of study, significant relevant work experience, or relevant professional qualifications.",
+            "status": "required",
+            "source_id": "src_supp27_16",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_16",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_16",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "30100",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_16",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_16",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -826,7 +1131,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Living Systems Institute",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/study/pg-research/degrees/biosciences/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,17 +1144,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_6a27a55ec290",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_uoe_p21",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6a27a55ec290",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_exb2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,16 +1176,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "Applicants will typically hold (or be expected to attain) a First Class or Upper Second Class degree in biology or a related subject (or equivalent qualifications from other countries). However, specific requirements may vary and prospective applicants should contact the team via our enquiry form , or by calling +44 (0)1392 723310.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_uoe_p21"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_uoe_p21",
+          "verification_status": "needs_review",
+          "notes": "限 Exeter 的 Streatham 校区 Biological Sciences 研究型 MSc 下的细胞与发育生物学或结构生物学方向。院系说明该校区与 Living Systems Institute 相连。按生物科学研究项目而非研究所独立学位申请。自费研究硕士 9 月入学常规截止为国际生 6 月 30 日、本土生 7 月 31 日；官网未单列年份，未换算为 2027 年具体投递日。 International students need to show they have the required level of English language to study this course. The required test scores for this course fall under Profile B2: view the required test scores and equivalencies from your country . IELTS 各项不低于 6.0；TOEFL iBT 2026-01-21 起总分 4.5、各项 4，此前总分 90、各项 21。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
+        "source_id": "src_ukremap_uoe_p21",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +1201,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-mathematics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,13 +1210,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -928,17 +1252,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Normally a 2:1 Honours degree or equivalent in a mathematics, science or engineering subject, with significant mathematics content. Requirements for international students If you are an international student, please visit our international equivalency pages to enable you to see if your existing academic qualifications meet our entry requirements.",
+            "status": "required",
+            "source_id": "src_supp27_14",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_14",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_14",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "30100",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_14",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_14",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -952,7 +1307,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-statistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,13 +1316,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -991,17 +1358,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Normally a 2:1 Honours degree or equivalent in a mathematics, science or engineering subject, with significant mathematics content. Requirements for international students If you are an international student, please visit our international equivalency pages to enable you to see if your existing academic qualifications meet our entry requirements.",
+            "status": "required",
+            "source_id": "src_supp27_17",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_17",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_17",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -1015,25 +1390,14 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Centre for Research in Education and the Environment",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-psychology-conversion/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
@@ -1054,16 +1418,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "status": "required",
+            "description": "We usually require a minimum 2:1 Honours degree. No specific subjects are required. Please note that, in some cases, students undertaking research projects as part of a dissertation may be required to complete a Disclosure and Barring Service (DBS) check.",
+            "source_id": "src_ukmore_exeter_psych",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_exeter_psych",
+          "verification_status": "needs_review",
+          "notes": "仅适用 Psychology (Conversion) 心理学转换课程。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
+        "source_id": "src_ukmore_exeter_psych",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1443,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "University of Exeter Business School",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/msc-economics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,13 +1452,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -1117,17 +1494,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "Minimum 2:1 degree with honours in a quantitative discipline (e.g. economics, mathematics, statistics, physical sciences, engineering, computer science, finance). We also consider strong students from disciplines that have quantitative components (e.g. a quantitative social science, psychology, geography, life sciences, accounting, management) as well as medicine intercalators. Evidence of quantitative ability is required.",
+            "status": "required",
+            "source_id": "src_supp27_10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_10",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_10",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "27700",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_10",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_10",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -1141,7 +1549,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "University of Exeter Law School",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/llm-master-of-laws/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1154,17 +1562,34 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_6a27a55ec290",
+            "source_id": "src_ukmap_exeter_law",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
+          },
+          {
+            "timeline_id": "exopen",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "授课型硕士 2027 年 9 月入学",
+            "source_id": "src_ukremap_exdd11b",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6a27a55ec290",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_ex_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,16 +1605,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "status": "required",
+            "description": "We will consider applicants with a 2:2 Honours degree or above (or equivalent). There’s no requirement to have studied law prior to joining the course, we welcome students from any academic background.",
+            "source_id": "src_ukmap_exeter_law",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_exeter_law",
+          "verification_status": "needs_review",
+          "notes": "2027 年项目页列出的要求。 The required IELTS test scores for this course fall under Profile B1 . Profile B1：IELTS Academic 总分 6.5，各项不低于 5.5。 2027 年 9 月入学授课型硕士于 2026 年 9 月 28 日开放申请，截止日期尚未公布。"
         },
         "fees": [],
-        "source_id": "src_6a27a55ec290",
+        "source_id": "src_ukmap_exeter_law",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1630,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "Graduate School of Education",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/ma-education/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,13 +1639,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -1243,17 +1681,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "We will consider applicants with a 2:2 Honours degree or above (or equivalent). We welcome students from any academic background.",
+            "status": "required",
+            "source_id": "src_supp27_3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_3",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "11350",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_3",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "26300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_3",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_3",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -1330,7 +1799,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/ma-history/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,13 +1808,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -1369,17 +1850,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "We will consider applicants with a 2:2 Honours degree or above in a social science* or humanities subject. While we normally only consider applicants who meet this criteria, if you are coming from a different academic background which is equivalent to degree level, or have relevant work experience, we would welcome your application.",
+            "status": "required",
+            "source_id": "src_supp27_4",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_4",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13050",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_4",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "26300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_4",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_4",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -1393,7 +1905,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/ma-philosophy/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,13 +1914,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -1432,17 +1956,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "We will consider applicants with a 2:2 Honours degree or above in a social science*, natural science or humanities subject. While we normally only consider applicants who meet these criteria, if you are coming from a different academic background which is equivalent to degree level, or have relevant work experience, we would welcome your application.",
+            "status": "required",
+            "source_id": "src_supp27_5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_5",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13050",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_5",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "26300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_5",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_5",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -1519,7 +2074,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Department of Sociology, Philosophy and Anthropology",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/ma-sociology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,13 +2083,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -1558,17 +2125,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "We will consider applicants with a 2:2 Honours degree or above in a social science* or humanities subject. While we normally only consider applicants who meet this criteria, if you are coming from a different academic background which is equivalent to degree level, or have relevant work experience, we would welcome your application.",
+            "status": "required",
+            "source_id": "src_supp27_6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_6",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13050",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_6",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "26300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_6",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_6",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",
@@ -1582,7 +2180,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Department of Archaeology and History",
-    "official_url": "https://www.exeter.ac.uk/",
+    "official_url": "https://www.exeter.ac.uk/masters-degrees/ma-archaeology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,13 +2189,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-28",
+            "date_end": null,
+            "round": "授课型硕士 2027 年 9 月入学",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "tba",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6a27a55ec290",
+            "round": "校方将另行公布",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1000",
             "verification_status": "needs_review"
           }
         ],
@@ -1621,17 +2231,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6a27a55ec290",
+            "description": "We will consider applicants with a 2:2 Honours degree or above in a social science* or humanities subject, biology, chemistry, heritage or environmental science. While we normally only consider applicants who meet this criteria, if you are coming from a different academic background which is equivalent to degree level, or have relevant work experience, we would welcome your application.",
+            "status": "required",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6a27a55ec290",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_2",
+          "verification_status": "needs_review",
+          "notes": "校级材料为通用项，推荐信数量按专业核对。 英语标准：Profile B1。"
         },
-        "fees": [],
-        "source_id": "src_6a27a55ec290",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13050",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "26300",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_2",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "英文成绩单或认证译本",
+          "英语能力证明（适用时）",
+          "推荐信（通常至少一封，按项目要求）"
+        ]
       }
     ],
     "status": "active",

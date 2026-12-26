@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "university_id": "u_essex_university_of",
+  "cycle_id": "27fall",
+  "archived_at": "2026-12-26T03:06:36+00:00",
+  "records": [
+    {
+      "project_id": "u_essex_university_of_main_applying_to_essex",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_2b27c9538933",
+      "reasons": {
+        "timelines": "学校通用申请说明，混列 2026 年 10 月与 2027 年 1 月入学信息，不是 2027 秋季具体项目的截止日期。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "month",
+            "date": "2026-10",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_2b27c9538933",
+            "verification_status": "extracted",
+            "timeline_id": "application_deadline_month_2026_10"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "month",
+            "date": "2027-01",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_2b27c9538933",
+            "verification_status": "extracted",
+            "timeline_id": "application_deadline_month_2027_01"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-08-04",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_2b27c9538933",
+            "verification_status": "needs_review",
+            "timeline_id": "application_deadline_exact_2026_08_04"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-09-30",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_2b27c9538933",
+            "verification_status": "extracted",
+            "timeline_id": "application_deadline_exact_2026_09_30"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-07",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_2b27c9538933",
+            "verification_status": "extracted",
+            "timeline_id": "application_deadline_exact_2026_12_07"
+          }
+        ],
+        "notes": "from official page; deadline:month:2026-10"
+      }
+    },
+    {
+      "project_id": "u_essex_university_of_main_january_starts",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_e78f3bbd1259",
+      "reasons": {
+        "fees": "奖学金或学费折扣金额，非项目学费。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_5000_gbp",
+            "type": "tuition",
+            "amount": "5000",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "non_eu",
+            "condition": "ount worth £1,000 for international students Masters (PGT) EU Scholarship worth £5,000 for EU students Masters Excellence Scholarship 15% tuition fee discount for eli",
+            "source_id": "src_e78f3bbd1259",
+            "verification_status": "extracted"
+          }
+        ],
+        "notes": "from official page; fee:GBP5000/unknown(non_eu)"
+      }
+    },
+    {
+      "project_id": "u_essex_university_of_main_dual_awards",
+      "cycle_id": "27fall",
+      "status": "needs_review",
+      "source_id": "src_c9bcdf64b6b9",
+      "reasons": {
+        "fees": "奖学金或学费折扣金额，非项目学费。",
+        "notes": "同步撤下项目备注中对应的错误摘要。"
+      },
+      "original": {
+        "fees": [
+          {
+            "fee_id": "tuition_1000_gbp",
+            "type": "tuition",
+            "amount": "1000",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "nstanz. If you choose to study at Essex in your second year, you will receive a £1,000 tuition fee discount if you're a politics student and a £3,000 tuition fee disc",
+            "source_id": "src_c9bcdf64b6b9",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_3000_gbp",
+            "type": "tuition",
+            "amount": "3000",
+            "currency": "GBP",
+            "period": "unknown",
+            "applicant_group": "international",
+            "condition": "u will receive a £1,000 tuition fee discount if you're a politics student and a £3,000 tuition fee discount if you're an economic student under this arrangement. If y",
+            "source_id": "src_c9bcdf64b6b9",
+            "verification_status": "extracted"
+          }
+        ],
+        "notes": "from official page; fee:GBP1000/unknown(international)"
+      }
+    }
+  ]
+}

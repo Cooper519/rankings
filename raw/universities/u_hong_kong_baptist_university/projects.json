@@ -385,7 +385,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "School of Business",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-business-administration-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,22 +394,43 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_hkbul6",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-07",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_bu_hkbul6",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_bu_hkbul6",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
-            "verification_status": "needs_review"
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -424,21 +445,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "普通话授课。认可本科；另有专业资格、本科学历等按工作年限区分的路径，须通过面试。",
+            "source_id": "src_27_bu_hkbul6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_hkbul6",
+          "verification_status": "needs_review",
+          "notes": ""
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "550000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_hkbul6",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_hkbul6",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_finance",
@@ -448,7 +483,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "School of Business",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-finance-fintech-and-financial-analytics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +492,86 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_zhkbul4",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_bu_zhkbul4",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_bu_zhkbul4",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_zhkbul4",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_zhkbul4",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "金融科技及金融分析方向要求荣誉学士或同等专业资格；须具备金融、数学或计算机基础，否则须通过指定预科。兼读优先考虑至少三年相关经验者；需参加面试。",
+            "source_id": "src_27_bu_zhkbul4",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_zhkbul4",
+          "verification_status": "needs_review",
+          "notes": "对应官网招生项目为 Master of Science (MSc) in Finance (FinTech and Financial Analytics)。非英语授课首学位需英语证明；也可交 CET-6 450 或同等测试成绩。考试成绩须在录取通知书签发时处于两年有效期内。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "335000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_zhkbul4",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_zhkbul4",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_accounting",
@@ -826,7 +896,7 @@
     "name": "MA Chinese",
     "degree": "MA",
     "department": "Department of Chinese",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-chinese-literature-language-and-culture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,13 +905,36 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_zhkbul0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-07",
+            "date_end": null,
+            "applicant_group": "非本地",
+            "round": null,
+            "source_id": "src_27_bu_zhkbul0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "本地",
+            "round": null,
+            "source_id": "src_27_bu_zhkbul0",
             "verification_status": "needs_review"
           }
         ],
@@ -865,21 +958,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "中国文学、语言及文化方向：中文或相关学科二等荣誉学士或以上，或普通学位加相关工作经验，或同等资格。",
+            "source_id": "src_27_bu_zhkbul0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_zhkbul0",
+          "verification_status": "needs_review",
+          "notes": "对应官网招生项目为 Master of Arts (MA) in Chinese Literature, Language and Culture。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "173880",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_zhkbul0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_zhkbul0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_journalism",
@@ -889,7 +996,7 @@
     "name": "MA Journalism",
     "degree": "MA",
     "department": "School of Communication",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-international-journalism-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1005,53 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_zhkbul5",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-07",
+            "date_end": null,
+            "applicant_group": "非本地",
+            "round": null,
+            "source_id": "src_27_bu_zhkbul5",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "本地",
+            "round": null,
+            "source_id": "src_27_bu_zhkbul5",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_bu_zhkbul5",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,21 +1067,40 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "国际新闻方向：认可本科，或由学院认定至少七年新闻或相关职业经验与本科学历相当，并须证明学术能力和成绩。",
+            "source_id": "src_27_bu_zhkbul5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_zhkbul5",
+          "verification_status": "needs_review",
+          "notes": "对应官网招生项目为 Master of Arts (MA) in International Journalism Studies。首学位非英语授课者须提供英语证明。考试成绩须在录取通知书签发时处于两年有效期内。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "180000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_zhkbul5",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_zhkbul5",
+        "verification_status": "needs_review",
+        "materials": [
+          "500 词英文自述，或本人用英文撰写的新闻、研究论文等作品样本"
+        ],
+        "material_source_id": "src_27_bu_zhkbul5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_communication",
@@ -952,7 +1110,7 @@
     "name": "MA Communication",
     "degree": "MA",
     "department": "School of Communication",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-communication",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,21 +1119,53 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_hkbul15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-07",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_bu_hkbul15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_bu_hkbul15",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_bu_hkbul15",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,21 +1181,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "认可荣誉本科，相关经验优先。须交 500 词英文短文，有发表或研究论文时附样本。",
+            "source_id": "src_27_bu_hkbul15",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_hkbul15",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学位须英语证明；成绩须在录取书发出时两年内有效。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "180000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_hkbul15",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_hkbul15",
+        "verification_status": "needs_review",
+        "materials": [
+          "500 词英文短文：学术兴趣及目标",
+          "已发表作品或研究论文样本（如有）"
+        ],
+        "material_source_id": "src_27_bu_hkbul15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_film",
@@ -1015,7 +1225,7 @@
     "name": "MFA Film",
     "degree": "MFA",
     "department": "Academy of Film",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-fine-arts-mfa-in-cinematic-arts-and-creative-practice",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1234,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-06",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_mhkbul2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-07",
+            "date_end": null,
+            "applicant_group": "非本地",
+            "round": null,
+            "source_id": "src_27_bu_mhkbul2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "本地",
+            "round": null,
+            "source_id": "src_27_bu_mhkbul2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              },
+              {
+                "name": "CET-6",
+                "min_score": "450"
+              }
+            ],
+            "source_id": "src_27_bu_mhkbul2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,21 +1300,45 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "认可大学学士学位或同等学历；需充分展示学术潜力及对创作活动的浓厚兴趣。",
+            "source_id": "src_27_bu_mhkbul2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_mhkbul2",
+          "verification_status": "needs_review",
+          "notes": "原电影、电视与数码媒体 MFA 重组为电影艺术与创作实践 MFA，全日制两年。非英语为主授课背景须提交英语成绩，发出录取信时成绩须在两年内，不接受 TOEFL iBT 家考或 IELTS Indicator。具有相关才华且英语达雅思 6.0 或同等水平者可考虑有条件录取，须通过指定英语提升课程。滚动审理，额满可提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "436000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_mhkbul2",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_mhkbul2",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部成绩单及学位证书副本",
+          "适用的英语成绩单副本",
+          "熟悉学业或工作的推荐人填写的两份保密推荐表",
+          "中英文任选的 2,000 词个人陈述，说明学术兴趣及目标",
+          "个人平台创作作品集链接",
+          "香港身份证或护照、原居地身份证明副本"
+        ],
+        "material_source_id": "src_27_bu_mfb3",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_music",
@@ -1141,7 +1411,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "Department of Social Work",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-social-work-msw",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1420,53 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_hkbul18",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-07",
+            "date_end": null,
+            "applicant_group": "非本地申请人",
+            "round": null,
+            "source_id": "src_27_bu_hkbul18",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "本地申请人",
+            "round": null,
+            "source_id": "src_27_bu_hkbul18",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "74"
+              }
+            ],
+            "source_id": "src_27_bu_hkbul18",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,21 +1482,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "社会工作本科或同等资格，通常要求良好二等学位；相关工作经验优先。这里仅指香港全日制项目。",
+            "source_id": "src_27_bu_hkbul18",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_hkbul18",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学位须英语证明；成绩须在录取书发出时两年内有效。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "206740",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "香港全日制",
+            "condition": "",
+            "source_id": "src_27_bu_hkbul18",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_hkbul18",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_baptist_university_main_education",
@@ -1204,7 +1520,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Department of Education",
-    "official_url": "https://www.hkbu.edu.hk/",
+    "official_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-education-med",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1529,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_010cc854cc9b",
+            "source_id": "src_27_bu_hkbul19",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "applicant_group": "全日制",
+            "round": null,
+            "source_id": "src_27_bu_hkbul19",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-31",
+            "date_end": null,
+            "applicant_group": "非全日制",
+            "round": null,
+            "source_id": "src_27_bu_hkbul19",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_010cc854cc9b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_bu_hkbul19",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,20 +1587,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_010cc854cc9b",
+            "status": "required",
+            "description": "认可本科或同等资格，并有教育研究生证书或文凭、相关儿童青少年工作经验等。",
+            "source_id": "src_27_bu_hkbul19",
             "verification_status": "needs_review"
           },
-          "source_id": "src_010cc854cc9b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bu_hkbul19",
+          "verification_status": "needs_review",
+          "notes": "非英语授课学位须英语证明；成绩须在录取书发出时两年内有效。"
         },
-        "fees": [],
-        "source_id": "src_010cc854cc9b",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "197640",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_bu_hkbul19",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_bu_hkbul19",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   }
 ]

@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/computerscience/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -46,21 +46,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "通常具有计算机科学学士或同等资格，数理、生物或工程等其他背景也有录取先例，并非仅接受计算机本科。",
+            "source_id": "src_map27_mc_ix102",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix102",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_ee",
@@ -70,7 +78,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofengineering/electricalengineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -109,21 +117,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "通常须完成与本校电气工程本科相当的课程；其他背景须附拟研究方向说明。目录要求 GRE General，非英语母语且无美国学位者另交 TOEFL。",
+            "source_id": "src_map27_mc_ia77",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ia77",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_mech_eng",
@@ -133,7 +149,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofengineering/mechanicalengineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +171,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "53"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,21 +205,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "认可院校学士或同等学历，须在第二学期开始前提供学位证明。本科或此前研究生累计 GPA 通常至少 3.0/4.0，另有替代课程成绩标准；未达标可由项目推荐复审。",
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ia83",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 适用 2026/27 研究生院通则，2027 秋季须复核院系更高要求。英语为母语或取得学位所在国的唯一官方语言为英语者豁免；TOEFL 为旧制，PTE、DET 可用于入学，不能替代研究生院另设英语要求。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_civil_eng",
@@ -196,7 +237,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil, Construction and Environmental Engineering",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofengineering/civilengineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -235,21 +276,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "通常须完成与本校工程本科相当的课程；其他学科背景也可获考虑，按背景及方向补课。",
+            "source_id": "src_map27_mc_ia73",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ia73",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_chemical_eng",
@@ -259,7 +308,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "Department of Chemical and Biological Engineering",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofengineering/chemicalengineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -298,21 +347,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "化学工程、化学或其他相关专业学士；非化工背景应先联系院系。",
+            "source_id": "src_map27_mc_ia72",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ia72",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_materials_eng",
@@ -385,7 +442,7 @@
     "name": "MS Aerospace Engineering",
     "degree": "MS",
     "department": "Department of Aerospace Engineering",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofengineering/aerospaceengineering/index.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -424,21 +481,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "通常须完成与本校航空航天工程本科相当的课程。相关理工科背景也可申请，可能需补课。",
+            "source_id": "src_map27_mc_ias",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ias",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_physics",
@@ -448,7 +513,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/physicsandastronomy/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -487,21 +552,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "通常为物理学或天文学学士，已完成与本校升研路线相当的课程，部分申请人可能需要补修中级课程。",
+            "source_id": "src_map27_mc_ix183",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix183",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_chemistry",
@@ -511,7 +584,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/chemistry/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -550,21 +623,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "要求本科化学、数学和物理课程达到相当于本校化学本科的水平。",
+            "source_id": "src_map27_mc_ix97",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix97",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_biology",
@@ -637,7 +718,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "Department of Mathematics",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/mathematics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +740,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "53"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,21 +774,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "认可院校学士或同等学历，须在第二学期开始前提供学位证明。本科或此前研究生累计 GPA 通常至少 3.0/4.0，另有替代课程成绩标准；未达标可由项目推荐复审。",
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix172",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 适用 2026/27 研究生院通则，2027 秋季须复核院系更高要求。英语为母语或取得学位所在国的唯一官方语言为英语者豁免；TOEFL 为旧制，PTE、DET 可用于入学，不能替代研究生院另设英语要求。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_statistics",
@@ -700,7 +806,7 @@
     "name": "MS Statistics",
     "degree": "MS",
     "department": "Department of Statistics",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/statistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -722,8 +828,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "53"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,21 +862,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "认可院校学士或同等学历，须在第二学期开始前提供学位证明。本科或此前研究生累计 GPA 通常至少 3.0/4.0，另有替代课程成绩标准；未达标可由项目推荐复审。",
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix195",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 适用 2026/27 研究生院通则，2027 秋季须复核院系更高要求。英语为母语或取得学位所在国的唯一官方语言为英语者豁免；TOEFL 为旧制，PTE、DET 可用于入学，不能替代研究生院另设英语要求。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_psychology",
@@ -763,7 +894,7 @@
     "name": "MS Psychology",
     "degree": "MS",
     "department": "Department of Psychology",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/psychology/index.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -802,21 +933,22 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "心理学 MS 可作为该系心理学博士培养的一部分取得，未见单独硕士招生入口。",
+            "source_id": "src_usproof_pv6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_pv6",
+          "verification_status": "needs_review",
+          "notes": "仅限在读博士，不视为独立硕士招生。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
+        "source_id": "src_usproof_pv6",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_economics",
@@ -826,7 +958,7 @@
     "name": "MS Economics",
     "degree": "MS",
     "department": "Department of Economics",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofliberalartsandsciences/economics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -865,21 +997,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "不限经济学专业，须完成本科宏观经济学、微观经济学、统计学、微积分与矩阵代数课程。",
+            "source_id": "src_map27_mc_ix119",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix119",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 现行要求，须复核 2027 秋适用性。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_business",
@@ -889,7 +1029,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Ivy College of Business",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofbusiness/businessadministration/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -928,21 +1068,32 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "全日制 MBA 秋季入学，须交 GMAT 或 GRE。非英语母语且并非毕业于美国高校者需提交 TOEFL 或 IELTS。",
+            "source_id": "src_map27_mc_ix93",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix93",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。6 月 15 日仅为建议提交日，之后仍可审理。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_mc_ix93",
+        "verification_status": "needs_review",
+        "materials": [
+          "正式成绩单",
+          "GMAT 或 GRE 成绩",
+          "个人文书",
+          "简历",
+          "两封推荐信",
+          "英语成绩（如适用）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_mc_ix93"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_finance",
@@ -1015,7 +1166,7 @@
     "name": "MAcc Accounting",
     "degree": "MAcc",
     "department": "Ivy College of Business",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofbusiness/accounting/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1037,8 +1188,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "53"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,21 +1222,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "认可院校学士或同等学历，须在第二学期开始前提供学位证明。本科或此前研究生累计 GPA 通常至少 3.0/4.0，另有替代课程成绩标准；未达标可由项目推荐复审。",
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix63",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 适用 2026/27 研究生院通则，2027 秋季须复核院系更高要求。英语为母语或取得学位所在国的唯一官方语言为英语者豁免；TOEFL 为旧制，PTE、DET 可用于入学，不能替代研究生院另设英语要求。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_marketing",
@@ -1141,7 +1317,7 @@
     "name": "MS Information Systems",
     "degree": "MS",
     "department": "Ivy College of Business",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofbusiness/managementinformationsystems/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1163,8 +1339,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "53"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,21 +1373,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "认可院校学士或同等学历，须在第二学期开始前提供学位证明。本科或此前研究生累计 GPA 通常至少 3.0/4.0，另有替代课程成绩标准；未达标可由项目推荐复审。",
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_mc_ix169",
+          "verification_status": "needs_review",
+          "notes": "依据 2026/27 学年目录的研究生项目段落。 适用 2026/27 研究生院通则，2027 秋季须复核院系更高要求。英语为母语或取得学位所在国的唯一官方语言为英语者豁免；TOEFL 为旧制，PTE、DET 可用于入学，不能替代研究生院另设英语要求。 材料为研究生院基础清单。曾就读本校者的本校成绩单由招生办调取；仅就读一个学期或不足 15 学分的本科记录不上传。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述",
+          "正式成绩记录及学位证明扫描件（已获或将获学士及学士后就读院校，按校分为 PDF；非英文附合资格译者逐字英译）",
+          "MyAccount 指定的专业补充表格或材料"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_supply_chain",
@@ -1204,7 +1405,7 @@
     "name": "MS Supply Chain Management",
     "degree": "MS",
     "department": "Ivy College of Business",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://www.ivybusiness.iastate.edu/academics/graduate-programs/master-of-science-in-supply-chain-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1226,38 +1427,60 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_855261bf08ea",
+            "source_id": "src_map27_re_risa",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_855261bf08ea",
+            "source_id": "src_map27_re_risa",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "认可院校学士或同等学历，须在第二学期开始前提供学位证明。本科或此前研究生累计 GPA 通常至少 3.0/4.0，另有替代课程成绩标准；未达标可由项目推荐复审。",
+            "source_id": "src_usev_mia",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_risa",
+          "verification_status": "needs_review",
+          "notes": "仅线上供应链管理理学硕士，不能单独签发 F-1 或 J-1 所需 I-20 或 DS-2019。已有其他全日制到校项目身份者可按校方规定作为第二专业。学历和英语分数为 2026/27 研究生院通则，专业官网列 TOEFL、IELTS、Duolingo；英语母语或取得学位所在国唯一官方语言为英语者可豁免。秋季 7 月 1 日只指 2026 年。2027 秋具体要求和日期待核。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_re_risa",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "正式大学成绩单",
+          "目的陈述",
+          "非英语母语者提交 TOEFL、IELTS 或 Duolingo 成绩（豁免除外）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_risa"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_veterinary",
@@ -1330,7 +1553,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "School of Education",
-    "official_url": "https://www.iastate.edu/",
+    "official_url": "https://catalog.iastate.edu/collegeofhumansciences/schoolofeducation/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1352,8 +1575,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_855261bf08ea",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "PTE",
+                "min_score": "53"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_usproof_pu3",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,21 +1609,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_855261bf08ea",
+            "status": "required",
+            "description": "研究生院最低条件：入学前取得地区认证高校学士或以上学历，境外学历须由所在国认可院校授予并等同美国学士或以上；累计 GPA 至少 3.0/4。",
+            "source_id": "src_supp27_7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_855261bf08ea",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_7",
+          "verification_status": "needs_review",
+          "notes": "以下为研究生院语言最低要求，项目另有要求时须同时满足。认可英语国家英语授课高校的学士以上学历可能满足要求。托福新制 4.5，旧制 79。"
         },
         "fees": [],
-        "source_id": "src_855261bf08ea",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_7",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单等申请材料 PDF（非英语文件另备英译）",
+          "按方向备目的陈述和考试报告",
+          "推荐人资料（大多数项目要求 2–3 名，以方向要求为准）"
+        ],
+        "material_source_id": "src_supp27_7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_iowa_state_university_main_food_science",

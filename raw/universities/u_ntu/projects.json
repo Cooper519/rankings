@@ -70,7 +70,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-data-science-(msds)",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,27 +79,52 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              }
+            ],
+            "source_id": "src_27_ntu2_arntuc1",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_arntuc1",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -109,21 +134,44 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "计算机科学、计算机工程或相关专业，数学基础扎实；须有良好荣誉学位，或良好本科及两年相关行业经验。",
+            "source_id": "src_27_ntu2_arntuc1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_arntuc1",
+          "verification_status": "needs_review",
+          "notes": "可凭英语授课证明满足语言要求。 日期取自校方 2027–28 学年八月入学表的对应学院及学制。"
         },
-        "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "65748.80",
+            "currency": "SGD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_ntu2_arntuc1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ntu2_arntuc1",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "简历",
+          "英语成绩或英语授课证明",
+          "本科证书和正式成绩单；未毕业可交最新成绩",
+          "填写 GPA 和申请理由；GRE 和推荐信可选"
+        ],
+        "material_source_id": "src_27_ntu2_arntuc1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_ai",
@@ -133,7 +181,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +190,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu0",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu0",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu0",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "计算机科学、计算机工程或相关专业，须具扎实数学基础；良好荣誉学位，或良好本科加两年相关行业经验。",
+            "source_id": "src_27_ntu2_ntu0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntu0",
+          "verification_status": "needs_review",
+          "notes": "语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。 日期取自校方 2027–28 学年八月入学表的对应学院及学制。"
         },
-        "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "65748.80",
+            "currency": "SGD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "2027/28 入学。",
+            "source_id": "src_27_ntu2_ntu0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ntu2_ntu0",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_cyber",
@@ -196,7 +292,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-cybersecurity-(applied-cybersecurity",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,27 +301,52 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_barntuc00"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_barntuc00"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              }
+            ],
+            "source_id": "src_27_ntu2_barntuc00",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_barntuc00",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -235,21 +356,44 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "官网全名为网络安全（应用网络安全）。计算机科学、计算机工程或相关专业，数学基础扎实；须有良好荣誉学位，或良好本科及两年相关行业经验。",
+            "source_id": "src_27_ntu2_barntuc00",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_barntuc00",
+          "verification_status": "needs_review",
+          "notes": "可凭英语授课证明满足语言要求。"
         },
-        "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "65748.80",
+            "currency": "SGD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_ntu2_barntuc00",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ntu2_barntuc00",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "简历",
+          "英语成绩或英语授课证明",
+          "本科证书和正式成绩单；未毕业可交最新成绩",
+          "填写 GPA 和申请理由；GRE 和推荐信可选"
+        ],
+        "material_source_id": "src_27_ntu2_barntuc00",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_ee",
@@ -322,7 +466,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Mechanical",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-mechanical-engineering-2",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +475,83 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu3"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "85"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu3",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu3",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu3",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "机械、工业工程或相关专业良好本科，接受数学及生产训练；或工程相关本科加数学训练及两年相关行业经验。",
+            "source_id": "src_27_ntu2_ntu3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntu3",
+          "verification_status": "needs_review",
+          "notes": "语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_ntu3",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_aerospace",
@@ -448,7 +624,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Civil and Environmental",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-civil-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +633,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "85"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu5",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu5",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu5",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "工程相关良好本科或同等学历。",
+            "source_id": "src_27_ntu2_ntu5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntu5",
+          "verification_status": "needs_review",
+          "notes": "语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。 日期取自校方 2027–28 学年八月入学表的对应学院及学制。"
         },
-        "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "59524",
+            "currency": "SGD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "按最短修读期计。",
+            "source_id": "src_27_ntu2_ntu5",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ntu2_ntu5",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_chemical",
@@ -511,7 +735,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Chemical and Biomedical",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-chemical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +744,46 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "month",
+            "date": "2026-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "2027 年 8 月入学",
+            "source_id": "src_27_ntu2_mmap124a0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "month",
+            "date": "2027-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月入学",
+            "source_id": "src_27_ntu2_mmap124a0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "85"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ntu2_mmap124a0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,21 +799,40 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "知名大学学士学位，荣誉等级达到优异（Distinction）或同等水平。有相关工作经验和推荐信者可获个案考虑。",
+            "source_id": "src_27_ntu2_mmap124a0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_mmap124a0",
+          "verification_status": "needs_review",
+          "notes": "本科学位非英语授课时适用语言门槛。2027 年 8 月开学，申请期只公布到月份，滚动发放录取。"
         },
-        "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "53083",
+            "currency": "SGD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "2027/28 学年，按 30 学分计算，含 9% 消费税。",
+            "source_id": "src_27_ntu2_mmap124a0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ntu2_mmap124a0",
+        "verification_status": "needs_review",
+        "materials": [
+          "截至申请时的所有学期考试成绩（网上上传）"
+        ],
+        "material_source_id": "src_27_ntu2_mmap124a0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_ntu_main_biomedical",
@@ -574,7 +842,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Chemical and Biomedical",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-biomedical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,51 +851,87 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "month_0",
+            "event": "application_open",
+            "date_type": "month",
+            "date": "2026-09",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu10",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "month_1",
+            "event": "application_deadline",
+            "date_type": "month",
+            "date": "2027-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_ntu2_ntu10",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "85"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu10",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu10",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu10",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "认可大学本科，至少荣誉学位（优等）或同等资格；有相关工作经验者可个别考虑。",
+            "source_id": "src_27_ntu2_ntu10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntu10",
+          "verification_status": "needs_review",
+          "notes": "项目仅公布至月份；校级学期表可能另有日期，未推测具体末日。语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_ntu10",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_materials",
@@ -637,7 +941,7 @@
     "name": "MSc Materials Science and Engineering",
     "degree": "MSc",
     "department": "Materials",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-materials-science-and-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +950,83 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "85"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu4",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu4",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu4",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "工程相关良好本科或同等学历。",
+            "source_id": "src_27_ntu2_ntu4",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntu4",
+          "verification_status": "needs_review",
+          "notes": "语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。 日期取自校方 2027–28 学年八月入学表的对应学院及学制。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_ntu4",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_env_eng",
@@ -763,7 +1099,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physical and Mathematical",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,13 +1108,25 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
             "verification_status": "needs_review"
           }
         ],
@@ -786,7 +1134,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_mmap136a1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,21 +1150,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "物理或相关专业理学学士学位；院校有荣誉学位制度时，至少须二等一荣誉或同等水平。国际生须提交 GRE 普通考试或 GATE，学科 GRE 非必需。申请前须先取得导师接收同意。",
+            "source_id": "src_27_ntu2_mmap136a1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_mmap136a1",
+          "verification_status": "needs_review",
+          "notes": "非英语母语的国际生须提交托福或雅思，项目页未列最低分。无法参加规定考试者可向拟申请导师咨询学院替代测评。研究型学位；按研究生院官网标明的 2027 年 8 月入学批次和对应学期起止表整理。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_mmap136a1",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：GRE 普通考试或 GATE 成绩",
+          "非英语母语国际生：托福或雅思成绩"
+        ],
+        "material_source_id": "src_27_ntu2_mmap136a1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_ntu_main_chemistry",
@@ -826,7 +1182,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Physical and Mathematical",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-chemistry-and-biological-chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,13 +1191,25 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
             "verification_status": "needs_review"
           }
         ],
@@ -849,7 +1217,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_mmap125a0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,21 +1233,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "相关专业荣誉学士学位，至少达到优异（Distinction）、二等一荣誉或同等水平。综合研究计划、研究及工作经验择优录取。",
+            "source_id": "src_27_ntu2_mmap125a0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_mmap125a0",
+          "verification_status": "needs_review",
+          "notes": "本科非英语授课须提交托福或雅思，能提供高等教育英语授课证明者可申请豁免。项目页未列分数线。研究型学位；按研究生院官网标明的 2027 年 8 月入学批次和对应学期起止表整理。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_mmap125a0",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明（国际生为护照）",
+          "本科及适用的更高学历证书和正式成绩单，非英文材料附正式英文译本",
+          "适用的托福或雅思（两年内）及 GRE 或 GATE（五年内）",
+          "研究计划",
+          "简历",
+          "个人陈述",
+          "研究成果摘要",
+          "至少两份学术推荐",
+          "视频陈述"
+        ],
+        "material_source_id": "src_27_ntu2_mmap125a0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_ntu_main_math",
@@ -889,7 +1272,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Physical and Mathematical",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/spms-master-of-science-in-mathematical-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,13 +1281,25 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
             "verification_status": "needs_review"
           }
         ],
@@ -912,7 +1307,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_mmap134a1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,21 +1323,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "数学、数学科学或紧密相关专业理学学士学位；院校有荣誉学位制度时，至少须二等一荣誉或同等水平。国际生须提交 GRE 普通考试或 GATE，学科 GRE 非必需。",
+            "source_id": "src_27_ntu2_mmap134a1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_mmap134a1",
+          "verification_status": "needs_review",
+          "notes": "非英语母语的国际生须提交托福或雅思，项目页未列最低分。研究型学位；按研究生院官网标明的 2027 年 8 月入学批次和对应学期起止表整理。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_mmap134a1",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：GRE 普通考试或 GATE 成绩",
+          "非英语母语国际生：托福或雅思成绩"
+        ],
+        "material_source_id": "src_27_ntu2_mmap134a1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_ntu_main_economics",
@@ -1015,7 +1418,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Social Sciences",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1427,83 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-09-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-02-15",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntu"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "93"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu7",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu7",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntu7",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "心理或社会科学相关本科，至少二等二级荣誉。个人陈述须说明与项目的契合度。",
+            "source_id": "src_27_ntu2_ntu7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntu7",
+          "verification_status": "needs_review",
+          "notes": "非英语授课国际生：项目原文用 and 连接雅思与托福，须向学院确认是否可二选一。语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。 日期取自校方 2027–28 学年八月入学表的对应学院及学制。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_ntu7",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_business",
@@ -1078,7 +1513,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Business",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/nanyang-mba/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1522,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta6",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_ntu2_rnta6",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,21 +1562,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "项目现行条件（7 月班，秋季适用性待确认）：须有本科、至少两年工作经验和有竞争力的 GMAT、GMAT Focus 或 GRE 成绩。",
+            "source_id": "src_27_ntu2_rnta6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_rnta6",
+          "verification_status": "needs_review",
+          "notes": "本科非英语授课须交英语成绩；只采用项目官网公布的托福量表。项目按每年 7 月入学公布通用条件和月日，未确认秋季另设招生。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_rnta6",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请短文",
+          "个人简历",
+          "历次大学学历证书及成绩单，非英语附正式英译本",
+          "近三个月彩色证件照",
+          "护照或适用的 NRIC",
+          "两名推荐人",
+          "适用的考试成绩"
+        ],
+        "material_source_id": "src_27_ntu2_rnta6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_finance",
@@ -1141,7 +1599,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-finance/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,51 +1608,74 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta7",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_ntu2_rnta7",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta7",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta7",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "项目现行条件（7 月班，秋季适用性待确认）：成绩良好的本科，不限学科；不强制工作经验。",
+            "source_id": "src_27_ntu2_rnta7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_rnta7",
+          "verification_status": "needs_review",
+          "notes": "本科非英语授课须交英语成绩；只采用项目官网公布的托福量表。官网列的是 2027 年 7 月班，三轮分别于 2026-11-30、2027-01-31、2027-03-31 截止，未确认为秋季另设招生。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_rnta7",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请短文",
+          "个人简历",
+          "历次大学学历证书及成绩单，非英语附正式英译本",
+          "近三个月彩色证件照",
+          "护照或适用的 NRIC",
+          "两名推荐人",
+          "适用的考试成绩"
+        ],
+        "material_source_id": "src_27_ntu2_rnta7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_mgmt",
@@ -1330,7 +1811,7 @@
     "name": "MSc Accountancy",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-accountancy/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,51 +1820,74 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta1",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_ntu2_rnta1",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta1",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta1",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "项目现行条件（7 月班，秋季适用性待确认）：成绩良好的本科，不限学科；不强制工作经验。",
+            "source_id": "src_27_ntu2_rnta1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_rnta1",
+          "verification_status": "needs_review",
+          "notes": "本科非英语授课须交英语成绩；只采用项目官网公布的托福量表。官网列的是 2027 年 7 月班，三轮分别于 2026-11-30、2027-01-31、2027-03-31 截止，未确认为秋季另设招生。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_rnta1",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请短文",
+          "个人简历",
+          "历次大学学历证书及成绩单，非英语附正式英译本",
+          "近三个月彩色证件照",
+          "护照或适用的 NRIC",
+          "两名推荐人",
+          "适用的考试成绩"
+        ],
+        "material_source_id": "src_27_ntu2_rnta1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_supply",
@@ -1456,7 +1960,7 @@
     "name": "MSc Business Analytics",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-business-analytics/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,51 +1969,74 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta5",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_ntu2_rnta5",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta5",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_rnta5",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "项目现行条件（7 月班，秋季适用性待确认）：成绩良好的本科，不限学科；不强制工作经验。",
+            "source_id": "src_27_ntu2_rnta5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_rnta5",
+          "verification_status": "needs_review",
+          "notes": "本科非英语授课须交英语成绩；只采用项目官网公布的托福量表。官网列的是 2027 年 7 月班，三轮分别于 2026-11-30、2027-01-31、2027-03-31 截止，未确认为秋季另设招生。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_rnta5",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请短文",
+          "个人简历",
+          "历次大学学历证书及成绩单，非英语附正式英译本",
+          "近三个月彩色证件照",
+          "护照或适用的 NRIC",
+          "两名推荐人",
+          "适用的考试成绩"
+        ],
+        "material_source_id": "src_27_ntu2_rnta5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_communication",
@@ -1582,7 +2109,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Education",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/nie/admissions/graduate-education/graduate-programmes-application-exercise",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,21 +2118,57 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-11",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "第一轮",
+            "source_id": "src_27_ntu2_nt3e",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮",
+            "source_id": "src_27_ntu2_nt3e",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二轮",
+            "source_id": "src_27_ntu2_nt3e",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "92"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ntu2_nt3r",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,21 +2184,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "认可大学良好本科或成绩良好的相关 NTU FlexiMasters。还须符合所选方向对教学资格或教育经验的要求。课程与教学方向要求教师资格加至少一年教学经验，或至少三年教学或其他相关教育经验。",
+            "source_id": "src_27_ntu2_nt3ct",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_nt3e",
+          "verification_status": "needs_review",
+          "notes": "发展心理、学习科学与人工智能、泰米尔语方向须教师资格或至少一年相关教育工作经验。英语方向另看英语或文学背景，数学方向另需数学教育实践和至少两门本科数学课。幼教和特殊教育对资格及教学年限另有规定。泰米尔语仅开放非全日制。按 NIE 授课型硕士要求，国际申请人及非英语授课大学毕业生通常须提供两年内的线下英语成绩。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_nt3e",
+        "verification_status": "needs_review",
+        "materials": [
+          "近三个月白底彩色证件照",
+          "身份证或护照，适用时另交居留证明",
+          "学位和相关资格证书",
+          "历次大学成绩及非英语成绩单的正式英译本",
+          "适用的英语成绩",
+          "新加坡学前教师申请幼教方向须交 ECDA 通知函"
+        ],
+        "material_source_id": "src_27_ntu2_nt3p",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_pub_admin",
@@ -1645,7 +2220,7 @@
     "name": "MPA Public Administration",
     "degree": "MPA",
     "department": "International Studies",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/ncpa/programmes/graduate-programmes/detail/master-of-public-administration-%28english%29",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,51 +2229,95 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ntu_27_application_open",
+            "event": "application_open",
+            "date": "2026-10-01",
+            "date_type": "exact",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntuadmin"
+          },
+          {
+            "timeline_id": "ntu_27_application_deadline",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_type": "exact",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "verification_status": "needs_review",
+            "source_id": "src_27_ntu2_ntuadmin"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntuadmin",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntuadmin",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_ntuadmin",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "英语授课 MPA：本科及至少两年全职工作经验。",
+            "source_id": "src_27_ntu2_ntuadmin",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_ntuadmin",
+          "verification_status": "needs_review",
+          "notes": "雅思各项最低 5.5；新制托福各项最低 4.5。语言证明视母语、授课语言及项目要求而定；清单为授课型研究生通用项。 同校同名学位，原始包别名共用该项目官网。"
         },
-        "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "46508.80",
+            "currency": "SGD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "2027/28 入学。",
+            "source_id": "src_27_ntu2_ntuadmin",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ntu2_ntuadmin",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证，适用时附再入境许可",
+          "近三个月白底彩色证件照",
+          "适用时提供有效英语及标准化考试成绩",
+          "学位证书及正式成绩单、评分说明",
+          "非英文材料另附正式英文译本"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_ntu_main_intl_rel",
@@ -1708,7 +2327,7 @@
     "name": "MSc International Relations",
     "degree": "MSc",
     "department": "International Studies",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://rsis.edu.sg/gpo/?gpo=msc_international_relations",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,21 +2336,46 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "2027 年 8 月入学",
+            "source_id": "src_27_ntu2_ntu",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月入学",
+            "source_id": "src_27_ntu2_ntu",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5"
+              }
+            ],
+            "source_id": "src_27_ntu2_ntu",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,21 +2391,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "授课型硕士要求成绩良好的学士学位；应届生可先交临时学位证明或截至申请时的历年成绩。",
+            "source_id": "src_27_ntu2_ntu",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_mmap131a0",
+          "verification_status": "needs_review",
+          "notes": "南洋理工大学研究生项目介绍与校内课程目录均列明 RSIS 国际关系理学硕士。项目链接取自校方目录；未将军职进修通道的学分转换或报名条件用于普通申请人。按授课型硕士指南的 RSIS 行，非英语母语者须提交两年内的语言成绩，未提交者仍可申请，学院可要求面试或测试。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_mmap131a0",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证明，永久居民另交再入境许可",
+          "近三个月白底彩照",
+          "适用考试成绩",
+          "学位证及正式成绩单，含评分体系，非英文材料须附正式英文译本",
+          "在读者须交预计毕业日期证明",
+          "推荐报告",
+          "简历"
+        ],
+        "material_source_id": "src_27_ntu2_ntu",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_ntu_main_art_design",
@@ -1771,7 +2428,7 @@
     "name": "MA Art and Design",
     "degree": "MA",
     "department": "Art Design",
-    "official_url": "https://www.ntu.edu.sg/",
+    "official_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-arts-%28research%29",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,51 +2437,86 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6e97fc8806a",
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学",
+            "source_id": "src_27_ntu2_mnie",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2027 年 8 月研究型入学（艺术、设计与媒体学院）",
+            "source_id": "src_27_ntu2_mnie",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6e97fc8806a",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_27_ntu2_mnewnta",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_mnewntb",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6e97fc8806a",
+            "source_id": "src_27_ntu2_mnewntb",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6e97fc8806a",
+            "status": "required",
+            "description": "认可大学学士学位，专业与拟研究课题相关，平均绩点至少 3.5/4.0 或同等水平。",
+            "source_id": "src_27_ntu2_mnewnta",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6e97fc8806a",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ntu2_mnewntb",
+          "verification_status": "needs_review",
+          "notes": "艺术、设计与媒体学院 MA。母语非英语者须提交两年内的英语成绩，至少三年高等教育以英语授课者可申请豁免。鼓励提交 GRE、GMAT 或 GATE，但不强制。研究型学位；按研究生院官网标明的 2027 年 8 月入学批次和艺术、设计与媒体学院单列截止日整理。"
         },
         "fees": [],
-        "source_id": "src_e6e97fc8806a",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ntu2_mnewntb",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科成绩单及学位证明（原文及英文，非英文材料须附认证译本）",
+          "1,000 词研究计划附参考书目",
+          "艺术作品集（适用时）",
+          "两份学术推荐报告",
+          "学术写作样本（如有，一年制及更短硕士须提供英文样本）",
+          "个人陈述",
+          "适用的英语成绩",
+          "护照或身份证资料页"
+        ],
+        "material_source_id": "src_27_ntu2_mnewnta",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_ntu_main_music",

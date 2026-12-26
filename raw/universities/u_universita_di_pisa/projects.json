@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://mse.ec.unipi.it/how-to-submit-application-foreign-degree/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-09",
+            "date_end": "2027-04-30",
+            "applicant_group": "非意大利本科学历",
+            "round": "ApplyMscEnglish",
+            "source_id": "src_27_south_pi_ec_for",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-08",
+            "date_end": "2027-12-31",
+            "applicant_group": "意大利本科学历",
+            "round": "AmmissioneLM",
+            "source_id": "src_27_south_pi_ec_for",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pic_ec_req",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +63,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "本科须具备经济学 18、统计 9、经济及精算金融数学方法 9、其他指定学科 45 学分。境外学历按课程内容、简历和成绩审核；缺额可附条件要求开学前补齐。",
+            "source_id": "src_27_south_pic_ec_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pic_ec_req",
+          "verification_status": "needs_review",
+          "notes": "境外学历每个志愿 30 欧元，至多两个志愿。材料分别存为 PDF；语言自述不能替代签证所需的英语四项 B2 证明。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pi_ec_for",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "动机信",
+          "考试成绩与学位结果证明",
+          "数学、统计、微观和宏观经济课程详细大纲及参考资料",
+          "本科学位证（如已取得）",
+          "英语 B2 证书或特定情形允许的声明",
+          "有效国际身份证件"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pic_ec_doc"
       }
     ],
     "status": "active",
@@ -574,7 +603,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/filosofia-e-forme-del-sapere-wffr-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,17 +616,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_147b0ad0578e"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "非意大利语的欧盟语言 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pr_27",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,16 +648,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "须持至少三年制本科学历；哲学本科（29 或 L-5 类）自动符合先修。其他专业须有指定领域合计 72 CFU；除意语外还须能熟练使用一种欧盟语言。",
+            "source_id": "src_27_south_pr_27",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_27",
+          "verification_status": "needs_review",
+          "notes": "官网项目：Filosofia e forme del sapere。所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。同页对其中哲学学分最低值分别列出 24 和 36 CFU，请向课程委员会核实。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_27",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +673,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/storia-e-civilta-wsrr-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,17 +686,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_c70ec9b02cde"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "外语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pr_72",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,16 +718,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "历史 L-42 类直接准入。其他本科须修至少 24 CFU 历史课，中世纪、近代、当代史各至少 6 CFU；指定相近专业以外另须文学或哲学 12 CFU。",
+            "source_id": "src_27_south_pr_72",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_72",
+          "verification_status": "needs_review",
+          "notes": "官网项目：Storia e civiltà。所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_72",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +743,7 @@
     "name": "MA Art History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/storia-dell-arte-whar-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,17 +756,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_38069e13f48c"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "欧洲语言 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pr_71",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,16 +788,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "本科、认可的等同学历或美术学院文凭；L-ART/01–07 至少 48 CFU，其中 L-ART/01–04 至少 24 CFU。语言用大学考试或认可证书证明，委员会可面试。",
+            "source_id": "src_27_south_pr_71",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_71",
+          "verification_status": "needs_review",
+          "notes": "所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_71",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +813,7 @@
     "name": "MA Classics",
     "degree": "MA",
     "department": "Department of Classics",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/filologia-e-storia-dell-antichita-wsa-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,10 +826,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_b98c928fa0cb"
           }
         ],
         "requirements": {
@@ -802,16 +853,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "三年制本科。希腊语文学、拉丁语文学和希腊罗马史共至少 48 学分，希腊语文学与拉丁语文学各至少 12；另需至少 12 学分指定相关课程。需掌握意大利语及另一门欧盟语言。",
+            "source_id": "src_27_south_pr_26",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_26",
+          "verification_status": "needs_review",
+          "notes": "官网项目：Filologia e storia dell'antichita'。所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。如未提供另一门欧盟语言 B2 证明，须将相应语言实验课纳入学习计划。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_26",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1130,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/chimica-wchr-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1091,10 +1143,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_96c3e6426ef8"
           }
         ],
         "requirements": {
@@ -1117,16 +1170,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "L-27、LM-13 或同等学历可直接注册；境外学位须认定。其他本科须修至少 80 学分化学和 24 学分数学、物理课程，具备化学实验技能；课程审查后可能面试。",
+            "source_id": "src_27_south_pr_11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_11",
+          "verification_status": "needs_review",
+          "notes": "所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。同页对英语同时列 B2 与 B1，未将任一值写作确定门槛。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_11",
         "verification_status": "needs_review"
       }
     ],
@@ -1141,7 +1195,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/fisica-wfir-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1154,17 +1208,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_a22ea17bba31"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pr_28",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,16 +1240,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "物理学本科（25 或 L-30）或其他含 90 CFU 物理课（FIS/01–08）的本科或同等境外学历。学分不足但基础优秀者，委员会可指定先行补课或限定培养计划。",
+            "source_id": "src_27_south_pr_28",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_28",
+          "verification_status": "needs_review",
+          "notes": "所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_28",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1265,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/matematica-wmar-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,17 +1278,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_5bccbe9bc977"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B1"
+              }
+            ],
+            "source_id": "src_27_south_pr_51",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,16 +1310,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "数学本科（L-35 或旧制 32），其他本科须有数学至少 30 CFU。符合条件的其他意大利文凭或获委员会认可的境外学历也可申请。审核履历，可能面试。",
+            "source_id": "src_27_south_pr_51",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pr_51",
+          "verification_status": "needs_review",
+          "notes": "所列为学位目录的常设入学条件，未指定申请年度；2027/28 轮次和最终要求须另核。B1 入学者需在培养方案中增加英语学习，达到 B2。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_51",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +1335,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.unipi.it/en/",
+    "official_url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/informatica-wif-lm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1344,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e2490aef6732",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-09",
+            "date_end": "2027-02-01",
+            "applicant_group": "境外学历非欧盟学生，英语硕士门户",
+            "round": "WIF-LM",
+            "source_id": "src_27_south_pi_enroll",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-09",
+            "date_end": "2027-08-31",
+            "applicant_group": "境外学历欧盟学生，英语硕士门户",
+            "round": "WIF-LM",
+            "source_id": "src_27_south_pi_enroll",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2490aef6732",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pr_30",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,16 +1391,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2490aef6732",
+            "status": "required",
+            "description": "计算机、计算机工程、数学或物理本科。其他本科和境外同等学历路径须满足计算机、数学或物理合计 72 CFU，其中计算机至少 36、数理至少 18；境外学分由委员会评估，可能另测。意大利指定计算机科学或计算机工程本科在通过英语审核后可免专业准备评估。",
+            "source_id": "src_27_south_pr_30",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2490aef6732",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pi_cs_pdf",
+          "verification_status": "needs_review",
+          "notes": "境外非欧盟通告：境外学历申请费 30 欧元；评估均分、毕业年份、课程匹配及简历经历。"
         },
         "fees": [],
-        "source_id": "src_e2490aef6732",
+        "source_id": "src_27_south_pr_30",
         "verification_status": "needs_review"
       }
     ],

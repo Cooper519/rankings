@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "university_id": "u_university_of_canberra",
+  "cycle_id": "27fall",
+  "captured_at": "2026-12-26T03:06:37+00:00",
+  "records": [
+    {
+      "project_id": "u_university_of_canberra_main_portfolio_entry",
+      "cycle_id": "27fall",
+      "reason": "本科建筑作品集要求不适用于硕士。",
+      "original": {
+        "requirements": {
+          "language": {
+            "status": "unknown",
+            "tests": []
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "academic": {
+            "status": "required",
+            "description": "Built Environment Bachelor of the Built Environment (Architecture) UC Bruce campus requirements: Submit a portfolio containing up to five pieces of creative work."
+          },
+          "notes": "",
+          "source_id": "src_dcfad654278a",
+          "verification_status": "needs_review"
+        }
+      }
+    },
+    {
+      "project_id": "u_university_of_canberra_main_schools_recommendation_scheme",
+      "cycle_id": "27fall",
+      "reason": "Schools Recommendation Scheme 面向十二年级本科申请人，并非硕士申请。",
+      "original": {
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "range",
+            "date": "2026-04-08",
+            "date_end": "2026-09-11",
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_147a57853e91",
+            "verification_status": "needs_review",
+            "timeline_id": "application_deadline_range_2026_04_08"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-12",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_147a57853e91",
+            "verification_status": "extracted",
+            "timeline_id": "application_deadline_exact_2026_11_12"
+          }
+        ],
+        "project_notes": "from official page; deadline:range:2026-04-08"
+      }
+    },
+    {
+      "project_id": "u_university_of_canberra_main_vtsp",
+      "cycle_id": "27fall",
+      "reason": "国防人员支持页面中的致谢引言，不是入学要求。",
+      "original": {
+        "requirements": {
+          "language": {
+            "status": "unknown",
+            "tests": []
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "academic": {
+            "status": "required",
+            "description": "Amanda McCue, Defence Partner Bachelor of Laws As an ex-Chief of Army, 15 years ago now, and a Professor at the University of Canberra, I want to say thank you for your service."
+          },
+          "notes": "",
+          "source_id": "src_e4d6b298ee0d",
+          "verification_status": "needs_review"
+        }
+      }
+    }
+  ]
+}

@@ -70,7 +70,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "Liverpool Business School",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +79,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-17",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "applicant_group": "UK",
+            "round": "2027 年 9 月入学",
+            "source_id": "src_ukmore_liverpool_mba-business-administration_0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "2027 年 9 月入学",
+            "source_id": "src_ukmore_liverpool_mba-business-administration_0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_liverpool_mba-business-administration_0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +126,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "status": "required",
+            "description": "MBA Candidates are normally expected to have a minimum of 3 years’ work experience in a professional or managerial capacity. This should be evidenced by providing a copy of your current CV detailing your experience and achievements to date (this may include examples of key projects, managerial responsibilities, or leadership). Please ensure that you include dates of employment and job titles on your CV. Preference will be given to those who can demonstrate that they have strong business and management experience. Candidates will normally be expected to have a good undergraduate degree (which may be in any discipline) from a UK university, or an equivalent professional qualification from a similar non-UK institution. Non-graduates who possess extensive professional experience (more than 5 years) and/or a postgraduate qualification are encouraged to apply. Non standard entry relates to applicants who may not hold a degree or the required degree classification, but may have appropriate experience. We would still encourage applications if you have: Significant work experience (more than 5 years) No formal university degree Substantial record of achievement in business and leadership (for example accredited training courses, learning and development courses). Each application is considered on a case-by-case basis and will include an informal, online interview with the MBA team. The interview is an opportunity to discuss your suitability for the MBA programme, as well as your experience and interest in the MBA programme. A GMAT score is not a mandatory requirement; however, we do encourage candidates who have undertaken the examination to submit their scores for consideration alongside other criteria during the admissions process.",
+            "source_id": "src_ukmore_liverpool_mba-business-administration_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_liverpool_mba-business-administration_0",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS 6.5 overall, with no component below 6.0"
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_liverpool_mba-business-administration_0",
+        "verification_status": "needs_review",
+        "materials": [
+          "School or college transcripts/certificates",
+          "University transcripts and certified translations if applicable",
+          "Degree certificates",
+          "Personal statement outlining your learning ambitions",
+          "Personal statement outlining your learning ambitions.",
+          "最新简历（详述专业或管理工作经验及成果）"
+        ],
+        "material_source_id": "src_ukmore_liverpool_mba-business-administration_0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +161,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Liverpool Business School",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/finance-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +170,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_20",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_20",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_20",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +217,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Finance, Accounting or Economics. Exceptional candidates with degrees in other subjects (with a significant component of finance) will be considered. Students who lack the usual academic qualifications but have appropriate professional qualifications (with good grades) will be considered individually on merit.",
+            "status": "required",
+            "source_id": "src_supp27_20",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_20",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "15500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_20",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "31000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_20",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_20",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_20",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -196,7 +273,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Liverpool Business School",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://online.liverpool.ac.uk/programmes/msc-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,17 +286,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e559884ffd07",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_dr241",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_dr241",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +318,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "A minimum of a 2:2 class degree in any subject, equivalent to a UK bachelor’s degree; or Professional work experience in a related field and/or other prior qualifications will be considered on a case-by-case basis.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_dr241"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_dr241",
+          "verification_status": "needs_review",
+          "notes": "仅限利物浦大学授予的在线非全日制 MSc Management，现由该校 Management School 设计，非线下申请。2027 年 9 月 21 日为开学日；通常提前一至两周截止，未给具体日期。 All applicants must provide evidence that they have an English language ability equivalent to an IELTS (academic) score of 6.5 (with a minimum of 6.0 in all components). If you don’t have an IELTS or equivalent certificate, you can take our free online English test to assess your proficiency. You don’t need to prove your English ability if you are a national of, or have completed a qualification equivalent to a UK degree in, any of these countries ."
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_dr241",
+        "verification_status": "needs_review",
+        "materials": [
+          "School or college transcripts/certificates",
+          "University transcripts and certified translations if applicable",
+          "Degree certificates",
+          "Evidence of English language proficiency (EU and international applications only)",
+          "Personal statement",
+          "An up-to-date CV."
+        ],
+        "material_source_id": "src_ukremap_dr241",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +353,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Liverpool Business School",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/marketing-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +362,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_25",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_25",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_25",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +409,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree can be in any subject discipline (excluding Marketing).",
+            "status": "required",
+            "source_id": "src_supp27_25",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_25",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "15500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_25",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "33000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_25",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_25",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_25",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -322,7 +465,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/computer-science-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +474,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_10",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_10",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_10",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +521,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in a science or engineering related subject, such as Mathematics or Physical Sciences, but should not be in Computer Science.",
+            "status": "required",
+            "source_id": "src_supp27_10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_10",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 5.5"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_10",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "34000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_10",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_10",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_10",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -448,7 +640,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://online.liverpool.ac.uk/programmes/msc-artificial-intelligence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,17 +653,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e559884ffd07",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_remote_liverpool",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_remote_liverpool",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,16 +685,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "A first degree in Computer Science, or closely related subject, equivalent to a UK Bachelor’s degree (2:2 or above); OR Such experience in IT employment as would be considered to be comparable with the award of a Bachelor’s degree. Applicants with a degree providing only partial coverage of the content, and/or not achieving the standards, of a UK Computer Science Bachelor’s degree will be considered on a case-by-case basis. Applicants with a professional IT background, rather than a Bachelor’s degree, will be assessed in accordance with established practice for the University of Liverpool’s online Computer Science programmes. An ability in software programming, commensurate with that which might be obtained on a computer science first degree, will be an essential requirement for entry on to the programme in all cases.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_remote_liverpool"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_remote_liverpool",
+          "verification_status": "needs_review",
+          "notes": "仅线上课程，以下条件不适用于线下项目，不能作为学生签证依据。利物浦大学计算机方向非全日制 MSc，2027 年 9 月 21 日为开学日，并非截止日。 IELTS (academic) score of 6.5 overall (5.5 in all components)."
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
+        "source_id": "src_ukremap_remote_liverpool",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +710,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/cyber-security-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +719,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_12",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_12",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_12",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +766,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in a Science, Technology, Engineering, Mathematics, or Medical subject, including Computer Science. Previous experience with programming is not required.",
+            "status": "required",
+            "source_id": "src_supp27_12",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_12",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 5.5"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_12",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "34000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_12",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_12",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -763,7 +1011,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "Liverpool School of Architecture",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/master-of-architecture-march",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +1020,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "map_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-17",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_e559884ffd07",
+            "source_id": "src_ukmap_liverpool_w0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmap_liverpool_w0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,16 +1056,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "status": "required",
+            "description": "GCSE 4/C in English and 4/C in Mathematics We are keen to encourage applicants with a strong design ability and the talent to succeed at Liverpool. Although successful applicants will typically have a 2:2 honours degree in Architecture with RIBA Part 1, we judge every application on its merits. In considering your application, we will review your academic record, including your final year studio design project where applicable. You may be asked to submit a 10-page design portfolio that demonstrates a high level of design ability and extensive knowledge of the histories, theories and practices of architecture. If you are able to provide evidence of professional development in practice we will consider this. You may also be invited to an interview.",
+            "source_id": "src_ukmap_liverpool_w0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_liverpool_w0",
+          "verification_status": "needs_review",
+          "notes": "官网默认显示英国学历条件，其他国家学历须切换具体国家核对。 IELTS 6.5 overall, with no component below 6.0"
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
+        "source_id": "src_ukmap_liverpool_w0",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1270,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematical Sciences",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/mathematical-sciences-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1279,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukd_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "applicant_group": "international",
+            "round": "国际学生",
+            "source_id": "src_ukremap_hk_p20",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukd_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "英国学生",
+            "source_id": "src_ukremap_hk_p20",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_hk_p20",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1326,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Mathematics. We also encourage applications from those with degrees in subjects where Mathematics is a major component, for example Physics and Engineering. In these circumstances, we may look for higher marks to offset the lower number of credits earned for Mathematics modules. Each application will be assessed on its own merits.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_hk_p20"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_hk_p20",
+          "verification_status": "needs_review",
+          "notes": "仅对应 Mathematical Sciences MSc 明确列出的纯数学或应用数学方向，不是单独授予的 Mathematics MSc。两类申请人的截止日不同，英语证明按适用条件提交。 IELTS 6.5 overall, with no component below 6.0 TOEFL iBT If you took a TOEFL test on or before 20 January 2026, you’ll need 88 overall, with minimum scores of listening 19, writing 19, reading 19 and speaking 20. If you took a TOEFL test from 21 January 2026 onwards, when a new scoring system was introduced, you’ll need 4.5 overall, with 4 or above in all components. TOEFL Home Edition not accepted."
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "source_id": "src_ukremap_hk_p20",
+        "verification_status": "needs_review",
+        "materials": [
+          "School or college transcripts/certificates",
+          "University transcripts and certified translations if applicable",
+          "Degree certificates",
+          "Evidence of English Language proficiency (unless you're a national of a majority English speaking country )",
+          "Personal statement outlining your learning ambitions."
+        ],
+        "material_source_id": "src_ukremap_hk_p20",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1360,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/psychology-conversion-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1369,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-17",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "applicant_group": "UK",
+            "round": "2027 年 9 月入学",
+            "source_id": "src_ukmore_liverpool_psych",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "2027 年 9 月入学",
+            "source_id": "src_ukmore_liverpool_psych",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_ukmore_liverpool_psych",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1416,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "status": "required",
+            "description": "To join this programme, you must have a 2:1 honours degree, or above, or equivalent. This degree should be in a subject other than psychology or be a psychology degree that is not accredited by the British Psychological Society.",
+            "source_id": "src_ukmore_liverpool_psych",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_liverpool_psych",
+          "verification_status": "needs_review",
+          "notes": "仅适用 Psychology (Conversion) 心理学转换课程。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS 7.0 overall, with no component below 6.5"
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_liverpool_psych",
+        "verification_status": "needs_review",
+        "materials": [
+          "School or college transcripts/certificates",
+          "University transcripts and certified translations if applicable",
+          "Degree certificates",
+          "Personal statement outlining your learning ambitions",
+          "Personal statement outlining your learning ambitions."
+        ],
+        "material_source_id": "src_ukmore_liverpool_psych",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1450,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/economics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1459,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_15",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_15",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1506,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Economics or a closely related discipline with a quantitative focus. Students with a 2:2 degree from a quantitative Science discipline (e.g. Mathematics, Physics, Statistics, Operations Research) are also encouraged to apply. Applicants should have competency in A level Mathematics/Statistics or equivalent.",
+            "status": "required",
+            "source_id": "src_supp27_15",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_15",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_15",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "31000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_15",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_15",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_15",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -1204,7 +1562,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Liverpool Law School",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/law-general-llm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1571,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-17",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "applicant_group": "UK",
+            "round": "2027 年 9 月入学",
+            "source_id": "src_ukmore_liverpool_llm-law_0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-23",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "2027 年 9 月入学",
+            "source_id": "src_ukmore_liverpool_llm-law_0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_liverpool_llm-law_0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1618,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "status": "required",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Law (BA or LLB) or a closely related subject, including Political Science, Sociology, Philosophy, International Relations, Banking, Management Studies, Humanities, Social Sciences and Economics. Applicants are considered on the basis of academic ability and potential and other relevant considerations are also taken into account. Applicants who have marginally missed the benchmark indicated above will be considered on a discretionary basis.",
+            "source_id": "src_ukmore_liverpool_llm-law_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_liverpool_llm-law_0",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS 6.5 overall, with no component below 6.0"
         },
         "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_liverpool_llm-law_0",
+        "verification_status": "needs_review",
+        "materials": [
+          "School or college transcripts/certificates",
+          "University transcripts and certified translations if applicable",
+          "Degree certificates",
+          "Personal statement outlining your learning ambitions",
+          "Personal statement outlining your learning ambitions."
+        ],
+        "material_source_id": "src_ukmore_liverpool_llm-law_0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1652,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "Liverpool John Moores University",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/education-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1661,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_16",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_16",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_16",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,17 +1708,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. There is no specification of degree subject.",
+            "status": "required",
+            "source_id": "src_supp27_16",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_16",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_16",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_16",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_16",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_16",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -1393,7 +1827,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/history-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,21 +1836,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_21",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_21",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_21",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1437,12 +1888,44 @@
             "source_id": "src_e559884ffd07",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_21",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_21",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_21",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_21",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_21",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -1456,7 +1939,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/philosophy-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1948,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_26",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_26",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_26",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +1995,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Philosophy or a relevant subject.",
+            "status": "required",
+            "source_id": "src_supp27_26",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_26",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_26",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_26",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_26",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_26",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -1582,7 +2114,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Department of Sociology",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/sociology-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,21 +2123,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_28",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_28",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,17 +2170,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "You should have a lower second class degree or above (or equivalent international qualifications subject to the approval of the Programme Director) in sociology or a cognate social science subject; for example, Social Policy, Criminology, Anthropology, Geography, Science and Technology Studies, Politics.",
+            "status": "required",
+            "source_id": "src_supp27_28",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_28",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_28",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_28",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_28",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_28",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -1645,7 +2226,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "School of Archaeology and Ancient History",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/archaeology-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,21 +2235,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_6",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_6",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_6",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2282,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Archaeology (or a closely related subject e.g. Anthropology, Biological Sciences, Physics, Geology, Geophysical Sciences, History and Geography).",
+            "status": "required",
+            "source_id": "src_supp27_6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_6",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_6",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_6",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_6",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_6",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",
@@ -1771,7 +2401,7 @@
     "name": "MA Film Studies",
     "degree": "MA",
     "department": "School of the Arts",
-    "official_url": "https://www.liverpool.ac.uk/",
+    "official_url": "https://www.liverpool.ac.uk/courses/film-studies-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,21 +2410,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e559884ffd07",
+            "round": "9 月入学，国际学生",
+            "applicant_group": "international",
+            "source_id": "src_supp27_18",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-17",
+            "date_end": null,
+            "round": "9 月入学，英国学生",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_18",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e559884ffd07",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_18",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,17 +2457,49 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e559884ffd07",
+            "description": "We accept a 2:2 honours degree from a UK university, or an equivalent academic qualification from a similar non-UK institution. This degree should be in Film, Languages or any other subject informed by an Arts and Humanities tradition. Alternatively, an applicant may have a degree in another subject and appropriate postgraduate experience and/or employment.",
+            "status": "required",
+            "source_id": "src_supp27_18",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e559884ffd07",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_18",
+          "verification_status": "needs_review",
+          "notes": "费用按全日制计，另有英语替代考试与豁免条件。IELTS 6.5 overall, with no component below 6.0"
         },
-        "fees": [],
-        "source_id": "src_e559884ffd07",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_18",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_18",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_18",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_18",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "大学成绩单及认证译本（如适用）",
+          "学位证书",
+          "个人陈述",
+          "中学或学院成绩单／证书"
+        ]
       }
     ],
     "status": "active",

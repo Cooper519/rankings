@@ -1,58 +1,19 @@
-import { useEffect, useState } from 'react'
-import { NavLink } from 'react-router-dom'
+import { NavLink, useLocation } from 'react-router-dom'
+import { Heart } from 'lucide-react'
+import { useUser } from '../store/likes'
 
-const LINKS = [
-  { to: '/', label: '首页', idx: '01', end: true },
-  { to: '/ranking', label: '榜单', idx: '02', end: false },
-  { to: '/programs', label: '项目', idx: '03', end: false },
-  { to: '/compare', label: '对比', idx: '04', end: false },
-  { to: '/me', label: '看板', idx: '05', end: false },
-  { to: '/data-status', label: '数据状态', idx: '06', end: false },
-]
-
-function Clock() {
-  const [now, setNow] = useState('')
-  useEffect(() => {
-    const tick = () => {
-      const d = new Date()
-      const p = (n: number) => String(n).padStart(2, '0')
-      setNow(`${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())} SHA`)
-    }
-    tick()
-    const id = setInterval(tick, 1000)
-    return () => clearInterval(id)
-  }, [])
-  return <span className="nav-clock">{now}</span>
-}
+const links = [['/', '选校'], ['/ranking','榜单'], ['/programs','硕士项目'], ['/compare','对比'], ['/me','申请看板'], ['/data-status','数据状态']]
 
 export default function Nav() {
-  const [scrolled, setScrolled] = useState(false)
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
-  return (
-    <header className={`nav${scrolled ? ' scrolled' : ''}`}>
-      <div className="wrap">
-        <NavLink to="/" className="nav-brand" data-cursor>
-          <span className="mark">R</span>
-          <span>RankingSelect</span>
-          <span className="sub">硕士申请情报</span>
-        </NavLink>
-        <nav className="nav-links">
-          {LINKS.map((l) => (
-            <NavLink key={l.to} to={l.to} end={l.end} data-cursor>
-              <span className="idx">{l.idx}</span>
-              {l.label}
-            </NavLink>
-          ))}
-        </nav>
-        <div className="nav-right">
-          <Clock />
-        </div>
-      </div>
-    </header>
-  )
+  const user = useUser()
+  const {pathname} = useLocation()
+  return <header className="nav"><div className="wrap">
+    <NavLink to="/" className="nav-brand"><span className="mark">R</span>RankingSelect</NavLink>
+    <nav className="nav-links" aria-label="主导航">{links.map(([to,label]) =>
+      <NavLink key={to} to={to} end={to === '/'} className={({isActive}) =>
+        isActive || (to === '/programs' && pathname.startsWith('/program/')) ? 'active' : ''}>{label}</NavLink>)}</nav>
+    <NavLink className="favorites" to="/me" aria-label="查看我的收藏">
+      <Heart size={16}/> {user.likes.length + user.savedPrograms.length}
+    </NavLink>
+  </div></header>
 }

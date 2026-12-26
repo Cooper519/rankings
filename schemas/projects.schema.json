@@ -39,6 +39,8 @@
         "normalized_program_code": { "$ref": "#/$defs/id" },
         "name": { "type": "string", "minLength": 1 },
         "degree": { "$ref": "#/$defs/nullable_string" },
+        "department": { "$ref": "#/$defs/nullable_string" },
+        "verification_status": { "$ref": "#/$defs/verification_status" },
         "subject": { "$ref": "#/$defs/nullable_string" },
         "study_mode": { "$ref": "#/$defs/nullable_string" },
         "teaching_language": {
@@ -62,6 +64,11 @@
     "cycle": {
       "type": "object",
       "additionalProperties": false,
+      "if": {
+        "required": ["materials"],
+        "properties": { "materials": { "minItems": 1 } }
+      },
+      "then": { "required": ["material_source_id"] },
       "required": [
         "cycle_id",
         "academic_year",
@@ -79,15 +86,23 @@
         "academic_year": { "type": "integer", "minimum": 2000, "maximum": 2200 },
         "entry_term": { "enum": ["fall", "spring", "summer", "rolling"] },
         "status": { "enum": ["current", "historical"] },
+        "verification_status": { "$ref": "#/$defs/verification_status" },
+        "source_id": { "$ref": "#/$defs/id" },
+        "materials": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "\\S" }
+        },
+        "material_source_id": { "$ref": "#/$defs/id" },
+        "material_verification_status": { "$ref": "#/$defs/verification_status" },
         "timelines": {
           "type": "array",
           "items": { "$ref": "#/$defs/timeline" }
         },
         "requirements": {
-          "oneOf": [
-            { "type": "object", "maxProperties": 0 },
-            { "$ref": "#/$defs/requirements" }
-          ]
+          "type": "object",
+          "if": { "minProperties": 1 },
+          "then": { "$ref": "#/$defs/requirements" }
         },
         "fees": {
           "type": "array",
@@ -111,6 +126,7 @@
       "properties": {
         "timeline_id": { "$ref": "#/$defs/id" },
         "event": { "type": "string", "minLength": 1 },
+        "before_date": { "type": "boolean" },
         "date_type": { "enum": ["exact", "month", "range", "rolling", "tba", "unknown"] },
         "date": {
           "type": ["string", "null"],
@@ -126,6 +142,10 @@
         "verification_status": { "$ref": "#/$defs/verification_status" }
       },
       "allOf": [
+        {
+          "if": { "required": ["before_date"], "properties": { "before_date": { "const": true } } },
+          "then": { "properties": { "date_type": { "enum": ["exact", "range"] } } }
+        },
         {
           "if": { "properties": { "date_type": { "const": "exact" } } },
           "then": {
@@ -179,6 +199,8 @@
           "required": ["status", "tests"],
           "properties": {
             "status": { "$ref": "#/$defs/requirement_status" },
+            "source_id": { "$ref": "#/$defs/id" },
+            "verification_status": { "$ref": "#/$defs/verification_status" },
             "tests": {
               "type": "array",
               "items": {
@@ -201,6 +223,8 @@
           "required": ["status", "description"],
           "properties": {
             "status": { "$ref": "#/$defs/requirement_status" },
+            "source_id": { "$ref": "#/$defs/id" },
+            "verification_status": { "$ref": "#/$defs/verification_status" },
             "description": { "$ref": "#/$defs/nullable_string" }
           }
         },
@@ -215,6 +239,8 @@
       "required": ["status", "min_score"],
       "properties": {
         "status": { "$ref": "#/$defs/requirement_status" },
+        "source_id": { "$ref": "#/$defs/id" },
+        "verification_status": { "$ref": "#/$defs/verification_status" },
         "min_score": { "$ref": "#/$defs/nullable_string" }
       }
     },

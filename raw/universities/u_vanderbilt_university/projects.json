@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science and Engineering",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://computing.vanderbilt.edu/mscs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,52 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_rus_p14cs_5_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
+            "applicant_group": "all",
+            "round": "优先申请",
+            "source_id": "src_27_rusa_p14cs",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_rus_p14cs_5_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规截止",
+            "source_id": "src_27_rusa_p14cs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec2ea55723a3",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_rusa_p14cs",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_ec2ea55723a3",
+            "source_id": "src_27_rusa_p14grad",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -51,12 +76,19 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p14cs",
+          "verification_status": "needs_review",
+          "notes": "校内 MSCS，非线上项目。托福单项至少 4.0，雅思 Academic 单项至少 6.0。 英语门槛为国际申请人要求，符合研究生院豁免条件者另核。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p14cs",
+        "verification_status": "needs_review",
+        "materials": [
+          "美国以外取得学位者须交 WES 或另一 NACES 成员出具的逐课学历认证",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_rusa_p14cs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +102,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://engineering.vanderbilt.edu/departments/electrical-computer-engineering/graduate-programs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,27 +111,41 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p14x8_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
+            "applicant_group": "unknown",
+            "round": "校内 MS 秋季截止（美国东部时间）",
+            "source_id": "src_27_mapus_p14x8",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec2ea55723a3",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "89"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_mapus_p14x8",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec2ea55723a3",
+            "source_id": "src_27_mapus_p14x8",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -114,12 +160,19 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p14x8",
+          "verification_status": "needs_review",
+          "notes": "电气与计算机工程校内 MS；线上 MS 滚动接收申请。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p14x8",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科和研究生阶段成绩单（申请时可用非正式件）",
+          "推荐信（截止后可补交，材料齐全后才发布结果）"
+        ],
+        "material_source_id": "src_27_mapus_p14x8",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +186,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://engineering.vanderbilt.edu/departments/mechanical-engineering/graduate-programs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +195,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_eus_e14eng_10_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
+            "applicant_group": "all",
+            "round": "工程学院 MS 最终截止",
+            "source_id": "src_27_eusa_e14eng",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec2ea55723a3",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "89"
+              },
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_supp27_15",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -177,11 +244,12 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p14x10",
+          "verification_status": "needs_review",
+          "notes": "研究生院通用门槛，仅适用于未获英语豁免的申请者。雅思要求由项目制定，7.0 是常见建议值。指定国家英语大学学位等豁免条件见原文。 美东时间 23:59 前提交；1 月 8 日为提前审理和奖学金优先轮。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
+        "source_id": "src_27_mapus_p14x10",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +264,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil and Environmental Engineering",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://engineering.vanderbilt.edu/departments/civil-environmental-engineering/graduate-programs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +273,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_eus_e14eng_4_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
+            "applicant_group": "all",
+            "round": "工程学院 MS 最终截止",
+            "source_id": "src_27_eusa_e14eng",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec2ea55723a3",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "89"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_mapus_p14x4",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -240,11 +318,12 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p14x4",
+          "verification_status": "needs_review",
+          "notes": "非英语母语者如已获美国或英语授课院校学位，语言成绩可免；在美未完成学位的转学生须提交成绩。 美东时间 23:59 前提交；1 月 8 日为提前审理和奖学金优先轮。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
+        "source_id": "src_27_mapus_p14x4",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +338,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "Department of Biomedical Engineering",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://engineering.vanderbilt.edu/departments/biomedical-engineering/graduate-programs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +347,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_eus_e14eng_1_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
+            "applicant_group": "all",
+            "round": "工程学院 MS 最终截止",
+            "source_id": "src_27_eusa_e14eng",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec2ea55723a3",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "89"
+              },
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_supp27_15",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -303,11 +396,12 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p14x1",
+          "verification_status": "needs_review",
+          "notes": "研究生院通用门槛，仅适用于未获英语豁免的申请者。雅思要求由项目制定，7.0 是常见建议值。指定国家英语大学学位等豁免条件见原文。 美东时间 23:59 前提交；1 月 8 日为提前审理和奖学金优先轮。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
+        "source_id": "src_27_mapus_p14x1",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +479,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://as.vanderbilt.edu/chemistry/graduate-program-handbook/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -429,11 +523,12 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_diu_vchem",
+          "verification_status": "needs_review",
+          "notes": "仅核实化学系 2026/27 博士手册中的博士转硕路径，不将博士考核期限或要求作为 2027 秋独立硕士招生条件。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
+        "source_id": "src_map27_diu_vchem",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +669,7 @@
     "name": "MA Psychology",
     "degree": "MA",
     "department": "Department of Psychology",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://as.vanderbilt.edu/psychology/ba-ma-program/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,17 +708,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec2ea55723a3",
+            "status": "required",
+            "description": "本校在读本科生，须先找到同意指导的导师。累计 GPA 至少 3.3 为竞争力建议，并非明示的最低要求。",
+            "source_id": "src_map27_diu_vpsy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_diu_vpsy",
+          "verification_status": "needs_review",
+          "notes": "仅限校内心理学 4+1 衔接路径，大三第二学期开始前向心理系提交。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_diu_vpsy",
+        "verification_status": "needs_review",
+        "materials": [
+          "目的陈述（单倍行距，最多两页）",
+          "两封本校教师推荐信，其中一封来自拟任导师",
+          "本校成绩单",
+          "4+1 联合学位申请表"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_diu_vpsy"
       }
     ],
     "status": "active",
@@ -637,7 +741,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://as.vanderbilt.edu/economics/ma-admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,14 +763,19 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_ec2ea55723a3",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_rusa_p14eco",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec2ea55723a3",
+            "source_id": "src_27_rusa_p14eco",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -676,17 +785,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec2ea55723a3",
+            "status": "required",
+            "description": "学士或同等学位，不限专业，本科 GPA 至少 3.0（B）或等值；接受三年制本科申请。须有宏微观基础、统计学和两学期微积分（含一学期多元微积分）。",
+            "source_id": "src_27_rusa_p14eco",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p14eco",
+          "verification_status": "needs_review",
+          "notes": "经济学 MA 即 GPED。院系页仅写秋季 2 月 15 日，未标年份。 申请资助须提交 GRE，其他人可选。国际生可凭英语授课学历申请豁免。院系托福下限 88 低于研究生院旧制下限 89，须向院系确认适用门槛。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p14eco",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科及研究生阶段非正式成绩单",
+          "目的陈述",
+          "三封推荐信",
+          "国际生英语成绩（适用时）",
+          "申请资助者的 GRE 官方成绩"
+        ],
+        "material_source_id": "src_27_rusa_p14eco",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +819,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Owen Graduate School of Management",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://business.vanderbilt.edu/mba/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +828,58 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_s14mbad_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
+            "applicant_group": "unknown",
+            "round": "MBA 第 1 轮",
+            "source_id": "src_27_mapus_s14mbad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_s14mbad_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-06",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "MBA 第 2 轮",
+            "source_id": "src_27_mapus_s14mbad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_s14mbad_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-10",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "MBA 第 3 轮",
+            "source_id": "src_27_mapus_s14mbad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_s14mbad_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-05",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "MBA 第 4 轮（国际生截止日另列）",
+            "source_id": "src_27_mapus_s14mbad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_s14mbad_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际生最终申请截止",
+            "source_id": "src_27_mapus_s14mbad",
             "verification_status": "needs_review"
           }
         ],
@@ -739,17 +903,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec2ea55723a3",
+            "status": "required",
+            "description": "认可院校美国四年制学士或等同学历；提交 GMAT、GRE 或 EA，获批豁免者除外。",
+            "source_id": "src_27_eusa_e14mb",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_eusa_e14mb",
+          "verification_status": "needs_review",
+          "notes": "MBA 申请截止时间为美国中部时间 23:59，推荐信也须在截止日送达。获批豁免者可免交相应考试成绩。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s14mbad",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校非正式成绩单，未列学位及日期须附毕业证明，非英文附译本",
+          "简历",
+          "两篇书面陈述（分别不超过 400 和 300 词）",
+          "视频回答",
+          "一封推荐信",
+          "GMAT、GRE 或 EA 及适用的英语成绩（获豁免者除外）"
+        ],
+        "material_source_id": "src_27_eusa_e14mb",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1064,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "Vanderbilt University School of Nursing",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://nursing.vanderbilt.edu/programs/msn/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -899,13 +1074,14 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "timeline_id": "award27_rolling",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_ec2ea55723a3",
-            "verification_status": "needs_review"
+            "round": "滚动审理，满额即止",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_vnur"
           }
         ],
         "requirements": {
@@ -928,16 +1104,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec2ea55723a3",
+            "status": "required",
+            "description": "认证护理学士学位（BSN）及有效、不受限制的 RN 执照；GPA 和先修要求按具体方向另核。",
+            "source_id": "src_map27_awu_vnurp",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_awu_vnurp",
+          "verification_status": "needs_review",
+          "notes": "2027 秋 MSN 滚动审理至满额，建议尽早提交。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
+        "source_id": "src_27_mapus_s14nu",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1129,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Vanderbilt University School of Medicine",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://medschool.vanderbilt.edu/mph/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -979,9 +1156,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec2ea55723a3",
+            "source_id": "src_27_eusa_e14p",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -991,17 +1168,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_ec2ea55723a3",
+            "status": "required",
+            "description": "接受学士、硕士或博士学位，不强制工作经验。",
+            "source_id": "src_27_eusa_e14p",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_27_eusa_e14p",
+          "verification_status": "needs_review",
+          "notes": "SOPHAS 状态须为 Complete 或 Verified，所需材料均须到齐。常年奖学金优先轮 12 月 15 日、常规轮 2 月 15 日；其后先询问余位，最晚可审至 5 月 1 日，均未标学年。国际申请人须交两年内 TOEFL 或 IELTS；美国永久居民或取得英语授课学位者可免。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s14ph",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "美国及英语加拿大院校正式成绩单直送 SOPHAS；其他境外学位（含法语加拿大）须 WES 逐课认证",
+          "目的陈述（最多 1,000 词）",
+          "至少三封推荐信，建议至少一封来自学术推荐人",
+          "英语成绩（适用时）",
+          "GRE 或 MCAT 成绩（可选）"
+        ],
+        "material_source_id": "src_27_eusa_e14p",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1203,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Department of Education",
-    "official_url": "https://www.vanderbilt.edu/",
+    "official_url": "https://peabody.vanderbilt.edu/academics/masters-programs/higher-education-administration-med/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1042,9 +1230,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_ec2ea55723a3",
+            "source_id": "src_map27_pru_vma",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1059,12 +1247,21 @@
             "source_id": "src_ec2ea55723a3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_ec2ea55723a3",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_pru_vma",
+          "verification_status": "needs_review",
+          "notes": "仅高等教育管理方向，秋季入学，全日制 36 学分。常规优先轮 12 月 1 日、1 月 3 日，此后滚动审理，未标年份。学院建议新制 TOEFL 5.0、IELTS 7.0（单项至少 6.5）或 Duolingo 120，不设为硬门槛。"
         },
         "fees": [],
-        "source_id": "src_ec2ea55723a3",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_pru_vmedd",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部高等教育成绩单（初审可用非正式版本）",
+          "两封经推荐人专属链接提交的推荐信",
+          "目的陈述（通常双倍行距两页）",
+          "国际生按适用条件提交成绩单译本和英语成绩，非美国学位入学前须完成学历评估"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_pru_vma"
       }
     ],
     "status": "active",

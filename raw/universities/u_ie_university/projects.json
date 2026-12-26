@@ -4,10 +4,10 @@
     "university_id": "u_ie_university",
     "campus_id": "main",
     "normalized_program_code": "mba",
-    "name": "MBA",
+    "name": "International MBA",
     "degree": "MBA",
     "department": "IE Business School",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/business-school/programs/full-time/international-mba/admissions-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -17,20 +17,38 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动受理",
+            "source_id": "src_27_south_ie_mba",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              },
+              {
+                "name": "TOEFL（旧制）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL（2026-01-21 后）",
+                "min_score": "5"
+              }
+            ],
+            "source_id": "src_27_south_ie_mba",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +64,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可高校的本科学位。GMAT、GRE、ieGAT 或 EA 四选一，至少三年职业经验。",
+            "source_id": "src_27_south_ie_mba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ie_mba",
+          "verification_status": "needs_review",
+          "notes": "申请费 150 欧元，不退还。英语母语、英语授课本科或满足英语环境工作等条件可免证书，委员会可要求补交。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ie_mba",
+        "verification_status": "needs_review",
+        "materials": [
+          "认可大学的本科学位",
+          "成绩单（认证英语或西班牙语翻译）",
+          "一页简历",
+          "两名学术或职业推荐人联系方式",
+          "英语证明（适用者）",
+          "护照复印件和证件照",
+          "个人陈述"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ie_mba"
       }
     ],
     "status": "active",
@@ -70,7 +100,7 @@
     "name": "Master in Management",
     "degree": "MIM",
     "department": "IE Business School",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/business-school/programs/masters/master-in-management/admissions-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -80,20 +110,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动受理",
+            "source_id": "src_27_south_ie_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_south_ie_ad",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +149,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可高校的本科学位。ieGAT、GMAT 或 GRE 三选一。",
+            "source_id": "src_27_south_ie_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ie_ad",
+          "verification_status": "needs_review",
+          "notes": "申请费 150 欧元，不退还。英语母语、英语授课本科或满足英语环境工作等条件可免证书，委员会可要求补交。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ie_ad",
+        "verification_status": "needs_review",
+        "materials": [
+          "认可大学的本科学位",
+          "成绩单（认证英语或西班牙语翻译）",
+          "一页简历",
+          "两名学术或职业推荐人联系方式",
+          "英语证明（适用者）",
+          "护照复印件和证件照",
+          "个人陈述"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ie_ad"
       }
     ],
     "status": "active",
@@ -133,7 +185,7 @@
     "name": "Master in Finance",
     "degree": "MFin",
     "department": "IE Business School",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/business-school/programs/masters/master-in-finance/admissions-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -143,20 +195,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动受理",
+            "source_id": "src_27_south_ie_fi",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_south_ie_fi",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +234,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可高校的本科学位。GRE、GMAT、CFA 一级或 CAIA 一级，少数可个案豁免。",
+            "source_id": "src_27_south_ie_fi",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ie_fi",
+          "verification_status": "needs_review",
+          "notes": "申请费 150 欧元，不退还。英语母语、英语授课本科或满足英语环境工作等条件可免证书，委员会可要求补交。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ie_fi",
+        "verification_status": "needs_review",
+        "materials": [
+          "认可大学的本科学位",
+          "成绩单（认证英语或西班牙语翻译）",
+          "一页简历",
+          "两名学术或职业推荐人联系方式",
+          "英语证明（适用者）",
+          "护照复印件和证件照"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ie_fi"
       }
     ],
     "status": "active",
@@ -322,7 +395,7 @@
     "name": "Master in Digital Marketing",
     "degree": "MDM",
     "department": "IE Business School",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/business-school/programs/masters/master-in-digital-marketing/admissions-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -332,20 +405,34 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动受理",
+            "source_id": "src_27_south_ie_dig",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              },
+              {
+                "name": "TOEFL（官网所列旧分制）",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_south_ie_dig",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +448,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可大学的本科学位，并参加 ieGAT、GMAT 或 GRE 三者之一。",
+            "source_id": "src_27_south_ie_dig",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ie_dig",
+          "verification_status": "needs_review",
+          "notes": "官网常设条件，未限定申请年度。申请费 150 欧元，不退。英语母语、英语授课本科或符合条件的英语环境工作经历等可免证，委员会可要求补交。官网未列新制 TOEFL 对应分数。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ie_dig",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科学位",
+          "成绩单及经认证的英语或西班牙语译本",
+          "一页简历",
+          "个人陈述",
+          "两名学术或职业推荐人联系方式",
+          "英语证明或豁免依据",
+          "护照复印件和证件照"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ie_dig"
       }
     ],
     "status": "active",
@@ -385,7 +484,7 @@
     "name": "Master in International Relations",
     "degree": "MIR",
     "department": "IE School of Global and Public Affairs",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/school-politics-economics-global-affairs/programs/master-in-international-relations/admissions-and-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -395,20 +494,34 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动受理",
+            "source_id": "src_27_south_ie_irely",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              },
+              {
+                "name": "TOEFL（官网所列旧分制）",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_south_ie_irely",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +537,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可大学的本科学位，并参加 ieGAT、GMAT 或 GRE 三者之一。",
+            "source_id": "src_27_south_ie_irely",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ie_irely",
+          "verification_status": "needs_review",
+          "notes": "官网常设条件，未限定申请年度。申请费 150 欧元，不退。英语母语、英语授课本科或符合条件的英语环境工作经历等可免证，委员会可要求补交。官网未列新制 TOEFL 对应分数。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ie_irely",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科学位",
+          "成绩单及经认证的英语或西班牙语译本",
+          "一页简历",
+          "个人陈述",
+          "两名学术或职业推荐人联系方式",
+          "英语证明或豁免依据",
+          "护照复印件和证件照"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ie_irely"
       }
     ],
     "status": "active",
@@ -448,7 +573,7 @@
     "name": "Master in Public Policy",
     "degree": "MPP",
     "department": "IE School of Global and Public Affairs",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/masters/master-in-public-policy/admissions-and-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -458,20 +583,34 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动录取",
+            "source_id": "src_27_south_mt_iepa",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "TOEFL（原分制）",
+                "min_score": "100"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_south_mt_iepa",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +626,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可大学学士学位，ieGAT、GMAT 或 GRE 三选一。通过在线评估并参加面试。",
+            "source_id": "src_27_south_mt_iepa",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_mt_iepa",
+          "verification_status": "needs_review",
+          "notes": "9 月入学，名额有限。也接受 Cambridge Advanced，证书有效期两年。英语母语、全英文本科、在英语国家工作生活超过两年或有丰富英语工作经历可免证，委员会可要求补交。官网未分年度列出该条件，2027/28 年度须复核。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mt_iepa",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明、官方成绩单及认证英语或西语译本",
+          "一页简历",
+          "个人陈述",
+          "两位学术或职业推荐人的联系方式",
+          "英语证明（符合豁免条件者除外）",
+          "护照复印件及证件照",
+          "不可退申请费 150 欧元"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_mt_iepa"
       }
     ],
     "status": "active",
@@ -826,7 +977,7 @@
     "name": "Master in Architecture",
     "degree": "MArch",
     "department": "IE School of Architecture and Design",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/school-architecture-design/programs/master-in-architecture/admissions-and-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -836,20 +987,34 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全体申请人",
+            "round": "滚动受理",
+            "source_id": "src_27_south_ie_archy",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              },
+              {
+                "name": "TOEFL（官网所列旧分制）",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_south_ie_archy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1030,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可大学的本科学位，并参加 ieGAT、GMAT 或 GRE 三者之一。",
+            "source_id": "src_27_south_ie_archy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ie_archy",
+          "verification_status": "needs_review",
+          "notes": "官网常设条件，未限定申请年度。申请费 150 欧元，不退。英语母语、英语授课本科或符合条件的英语环境工作经历等可免证，委员会可要求补交。官网未列新制 TOEFL 对应分数。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ie_archy",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科学位",
+          "成绩单及经认证的英语或西班牙语译本",
+          "一页简历",
+          "个人陈述",
+          "两名学术或职业推荐人联系方式",
+          "英语证明或豁免依据",
+          "护照复印件和证件照"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ie_archy"
       }
     ],
     "status": "active",
@@ -1015,7 +1192,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "IE Law School",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/masters/master-of-laws-llm/admissions-fees/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1025,20 +1202,34 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "全部申请人",
+            "round": "滚动录取",
+            "source_id": "src_27_south_map_iellm",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "TOEFL（原分制）",
+                "min_score": "100"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_south_map_iellm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1245,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "须持认可大学的学士学位，并参加 ieGAT、GMAT、GRE、LSAT 或 LNAT 之一。另有线上评估与面试。",
+            "source_id": "src_27_south_map_iellm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_map_iellm",
+          "verification_status": "needs_review",
+          "notes": "也接受 Cambridge Advanced，证书有效期两年。英语母语、全英文本科、在英语国家工作生活超过两年或有丰富英语工作经历可免证，委员会仍可要求补交。每期约于开学前数周关闭。官网未分年度列出该条件，2027/28 年度须复核。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_map_iellm",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明、官方成绩单及认证英语或西班牙语译本",
+          "一页简历",
+          "个人陈述",
+          "两位学术或职业推荐人的联系方式",
+          "英语证明（符合豁免条件者除外）",
+          "护照复印件及证件照",
+          "不可退申请费 150 欧元"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_map_iellm"
       }
     ],
     "status": "active",
@@ -1078,7 +1281,7 @@
     "name": "LLM International Law",
     "degree": "LLM",
     "department": "IE Law School",
-    "official_url": "https://www.ie.edu/",
+    "official_url": "https://www.ie.edu/law-school/programs/master-in-international-legal-studies-llm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1088,20 +1291,34 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_02d56ff234c2",
-            "verification_status": "needs_review"
+            "applicant_group": "国际法律研究 LL.M. 申请人",
+            "round": "滚动录取",
+            "source_id": "src_27_south_piead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_02d56ff234c2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "100"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "130"
+              }
+            ],
+            "source_id": "src_27_south_piead",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1334,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_02d56ff234c2",
+            "status": "required",
+            "description": "面向法学毕业生，须持认可大学的学士学位。入学考试须从 ieGAT、GMAT、GRE、LSAT、LNAT 中选择一项，另有线上评估和面试。",
+            "source_id": "src_27_south_piead",
             "verification_status": "needs_review"
           },
-          "source_id": "src_02d56ff234c2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_piead",
+          "verification_status": "needs_review",
+          "notes": "马德里 LL.M. in International Legal Studies（申请代码 MILS），以国际法和比较法为核心，区别于通用 LL.M.（LLM-EN）。英语也接受 Cambridge Advanced，证书有效期两年。英语母语、全英文本科、在英语国家工作生活超过两年或有丰富英语工作经历者可免证，委员会仍可要求补交。九月入学，通常开学前数周关闭；官网未分年度，2027/28 须复核。"
         },
         "fees": [],
-        "source_id": "src_02d56ff234c2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pieil",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明",
+          "官方成绩单及认证英语或西班牙语译本",
+          "一页简历",
+          "个人陈述",
+          "两位学术或职业推荐人的联系方式",
+          "英语证明或豁免依据",
+          "护照复印件及证件照",
+          "不可退申请费 150 欧元"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_piead"
       }
     ],
     "status": "active",

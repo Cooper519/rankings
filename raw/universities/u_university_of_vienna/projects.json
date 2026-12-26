@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Archiv_ausgelaufene_Curricula/SPL_4/MA_Volkswirtschaftslehre__Version_2006_.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_taalt0",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -46,21 +46,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
+            "source_id": "src_27_map_taalt0",
+            "verification_status": "needs_review",
             "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_taalt0",
+          "verification_status": "needs_review",
+          "notes": "停止招生：维也纳大学学术委员会已将经济学（Volkswirtschaftslehre）MSc 旧版培养方案列入到期档案。2027 年秋季不可按该旧版申请，未将同领域的其他硕士冒作原项目。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_27_map_taalt0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "停止招生：维也纳大学学术委员会已将经济学（Volkswirtschaftslehre）MSc 旧版培养方案列入到期档案。2027 年秋季不可按该旧版申请，未将同领域的其他硕士冒作原项目。"
   },
   {
     "project_id": "u_university_of_vienna_main_business",
@@ -70,7 +72,7 @@
     "name": "MSc Business Administration",
     "degree": "MSc",
     "department": "Department of Business Administration",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/business-administration-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +93,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag1",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "德语 CEFR（录取前）",
+                "min_score": "C1"
+              },
+              {
+                "name": "英语 CEFR（申请时）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,16 +124,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 Business Administration 本科符合入学背景；其他学历按学位专业及颁发院校审核。须满足项目规定的定性入学要求（QZB）。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie1",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie1",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +149,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Department of Finance",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/studium-finden/masterstudien/banking-and-finance-masterstudium/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +158,79 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_evvv_2_eu",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-12",
+            "date_end": "2027-09-05",
+            "applicant_group": "欧盟、欧洲经济区、瑞士公民及享有等同身份的非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_evvv_2_other",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-31",
+            "date_end": "2027-06-28",
+            "applicant_group": "其他非欧盟／欧洲经济区公民（不含瑞士和享有等同身份者）",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_tafinm",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_c26de57eebe2",
+            "status": "optional",
+            "min_score": "（二选一必交）定量推理 154（或 GMAT Focus 定量 78）",
+            "source_id": "src_27_map_tafinm",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_c26de57eebe2",
+            "status": "optional",
+            "min_score": "（二选一必交）Focus 定量 78（或 GRE 定量推理 154）",
+            "source_id": "src_27_map_tafinm",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_tafinm",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "前置学习须涵盖至少 30 ECTS 经济类与方法课程，其中数学或统计至少 8 ECTS。外校学位按完整申请个案审核。另须提交 GMAT Focus 定量部分至少 78 分或 GRE General 定量推理至少 154 分，二选一。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_tafin",
+          "verification_status": "needs_review",
+          "notes": "GRE 与 GMAT Focus 必须二选一。正式项目 Banking and Finance（银行与金融，066 974），非研究型经济与金融硕士。英语 B2；两类考试成绩均须在申请时不超过两年，指定维也纳大学为接收方（GRE 代码 1054）。按国籍或等同身份列出 2027/28 冬季常规申请期；符合本校直接录取条件且无额外要求者另按校方办理录取期执行。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_tafin",
+        "verification_status": "needs_review",
+        "materials": [
+          "英语 B2 或以上证明",
+          "申请前两年内的 GRE General 或 GMAT Focus 成绩（二选一必交）",
+          "满足先修学分要求的证明"
+        ],
+        "material_source_id": "src_27_map_tafinm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_vienna_main_management",
@@ -259,7 +303,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/studium-finden/masterstudien/internationale-rechtswissenschaften-masterstudium",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,22 +312,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_evvv_4_eu",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-12",
+            "date_end": "2027-09-05",
+            "applicant_group": "欧盟、欧洲经济区、瑞士公民及享有等同身份的非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_evvv_4_other",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-31",
+            "date_end": "2027-06-28",
+            "applicant_group": "其他非欧盟／欧洲经济区公民（不含瑞士和享有等同身份者）",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_talawm",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "德语 CEFR（入学前）",
+                "min_score": "C1"
+              },
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -298,21 +367,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_talawm",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "法学本科或 Diplom，外校学位逐案审核。须具备奥地利民法（含国际私法及商法）至少 35 ECTS、公法 30 ECTS、刑法 15 ECTS，以及国际法类课程（尤其是欧盟法和国际公法）40 ECTS。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_talaw",
+          "verification_status": "needs_review",
+          "notes": "正式项目为国际法学（Internationale Rechtswissenschaften，066 997），不含继续教育 LL.M.。本校同专业本科满足先修条件；因斯布鲁克大学意大利法一体制法学文凭不符合。申请时需德语 A2 和英语 B2，正式入学前德语须达 C1。按国籍或等同身份列出 2027/28 冬季常规申请期；符合本校直接录取条件且无额外要求者另按校方办理录取期执行。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_27_map_talaw",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German",
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_vienna_main_medicine",
@@ -448,7 +522,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Faculty of Psychology",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/psychology-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,13 +531,14 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_vie7",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-04-06",
+            "applicant_group": "须参加选拔的申请人",
+            "round": "选拔申请期，不含豁免者",
+            "source_id": "src_dach_27_vie7",
             "verification_status": "needs_review"
           }
         ],
@@ -487,16 +562,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_vie7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须参加选拔，维也纳大学心理学本科毕业生豁免。须具备德语能力。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie7",
+          "verification_status": "needs_review",
+          "notes": "项目页公布选拔时间，MAG 仍显示上一轮要求，未沿用分数及材料。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie7",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +650,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Philosophy",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/philosophy-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -595,10 +671,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag9",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "英语 CEFR（申请时）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -613,16 +698,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 Philosophy 本科符合入学背景；其他学历按学位专业及颁发院校审核。须满足项目规定的定性入学要求（QZB）。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie9",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie9",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +723,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of History",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/history-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -658,10 +744,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag10",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "德语 CEFR（录取前）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -676,16 +771,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 History 本科符合入学背景；其他学历按学位专业及颁发院校审核。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie10",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie10",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +859,7 @@
     "name": "MA German",
     "degree": "MA",
     "department": "Department of German",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/german-philology-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,22 +868,43 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_evvv_12_eu",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-12",
+            "date_end": "2027-09-05",
+            "applicant_group": "欧盟、欧洲经济区、瑞士公民及享有等同身份的非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_evvv_12_other",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-31",
+            "date_end": "2027-06-28",
+            "applicant_group": "其他非欧盟／欧洲经济区公民（不含瑞士和享有等同身份者）",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mvz12",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "申请时德语 CEFR",
+                "min_score": "A2"
+              },
+              {
+                "name": "正式录取前德语 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -802,16 +919,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mvz12",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "德语语言文学硕士。非欧盟或欧洲经济区学历逐案评估；须提交大学层次课程证明：德语文学及语言分析 6 ECTS，修辞、诗学与文论 6，德语史与中古高地德语翻译 7，文学与语言学深化及写作 12。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mv12",
+          "verification_status": "needs_review",
+          "notes": "2027/28 冬季申请期按国籍及等同身份区分。即使本校同专业本科直接符合学位条件，如另有定性入学条件或语言要求，仍须遵守申请期。7 月 12 日至 10 月 31 日为办理录取期。项目条件按现行规定，申请前须复核。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_27_map_mv12",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1133,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Faculty of Chemistry",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/chemistry-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1036,10 +1154,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag16",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "德语 CEFR（录取前）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1054,16 +1181,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag16",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 Chemistry 本科符合入学背景；其他学历按学位专业及颁发院校审核。来自非欧盟或欧洲经济区且没有化学课程的其他学位不予录取。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie16",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie16",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1206,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Physics",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/physics-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1099,10 +1227,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag17",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（申请时）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1117,16 +1250,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag17",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 Physics 本科符合入学背景；其他学历按学位专业及颁发院校审核。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie17",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie17",
         "verification_status": "needs_review"
       }
     ],
@@ -1141,7 +1275,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Mathematics",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/mathematics-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1162,10 +1296,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag18",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR（申请时）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1180,16 +1319,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag18",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 Mathematics 本科符合入学背景；其他学历按学位专业及颁发院校审核。非欧盟或欧洲经济区院校须查数学、技术数学或物理等列明背景，未列明的其他学位不予录取。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie18",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie18",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1344,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Computer Science",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes/computer-science-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,13 +1353,14 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_vie19",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-04-06",
+            "applicant_group": "须参加选拔的申请人",
+            "round": "选拔申请期，不含豁免者",
+            "source_id": "src_dach_27_vie19",
             "verification_status": "needs_review"
           }
         ],
@@ -1243,16 +1384,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_vie19",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须参加选拔，维也纳大学商业信息学或计算机科学本科毕业生豁免。须具备英语能力。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie19",
+          "verification_status": "needs_review",
+          "notes": "项目页公布选拔时间，MAG 仍显示上一轮要求，未沿用分数及材料。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie19",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +1409,7 @@
     "name": "MSc Geography",
     "degree": "MSc",
     "department": "Department of Geography",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://senat.univie.ac.at/fileadmin/user_upload/senat/Curricularkommission/Archiv_ausgelaufene_Curricula/SPL_29/MA_Geographie__Version_2007_.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1288,10 +1430,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_taalt2",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1306,21 +1448,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
+            "source_id": "src_27_map_taalt2",
+            "verification_status": "needs_review",
             "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_taalt2",
+          "verification_status": "needs_review",
+          "notes": "停止招生：维也纳大学学术委员会已将地理学（Geographie）旧版培养方案列入到期档案。该版自然地理方向授 MSc，人文地理方向授 MA。2027 年秋季不可按该旧版申请，未将同领域的其他硕士冒作原项目。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_27_map_taalt2",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "停止招生：维也纳大学学术委员会已将地理学（Geographie）旧版培养方案列入到期档案。该版自然地理方向授 MSc，人文地理方向授 MA。2027 年秋季不可按该旧版申请，未将同领域的其他硕士冒作原项目。"
   },
   {
     "project_id": "u_university_of_vienna_main_linguistics",
@@ -1330,7 +1474,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Department of Linguistics",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/studium-finden/masterstudien/allgemeine-linguistik-grammatiktheorie-und-kognitive-sprachwissenschaft-masterstudium",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,22 +1483,43 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_evvv_21_eu",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-12",
+            "date_end": "2027-09-05",
+            "applicant_group": "欧盟、欧洲经济区、瑞士公民及享有等同身份的非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_evvv_21_other",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-31",
+            "date_end": "2027-06-28",
+            "applicant_group": "其他非欧盟／欧洲经济区公民（不含瑞士和享有等同身份者）",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_talingm",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "德语 CEFR（入学前）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1369,21 +1534,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_talingm",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校、格拉茨大学或萨尔茨堡大学语言学本科无需补考；因斯布鲁克大学语言学本科须在前两学期补修语法理论 9 ECTS 与心理语言学导论 3 ECTS。其他院校（含境外）按完整申请个案审核。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_talingg",
+          "verification_status": "needs_review",
+          "notes": "正式项目为一般语言学：语法理论与认知语言学（066 867），不含应用语言学和历史语言学。申请时须具备德语 A2，正式入学前须达 C1。按国籍或等同身份列出 2027/28 冬季常规申请期；符合本校直接录取条件且无额外要求者另按校方办理录取期执行。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_27_map_talingg",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_university_of_vienna_main_translation",
@@ -1393,7 +1562,7 @@
     "name": "MA Translation",
     "degree": "MA",
     "department": "Center for Translation Studies",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/translation-and-interpreting-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,22 +1571,43 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c26de57eebe2",
+            "timeline_id": "tl_27_evvv_22_eu",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-12",
+            "date_end": "2027-09-05",
+            "applicant_group": "欧盟、欧洲经济区、瑞士公民及享有等同身份的非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "tl_27_evvv_22_other",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-31",
+            "date_end": "2027-06-28",
+            "applicant_group": "其他非欧盟／欧洲经济区公民（不含瑞士和享有等同身份者）",
+            "round": "2027/28 冬季：无选拔硕士常规申请",
+            "source_id": "src_27_map_evvv",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mvz22",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR",
+                "min_score": "C2"
+              },
+              {
+                "name": "另一工作语言 CEFR",
+                "min_score": "C2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1432,16 +1622,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mvz22",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "翻译及口译硕士。本校跨文化传播本科符合要求，外校学历按完整申请材料逐案评估。德语须为 A 或 B 工作语言，其他工作语言及数量视方向而定。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mv22",
+          "verification_status": "needs_review",
+          "notes": "英语为工作语言时须达到 C2，其他情况仅建议 B2。2027/28 冬季申请期按国籍及等同身份区分。即使本校同专业本科直接符合学位条件，如另有定性入学条件或语言要求，仍须遵守申请期。7 月 12 日至 10 月 31 日为办理录取期。项目条件按现行规定，申请前须复核。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_27_map_mv22",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1647,7 @@
     "name": "MA Musicology",
     "degree": "MA",
     "department": "Department of Musicology",
-    "official_url": "https://www.univie.ac.at/en/",
+    "official_url": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/musicology-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1477,10 +1668,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_mag23",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR（申请时）",
+                "min_score": "A2"
+              },
+              {
+                "name": "德语 CEFR（录取前）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1495,16 +1695,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c26de57eebe2",
-            "verification_status": "needs_review"
+            "source_id": "src_dach_27_mag23",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本校 Musicology 本科符合入学背景；其他学历按学位专业及颁发院校审核。"
           },
-          "source_id": "src_c26de57eebe2",
-          "verification_status": "needs_review"
+          "source_id": "src_dach_27_vie23",
+          "verification_status": "needs_review",
+          "notes": "申请期按国籍区分。"
         },
         "fees": [],
-        "source_id": "src_c26de57eebe2",
+        "source_id": "src_dach_27_vie23",
         "verification_status": "needs_review"
       }
     ],

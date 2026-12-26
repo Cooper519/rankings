@@ -20,7 +20,7 @@
     "properties": {
       "review_id": { "$ref": "#/$defs/id" },
       "entity_type": {
-        "enum": ["project", "cycle", "timeline", "requirements", "fee"]
+        "enum": ["project", "cycle", "timeline", "requirements", "fee", "materials"]
       },
       "entity_id": { "type": "string", "minLength": 1 },
       "field_name": { "type": "string", "minLength": 1 },

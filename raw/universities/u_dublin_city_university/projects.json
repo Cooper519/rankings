@@ -133,7 +133,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "School of Computing",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/computing/msc-computing-major-3-artificial-intelligence",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +142,61 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_map27_fb_dcu_dc836",
+            "verification_status": "extracted",
+            "timeline_id": "non_eu_27",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "非欧盟，满额即止"
+          },
+          {
+            "source_id": "src_map27_fb_dcu_dc836",
+            "verification_status": "extracted",
+            "timeline_id": "eu_27",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "欧盟，满额即止"
+          },
+          {
+            "source_id": "src_map27_fb_dcu_dc836",
+            "verification_status": "extracted",
+            "timeline_id": "rolling_27",
+            "event": "application_deadline",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "9 月入学，滚动受理至满额或相应截止日"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9941e3b6367e",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧量表总分 ≥92；新量表总分与各项均 ≥4.5"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "63（各项 ≥59）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120（听说读写各 ≥110）"
+              }
+            ],
+            "source_id": "src_ev27_fb_dcu_english",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +212,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_fb_dcu_dc836",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "• For entry onto this programme, candidates must hold a second class honours degree (2.1) or higher in Computer Science, Computing, Computer Applications or relevant disciplines . The candidates should be competent programmers and comfortable with Math concepts. • International candidates who are non-native speakers of English must satisfy the University of their competency in the English language . More information about DCU's English language requirements can be found here. Applicants may be considered via the Recognition of Prior Learning (RPL) pathway. Should you wish to proceed with an RPL application, you must include the cover sheet , with your application."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_fb_dcu_dc836",
+          "verification_status": "extracted",
+          "notes": "计算机学院将 MSc in Artificial Intelligence 列为 MSc in Computing（DC836）的人工智能方向（Major 3），非独立学位。9 月入学有全日制和非全日制。非英语母语申请人适用工程与计算机学院授课型研究生英语最低标准，专业可另有更高要求。成绩须在开学前两年内取得，各项须来自同次考试，不接受雅思单项重考或托福家庭版。校方标注页面仍在更新，申请前须复核。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_fb_dcu_dc836",
+        "verification_status": "extracted",
+        "materials": [
+          "Please submit certified academic transcripts for all years of study at college or university in original language, with certified English translations.",
+          "Where an applicant is in their final year of their undergraduate degree, please submit certified transcripts for all years completed to date.",
+          "If applicable, evidence of competence in the English language as per DCU entry requirements."
+        ],
+        "material_source_id": "src_map27_fb_dcu_dc836",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -259,7 +307,7 @@
     "name": "MEng Electronic and Computer Engineering",
     "degree": "MEng",
     "department": "School of Electronic Engineering",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/school-electronic-engineering/meng-electronic-and-computer-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,14 +316,37 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "非欧盟申请人，满额即止（全日制及非全日制）"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "欧盟申请人，满额即止（全日制及非全日制）"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_3",
+            "event": "application_deadline",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "滚动受理，满额即止"
           }
         ],
         "requirements": {
@@ -298,17 +369,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "• A Primary Honours degree, Level 8 with an award of H2.2 or higher in Electronic/Electrical/Computer Engineering, Applied Physics, Computer Sciences or other Engineering Disciplines • International candidates who are non-native speakers of English must satisfy the University of their competency in the English language. More information about DCU's English language requirements can be found here RPL applications can be considered for some of our programmes, where experience obtained in a work-based environment or gained from life experiences can be taken into consideration to determine eligibility. Before submitting an RPL application it is best advised that you reach out to the programme chair in the first instance. If an RPL application is to be submitted please ensure to upload the RPL application cover sheet , so your application is correctly identified and processed as an RPL application."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+        "verification_status": "extracted",
+        "materials": [
+          "仅申请既往学习认定（RPL）时：随申请提交 RPL 封面表。"
+        ],
+        "material_source_id": "src_ukg3_u_dublin_city_university_054a5b2c7361a9",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -322,7 +399,7 @@
     "name": "MEng Mechanical and Manufacturing Engineering",
     "degree": "MEng",
     "department": "School of Mechanical and Manufacturing Engineering",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/school-mechanical-and-manufacturing-engineering/meng-mechanical-and",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,14 +408,37 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "非欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_3",
+            "event": "application_deadline",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "滚动受理，满额即止"
           }
         ],
         "requirements": {
@@ -361,17 +461,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "• A Primary Honours degree, Level 8 with an award of H2.2 (NFQ level 8 qualification) Honours degree in Mechanical and/or Manufacturing Engineering OR • A level 8 (NFQ level 8 qualification) Honours degree in other areas of engineering (Electrical/Electronic Engineering, Mechatronic Engineering, Civil Engineering, etc.) • Both cases are subject to an interview if deemed necessary by the Chair of the Programme or Head of School. • Candidates are expected to have educational qualifications of a standard equivalent to those outlined above. In addition, where such candidates are non-native speakers of the English language they must satisfy the University of their competency in the English language. RPL applications can be considered for some of our programmes, where experience obtained in a work-based environment or gained from life experiences can be taken into consideration to determine eligibility. Before submitting an RPL application it is best advised that you reach out to the programme chair in the first instance. If an RPL application is to be submitted please ensure to upload the RPL application cover sheet , so your application is correctly identified and processed as an RPL application."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+        "verification_status": "extracted",
+        "materials": [
+          "仅申请既往学习认定（RPL）时：随申请提交 RPL 封面表。"
+        ],
+        "material_source_id": "src_ukg3_u_dublin_city_university_1a1cc393d8aa69",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -952,7 +1058,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "DCU Business School",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/business-school/msc-finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,17 +1071,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9941e3b6367e",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作、口语 ≥6.5，阅读、听力 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧量表总分 ≥92，各项 ≥21；新量表总分 ≥4.5，写作、口语 ≥5，其余 ≥4.5"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "63（写作、口语 ≥63，其余 ≥59）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120（听说读写各 ≥110）"
+              }
+            ],
+            "source_id": "src_ev27_fb_dcu_english",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -996,11 +1120,12 @@
             "source_id": "src_9941e3b6367e",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ev27_fb_dcu_english",
+          "verification_status": "needs_review",
+          "notes": "非英语母语申请人适用商学院授课型研究生英语最低标准，专业可另有更高要求。成绩须在开学前两年内取得，各项须来自同次考试，不接受雅思单项重考或托福家庭版。校方标注页面仍在更新，申请前须复核。项目详情受限，具体学术要求和 2027 秋季投递日期仍待核。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
+        "source_id": "src_map27_fb_dcu_business_directory",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1140,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "DCU Business School",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/business-school/msc-accounting",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,17 +1153,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9941e3b6367e",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作、口语 ≥6.5，阅读、听力 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧量表总分 ≥92，各项 ≥21；新量表总分 ≥4.5，写作、口语 ≥5，其余 ≥4.5"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "63（写作、口语 ≥63，其余 ≥59）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120（听说读写各 ≥110）"
+              }
+            ],
+            "source_id": "src_ev27_fb_dcu_english",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1059,11 +1202,12 @@
             "source_id": "src_9941e3b6367e",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ev27_fb_dcu_english",
+          "verification_status": "needs_review",
+          "notes": "非英语母语申请人适用商学院授课型研究生英语最低标准，专业可另有更高要求。成绩须在开学前两年内取得，各项须来自同次考试，不接受雅思单项重考或托福家庭版。校方标注页面仍在更新，申请前须复核。项目详情受限，具体学术要求和 2027 秋季投递日期仍待核。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
+        "source_id": "src_map27_fb_dcu_business_directory",
         "verification_status": "needs_review"
       }
     ],
@@ -1141,7 +1285,7 @@
     "name": "MSc Human Resource Management",
     "degree": "MSc",
     "department": "DCU Business School",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/business-school/msc-human-resource-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1154,17 +1298,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9941e3b6367e",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作、口语 ≥6.5，阅读、听力 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧量表总分 ≥92，各项 ≥21；新量表总分 ≥4.5，写作、口语 ≥5，其余 ≥4.5"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "63（写作、口语 ≥63，其余 ≥59）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120（听说读写各 ≥110）"
+              }
+            ],
+            "source_id": "src_ev27_fb_dcu_english",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1185,11 +1347,12 @@
             "source_id": "src_9941e3b6367e",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ev27_fb_dcu_english",
+          "verification_status": "needs_review",
+          "notes": "非英语母语申请人适用商学院授课型研究生英语最低标准，专业可另有更高要求。成绩须在开学前两年内取得，各项须来自同次考试，不接受雅思单项重考或托福家庭版。校方标注页面仍在更新，申请前须复核。项目详情受限，具体学术要求和 2027 秋季投递日期仍待核。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
+        "source_id": "src_map27_fb_dcu_business_directory",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1367,7 @@
     "name": "MSc Digital Marketing",
     "degree": "MSc",
     "department": "DCU Business School",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/business-school/msc-digital-marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,17 +1380,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9941e3b6367e",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作、口语 ≥6.5，阅读、听力 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧量表总分 ≥92，各项 ≥21；新量表总分 ≥4.5，写作、口语 ≥5，其余 ≥4.5"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "63（写作、口语 ≥63，其余 ≥59）"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120（听说读写各 ≥110）"
+              }
+            ],
+            "source_id": "src_ev27_fb_dcu_english",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1248,11 +1429,12 @@
             "source_id": "src_9941e3b6367e",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ev27_fb_dcu_english",
+          "verification_status": "needs_review",
+          "notes": "非英语母语申请人适用商学院授课型研究生英语最低标准，专业可另有更高要求。成绩须在开学前两年内取得，各项须来自同次考试，不接受雅思单项重考或托福家庭版。校方标注页面仍在更新，申请前须复核。项目详情受限，具体学术要求和 2027 秋季投递日期仍待核。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
+        "source_id": "src_map27_fb_dcu_business_directory",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +1449,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "School of Law and Government",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/school-law-and-government/llm-general-pathway",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,14 +1458,37 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "非欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_3",
+            "event": "application_deadline",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "滚动受理，满额即止"
           }
         ],
         "requirements": {
@@ -1306,17 +1511,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "For admission to the LLM programme, successful applicants will have: • Normally have achieved a Second Class Honours Grade One (H2.1) in a primary degree (level 8) in law or an interdisciplinary degree which includes law as a significant component. • Applicants who have not achieved a H2.1 may apply but applications will be assessed on a competitive basis. • If an applicant has not yet completed their degree, then a conditional offer may be made on the basis of most recent grades and pending the achievement of no less than a H2.1 degree. The applicants eventually achieve H2.2 or below will be considered on a competitive basis. • International candidates who are non-native speakers of English must satisfy the University of their competency in the English language. . Applicants may be considered via the Recognition of Prior Learning (RPL) pathway. Should you wish to proceed with an RPL application, you must include the cover sheet , with your application."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+          "verification_status": "extracted",
+          "notes": "适用于 LLM 普通方向（General Pathway）。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+        "verification_status": "extracted",
+        "materials": [
+          "仅申请既往学习认定（RPL）时：随申请提交 RPL 封面表。"
+        ],
+        "material_source_id": "src_ukg3_u_dublin_city_university_f0469484d2fabe",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1456,7 +1667,7 @@
     "name": "MA Journalism",
     "degree": "MA",
     "department": "School of Communications",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/school-communications/ma-journalism",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,14 +1676,37 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_ukg3_u_dublin_city_university_cea95c14a798e0",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "非欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_cea95c14a798e0",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_cea95c14a798e0",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_3",
+            "event": "application_deadline",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "滚动受理，满额即止"
           }
         ],
         "requirements": {
@@ -1495,17 +1729,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_dublin_city_university_cea95c14a798e0",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A degree at the level of an Irish or UK Honours undergraduate degree (H2.2 or above) or equivalent Applicants with appropriate combinations of professional qualifications and experience may also be considered. This includes discipline-specific knowledge and know-how; transferable skills; basic research competency; personal effectiveness."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_dublin_city_university_cea95c14a798e0",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_dublin_city_university_cea95c14a798e0",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1519,7 +1754,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "School of Arts Education and Movement",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/institute-education/master-education",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,14 +1763,15 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_ukg3_u_dublin_city_university_c5318eedce200a",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "教育硕士，课程于 9 月下旬开课"
           }
         ],
         "requirements": {
@@ -1558,17 +1794,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_dublin_city_university_c5318eedce200a",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "Applications are welcomed from all those working in education settings: • Candidates are required to have a Level 8, Lower Second Class Honors Degree, minimum H2.2 in an education-related discipline. • Candidates may be interviewed for places. Due to the specialist nature of this programme, additional criteria may be used to assess suitability to undertake this programme. For further information, please contact the Programme Chair using the contact details above. International Applications International candidates are expected to have educational qualifications of a standard equivalent to those outlined above. In addition, where such candidates are non-native speakers of the English language they must satisfy the university of their competency in the English language . For further information on international applications click here . Recognition of Prior Learning (RPL) Applicants may be considered via the Recognition of Prior Learning (RPL) pathway. Should you wish to proceed with an RPL application, you must include the cover sheet , with your application."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_dublin_city_university_c5318eedce200a",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_dublin_city_university_c5318eedce200a",
+        "verification_status": "extracted",
+        "materials": [
+          "仅申请既往学习认定（RPL）时：随申请提交 RPL 封面表。"
+        ],
+        "material_source_id": "src_ukg3_u_dublin_city_university_c5318eedce200a",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1645,7 +1887,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "School of History and Geography",
-    "official_url": "https://www.dcu.ie/",
+    "official_url": "https://www.dcu.ie/courses/postgraduate/school-history-and-geography/ma-history",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,14 +1896,37 @@
         "status": "current",
         "timelines": [
           {
+            "source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "非欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "欧盟申请人，满额即止"
+          },
+          {
+            "source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+            "verification_status": "extracted",
+            "timeline_id": "apply27_3",
+            "event": "application_deadline",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "applicant_group": "unknown",
+            "round": "滚动受理，满额即止"
           }
         ],
         "requirements": {
@@ -1684,17 +1949,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9941e3b6367e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "For admission to the MA in History, successful applicants will have: • A degree at the level of an Irish or UK Honours undergraduate degree (H2.2 or above) or equivalent, in History or a cognate subject. • Applicants with appropriate combinations of professional qualifications and experience may also be considered. This includes discipline-specific knowledge and know-how; transferable skills; basic research competency; personal effectiveness. . Applicants may be considered via the Recognition of Prior Learning (RPL) pathway. Should you wish to proceed with an RPL application, you must include the cover sheet , with your application. • International candidates who are non-native speakers of English must satisfy the University of their competency in the English language."
           },
-          "source_id": "src_9941e3b6367e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+          "verification_status": "extracted",
+          "notes": "非欧盟且需学生签证者不可申请非全日制。"
         },
         "fees": [],
-        "source_id": "src_9941e3b6367e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+        "verification_status": "extracted",
+        "materials": [
+          "仅申请既往学习认定（RPL）时：随申请提交 RPL 封面表。"
+        ],
+        "material_source_id": "src_ukg3_u_dublin_city_university_7e4e03d9552d39",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",

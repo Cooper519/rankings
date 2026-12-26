@@ -7,7 +7,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Sasin Graduate Institute of Business Administration",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.sasin.edu/programs/flexible-mba/overview",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,13 +16,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_sass",
             "verification_status": "needs_review"
           }
         ],
@@ -46,21 +47,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "Sasin MBA 接受泰国高校或认可海外院校任一专业本科；毕业后至少一年全职工作经历，需 GMAT 或 GRE，未设最低分。",
+            "source_id": "src_27_ch_sass",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_sass",
+          "verification_status": "needs_review",
+          "notes": "现行条件，尚未明确对应 2027 秋季。非英语母语者交托福、雅思或 CU-TEP，不设最低分；在指定国家认可高校取得学位者可申请豁免。与商学院其他 MBA 班次分开。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ch_sass",
+        "verification_status": "needs_review",
+        "materials": [
+          "GMAT 或 GRE",
+          "英语成绩（获豁免除外）",
+          "成绩单",
+          "简历",
+          "一封推荐信",
+          "适用时提供公司赞助函",
+          "签署诚信守则"
+        ],
+        "material_source_id": "src_27_ch_sassa",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_engineering",
@@ -133,7 +147,7 @@
     "name": "MSc Science",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www2.acad.sc.chula.ac.th/science-course-detail.php?id=17&type=4",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,13 +156,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_catmsc",
             "verification_status": "needs_review"
           }
         ],
@@ -156,7 +171,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,21 +187,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "普通硕士申请人须取得受认可的学士学位或同等学历，并满足项目委员会的附加条件。本校本硕连读学生按相应课程规定申请。",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_rgradch",
+          "verification_status": "needs_review",
+          "notes": "理学院理学硕士（M.Sc.）学位各方向汇总，不是单独招生的通用科学硕士。院系教务页含数学等多个方向，注册处另列常规项目；具体开设方向及附加要求须按当届公告核对。校级门槛据 2023 年条例第 41、44、48 条及第 134 条所保留的 2018 年旧制第 31、35 条。按适用课程规定通过外语考试或满足校方公告条件；院系可另定更高标准。2027 秋专业资格、分数与申请日期待核。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
+        "source_id": "src_27_ch_catmsc",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "理学院理学硕士（M.Sc.）学位各方向汇总，不是单独招生的通用科学硕士。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_arts",
@@ -385,7 +402,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://law.chula-regist.com/program-20.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,13 +411,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_rlaw",
             "verification_status": "needs_review"
           }
         ],
@@ -408,7 +426,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,21 +442,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "普通硕士申请人须取得受认可的学士学位或同等学历，并满足项目委员会的附加条件。本校本硕连读学生按相应课程规定申请。",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_rgradch",
+          "verification_status": "needs_review",
+          "notes": "泰语法学硕士，法学院申请系统编号 20，与金融及税法、国际商法项目分列。校级门槛据 2023 年条例第 41、44、48 条及第 134 条所保留的 2018 年旧制第 31、35 条。按适用课程规定通过外语考试或满足校方公告条件；院系可另定更高标准。2027 秋专业资格、分数与申请日期待核。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ch_rlaw",
+        "verification_status": "needs_review",
+        "materials": [
+          "近六个月内拍摄的一寸证件照一张",
+          "申请费付款凭证",
+          "按项目清单分组上传证明材料（每组一个文件）"
+        ],
+        "material_source_id": "src_27_ch_rlin",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_medicine",
@@ -763,7 +790,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "Faculty of Architecture",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.chula.ac.th/programs/25430011100019/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,13 +799,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_tharchp",
             "verification_status": "needs_review"
           }
         ],
@@ -786,7 +814,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,21 +830,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "普通硕士申请人须取得受认可的学士学位或同等学历，并满足项目委员会的附加条件。本校本硕连读学生按相应课程规定申请。",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_rgradch",
+          "verification_status": "needs_review",
+          "notes": "仅指建筑学院的泰语建筑学硕士（M.Arch. in Architecture），不含国际建筑设计课程。校级门槛据 2023 年条例第 41、44、48 条及第 134 条所保留的 2018 年旧制第 31、35 条。按适用课程规定通过外语考试或满足校方公告条件；院系可另定更高标准。2027 秋专业资格、分数与申请日期待核。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
+        "source_id": "src_27_ch_tharchp",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_education",
@@ -826,7 +856,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Faculty of Education",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www2.edu.chula.ac.th/node/1779",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +865,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_thed1",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "71"
+              },
+              {
+                "name": "CU-TEP",
+                "min_score": "67"
+              }
+            ],
+            "source_id": "src_27_ch_faesmlsite",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,21 +909,78 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "教育硕士一般须具有获认可的学士学位或同等学历。ESML 国际方向须持泰国高等教育委员会名录内院校授予的学士学位，并在公布录取结果前交学位证和成绩单副本。",
+            "source_id": "src_27_ch_faesmlweekday",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_faesmlweekday",
+          "verification_status": "needs_review",
+          "notes": "分流条件、语言分数、材料和费用仅适用于 2027 年 7 月入学的教育系统管理领导力国际方向（ESML）：4934 工作日学术班、4935 周末专业班。该届第一轮为 2026-09-01 至 2026-11-30，第二轮为 2026-12-01 至 2027-02-28，第三轮为 2027-03-01 至 2027-04-30。三轮均为 7 月入学，不作为秋季申请截止日。英语任选 CU-TEP 67、雅思 5.5 或托福纸考 525 或网考 71，考试不超过两年且全程有效。申请费 1,000 泰铢；非泰籍学生每年另缴 2,000 泰铢保险。其他方向仅确认校级学士学位或同等学历门槛，具体条件和日期待核。"
         },
-        "fees": [],
-        "source_id": "src_72ed9b07a777",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "24500",
+            "currency": "THB",
+            "period": "semester",
+            "applicant_group": "ESML 泰籍",
+            "condition": "2027 年 7 月入学；4934 工作日学术班；含该班及适用身份的附加学费，不含保险。",
+            "source_id": "src_27_ch_faesmlweekday",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "85200",
+            "currency": "THB",
+            "period": "semester",
+            "applicant_group": "ESML 非泰籍",
+            "condition": "2027 年 7 月入学；4934 工作日学术班；含该班及适用身份的附加学费，不含保险。",
+            "source_id": "src_27_ch_faesmlweekday",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_3",
+            "type": "tuition",
+            "amount": "56000",
+            "currency": "THB",
+            "period": "semester",
+            "applicant_group": "ESML 泰籍",
+            "condition": "2027 年 7 月入学；4935 周末专业班；含该班及适用身份的附加学费，不含保险。",
+            "source_id": "src_27_ch_faesmlweekend",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_4",
+            "type": "tuition",
+            "amount": "116700",
+            "currency": "THB",
+            "period": "semester",
+            "applicant_group": "ESML 非泰籍",
+            "condition": "2027 年 7 月入学；4935 周末专业班；含该班及适用身份的附加学费，不含保险。",
+            "source_id": "src_27_ch_faesmlweekend",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ch_thed1",
+        "verification_status": "needs_review",
+        "materials": [
+          "仅 ESML 2027 年 7 月入学：申请表、泰国身份证或外籍申请人护照副本",
+          "认证的学位证和成绩单副本，外文成绩单附公证英文译本",
+          "雇主或大学教师推荐信（须注明日期）",
+          "简历和学习目的陈述",
+          "有效英语考试成绩",
+          "申请费付款凭证副本（连同申请材料按公告电邮提交）"
+        ],
+        "material_source_id": "src_27_ch_faesmlweekday",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "教育硕士总项。分流条件、语言分数、材料和费用仅适用于 2027 年 7 月入学的教育系统管理领导力国际方向（ESML）：4934 工作日学术班、4935 周末专业班。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_communication",
@@ -889,7 +990,7 @@
     "name": "MA Communication",
     "degree": "MA",
     "department": "Faculty of Communication Arts",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.commarts.chula.ac.th/th/mca-admission/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,13 +999,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_thcom1",
             "verification_status": "needs_review"
           }
         ],
@@ -912,7 +1014,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,21 +1030,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "普通硕士申请人须取得受认可的学士学位或同等学历，并满足项目委员会的附加条件。本校本硕连读学生按相应课程规定申请。",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_rgradch",
+          "verification_status": "needs_review",
+          "notes": "原 MA Communication 对应传播学院唯一的常规传播学硕士，正式名称为 Master of Arts (Communication Arts)，下设四个方向。校方往届招生公告仅用于确认硕士入口，不含战略传播管理国际项目。校级门槛据 2023 年条例第 41、44、48 条及第 134 条所保留的 2018 年旧制第 31、35 条。按适用课程规定通过外语考试或满足校方公告条件；院系可另定更高标准。2027 秋专业资格、分数与申请日期待核。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
+        "source_id": "src_27_ch_thcom1",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_psychology",
@@ -952,7 +1056,7 @@
     "name": "MA Psychology",
     "degree": "MA",
     "department": "Faculty of Psychology",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.psy.chula.ac.th/en/graduate/m-a-ph-d-in-psychology/program-structure/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,13 +1065,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_mpsy5",
             "verification_status": "needs_review"
           }
         ],
@@ -975,7 +1080,7 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,21 +1096,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "普通硕士申请人须取得受认可的学士学位或同等学历，并满足项目委员会的附加条件。本校本硕连读学生按相应课程规定申请。",
+            "source_id": "src_27_ch_rgradch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_rgradch",
+          "verification_status": "needs_review",
+          "notes": "心理学文学硕士夜间课程为泰语授课，学制两年，共 36 学分。校级门槛据 2023 年条例第 41、44、48 条及第 134 条所保留的 2018 年旧制第 31、35 条。按适用课程规定通过外语考试或满足校方公告条件；院系可另定更高标准。2027 秋专业资格、分数与申请日期待核。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
+        "source_id": "src_27_ch_mpsy5",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_social_work",
@@ -1141,7 +1248,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Faculty of Public Health",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.cphs.chula.ac.th/index.php/how-to-apply",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1257,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_archl12",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_ch_archl12",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,21 +1293,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "公共卫生学院将 MPH 列入本次硕士申请，学士或同等学历，不限专业；入围须面试。",
+            "source_id": "src_27_ch_archl12",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_archl12",
+          "verification_status": "needs_review",
+          "notes": "2027 年 8 月入学两轮截止仅公布为 2 月底和 3 月底。雅思 4.0 为通常门槛，低分补修和英语考试豁免另有条件；豁免者不符合学费奖学金资格。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ch_archl12",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表",
+          "一页个人陈述与研究兴趣",
+          "三张近期白底双英寸证件照",
+          "历次大学证书和成绩单",
+          "英语成绩或适用证明",
+          "护照或泰国身份证",
+          "缴费凭证"
+        ],
+        "material_source_id": "src_27_ch_archl12",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_music",
@@ -1267,7 +1393,7 @@
     "name": "MSc Food Science",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://foodtech.sc.chula.ac.th/en/masters-degree-program-international/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1402,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_ch3f",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_ch_ch3f",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,21 +1442,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "食品科学与技术国际项目（4651）：食品技术或相关理学本科；其他相关学位须获学术小组批准。符合条件的最后一学期学生也可申请。",
+            "source_id": "src_27_ch_ch3f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_ch3f",
+          "verification_status": "needs_review",
+          "notes": "只适用于国际项目，未注明 2027 年。第一学期网列 2 月 1 日至 4 月 1 日。非英语母语者须交语言证明，无雅思或托福时可交相当于托福纸笔 530 的 CU-TEP。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ch_ch3f",
+        "verification_status": "needs_review",
+        "materials": [
+          "800–1000 词概念提案（纳入录取评估）"
+        ],
+        "material_source_id": "src_27_ch_ch3f",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_biotechnology",
@@ -1330,7 +1473,7 @@
     "name": "MSc Biotechnology",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.sis.sc.chula.ac.th/grad/biotech/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +1482,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_ch3b",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "3.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "32"
+              }
+            ],
+            "source_id": "src_27_ch_ch3b",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,21 +1522,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "常规硕士论文制要求相关本科，最低 GPA 3.25；课程加论文制可凭相关本科学位申请，本科最后一学期也可申请，须在首次注册日前交学位证。",
+            "source_id": "src_27_ch_ch3b",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_ch3b",
+          "verification_status": "needs_review",
+          "notes": "现行项目要求，未注明 2027 秋季。常规通道也可用 CU-TEP 30；英语授课毕业生免交。成绩可在面试前补，须在公布最终结果时仍有效。特别通道另要求雅思 4.0、托福 iBT 45 或其他认可成绩。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
+        "source_id": "src_27_ch_ch3b",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_environmental_mgmt",
@@ -1456,7 +1611,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.chula.ac.th/en/",
+    "official_url": "https://www.cp.eng.chula.ac.th/academic/grad/cs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1620,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_72ed9b07a777",
+            "source_id": "src_27_ch_ch3cs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_72ed9b07a777",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_ch_ch3cs",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,21 +1656,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_72ed9b07a777",
+            "status": "required",
+            "description": "工程学院计算机科学理学硕士（4242）：接受计算机科学、计算机工程、软件工程、信息技术、数学、物理、统计等本科；其他工程背景须获项目委员会认可。在读最后一学期者须于首次注册日提供毕业证明。",
+            "source_id": "src_27_ch_ch3cs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_72ed9b07a777",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ch_ch3cs",
+          "verification_status": "needs_review",
+          "notes": "项目现行要求，未指定 2027 秋季。也可凭托福纸笔 450、CU-TEP 45 或校方豁免申请，英语分数以当届招生公告为准。"
         },
         "fees": [],
-        "source_id": "src_72ed9b07a777",
+        "source_id": "src_27_ch_ch3cs",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chulalongkorn_university_main_ee",

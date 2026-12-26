@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "College of Computing",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/computer-science-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,14 +29,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_f50e875c64e6",
+            "source_id": "src_27_us4_ga392",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +55,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "认可的计算机科学学士；其他专业也可申请，须按背景补修。入学时需具备系统、算法、自动机、数据库、网络、计算机体系结构及人机交互等本科基础。",
+            "source_id": "src_27_us4_ga392",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga392",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 仅据校内 MSCS：只招秋季，常规截止 2 月 1 日，未标年份。原包两个同名 ID 需复核，不适用于在线项目。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us4_ga392",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "推荐信",
+          "GRE 成绩"
+        ],
+        "material_source_id": "src_27_us4_ga392",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +150,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Woodruff School of Mechanical Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/mechanical-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +172,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,16 +198,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga486",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga486",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +223,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "School of Civil and Environmental Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/civil-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,8 +245,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,16 +271,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga382",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga382",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +296,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "School of Chemical and Biomolecular Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/chemical-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +318,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,16 +344,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga372",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga372",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +369,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "Wallace H. Coulter Department of Biomedical Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/biomedical-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +391,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,16 +417,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga360",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga360",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +442,7 @@
     "name": "MS Aerospace Engineering",
     "degree": "MS",
     "department": "School of Aerospace Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/aerospace-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,8 +464,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,16 +490,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga326",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga326",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +515,7 @@
     "name": "MS Materials Science",
     "degree": "MS",
     "department": "School of Materials Science and Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/materials-science-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,9 +537,18 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_27_us4_ga320"
           },
           "gre": {
             "status": "unknown",
@@ -492,11 +568,12 @@
             "source_id": "src_f50e875c64e6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga320",
+          "verification_status": "needs_review",
+          "notes": "可用经校方审核的英语授课学位证明语言能力。托福口语至少 3.5、其他各项 4；雅思写作至少 5.5、其他各项 6.5。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga320",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +588,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "School of Physics",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/physics-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +610,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,16 +636,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga511",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga511",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +661,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "School of Mathematics",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/mathematics-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +683,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,16 +709,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga482",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga482",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +734,7 @@
     "name": "MS Industrial Engineering",
     "degree": "MS",
     "department": "H. Milton Stewart School of Industrial and Systems Engineering",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/industrial-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +756,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,16 +782,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "研究生院要求入学前取得认可学士或同等学位；境外学位须等同美国学士并由当地有权授予学位的机构颁发。",
+            "source_id": "src_27_us4_ga318",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga454",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
+        "source_id": "src_27_us4_ga454",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +807,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "College of Computing",
-    "official_url": "https://www.gatech.edu/",
+    "official_url": "https://catalog.gatech.edu/programs/computer-science-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -722,14 +829,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f50e875c64e6",
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制，读听写各 4，口语 3.5）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "IELTS Academic（听说读各 6.5，写作 5.5）",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us4_ga320",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_f50e875c64e6",
+            "source_id": "src_27_us4_ga392",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -739,17 +855,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f50e875c64e6",
+            "status": "required",
+            "description": "认可的计算机科学学士；其他专业也可申请，须按背景补修。入学时需具备系统、算法、自动机、数据库、网络、计算机体系结构及人机交互等本科基础。",
+            "source_id": "src_27_us4_ga392",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f50e875c64e6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us4_ga392",
+          "verification_status": "needs_review",
+          "notes": "英语要求适用于所有国籍；获认可国家或经校方确认的英语授课学位、指定 USG 线下 ESL 课程等可替代考试。院系可提高标准。 仅据校内 MSCS：只招秋季，常规截止 2 月 1 日，未标年份。原包两个同名 ID 需复核，不适用于在线项目。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_f50e875c64e6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us4_ga392",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "推荐信",
+          "GRE 成绩"
+        ],
+        "material_source_id": "src_27_us4_ga392",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

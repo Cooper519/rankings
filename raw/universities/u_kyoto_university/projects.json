@@ -70,7 +70,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.ee.t.kyoto-u.ac.jp/ja/p09494/curriculum",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +83,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_ee_27fall_unknown"
           }
         ],
         "requirements": {
@@ -115,7 +116,8 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "校方存档中，原电气工学专攻和电子工学专攻分别设有硕士课程。2026 年两专攻合并为电气电子数字理工学专攻；仅定位旧电气工学硕士。历史资料仅用于确认原学位，2027 年秋季招生待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -133,7 +135,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.t.kyoto-u.ac.jp/en/divisions/departments/me",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,10 +148,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_mech_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -172,13 +175,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -205,22 +209,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyoto_university_main_civil_eng_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-12-22",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "土木与地球资源工程／城市管理联合招生 · Human Security Engineering 十月入学通道 · 国际学生网申及缴费，日本时间 09:00 开放、17:00 截止",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyoto_university_main_civil_eng_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-01-13",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "土木与地球资源工程／城市管理联合招生 · Human Security Engineering 十月入学通道 · 国际学生网申及缴费，日本时间 09:00 开放、17:00 截止",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyoto_university_main_civil_eng_27fall_document_deadline",
+            "event": "document_deadline",
+            "date": "2027-01-14",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "土木与地球资源工程／城市管理联合招生，院系材料日本时间 17:00 前送达",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -235,17 +262,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "限非日本籍，入学时须持留学在留资格。须在 2027 年 9 月底前满足学历资格之一，如完成境外 16 年学制或取得认可的学士学位。研究计划须经拟申请导师同意并签名或盖章。",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kyoeng",
+          "verification_status": "extracted",
+          "notes": "土木与地球资源工程／城市管理联合招生 · Human Security Engineering 十月入学通道。须选择 10 月入学。除网申及缴费外，院系补充文件须于 2027-01-14 17:00 前挂号寄达或当面提交。英语接受 TOEFL、TOEIC 或 IELTS，英语母语者可提交指定声明。"
         },
         "fees": [],
-        "source_id": "src_06405b632f6f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_kyoeng",
+        "verification_status": "extracted",
+        "materials": [
+          "近三个月正面照片",
+          "在留卡正反面或暂以护照资料页代替",
+          "入学考试费用缴付及学历资格证明",
+          "M1 材料清单",
+          "英文研究经历与学习计划（A4 不超过三页），附导师签章的 M2 封面",
+          "英语成绩或适用的 M3 声明"
+        ],
+        "material_source_id": "src_27_kyoeng",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -268,22 +306,34 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyoto_university_main_chemical_eng_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-12-22",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "化学科学与工程·化学工程方向 · 国际学生网申及缴费，日本时间 09:00 开放、17:00 截止",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyoto_university_main_chemical_eng_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-01-13",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "international",
+            "round": "化学科学与工程·化学工程方向 · 国际学生网申及缴费，日本时间 09:00 开放、17:00 截止",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +348,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "限非日本籍，入学时须持留学在留资格。须在 2027 年 9 月底前满足学历资格之一，如完成境外 16 年学制或取得认可的学士学位。",
+            "source_id": "src_27_kyoeng",
+            "verification_status": "extracted"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kyoeng",
+          "verification_status": "extracted",
+          "notes": "化学科学与工程·化学工程方向。须选择 10 月入学，按笔试、口试成绩选拔。英语仅接受考试日前两年内的 TOEFL iBT，不接受家庭版、MyBest 或 ITP。"
         },
         "fees": [],
-        "source_id": "src_06405b632f6f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_kyoeng",
+        "verification_status": "extracted",
+        "materials": [
+          "近三个月正面照片",
+          "在留卡正反面或暂以护照资料页代替",
+          "入学考试费用缴付及学历资格证明",
+          "TOEFL iBT 官方成绩单"
+        ],
+        "material_source_id": "src_27_kyoeng",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -322,7 +381,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.t.kyoto-u.ac.jp/en/divisions/departments/ms",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,10 +394,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_materials_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -361,13 +421,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -385,7 +446,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.sci.kyoto-u.ac.jp/en/divisions/phys-astr",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,10 +459,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_physics_27fall_unknown"
           }
         ],
         "requirements": {
@@ -424,13 +486,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -448,7 +511,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.sci.kyoto-u.ac.jp/en/divisions/chem",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,10 +524,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_chemistry_27fall_unknown"
           }
         ],
         "requirements": {
@@ -487,13 +551,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -511,7 +576,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.sci.kyoto-u.ac.jp/en/divisions/biol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -524,10 +589,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_biology_27fall_unknown"
           }
         ],
         "requirements": {
@@ -550,13 +616,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -574,7 +641,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.sci.kyoto-u.ac.jp/en/divisions/math",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,10 +654,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_mathematics_27fall_unknown"
           }
         ],
         "requirements": {
@@ -613,13 +681,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -637,7 +706,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Graduate School of Medicine",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.med.kyoto-u.ac.jp/wp/wp-content/uploads/2026/08/01_kyoto_2608tsecchi_kihon.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +719,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_medicine_27fall_unknown"
           }
         ],
         "requirements": {
@@ -681,8 +751,9 @@
             "source_id": "src_06405b632f6f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_kyoto_university_wdjkt0",
+          "verification_status": "needs_review",
+          "notes": "原医学研究科医科学专攻独立硕士自 2027 年 4 月起废止，改为五年一贯制博士。2027 秋不可按独立硕士申请。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -700,7 +771,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Graduate School of Pharmaceutical Sciences",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.pharm.kyoto-u.ac.jp/outline/principles/graduate-policies/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +784,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_pharmacy_27fall_unknown"
           }
         ],
         "requirements": {
@@ -739,13 +811,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "外国留学生特别选拔：先联系目标研究领域负责人确认接收可能，在京都大学药学部或药学研究科合作讲座教师所在单位以研究生身份研修至少 6 个月。境外大学毕业生须先通过 AAO 申请。",
+            "source_id": "src_direct27_kyoto_university_kcwdpkt0_94",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_kyoto_university_kcwdpkt0_94",
+          "verification_status": "needs_review",
+          "notes": "药科学专攻授予修士（薬科学）。外国留学生特别选拔暂定 2027 年 10 月入学：2026 年 12 月底前办研究生手续，2027 年 4 月起研修 6 个月，6 月申请正式硕士、8 月考试；未列具体截止日。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -826,7 +899,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Graduate School of Law",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://law.kyoto-u.ac.jp/graduate/nyushi/shushi/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,10 +912,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_law_27fall_unknown"
           }
         ],
         "requirements": {
@@ -865,13 +939,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "外国人特别选拔通过笔试考查法学、政治学专业知识及外文文献阅读能力，并结合口试等评估研究潜质。",
+            "source_id": "src_award27_kyoto_university_whb70",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_award27_kyoto_university_whb70",
+          "verification_status": "needs_review",
+          "notes": "仅对应京都大学法学研究科法政理论专攻的研究者培养硕士，不是职业法曹培养课程。2027 年秋季是否开放及具体资格待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -889,7 +964,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Graduate School of Economics",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/graduate-schools2",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -902,10 +977,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_economics_27fall_unknown"
           }
         ],
         "requirements": {
@@ -928,13 +1004,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -952,7 +1029,7 @@
     "name": "MSc Education",
     "degree": "MSc",
     "department": "Graduate School of Education",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/graduate-schools2",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,10 +1042,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_education_27fall_unknown"
           }
         ],
         "requirements": {
@@ -991,13 +1069,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -1015,7 +1094,7 @@
     "name": "MA Letters",
     "degree": "MA",
     "department": "Graduate School of Letters",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/graduate-schools2",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,10 +1107,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_letters_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1054,13 +1134,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",
@@ -1078,7 +1159,7 @@
     "name": "MSc Agriculture",
     "degree": "MSc",
     "department": "Graduate School of Agriculture",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/graduate-schools2",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,22 +1168,34 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kyoto_university_main_agriculture_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-01-19",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "农学英语特别课程国际生（须有学术交流记录及导师预接收）",
+            "round": "2027 年 10 月入学 · 挂号信或国际快递须在申请期内送达",
+            "source_id": "src_faculty27_kyoto_university_fwfc52_55",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kyoto_university_main_agriculture_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-02-02",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "农学英语特别课程国际生（须有学术交流记录及导师预接收）",
+            "round": "2027 年 10 月入学 · 挂号信或国际快递须在申请期内送达",
+            "source_id": "src_faculty27_kyoto_university_fwfc52_55",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "source_id": "src_faculty27_kyoto_university_fwfc52_55",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -1117,17 +1210,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "截至 2027 年 9 月 30 日，须在日本境外完成 16 年学校教育；或在境外完成 15 年学校教育且获认定以优异成绩取得规定学分；或年满 22 岁并获认定具备大学毕业同等以上学力。后两类须于 1 月 7 日前联系教务办理预审。",
+            "source_id": "src_faculty27_kyoto_university_fwfc52_55",
+            "verification_status": "extracted"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_faculty27_kyoto_university_fwfc52_55",
+          "verification_status": "extracted",
+          "notes": "仅适用于 2027 年 10 月农学英语特别课程。须无日本国籍及日本永住权，与研究科教师有交流记录，获原校正式推荐，经 AAO 面谈取得导师预接收，并预计入学时取得留学在留资格；特殊在留情形须在 1 月 7 日前告知。导师须预交交流记录和接收函。入学后保留工作者应走在职特别选拔。英语考试须在近 24 个月内参加。可用考试：TOEFL iBT、IELTS Academic。英语母语或大学以英语授课者可在 1 月 7 日前申请豁免，后者须附授课语言证明。"
         },
         "fees": [],
-        "source_id": "src_06405b632f6f",
-        "verification_status": "needs_review"
+        "source_id": "src_faculty27_kyoto_university_fwfc52_55",
+        "verification_status": "extracted",
+        "material_source_id": "src_faculty27_kyoto_university_fwfc52_55",
+        "material_verification_status": "extracted",
+        "materials": [
+          "申请表（本人手签，附近三个月照片）、履历表",
+          "考试费缴费证明打印件",
+          "毕业或预计毕业证明原件、学位证复印件（在读者毕业后补交）、成绩单原件",
+          "毕业论文或实验、实习、研讨课英文摘要及研究计划，各约 200–300 词",
+          "院长或同等职位者、学术导师各一封亲签推荐信原件；在职者另交单位负责人或上级推荐信",
+          "英语成绩：截止前官方送分，随材料提交带照片的 TOEFL iBT 成绩打印件或 IELTS Academic 成绩单复印件；获准豁免者除外",
+          "护照复印件；非英文材料附经认证的英文译本"
+        ]
       }
     ],
     "status": "active",
@@ -1204,7 +1309,7 @@
     "name": "MSc Energy Science",
     "degree": "MSc",
     "department": "Graduate School of Energy Science",
-    "official_url": "https://www.kyoto-u.ac.jp/en/",
+    "official_url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/graduate-schools2",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,10 +1322,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_06405b632f6f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kyoto_university_main_energy_sci_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1243,13 +1349,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_06405b632f6f",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_kyoto_university_wekyoto2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_06405b632f6f",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_kyoto_university_wekyoto2",
+          "verification_status": "needs_review",
+          "notes": "以上为《京都大学通则》第 37 条第 1 款所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_06405b632f6f",

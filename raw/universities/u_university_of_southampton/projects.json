@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/computer-science-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_computer-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_computer-science",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_computer-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +63,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You’ll need a 2:1 degree in: computer science computer engineering software engineering media technology e-business information technology You must also have a 2:1 in the following: 2 programming modules (including object-orientated programming) 1 advanced mathematics module 1 data structures and/or algorithms module",
+            "source_id": "src_27_uk_southampton_computer-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_computer-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14300",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_computer-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_computer-science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_computer-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_computer-science",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +118,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/data-science-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +127,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_data-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_data-science",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_data-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +174,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You’ll need a 2:1 degree in computer science or a closely related subject: computer science computer engineering software engineering mathematics/statistics physics You must also have a 2:1 in the following: 1 programming module (e.g. MATLAB, Python, Java, C, C++, C#,object-oriented or advanced programming language) 1 advanced maths module, ideally statistics and probability",
+            "source_id": "src_27_uk_southampton_data-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_data-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_data-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_data-science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_data-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_data-science",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +355,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil, Maritime and Environmental Engineering",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +364,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_civil-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_civil-engineering",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_civil-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +411,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You’ll need a UK 2:1 honours degree in civil engineering or a related discipline.",
+            "source_id": "src_27_uk_southampton_civil-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_civil-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14500",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_civil-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36200",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_civil-engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_civil-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_civil-engineering",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +718,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/chemistry-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,21 +727,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_chemistry",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_chemistry",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +774,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You’ll need a 2:2 degree in chemistry, or a 2:2 degree with at least 30% chemistry content, excluding lab-based modules, and an average of a 2:2 across your chemistry modules.",
+            "source_id": "src_27_uk_southampton_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_chemistry",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "36600",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_chemistry",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_chemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_chemistry",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +955,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/statistics-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +964,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_statistics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_statistics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +1011,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2.1 degree which has a high maths content and you must have high grades in mathematical and statistics modules.",
+            "source_id": "src_27_uk_southampton_statistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_statistics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "17000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "30100",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_statistics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_statistics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1066,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/psychology-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1075,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "unknown",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_psychology",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_psychology",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1111,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2:1 degree in either: psychology a related discipline, if you can demonstrate that it includes quantitative research skills",
+            "source_id": "src_27_uk_southampton_psychology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_psychology",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14500",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_psychology",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_psychology",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_psychology",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_psychology",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1166,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/economics-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1175,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_economics",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_economics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,17 +1222,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2:1 degree in Economics which contains quantitative modules or other quantitative subjects such as: statistics mathematics physics GMAT/GRE are not required, however, strong GRE quantitative (162+) or overall GMAT or GMAT Focus (at least 80th percentile, this means your score is higher than 80% of test takers) scores will add weight to an application. We do not accept Finance or Management degrees for this programme.",
+            "source_id": "src_27_uk_southampton_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_economics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34100",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_economics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_economics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1277,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Southampton Business School",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/master-of-business-administration-masters-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,21 +1286,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-18",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午，额满可能提前关闭",
+            "source_id": "src_ukmore_southampton_mba",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-04",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午，额满可能提前关闭",
+            "source_id": "src_ukmore_southampton_mba",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_southampton_mba",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,17 +1333,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "a 2:2 degree 3 years' professional experience of supervising or managing people Some analytical experience will strengthen your application. We will invite all suitable applicants for an interview.",
+            "source_id": "src_ukmore_southampton_mba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_southampton_mba",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS score requirements overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0"
         },
         "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_southampton_mba",
+        "verification_status": "needs_review",
+        "material_source_id": "src_ukmore_southampton_mba",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "个人陈述（专业知识、选读动机及职业规划）",
+          "两封推荐信，可为学术或职业推荐",
+          "本科学历证明",
+          "英语非母语者请附 IELTS 英语成绩证明"
+        ]
       }
     ],
     "status": "active",
@@ -1015,7 +1366,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Southampton Business School",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/finance-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1375,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_finance",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_finance",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1422,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You’ll need a 2:2 degree in a subject which includes quantitative study such as: finance sciences maths engineering computer science economics quantitative business or management",
+            "source_id": "src_27_uk_southampton_finance",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_finance",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "21000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_finance",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "38100",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_finance",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_finance",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1477,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Southampton Business School",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/management-masters-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1486,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_management",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_management",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1533,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You’ll need a 2:2 degree at undergraduate level but this programme isn't recommended for anyone with an existing Business or Management degree. We do not accept pure vocational subjects that focus on learning a particular form of art, craft or vocation. These include degrees in art and design, graphic design, animation, photography, radio and TV directing, theatre, film and TV.",
+            "source_id": "src_27_uk_southampton_management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18700",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_management",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "37000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_management",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_management",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1714,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Southampton Law School",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/laws-masters-llm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +1723,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午，额满可能提前关闭",
+            "source_id": "src_ukmore_southampton_lawg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午，额满可能提前关闭",
+            "source_id": "src_ukmore_southampton_lawg",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_ukmore_southampton_lawg",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,17 +1770,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2:1 in a Bachelor of Laws (LLB) or a related non-law discipline. We will also consider applications from candidates with significant relevant work experience on a case-by-case basis.",
+            "source_id": "src_ukmore_southampton_lawg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_southampton_lawg",
+          "verification_status": "needs_review",
+          "notes": "官网名称 Laws LLM，无须推荐信。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS score requirements overall score 7.0 reading 6.5 writing 6.5 speaking 6.5 listening 6.5"
         },
         "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_southampton_lawg",
+        "verification_status": "needs_review",
+        "material_source_id": "src_ukmore_southampton_lawg",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "个人陈述（专业知识、选读动机及毕业规划）",
+          "第一学位证明",
+          "英语非母语者请附 IELTS 成绩"
+        ]
       }
     ],
     "status": "active",
@@ -1456,7 +1928,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/history-masters-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1937,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_history",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_history",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_history",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +1984,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2:2 degree in an arts, humanities or social sciences subject.",
+            "source_id": "src_27_uk_southampton_history",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_history",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_history",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "28000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_history",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_history",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_history",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2039,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/philosophy-masters-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,21 +2048,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_philosophy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_philosophy",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_philosophy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1558,17 +2095,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2:2 degree in an arts, humanities or social sciences subject.",
+            "source_id": "src_27_uk_southampton_philosophy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_philosophy",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_philosophy",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "28800",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_philosophy",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_philosophy",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_philosophy",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1771,7 +2339,7 @@
     "name": "MA Film Studies",
     "degree": "MA",
     "department": "Film Studies",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/film-studies-masters-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,21 +2348,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_film-studies",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_film-studies",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_film-studies",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,17 +2395,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "You'll need a 2:2 degree in an arts, humanities or social sciences subject.",
+            "source_id": "src_27_uk_southampton_film-studies",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_film-studies",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.0 writing 6.0 speaking 6.0 listening 6.0 满额可能提前关闭。 项目明确不要求推荐信。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_film-studies",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "32000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_film-studies",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_film-studies",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_film-studies",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1897,7 +2513,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Faculty of Medicine",
-    "official_url": "https://www.southampton.ac.uk/",
+    "official_url": "https://www.southampton.ac.uk/courses/public-health-masters-mph",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1906,21 +2522,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a19ad6e41a4d",
+            "applicant_group": "UK",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_public-health",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-18",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": "英国时间中午 12:00",
+            "source_id": "src_27_uk_southampton_public-health",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a19ad6e41a4d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_southampton_public-health",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1936,17 +2569,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a19ad6e41a4d",
+            "status": "required",
+            "description": "2:2 degree",
+            "source_id": "src_27_uk_southampton_public-health",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a19ad6e41a4d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_southampton_public-health",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：overall score 6.5 reading 6.5 writing 6.5 speaking 6.5 listening 6.5 满额可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a19ad6e41a4d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18000",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_public-health",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34700",
+            "currency": "GBP",
+            "period": "year",
+            "applicant_group": "EU and international",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_southampton_public-health",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_southampton_public-health",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述，说明选课原因",
+          "首个学位证明",
+          "非英语母语者：英语能力证明（项目列 IELTS）"
+        ],
+        "material_source_id": "src_27_uk_southampton_public-health",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

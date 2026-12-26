@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_sungkyunkwan",
+  "captured_at": "2026-12-26T12:52:12+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_sungkyunkwan_main_business",
+    "u_sungkyunkwan_main_medicine",
+    "u_sungkyunkwan_main_biology",
+    "u_sungkyunkwan_main_chemical",
+    "u_sungkyunkwan_main_finance",
+    "u_sungkyunkwan_main_management",
+    "u_sungkyunkwan_main_math",
+    "u_sungkyunkwan_main_mech_eng",
+    "u_sungkyunkwan_main_physics"
+  ],
+  "issues": [
+    "别名记录经规范院校映射、官网、项目原名、学位及院系核对，与对应项目共用招生依据。",
+    "仅适用于列明的招生途径；原项目名称及学位标签保留，实际方向和授予学位以官方简章为准。",
+    "医学科由 2026 年度一般大学院医学科手册定位，限生物医学科学方向。未套用教学要求或其他入学季安排。",
+    "韩国政府 Study in Korea 中独立硕士栏目仅用于定位已登记的项目；不以往届招生时间、语言成绩或登记日期代替 2027 年秋季要求。"
+  ],
+  "pages": [
+    {
+      "url": "https://gsb.skku.edu/Full-time_MBA/Admissions",
+      "requested_url": "https://gsb.skku.edu/Full-time_MBA/Admissions",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T05:18:46+00:00",
+      "source_id": "src_27_skkmba_alias",
+      "content_hash": "sha256:7da170933a86a186c46a57573a9540fa3c06d5ce58c7603589fc119dec5493a6",
+      "class": "official_admission",
+      "raw_file": "27fall/src_27_skkmba_alias.html.gz",
+      "locator": "院系官网招生说明：成均馆大学 SKK GSB 全日制 MBA 2027 年 8 月入学申请说明",
+      "content_type": "text/html",
+      "markers": {
+        "program": [
+          "SKK GSB Full-Time MBA Admissions Office",
+          "Program Start August, 2027"
+        ],
+        "timelines": [
+          "2027 Incoming Class",
+          "Round 1 Oct 1 – Nov 6",
+          "Round 2 Jan 4 – Feb 26",
+          "Round 3 Feb 27 – Apr 9"
+        ],
+        "academic": [
+          "Undergraduate degree or equivalent"
+        ],
+        "language": [
+          "Native English speakers or graduates of English-taught programs"
+        ],
+        "materials": [
+          "CHSI Online Verification Report",
+          "Academic Transcripts (English)",
+          "GMAT / GRE Score"
+        ]
+      },
+      "project_ids": [
+        "u_sungkyunkwan_main_business"
+      ]
+    },
+    {
+      "url": "https://www.skkumed.ac.kr/pdf/2026/2026%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%BC%EB%B0%98%EB%8C%80%ED%95%99%EC%9B%90%20%EC%9D%98%ED%95%99%EA%B3%BC%20%ED%95%99%EC%82%AC%EC%95%88%EB%82%B4%28%EC%9D%98%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99%29.pdf",
+      "requested_url": "https://www.skkumed.ac.kr/pdf/2026/2026%ED%95%99%EB%85%84%EB%8F%84%20%EC%9D%BC%EB%B0%98%EB%8C%80%ED%95%99%EC%9B%90%20%EC%9D%98%ED%95%99%EA%B3%BC%20%ED%95%99%EC%82%AC%EC%95%88%EB%82%B4%28%EC%9D%98%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99%29.pdf",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T10:24:25+00:00",
+      "source_id": "src_routes27_sungkyunkwan_wskbio22",
+      "content_hash": "sha256:713f5ead445f307be274b71fcd0d7ff67877bf559657503112dc4bada9ccb796",
+      "content_type": "application/pdf",
+      "project_ids": [
+        "u_sungkyunkwan_main_medicine"
+      ],
+      "markers": {
+        "programs": [
+          "2026학년도 일반대학원 의학과 학사안내 - 의생명과학계열 biomedical science",
+          "graduate school of medicine, skku"
+        ],
+        "degree": [
+          "학위과정 석사 박사 석박사통합",
+          "석사과정은 세부전공을 운영하지 않음"
+        ]
+      },
+      "raw_file": "27fall/src_routes27_sungkyunkwan_wskbio22.pdf.gz",
+      "class": "official_program",
+      "locator": "成均馆大学医学院 2026 年度一般大学院医学科手册（生物医学科学方向），第 3、10 页：MSc Medicine"
+    },
+    {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026851357",
+      "content_hash": "sha256:6d0deb664ff6218767253e36921b45ffd8f5b4dba77d0d2d285a4f333928028a",
+      "retrieved_at": "2026-12-26T10:37:37+00:00",
+      "source_id": "src_map27_re_rtlawkr0",
+      "requested_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026851357",
+      "content_type": "text/html;charset=UTF-8",
+      "markers": {
+        "programme": [
+          "고등교육법 [시행 2026. 12. 16.]",
+          "제33조(입학자격)",
+          "③ 대학원의 석사학위과정",
+          "학사학위를 가지고 있는 사람이나 법령에 따라 이와 같은 수준 이상의 학력이 있다고 인정된 사람으로 한다."
+        ]
+      },
+      "project_ids": [
+        "u_sungkyunkwan_main_medicine",
+        "u_sungkyunkwan_main_biology",
+        "u_sungkyunkwan_main_chemical",
+        "u_sungkyunkwan_main_finance",
+        "u_sungkyunkwan_main_management",
+        "u_sungkyunkwan_main_math",
+        "u_sungkyunkwan_main_mech_eng",
+        "u_sungkyunkwan_main_physics"
+      ],
+      "raw_file": "27fall/src_map27_re_rtlawkr0.html.gz",
+      "title": "국가법령정보센터 | 조문정보"
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/ch/plan/schoolType.do?tab=graduate-school",
+      "content_hash": "sha256:e75967b9590f42f84ac920923040b8243c7ab2a7447900134ac74c33b84ee7c0",
+      "retrieved_at": "2026-12-26T10:37:37+00:00",
+      "source_id": "src_map27_re_rtkhg1",
+      "requested_url": "https://www.studyinkorea.go.kr/ch/plan/schoolType.do?tab=graduate-school",
+      "content_type": "text/html;charset=UTF-8",
+      "markers": {
+        "programme": [
+          "admission requirements master’s program : applicants must hold a bachelor’s degree or equivalent qualifications recognized by law."
+        ]
+      },
+      "project_ids": [
+        "u_sungkyunkwan_main_medicine"
+      ],
+      "raw_file": "27fall/src_map27_re_rtkhg1.html.gz",
+      "title": "Study in Korea | Run by Korean Government"
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/ko/search/universityInfo.do?tab=univ-basic-info&univCd=100241",
+      "requested_url": "https://www.studyinkorea.go.kr/ko/search/universityInfo.do?tab=univ-basic-info&univCd=100241",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T12:50:51+00:00",
+      "source_id": "src_catalog27_sungkyunkwan_igstsk_59",
+      "content_hash": "sha256:5f105037eff4e5a3888100255041ab2a4caa46f944b6ffa78eed91c74c8e4999",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_sungkyunkwan_main_biology",
+        "u_sungkyunkwan_main_chemical",
+        "u_sungkyunkwan_main_finance",
+        "u_sungkyunkwan_main_management",
+        "u_sungkyunkwan_main_math",
+        "u_sungkyunkwan_main_mech_eng",
+        "u_sungkyunkwan_main_physics"
+      ],
+      "markers": {
+        "programs": [
+          "sungkyunkwan university (skku) year of foundation",
+          "자연과학대학 natural sciences 생명과학과",
+          "공과대학 engineering 화학공학과",
+          "경영대학 humanities and society 경영학과",
+          "자연과학대학 natural sciences 수학과",
+          "공과대학 engineering 기계공학과",
+          "자연과학대학 natural sciences 물리학과"
+        ],
+        "degree": [
+          "master’s degree admission information"
+        ],
+        "catalog": [
+          "last modified date : 2024-09-03"
+        ]
+      },
+      "raw_file": "27fall/src_catalog27_sungkyunkwan_igstsk_59.html.gz",
+      "class": "official_program",
+      "locator": "成均馆大学在韩国政府 Study in Korea 硕士招生目录的登记（2024-09-03），不含本科、博士及硕博连读栏目：MSc Biology；MSc Chemical Engineering；MSc Finance；MSc Management；MSc Mathematics；MSc Mechanical Engineering；MSc Physics"
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/attach/download.do?atchFileId=FILE_000000000477836&fileSn=1",
+      "requested_url": "https://www.studyinkorea.go.kr/attach/download.do?atchFileId=FILE_000000000477836&fileSn=1",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T12:52:12+00:00",
+      "source_id": "src_catalog27_sungkyunkwan_gigstsk_59_72",
+      "content_hash": "sha256:6346f6b6cc347f822b99975ce4983fe4e06affcb76d7260b8ebe574239df6b15",
+      "content_type": "application/pdf",
+      "project_ids": [
+        "u_sungkyunkwan_main_biology",
+        "u_sungkyunkwan_main_chemical",
+        "u_sungkyunkwan_main_finance",
+        "u_sungkyunkwan_main_management",
+        "u_sungkyunkwan_main_math",
+        "u_sungkyunkwan_main_mech_eng",
+        "u_sungkyunkwan_main_physics"
+      ],
+      "markers": {
+        "programs": [
+          "biological sciences ○ ○ ○ x x x x",
+          "chemical engineering ○ ○ ○ x x x x",
+          "business administration ○ ○ ○ x x x ○",
+          "choose one among mis & operations & scm / marketing / management / finance / accounting",
+          "only full-time students can apply",
+          "mathematics (mathematics) ○ ○ ○ x x x x",
+          "mechanical engineering ○ ○ ○ x x x x",
+          "physics ○ ○ ○ x x x x"
+        ],
+        "degree": [
+          "course(first year) course(transfer) evaluation & language efficiency master phd ms /phd"
+        ],
+        "cycle": [
+          "2026 fall 1st round application guide"
+        ]
+      },
+      "raw_file": "27fall/src_catalog27_sungkyunkwan_gigstsk_59_72.pdf.gz",
+      "class": "official_program",
+      "locator": "成均馆大学 2026 年秋第一轮外国人招生简章：各系新生硕士列及经营学细分方向，仅佐证学位类别：MSc Biology；MSc Chemical Engineering；MSc Finance；MSc Management；MSc Mathematics；MSc Mechanical Engineering；MSc Physics"
+    }
+  ],
+  "previous_cycle_for_listed_projects": {
+    "cycle_id": "27fall",
+    "academic_year": 2027,
+    "entry_term": "fall",
+    "status": "current",
+    "timelines": [
+      {
+        "event": "application_deadline",
+        "date_type": "unknown",
+        "date": null,
+        "date_end": null,
+        "applicant_group": null,
+        "round": null,
+        "source_id": "src_d75fab2d4de3",
+        "verification_status": "needs_review"
+      }
+    ],
+    "requirements": {
+      "language": {
+        "status": "required",
+        "tests": [],
+        "source_id": "src_d75fab2d4de3",
+        "verification_status": "needs_review"
+      },
+      "gre": {
+        "status": "unknown",
+        "min_score": null,
+        "source_id": "src_d75fab2d4de3",
+        "verification_status": "needs_review"
+      },
+      "gmat": {
+        "status": "unknown",
+        "min_score": null,
+        "source_id": "src_d75fab2d4de3",
+        "verification_status": "needs_review"
+      },
+      "academic": {
+        "status": "unknown",
+        "description": null,
+        "source_id": "src_d75fab2d4de3",
+        "verification_status": "needs_review"
+      },
+      "source_id": "src_d75fab2d4de3",
+      "verification_status": "needs_review"
+    },
+    "fees": [],
+    "source_id": "src_d75fab2d4de3",
+    "verification_status": "needs_review"
+  },
+  "canonical_project_by_id": {
+    "u_sungkyunkwan_main_business": "u_sungkyunkwan_university_main_business",
+    "u_sungkyunkwan_main_medicine": "u_sungkyunkwan_university_main_medicine",
+    "u_sungkyunkwan_main_biology": "u_sungkyunkwan_university_main_biology",
+    "u_sungkyunkwan_main_chemical": "u_sungkyunkwan_university_main_chemical_eng",
+    "u_sungkyunkwan_main_finance": "u_sungkyunkwan_university_main_finance",
+    "u_sungkyunkwan_main_management": "u_sungkyunkwan_university_main_management",
+    "u_sungkyunkwan_main_math": "u_sungkyunkwan_university_main_mathematics",
+    "u_sungkyunkwan_main_mech_eng": "u_sungkyunkwan_university_main_mech_eng",
+    "u_sungkyunkwan_main_physics": "u_sungkyunkwan_university_main_physics"
+  }
+}

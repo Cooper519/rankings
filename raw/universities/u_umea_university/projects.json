@@ -98,7 +98,7 @@
     "degree": null,
     "subject": null,
     "study_mode": null,
-    "official_url": "https://www.umu.se/utbildning/program/masterprogrammet-i-avancerad-produktdesign",
+    "official_url": "https://www.umu.se/en/education/programmes/masters-programme-in-advanced-product-design/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -107,9 +107,20 @@
         "status": "current",
         "timelines": [],
         "requirements": {
+          "source_id": "src_n27_17_umn2",
+          "verification_status": "needs_review",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。英语相当于瑞典高中 English B/6。",
+          "academic": {
+            "status": "required",
+            "description": "本科学位或同等学历至少 180 ECTS，其中设计领域至少 60 ECTS，并须提交作品集；不强制工业设计专业。",
+            "source_id": "src_n27_17_umn2",
+            "verification_status": "needs_review"
+          },
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [],
+            "source_id": "src_n27_17_umn2",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -118,21 +129,21 @@
           "gmat": {
             "status": "unknown",
             "min_score": null
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null
-          },
-          "notes": "",
-          "source_id": "src_fcb5947e41b8",
-          "verification_status": "needs_review"
+          }
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_n27_17_umn2",
+        "verification_status": "needs_review",
+        "materials": [
+          "设计作品集"
+        ],
+        "material_source_id": "src_n27_17_umn2",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "现行要求，官网未单列 2027 秋；须复核。英语相当于瑞典高中 English B/6。"
   },
   {
     "project_id": "u_umea_university_main_design_projects",
@@ -185,10 +196,10 @@
     "campus_id": "main",
     "normalized_program_code": "master_s_programme_in_interaction_design_120_credits",
     "name": "Master's Programme in Interaction Design 120 credits",
-    "degree": "MastersProgrammein",
-    "subject": null,
+    "degree": "MFA",
+    "subject": "Interaction Design",
     "study_mode": null,
-    "official_url": "https://www.umu.se/en/education/programmes/masters-programme-in-interaction-design",
+    "official_url": "https://www.umu.se/en/education/programmes/masters-programme-in-interaction-design/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -197,43 +208,43 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际申请第一轮",
+            "source_id": "src_27_n17_sedates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "application_deadline",
             "event": "application_deadline",
             "date_type": "exact",
             "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_62482945a1e3",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-10-16",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_62482945a1e3",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_exact_2026_10_16"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "range",
-            "date": "2026-10-16",
-            "date_end": "2027-01-15",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_62482945a1e3",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_range_2026_10_16"
+            "applicant_group": "international",
+            "round": "国际申请第一轮",
+            "source_id": "src_27_n17_sedates",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n17_selang",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -245,24 +256,15 @@
           },
           "academic": {
             "status": "required",
-            "description": "ary For staff Svensk webbplats Search Menu Svensk webbplats EducationProgrammes and courses Search programmes and coursesMaster's programmesBachelor's programmesExchange studies Doctoral studiesLearn Swedish Study essentials Application and admission Student life Umu."
+            "description": "受认可大学的学士学位或同等学历（至少 180 ECTS），其中设计类课程至少 60 ECTS。须提交作品集；工业设计专业背景有利，但并非硬性要求。",
+            "source_id": "src_27_n17_um4",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_62482945a1e3",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。英语须达到瑞典 English B/6 或同等水平。国际申请第一轮日期由原项目申请区间与瑞典申请平台交叉核对；费用为旧项目页记录。",
+          "source_id": "src_27_n17_um4",
           "verification_status": "needs_review"
         },
         "fees": [
-          {
-            "fee_id": "tuition_160650_sek",
-            "type": "tuition",
-            "amount": "160650",
-            "currency": "SEK",
-            "period": "total",
-            "applicant_group": "international",
-            "condition": "ies at Umeå University. Application fee: SEK 900 Tuition fee, first instalment: SEK 160,650 Total fee: SEK 642,600 Details about tuition, fees and funding Application Appl",
-            "source_id": "src_62482945a1e3",
-            "verification_status": "extracted"
-          },
           {
             "fee_id": "tuition_642600_sek",
             "type": "tuition",
@@ -270,16 +272,28 @@
             "currency": "SEK",
             "period": "total",
             "applicant_group": "international",
-            "condition": "Application fee: SEK 900 Tuition fee, first instalment: SEK 160,650 Total fee: SEK 642,600 Details about tuition, fees and funding Application Application is made in two",
+            "condition": "仅适用于须缴学费的申请人。旧项目页所列全程费用，首期 160,650 SEK 已包含在内；须复核当季金额。",
             "source_id": "src_62482945a1e3",
-            "verification_status": "extracted"
+            "verification_status": "needs_review"
           }
-        ]
+        ],
+        "source_id": "src_27_n17_um4",
+        "verification_status": "needs_review",
+        "materials": [
+          "设计作品集（按项目专门要求提交）",
+          "英语能力证明",
+          "本科最后一年在读者须提交可在开学前取得学位的校方正式证明"
+        ],
+        "material_source_id": "src_27_n17_um4",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15; fee:SEK160650/total(international)"
+    "verification_status": "needs_review",
+    "notes": "现行要求，官网未单列 2027 秋；须复核。英语须达到瑞典 English B/6 或同等水平。国际申请第一轮日期由原项目申请区间与瑞典申请平台交叉核对；费用为旧项目页记录。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_umea_university_main_processing_of_personal_data_catalog_listing",
@@ -332,10 +346,10 @@
     "campus_id": "main",
     "normalized_program_code": "master_s_programme_in_transportation_design",
     "name": "Master's Programme in Transportation Design",
-    "degree": "MastersProgrammein",
-    "subject": null,
+    "degree": "MFA",
+    "subject": "Transportation Design",
     "study_mode": null,
-    "official_url": "https://www.umu.se/en/education/programmes/masters-programme-in-transportation-design",
+    "official_url": "https://www.umu.se/en/education/programmes/masters-programme-in-transportation-design/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -345,8 +359,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_n17_selang",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -358,17 +383,31 @@
           },
           "academic": {
             "status": "required",
-            "description": "ary For staff Svensk webbplats Search Menu Svensk webbplats EducationProgrammes and courses Search programmes and coursesMaster's programmesBachelor's programmesExchange studies Doctoral studiesLearn Swedish Study essentials Application and admission Student life Umu."
+            "description": "受认可大学的学士学位或同等学历（至少 180 ECTS），其中设计类课程至少 60 ECTS。须提交作品集；工业设计专业背景有利，但并非硬性要求。",
+            "source_id": "src_27_n17_um6",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_921dd3108752",
+          "notes": "现行要求，官网未单列 2027 秋；须复核。英语须达到瑞典 English B/6 或同等水平。",
+          "source_id": "src_27_n17_um6",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_27_n17_um6",
+        "verification_status": "needs_review",
+        "materials": [
+          "设计作品集（按项目专门要求提交）",
+          "英语能力证明",
+          "本科最后一年在读者须提交可在开学前取得学位的校方正式证明"
+        ],
+        "material_source_id": "src_27_n17_um6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "现行要求，官网未单列 2027 秋；须复核。英语须达到瑞典 English B/6 或同等水平。",
+    "teaching_language": [
+      "English"
+    ]
   }
 ]

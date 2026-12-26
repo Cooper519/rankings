@@ -18,20 +18,28 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by0",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
+                "name": "IELTS Academic",
                 "min_score": "6.5"
               },
               {
-                "name": "TOEFL iBT",
+                "name": "TOEFL",
                 "min_score": "88"
+              },
+              {
+                "name": "德语 CEFR",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by0",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -39,18 +47,34 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by0",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "计算机科学、应用计算机科学或同等本科学位，德制成绩 2.5 或更好。欧洲高等教育区以外学历须提交 GRE 或 GATE。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by0",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by0_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by0",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "teaching_language": [
       "English"
     ],
@@ -75,10 +99,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by1",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -87,18 +120,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by1",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_b52c49f28d28",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by1",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by1",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -120,10 +157,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by2",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by2",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -132,18 +178,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by2",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_76465bf3b765",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by2",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by2",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -165,10 +215,23 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by3",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": []
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
+              },
+              {
+                "name": "英语（接受同等证明）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by3",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -177,18 +240,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by3",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_47d251bac457",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by3",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by3",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -210,10 +277,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by4",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by4",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -222,18 +298,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by4",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_d5ded1da4453",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by4",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by4",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -255,10 +335,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by5",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by5",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -267,18 +356,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by5",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_34984a38f50c",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by5",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by5",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -300,10 +393,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by6",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by6",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -312,18 +414,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by6",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_3b4abf77e47d",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by6",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by6",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -345,10 +451,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by7",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -357,18 +472,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The master's programme \"Computational Mathematics\" continues the bachelor's programme of the same name and so allows a master's degree to be attained after a total of 5 years."
+            "source_id": "src_dach_27_by7",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e3a10a6fb04d",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by7",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by7",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -390,10 +509,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by8",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by8",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -402,18 +530,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by8",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_26d6024caf6e",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by8",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by8",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -435,10 +567,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by9",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -447,18 +588,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by9",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_174bd7fe9b5f",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by9",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by9",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -480,10 +625,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by10",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -492,18 +646,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by10",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_44429b352cc9",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by10",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by10",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -525,11 +683,24 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by11",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
+              }
+            ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by11",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -537,18 +708,34 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by11",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "Much more than in the bachelor's programme, independent scientific work is what is required for master's students."
+            "description": "经济学、国际经济与发展、工商管理、哲学与经济学、健康经济学或同等本科学位，德制成绩 2.5 或更好。欧盟以外大学学历须交 GRE。"
           },
-          "notes": "",
-          "source_id": "src_59b7c8c0272c",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by11",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by11_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by11",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by11",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -570,10 +757,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by12",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by12",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -582,18 +778,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The technical level is high, but easily achievable if you come from a Bachelor's degree (electrical engineering, mechatronics) in Bayreuth."
+            "source_id": "src_dach_27_by12",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_51cec6eb8b44",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by12",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by12",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -615,10 +815,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_dach_27_by13",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
+              }
+            ]
           },
           "gre": {
+            "source_id": "src_dach_27_by13",
+            "verification_status": "needs_review",
             "status": "unknown",
             "min_score": null
           },
@@ -627,18 +836,22 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": ") Bachelor A master's degree gives you more flexibility."
+            "source_id": "src_dach_27_by13",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_de9131856458",
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by13",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by13",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
+    "verification_status": "needs_review",
     "notes": "official page captured; facts pending review"
   },
   {
@@ -660,20 +873,11 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [
-              {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
-              }
-            ]
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
-            "status": "required",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -681,19 +885,19 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "status": "unknown",
+            "description": null
           },
           "notes": "",
           "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "verification_status": "needs_review"
         },
         "fees": []
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; lang:IELTS 6.5/TOEFL iBT 88"
+    "notes": "旧提取错配，相关申请字段待核对。"
   },
   {
     "project_id": "u_university_of_bayreuth_main_master_of_business_administration_mba",
@@ -714,20 +918,11 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [
-              {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
-              }
-            ]
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
-            "status": "required",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -735,19 +930,19 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "status": "unknown",
+            "description": null
           },
           "notes": "",
           "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "verification_status": "needs_review"
         },
         "fees": []
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; lang:IELTS 6.5/TOEFL iBT 88"
+    "notes": "旧提取错配，相关申请字段待核对。"
   },
   {
     "project_id": "u_university_of_bayreuth_main_african_studies_critical_perspectives_on_society_politics_culture_m_a",
@@ -768,20 +963,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by16",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by16",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -789,14 +988,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by16",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "文化研究、社会科学或历史方向本科学位，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by16",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by16_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by16",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by16",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -822,20 +1037,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by17",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by17",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -843,14 +1062,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by17",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "非洲语言和视觉艺术、非洲研究（语言、艺术、哲学）或同等本科学位。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by17",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by17_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by17",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by17",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -876,20 +1111,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by18",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by18",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -897,14 +1132,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by18",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by18",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by18",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -930,20 +1169,28 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by19",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by19",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -951,14 +1198,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by19",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "化学、生化、物理、材料或工程等相关本科学位，须有化学、数学和物理课程；学分总数请向校方复核。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by19",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by19_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by19",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by19",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -984,20 +1247,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by20",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by20",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1005,14 +1268,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by20",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by20",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by20",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1038,20 +1305,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by21",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by21",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1059,14 +1326,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by21",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by21",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by21",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1092,20 +1363,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by22",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by22",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1113,14 +1388,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by22",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "材料科学与工程、工程科学（180 ECTS）或同等本科学位。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by22",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by22_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by22",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by22",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1146,20 +1437,11 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [
-              {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
-              }
-            ]
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
-            "status": "required",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1167,19 +1449,19 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "status": "unknown",
+            "description": null
           },
           "notes": "",
           "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "verification_status": "needs_review"
         },
         "fees": []
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; lang:IELTS 6.5/TOEFL iBT 88"
+    "notes": "旧提取错配，相关申请字段待核对。"
   },
   {
     "project_id": "u_university_of_bayreuth_main_development_studies_master_of_arts_m_a",
@@ -1200,20 +1482,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by24",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "C1"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by24",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1221,14 +1507,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by24",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "跨学科非洲研究、国际经济与发展、地理、哲学与经济学等指定方向或同等本科学位，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by24",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by24_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by24",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by24",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1254,20 +1556,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by25",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "C1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by25",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1275,14 +1577,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by25",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by25",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by25",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1308,20 +1614,28 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by26",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by26",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1329,14 +1643,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by26",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "材料科学与工程、工程科学或同等本科学位。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by26",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by26_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by26",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by26",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1362,20 +1692,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by27",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by27",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1383,14 +1717,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by27",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "生物、地球生态、环境科学、数理、应用信息学、数据科学与人工智能等指定或密切相关本科学位，须通过适合度评估。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by27",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by27_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by27",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by27",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1416,20 +1766,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by28",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by28",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1437,14 +1787,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by28",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by28",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by28",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1470,20 +1824,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by29",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "C1"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by29",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1491,14 +1849,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by29",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "经济、社会、自然或健康科学等指定背景，德制成绩 2.5 或更好；健康或自然科学课程至少 30 ECTS。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by29",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by29_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by29",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by29",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1524,20 +1898,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by30",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by30",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1545,14 +1923,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by30",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "生物、化学、环境科学等指定本科或同等学历，德制成绩 2.5 或更好；物理、生物及化学合计至少 20 学分，环境科学另须至少 20 学分。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by30",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by30_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by30",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by30",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1578,20 +1972,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by31",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by31",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1599,14 +1997,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by31",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "自然科学本科或同等学历，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by31",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by31_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by31",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by31",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1632,6 +2046,8 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by32",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
@@ -1639,13 +2055,15 @@
                 "min_score": "6.5"
               },
               {
-                "name": "TOEFL iBT",
+                "name": "TOEFL",
                 "min_score": "88"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by32",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1653,14 +2071,18 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by32",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "经济、社会科学、工业工程、信息系统、计算机、数学、统计等相关专业至少六学期本科或同等学历，研究论文等至少 5 ECTS。中国、孟加拉国、印度、埃及、巴基斯坦学士学位须交 GMAT，官网列 640；其他国家可选。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by32",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by32",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1686,20 +2108,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by33",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "C1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by33",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1707,14 +2129,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by33",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by33",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by33",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1740,20 +2166,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by34",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "C1"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by34",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1761,14 +2191,35 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by34",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "自然科学或生命科学本科或同等学历，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by34",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by34_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by34",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by34",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请信（简述跨学科兴趣）"
+        ],
+        "material_source_id": "src_dach_27_by34",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1794,20 +2245,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by35",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by35",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1815,14 +2270,35 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by35",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "自然、生命、社会科学，法律、经济或营养与健康科学本科或同等学历，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by35",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by35_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by35",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by35",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请信（简述跨学科兴趣）"
+        ],
+        "material_source_id": "src_dach_27_by35",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1848,20 +2324,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by36",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by36",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1869,14 +2345,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by36",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by36",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by36",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1902,20 +2382,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by37",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by37",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1923,14 +2403,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by37",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "地理、地球生态、环境科学等本科或同等学历，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by37",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by37_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by37",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by37",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1956,20 +2452,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by38",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by38",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -1977,14 +2477,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by38",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "生物、地理、地球生态与环境研究、国际经济与发展、哲学与经济学、物理、师范或法学等指定专业或同等学历。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by38",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by38_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by38",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by38",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2010,20 +2526,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by39",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "C1"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by39",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2031,14 +2551,35 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by39",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "营养或健康科学本科或同等学历，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by39",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by39_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by39",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by39",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请信（简述跨学科兴趣）"
+        ],
+        "material_source_id": "src_dach_27_by39",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2064,20 +2605,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by40",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by40",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2085,14 +2630,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by40",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "历史学本科或同等学历，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by40",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by40_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by40",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by40",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2118,20 +2679,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by41",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语 CEFR（提交时点见项目页）",
+                "min_score": "A1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by41",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2139,14 +2704,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by41",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "经济学、历史、哲学与经济学或同等本科，德制成绩 2.5 或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by41",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by41_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by41",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by41",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2172,20 +2753,24 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by42",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "英语（接受同等证明）",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by42",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2193,14 +2778,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by42",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by42",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by42",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2226,20 +2815,28 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by43",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
+                "name": "英语 CEFR",
+                "min_score": "C1"
               },
               {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "TOEFL",
+                "min_score": "95"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by43",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2247,14 +2844,30 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_dach_27_by43",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "description": "英语与美国研究或同等本科，成绩为良好或更好。"
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by43",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_by43_0",
+            "type": "tuition",
+            "amount": "0",
+            "currency": "EUR",
+            "period": "semester",
+            "applicant_group": "all",
+            "condition": "项目页明确不收学费；仍有学期杂费，金额另查。",
+            "source_id": "src_dach_27_by43",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_dach_27_by43",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2280,20 +2893,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by44",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by44",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2301,14 +2914,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by44",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by44",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by44",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2334,20 +2951,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by45",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "B2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by45",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2355,14 +2972,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by45",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by45",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by45",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2388,20 +3009,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by46",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "C1"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by46",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2409,14 +3030,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by46",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by46",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by46",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2442,20 +3067,20 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_dach_27_by47",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
-                "name": "IELTS",
-                "min_score": "6.5"
-              },
-              {
-                "name": "TOEFL iBT",
-                "min_score": "88"
+                "name": "德语（接受同等证明）",
+                "min_score": "DSH-2"
               }
             ]
           },
           "gre": {
-            "status": "required",
+            "source_id": "src_dach_27_by47",
+            "verification_status": "needs_review",
+            "status": "unknown",
             "min_score": null
           },
           "gmat": {
@@ -2463,14 +3088,18 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The certificates can be pursued by students formally enrolled in the following Bachelor or Master programmes: Angewandte Informatik (B."
+            "source_id": "src_dach_27_by47",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "description": null
           },
-          "notes": "",
-          "source_id": "src_e7e582e759af",
-          "verification_status": "extracted"
+          "notes": "语言考试、证书替代项及提交时间见项目页，申请日期未明确标注目标年份。",
+          "source_id": "src_dach_27_by47",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_dach_27_by47",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",

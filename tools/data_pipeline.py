@@ -16,7 +16,6 @@ without installing the scraper's optional dependencies.
 from __future__ import annotations
 
 import argparse
-import calendar
 import hashlib
 import json
 import os
@@ -31,12 +30,19 @@ from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, MutableMapping, Optional, Sequence, Tuple
 from urllib.parse import urlparse
 
+if __package__:
+    from . import txt_to_package as contract
+    from .program_scope import CONFLICTING_HOMEPAGES, exclusion_reason
+else:
+    import txt_to_package as contract
+    from program_scope import CONFLICTING_HOMEPAGES, exclusion_reason
+
 
 ROOT = Path(__file__).resolve().parent.parent
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 3
 RANKING_SOURCES = ("qs", "the", "arwu", "usnews", "csrankings")
 ID_RE = re.compile(r"^[a-z0-9]+(?:[_-][a-z0-9]+)*$")
-DATE_RE = re.compile(r"^\d{4}-\d{2}(?:-\d{2})?$")
+REQUIREMENT_FIELDS = ("language", "gre", "gmat", "academic")
 
 
 COUNTRY_ALIASES = {
@@ -163,6 +169,15 @@ CREATE TABLE sources (
     FOREIGN KEY (university_id) REFERENCES universities(university_id)
 );
 
+CREATE TABLE admission_guides (
+    university_id TEXT NOT NULL,
+    source_id TEXT NOT NULL,
+    cycle_id TEXT NOT NULL,
+    summary TEXT NOT NULL,
+    PRIMARY KEY (university_id, source_id, cycle_id),
+    FOREIGN KEY (university_id, source_id) REFERENCES sources(university_id, source_id)
+);
+
 CREATE TABLE projects (
     project_id TEXT PRIMARY KEY,
     university_id TEXT NOT NULL,
@@ -189,6 +204,9 @@ CREATE TABLE admission_cycles (
     status TEXT NOT NULL DEFAULT '',
     verification_status TEXT NOT NULL DEFAULT '',
     source_id TEXT,
+    materials_json TEXT NOT NULL DEFAULT '[]',
+    material_source_id TEXT,
+    material_verification_status TEXT NOT NULL DEFAULT 'needs_review',
     PRIMARY KEY (project_id, cycle_id),
     FOREIGN KEY (project_id) REFERENCES projects(project_id)
 );
@@ -201,6 +219,7 @@ CREATE TABLE timelines (
     date_type TEXT NOT NULL DEFAULT 'unknown',
     date TEXT,
     date_end TEXT,
+    before_date INTEGER NOT NULL DEFAULT 0,
     applicant_group TEXT NOT NULL DEFAULT 'all',
     round TEXT,
     source_id TEXT,
@@ -379,7 +398,10 @@ def _parse_timestamp(value: Any) -> Optional[datetime]:
     if not text:
         return None
     try:
-        parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        if re.fullmatch(r"\d{8}T\d{6}Z", text):
+            parsed = datetime.strptime(text, "%Y%m%dT%H%M%SZ")
+        else:
+            parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
     except ValueError:
         try:
             parsed = datetime.combine(date.fromisoformat(text[:10]), datetime.min.time())
@@ -393,7 +415,7 @@ def _parse_timestamp(value: Any) -> Optional[datetime]:
 def _stable_timestamp(values: Iterable[Any]) -> str:
     parsed = [stamp for stamp in (_parse_timestamp(value) for value in values) if stamp is not None]
     if not parsed:
-        return "1970-01-01T00:00:00+00:00"
+        return ""
     return max(parsed).isoformat(timespec="seconds")
 
 
@@ -413,6 +435,9 @@ def _source_files(root: Path) -> List[Path]:
         path = _ranking_input_path(root, source)
         if path.is_file():
             files.append(path)
+        manifest = root / "raw" / "rankings" / source / "manifest.json"
+        if manifest.is_file():
+            files.append(manifest)
     return sorted(set(files), key=lambda path: path.relative_to(root).as_posix())
 
 
@@ -496,6 +521,13 @@ def _generated_id(prefix: str, *parts: Any) -> str:
     return "%s_%s" % (prefix, hashlib.sha256(body).hexdigest()[:12])
 
 
+def _http_url(value: Any) -> bool:
+    try:
+        return bool(isinstance(value, str) and contract._validate_url(value, "url"))
+    except ValueError:
+        return False
+
+
 def _insert_package(
     conn: sqlite3.Connection,
     package_dir: Path,
@@ -554,6 +586,21 @@ def _insert_package(
         issues.add("error", "sources_not_array", "sources.json must be an array", university_id)
         sources = []
     source_ids: set = set()
+    review_targets = defaultdict(set)
+
+    def check_reference(source_id: Any, kind: str, target: str, required: bool = True) -> None:
+        """来源 ID 只在同一院校包内有效，不能依据另一个包的同名来源通过。"""
+        if source_id is None and not required:
+            return
+        if not isinstance(source_id, str) or source_id not in source_ids:
+            issues.add("error", "missing_source_reference", f"{kind} 缺少有效来源：{source_id!r}",
+                       university_id, kind, target)
+
+    def check_status(row: Mapping[str, Any], kind: str, target: str, key: str = "verification_status") -> None:
+        if key in row and str(row[key]) not in contract.VERIFICATION_STATUSES:
+            issues.add("error", "invalid_verification_status", f"无效的 {key}：{row[key]!r}",
+                       university_id, kind, target)
+
     source_count = 0
     for index, source in enumerate(sources):
         if not isinstance(source, dict):
@@ -567,6 +614,12 @@ def _insert_package(
             )
             continue
         source_ids.add(source_id)
+        if not _http_url(source.get("url")):
+            issues.add("error", "invalid_source_url", "来源 URL 必须为 HTTP(S)",
+                       university_id, "source", source_id, str(sources_path))
+        # 历史采集器额外记录了网络访问状态；不能将它们升级为人工核验。
+        if source.get("verification_status") not in ("blocked", "pending"):
+            check_status(source, "source", source_id)
         retrieved_at = str(source.get("retrieved_at") or "")
         if retrieved_at:
             timestamps.append(retrieved_at)
@@ -587,6 +640,19 @@ def _insert_package(
                 str(source.get("evidence_text") or ""),
             ),
         )
+        # 校级申请说明只归属院校与周期，不下发为每个专业的硬性门槛。
+        if "admission_guide" in source:
+            guide = source["admission_guide"]
+            if (not isinstance(guide, dict) or not _valid_id(guide.get("cycle_id"))
+                    or not isinstance(guide.get("summary"), str) or not guide["summary"].strip()
+                    or not str(source.get("url") or "").startswith("https://")
+                    or source.get("source_type") not in {"official_web", "official_pdf", "official_api"}
+                    or not source.get("evidence_text") or not source.get("content_hash")):
+                issues.add("error", "invalid_admission_guide", "校级说明缺少周期、摘要或官方证据",
+                           university_id, "source", source_id)
+            else:
+                conn.execute("INSERT INTO admission_guides VALUES (?, ?, ?, ?)",
+                             (university_id, source_id, guide["cycle_id"], guide["summary"].strip()))
         source_count += 1
 
     projects_path = package_dir / "projects.json"
@@ -630,6 +696,11 @@ def _insert_package(
             )
             continue
         seen_project_ids[project_id] = university_id
+        review_targets["project"].add(project_id)
+        check_status(project, "project", project_id)
+        if not _http_url(project.get("official_url")):
+            issues.add("error", "invalid_project_url", "项目必须保留官方 HTTP(S) 入口",
+                       university_id, "project", project_id, str(projects_path))
         project_university_id = str(project.get("university_id") or university_id)
         if project_university_id != university_id:
             issues.add(
@@ -676,6 +747,15 @@ def _insert_package(
             )
             cycles = []
         seen_cycles: set = set()
+        current_count = sum(isinstance(c, dict) and c.get("status") == "current" for c in cycles)
+        if current_count > 1:
+            issues.add("error", "multiple_current_cycles", "同一项目最多允许一个当前申请周期",
+                       university_id, "project", project_id, str(projects_path))
+        if current_count == 1 and project.get("status", "active") == "active":
+            reason = exclusion_reason(project_name, str(project.get("official_url") or ""))
+            if reason:
+                issues.add("warning", reason, f"非硕士项目或信息页，仅保留原始记录：{project_name}",
+                           university_id, "project", project_id, str(projects_path))
         for cycle_index, cycle in enumerate(cycles):
             if not isinstance(cycle, dict):
                 issues.add("error", "cycle_not_object", "cycle is not an object", university_id, "project", project_id)
@@ -688,13 +768,35 @@ def _insert_package(
                 )
                 continue
             seen_cycles.add(cycle_id)
+            cycle_key = f"{project_id}/{cycle_id}"
+            review_targets["cycle"].add(cycle_key)
+            check_status(cycle, "cycle", cycle_key)
+            check_reference(cycle.get("source_id"), "cycle", cycle_key, required=False)
             academic_year = cycle.get("academic_year")
+            term = str(cycle.get("entry_term") or "")
+            if (not isinstance(academic_year, int) or not 2000 <= academic_year <= 2200
+                    or term not in contract.ENTRY_TERMS or cycle_id != f"{academic_year % 100:02d}{term}"
+                    or str(cycle.get("status")) not in contract.CYCLE_STATUSES):
+                issues.add("error", "invalid_cycle", "周期、入学学年、学期或状态不一致",
+                           university_id, "cycle", cycle_key, str(projects_path))
             if not isinstance(academic_year, int):
                 academic_year = None
+            materials = cycle.get("materials", [])
+            if (not isinstance(materials, list)
+                    or any(not isinstance(item, str) or not item.strip() for item in materials)
+                    or len(set(materials)) != len(materials)):
+                issues.add("error", "invalid_materials", "材料必须为无重复项的非空字符串列表",
+                           university_id, "materials", cycle_key, str(projects_path))
+                materials = []
+            if materials:
+                review_targets["materials"].add(cycle_key)
+            check_reference(cycle.get("material_source_id"), "materials", cycle_key, required=bool(materials))
+            check_status(cycle, "materials", cycle_key, "material_verification_status")
             conn.execute(
                 """INSERT INTO admission_cycles
-                   (project_id, cycle_id, academic_year, entry_term, status, verification_status, source_id)
-                   VALUES (?, ?, ?, ?, ?, ?, ?)""",
+                   (project_id, cycle_id, academic_year, entry_term, status, verification_status, source_id,
+                    materials_json, material_source_id, material_verification_status)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (
                     project_id,
                     cycle_id,
@@ -703,6 +805,9 @@ def _insert_package(
                     str(cycle.get("status") or ""),
                     str(cycle.get("verification_status") or ""),
                     cycle.get("source_id"),
+                    _json_text(materials),
+                    cycle.get("material_source_id"),
+                    str(cycle.get("material_verification_status") or "needs_review"),
                 ),
             )
 
@@ -710,7 +815,8 @@ def _insert_package(
             if not isinstance(timelines, list):
                 issues.add("error", "timelines_not_array", "timelines must be an array", university_id, "cycle", cycle_id)
                 timelines = []
-            seen_timelines: set = set()
+            seen_timelines = {}
+            seen_evidence = set()
             for timeline_index, timeline in enumerate(timelines):
                 if not isinstance(timeline, dict):
                     issues.add("error", "timeline_not_object", "timeline is not an object", university_id, "cycle", cycle_id)
@@ -719,33 +825,40 @@ def _insert_package(
                     timeline.get("timeline_id")
                     or _generated_id("timeline", project_id, cycle_id, timeline_index, timeline.get("event"))
                 )
+                # 旧爬虫把同一事件的多条证据写成了相同 ID。仅来源不同时保留每条证据；
+                # 同 ID 但日期、轮次、群组或核验结论不同，必须由维护者解决。
+                fact = {k: v for k, v in timeline.items() if k != "source_id"}
+                source_key = (timeline_id, str(timeline.get("source_id")))
                 if timeline_id in seen_timelines:
+                    if seen_timelines[timeline_id] != fact or source_key in seen_evidence:
+                        issues.add("error", "duplicate_timeline_id", "同一周期存在重复或冲突的时间事件 ID",
+                                   university_id, "timeline", f"{cycle_key}/{timeline_id}")
+                        continue
+                    issues.add("warning", "timeline_multiple_sources", "保留同一时间事件下不同来源的证据",
+                               university_id, "timeline", f"{cycle_key}/{timeline_id}")
                     timeline_id = _generated_id("timeline", project_id, cycle_id, timeline_index, timeline_id)
-                seen_timelines.add(timeline_id)
+                seen_timelines[timeline_id] = fact
+                seen_evidence.add(source_key)
+                timeline_key = f"{cycle_key}/{timeline_id}"
+                review_targets["timeline"].add(timeline_key)
+                check_status(timeline, "timeline", timeline_key)
                 date_type = str(timeline.get("date_type") or "unknown")
                 start_date = timeline.get("date")
                 end_date = timeline.get("date_end")
-                if start_date and not DATE_RE.match(str(start_date)):
-                    issues.add(
-                        "error", "invalid_timeline_date", "timeline date is not ISO YYYY-MM[-DD]",
-                        university_id, "timeline", timeline_id, str(projects_path),
-                    )
-                if end_date and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(end_date)):
-                    issues.add(
-                        "error", "invalid_timeline_date_end", "timeline date_end is not ISO YYYY-MM-DD",
-                        university_id, "timeline", timeline_id, str(projects_path),
-                    )
+                before_date = timeline.get("before_date", False)
                 source_id = timeline.get("source_id")
-                if source_id and source_id not in source_ids:
-                    issues.add(
-                        "error", "missing_source_reference", "timeline references an unknown source_id",
-                        university_id, "timeline", timeline_id, str(projects_path),
-                    )
+                check_reference(source_id, "timeline", timeline_key)
+                try:
+                    contract.validate_timeline(date_type, start_date, end_date, before_date)
+                except contract.PackageError as exc:
+                    issues.add("error", "invalid_timeline_date", str(exc),
+                               university_id, "timeline", timeline_key, str(projects_path))
+                    continue
                 conn.execute(
                     """INSERT INTO timelines
                        (project_id, cycle_id, timeline_id, event, date_type, date, date_end,
-                        applicant_group, round, source_id, verification_status)
-                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                        before_date, applicant_group, round, source_id, verification_status)
+                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                     (
                         project_id,
                         cycle_id,
@@ -754,7 +867,8 @@ def _insert_package(
                         date_type,
                         start_date,
                         end_date,
-                        str(timeline.get("applicant_group") or "all"),
+                        int(before_date),
+                        str(timeline.get("applicant_group") or "unknown"),
                         timeline.get("round"),
                         source_id,
                         str(timeline.get("verification_status") or ""),
@@ -765,6 +879,9 @@ def _insert_package(
             if not isinstance(requirements, dict):
                 issues.add("error", "requirements_not_object", "requirements must be an object", university_id, "cycle", cycle_id)
                 requirements = {}
+            if requirements:
+                review_targets["requirements"].add(cycle_key)
+            check_status(requirements, "requirements", cycle_key)
             language = requirements.get("language") or {}
             gre = requirements.get("gre") or {}
             gmat = requirements.get("gmat") or {}
@@ -775,11 +892,19 @@ def _insert_package(
                         "error", "requirement_block_not_object", "%s requirement must be an object" % block_name,
                         university_id, "cycle", cycle_id, str(projects_path),
                     )
+                    continue
+                check_reference(block.get("source_id"), f"requirements.{block_name}", cycle_key, required=False)
+                check_status(block, f"requirements.{block_name}", cycle_key)
+                if str(block.get("status", "unknown")) not in contract.REQUIREMENT_STATUSES:
+                    issues.add("error", "invalid_requirement_status", f"无效的 {block_name} 要求状态",
+                               university_id, "requirements", cycle_key)
             language = language if isinstance(language, dict) else {}
             gre = gre if isinstance(gre, dict) else {}
             gmat = gmat if isinstance(gmat, dict) else {}
             academic = academic if isinstance(academic, dict) else {}
             req_source = requirements.get("source_id")
+            check_reference(req_source, "requirements", cycle_key,
+                            required=requirements.get("verification_status") == "verified")
             conn.execute(
                 """INSERT INTO requirements
                    (project_id, cycle_id, language_status, language_tests_json, gre_status,
@@ -815,9 +940,21 @@ def _insert_package(
                     continue
                 fee_id = str(fee.get("fee_id") or _generated_id("fee", project_id, cycle_id, fee_index))
                 if fee_id in seen_fees:
-                    fee_id = _generated_id("fee", project_id, cycle_id, fee_index, fee_id)
+                    issues.add("error", "duplicate_fee_id", "同一周期存在重复的费用 ID",
+                               university_id, "fee", f"{cycle_key}/{fee_id}")
+                    continue
                 seen_fees.add(fee_id)
+                fee_key = f"{cycle_key}/{fee_id}"
+                review_targets["fee"].add(fee_key)
+                check_status(fee, "fee", fee_key)
+                check_reference(fee.get("source_id"), "fee", fee_key)
                 amount = fee.get("amount")
+                fee_type = str(fee.get("type") or fee.get("fee_type") or "")
+                if (fee_type not in contract.FEE_TYPES or not isinstance(amount, str)
+                        or (amount != "unknown" and not contract.NUMBER_RE.fullmatch(amount))):
+                    issues.add("error", "invalid_fee", "费用类型或金额不符合规范",
+                               university_id, "fee", fee_key, str(projects_path))
+                    continue
                 if amount == "unknown":
                     amount = None
                 conn.execute(
@@ -829,11 +966,11 @@ def _insert_package(
                         project_id,
                         cycle_id,
                         fee_id,
-                        str(fee.get("type") or fee.get("fee_type") or ""),
+                        fee_type,
                         amount,
                         fee.get("currency"),
                         fee.get("period"),
-                        str(fee.get("applicant_group") or "all"),
+                        str(fee.get("applicant_group") or "unknown"),
                         str(fee.get("condition") or ""),
                         fee.get("source_id"),
                         str(fee.get("verification_status") or ""),
@@ -848,11 +985,30 @@ def _insert_package(
     seen_reviews: set = set()
     for review_index, review in enumerate(reviews):
         if not isinstance(review, dict):
+            issues.add("error", "invalid_review", "审核记录必须为对象", university_id)
             continue
         review_id = str(review.get("review_id") or _generated_id("review", university_id, review_index))
         if review_id in seen_reviews:
+            issues.add("error", "duplicate_review_id", "重复的审核 ID", university_id, "review", review_id)
             continue
         seen_reviews.add(review_id)
+        selected = review.get("selected_source_id")
+        rejected = review.get("rejected_source_ids", [])
+        check_reference(selected, "review", review_id)
+        if (not isinstance(rejected, list) or not all(isinstance(s, str) for s in rejected)
+                or len(set(rejected)) != len(rejected) or selected in rejected):
+            issues.add("error", "invalid_review_sources", "舍弃来源必须唯一且不能包含所选来源",
+                       university_id, "review", review_id)
+            continue
+        for reference in rejected:
+            check_reference(reference, "review", review_id)
+        if (str(review.get("entity_id")) not in review_targets.get(str(review.get("entity_type")), set())
+                or not all(str(review.get(k) or "").strip() for k in ("field_name", "decision", "reviewed_by"))
+                or not _parse_timestamp(review.get("reviewed_at"))):
+            issues.add("error", "invalid_review", "审核必须指向已有记录并注明字段、依据、人员和时间",
+                       university_id, "review", review_id)
+            continue
+        timestamps.append(review["reviewed_at"])
         conn.execute(
             """INSERT INTO reviews
                (university_id, review_id, entity_type, entity_id, field_name, selected_source_id,
@@ -899,6 +1055,11 @@ def _insert_rankings(
 ) -> None:
     for source in RANKING_SOURCES:
         path = _ranking_input_path(root, source)
+        manifest_path = root / "raw" / "rankings" / source / "manifest.json"
+        if manifest_path.is_file():
+            manifest = _read_json(manifest_path, issues, source, "ranking_manifest", {})
+            if isinstance(manifest, dict) and manifest.get("capturedAt"):
+                timestamps.append(manifest["capturedAt"])
         if "frontend/public/data" in path.as_posix():
             issues.add(
                 "warning", "ranking_legacy_fallback",
@@ -931,8 +1092,6 @@ def _insert_rankings(
                 source_path=str(path.relative_to(root)).replace("\\", "/"),
             )
             edition = row.get("year")
-            if isinstance(edition, int):
-                timestamps.append("%04d-01-01" % edition)
             score = row.get("score")
             if not isinstance(score, (int, float)):
                 score = None
@@ -1017,10 +1176,12 @@ def _database_counts(conn: sqlite3.Connection) -> Dict[str, int]:
         "universities", "data_packages", "projects", "admission_cycles", "timelines",
         "requirements", "fees", "sources", "reviews", "ranking_entries", "validation_issues",
     )
+    if conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='admission_guides'").fetchone():
+        tables += ("admission_guides",)
     return {table: conn.execute("SELECT COUNT(*) FROM %s" % table).fetchone()[0] for table in tables}
 
 
-def build_database(root: Path = ROOT, database_path: Optional[Path] = None) -> Dict[str, Any]:
+def build_database(root: Path = ROOT, database_path: Optional[Path] = None, *, strict: bool = False) -> Dict[str, Any]:
     root = root.resolve()
     database_path = (database_path or root / "normalized" / "rankingselect.sqlite").resolve()
     database_path.parent.mkdir(parents=True, exist_ok=True)
@@ -1096,6 +1257,11 @@ def build_database(root: Path = ROOT, database_path: Optional[Path] = None) -> D
             conn.close()
         except Exception:
             pass
+    # 严格模式先验证候选，拒绝用错误数据覆盖上次可用主库。
+    if strict and issues.counts().get("error"):
+        temp_path.unlink()
+        details = [f"{i['packageId']} {i['entityId']}：{i['message']}" for i in issues.items if i["severity"] == "error"]
+        raise PipelineError(f"校验发现 {len(details)} 项错误，未替换主库。\n" + "\n".join(details[:10]))
     os.replace(str(temp_path), str(database_path))
     return {
         "schemaVersion": SCHEMA_VERSION,
@@ -1126,33 +1292,27 @@ def _atomic_json(path: Path, value: Any, pretty: bool = False) -> None:
 def _decode_json_column(row: Dict[str, Any], key: str, default: Any) -> None:
     try:
         row[key[:-5] if key.endswith("_json") else key] = json.loads(row.pop(key))
-    except (TypeError, ValueError):
+    except (KeyError, TypeError, ValueError):
         row[key[:-5] if key.endswith("_json") else key] = default
 
 
 def _applicant_group(value: Any) -> str:
     normalized = str(value or "").strip().lower().replace("-", "_")
-    if not normalized or normalized in ("all", "unknown"):
-        return "All" if normalized != "unknown" else "Unknown"
-    if normalized in ("non_eu", "non_eu_eea", "international"):
+    if normalized in ("all", "international", "domestic"):
+        return normalized.capitalize()
+    if normalized in ("non_eu", "non_eu_eea"):
         return "Non-EU"
     if normalized in ("eu", "eu_eea"):
         return "EU"
     return "Unknown"
 
 
-def _deadline_date(row: Mapping[str, Any], prefer_end: bool) -> Optional[str]:
-    date_type = row.get("date_type")
-    start = row.get("date")
-    end = row.get("date_end")
-    if date_type == "exact" and start:
-        return str(start)
-    if date_type == "month" and start and re.match(r"^\d{4}-\d{2}$", str(start)):
-        year, month = [int(part) for part in str(start).split("-")]
-        return "%04d-%02d-%02d" % (year, month, calendar.monthrange(year, month)[1])
-    if date_type == "range":
-        return str(end or start) if prefer_end and (end or start) else (str(start) if start else None)
-    return None
+def _verification_status(statuses: Sequence[str]) -> str:
+    """任一已展示的事实尚未核验，就不能把整个项目标为已核验。"""
+    for status in ("rejected", "stale", "needs_review", "discovered", "extracted"):
+        if status in statuses:
+            return status
+    return "verified" if statuses and all(value == "verified" for value in statuses) else "needs_review"
 
 
 def _requirements_for_front(row: Optional[Mapping[str, Any]]) -> Dict[str, Optional[str]]:
@@ -1190,7 +1350,7 @@ def _requirements_for_front(row: Optional[Mapping[str, Any]]) -> Dict[str, Optio
         status = row.get(key + "_status")
         score = row.get(key + "_min_score")
         if status in ("required", "optional"):
-            suffix = "required" if status == "required" else "recommended"
+            suffix = "required" if status == "required" else "optional"
             result[key] = "%s %s (%s)" % (label, score, suffix) if score else "%s %s" % (label, suffix)
     if other_tests:
         result["language"] = " / ".join(other_tests)
@@ -1200,6 +1360,10 @@ def _requirements_for_front(row: Optional[Mapping[str, Any]]) -> Dict[str, Optio
 
 
 def _build_frontend_programs(conn: sqlite3.Connection) -> List[Dict[str, Any]]:
+    # 在统一视图入口排除范围外记录，避免搜索、收藏、提醒和覆盖统计各自维护规则。
+    excluded = {row[0] for row in conn.execute(
+        "SELECT entity_id FROM validation_issues WHERE code IN ('excluded_non_master','excluded_information_page')"
+    )}
     cycles_by_project: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     for row in _dict_rows(conn, "SELECT * FROM admission_cycles ORDER BY project_id, cycle_id"):
         cycles_by_project[row["project_id"]].append(row)
@@ -1224,103 +1388,126 @@ def _build_frontend_programs(conn: sqlite3.Connection) -> List[Dict[str, Any]]:
 
     programs: List[Dict[str, Any]] = []
     for project in _dict_rows(conn, "SELECT * FROM projects WHERE status = 'active' ORDER BY project_id"):
-        all_cycles = cycles_by_project.get(project["project_id"], [])
-        cycles = [row for row in all_cycles if row["status"] == "current"]
-        if not cycles:
-            cycles = [row for row in all_cycles if row["status"] != "historical"]
-        deadlines: List[Dict[str, str]] = []
-        windows: List[Dict[str, str]] = []
-        fees: List[Dict[str, Any]] = []
-        requirement = _requirements_for_front(None)
-        evidence_urls: set = set()
-        verification_statuses = [project.get("verification_status")]
-        deadline_statuses: List[str] = []
-        for cycle in cycles:
-            verification_statuses.append(cycle.get("verification_status"))
-            key = (project["project_id"], cycle["cycle_id"])
-            cycle_requirement = requirements_by_cycle.get(key)
-            candidate = _requirements_for_front(cycle_requirement)
-            for field, value in candidate.items():
-                if value and not requirement.get(field):
-                    requirement[field] = value
-            if cycle_requirement:
-                verification_statuses.append(cycle_requirement.get("verification_status"))
-                source_id = cycle_requirement.get("source_id")
-                url = source_urls.get((project["university_id"], source_id))
-                if url:
-                    evidence_urls.add(url)
-            for timeline in timelines_by_cycle.get(key, []):
-                event = str(timeline.get("event") or "").lower()
-                source_id = timeline.get("source_id")
-                url = source_urls.get((project["university_id"], source_id))
-                if url:
-                    evidence_urls.add(url)
-                if "deadline" in event:
-                    deadline_statuses.append(str(timeline.get("verification_status") or ""))
-                    value = _deadline_date(timeline, True)
-                    if value:
-                        deadlines.append(
-                            {
-                                "round": str(timeline.get("round") or "Regular"),
-                                "date": value,
-                                "applicantGroup": _applicant_group(timeline.get("applicant_group")),
-                            }
-                        )
-                elif any(token in event for token in ("open", "start", "window", "round")):
-                    value = _deadline_date(timeline, False)
-                    if value:
-                        windows.append(
-                            {
-                                "round": str(timeline.get("round") or "Regular"),
-                                "date": value,
-                                "applicantGroup": _applicant_group(timeline.get("applicant_group")),
-                            }
-                        )
-            for fee in fees_by_cycle.get(key, []):
-                fees.append(
-                    {
-                        "type": fee.get("fee_type"),
-                        "amount": fee.get("amount"),
-                        "currency": fee.get("currency"),
-                        "period": fee.get("period"),
-                        "applicantGroup": _applicant_group(fee.get("applicant_group")),
-                    }
-                )
-                url = source_urls.get((project["university_id"], fee.get("source_id")))
-                if url:
-                    evidence_urls.add(url)
-        dedupe_deadline: Dict[Tuple[str, str, str], Dict[str, str]] = {}
-        for deadline in deadlines:
-            dedupe_deadline[(deadline["date"], deadline["round"], deadline["applicantGroup"])] = deadline
-        deadlines = sorted(dedupe_deadline.values(), key=lambda row: (row["date"], row["round"]))
-        dedupe_window: Dict[Tuple[str, str, str], Dict[str, str]] = {}
-        for window in windows:
-            dedupe_window[(window["date"], window["round"], window["applicantGroup"])] = window
-        windows = sorted(dedupe_window.values(), key=lambda row: (row["date"], row["round"]))
-        source_url = str(project.get("official_url") or "")
-        if source_url:
-            evidence_urls.add(source_url)
-        programs.append(
-            {
-                "id": project["project_id"],
-                "universityId": project["university_id"],
-                "subject": project.get("subject") or "General",
-                "dept": project.get("department") or "",
-                "program": project["name"],
-                "deadlines": deadlines,
-                "materials": [],
-                "requirements": requirement,
-                "fees": fees,
-                "sourceUrl": source_url,
-                "verified": bool(verification_statuses) and all(status == "verified" for status in verification_statuses),
-                "updatedAt": updated_by_university.get(project["university_id"]) or "",
-                "deadlineReviewed": bool(deadlines) and bool(deadline_statuses) and all(
-                    status == "verified" for status in deadline_statuses
-                ),
-                "evidenceUrls": sorted(evidence_urls),
-                "applicationWindows": windows,
-            }
-        )
+        if project["project_id"] in excluded:
+            continue
+        cycles = [row for row in cycles_by_project[project["project_id"]] if row["status"] == "current"]
+        # 历史周期只进主库。配置冲突的项目不拼接两个学年的费用、要求和日期。
+        if len(cycles) != 1:
+            continue
+        cycle = cycles[0]
+        key = (project["project_id"], cycle["cycle_id"])
+        university_id = project["university_id"]
+        source_url = project["official_url"]
+        evidence_urls = {source_url} if source_url else set()
+
+        def evidence(source_id: Optional[str]) -> str:
+            url = source_urls.get((university_id, source_id), "")
+            if url:
+                evidence_urls.add(url)
+            return url
+
+        evidence(cycle.get("source_id"))
+        materials = json.loads(cycle.get("materials_json") or "[]")
+        material_url = evidence(cycle.get("material_source_id"))
+        material_status = cycle.get("material_verification_status") or "needs_review"
+        statuses = [project["verification_status"] or "needs_review", cycle["verification_status"] or "needs_review"]
+        if materials:
+            statuses.append(material_status if material_url else "needs_review")
+
+        requirement = requirements_by_cycle[key]
+        raw_requirement = json.loads(requirement["raw_json"])
+        requirement_url = evidence(requirement["source_id"])
+        field_urls = {}
+        requirement_statuses = [requirement["verification_status"] or "needs_review"]
+        for field in REQUIREMENT_FIELDS:
+            block = raw_requirement.get(field)
+            if not isinstance(block, dict):
+                continue
+            url = evidence(block.get("source_id"))
+            if url and url != requirement_url:
+                field_urls[field] = url
+            if block.get("verification_status"):
+                requirement_statuses.append(block["verification_status"])
+        if not requirement_url:
+            requirement_statuses.append("needs_review")
+        requirement_verification = _verification_status(requirement_statuses)
+        statuses.append(requirement_verification)
+
+        deadlines, windows, timeline, fees = [], [], [], []
+        deadline_statuses = []
+        for item in timelines_by_cycle.get(key, []):
+            url = evidence(item["source_id"])
+            status = item["verification_status"] or "needs_review"
+            statuses.append(status if url else "needs_review")
+            group = _applicant_group(item["applicant_group"])
+            boundary = {"beforeDate": True} if item.get("before_date") else {}
+            timeline.append({
+                "event": item["event"], "dateType": item["date_type"],
+                **boundary,
+                "date": item["date"], "dateEnd": item["date_end"], "round": item["round"],
+                "applicantGroup": group, "verificationStatus": status,
+                "rawApplicantGroup": item["applicant_group"],
+                **({"sourceUrl": url} if url else {}),
+            })
+            # 只有明确的申请截止日才能参与倒计时，不把补件截止或月份转成申请日。
+            if item["date_type"] not in ("exact", "range") or status == "rejected":
+                continue
+            event = item["event"].lower()
+            info = {"round": item["round"] or "Regular", "applicantGroup": group,
+                    "rawApplicantGroup": item["applicant_group"]}
+            is_window = event in ("application_window", "application_period", "window")
+            if event in ("deadline", "application_deadline") or (is_window and item["date_type"] == "range"):
+                value = item["date_end"] if item["date_type"] == "range" else item["date"]
+                if value:
+                    deadlines.append({**info, "date": value, **boundary})
+                    deadline_statuses.append(status if url else "needs_review")
+            if is_window or any(token in event for token in ("open", "start", "round")):
+                if item["date"]:
+                    windows.append({**info, "date": item["date"]})
+
+        for fee in fees_by_cycle.get(key, []):
+            url = evidence(fee["source_id"])
+            status = fee["verification_status"] or "needs_review"
+            statuses.append(status if url else "needs_review")
+            fees.append({
+                "type": fee["fee_type"], "amount": fee["amount"], "currency": fee["currency"],
+                "period": fee["period"], "applicantGroup": _applicant_group(fee["applicant_group"]),
+                "rawApplicantGroup": fee["applicant_group"],
+                "condition": fee["condition"], "verificationStatus": status,
+                **({"sourceUrl": url} if url else {}),
+            })
+
+        def unique_dates(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+            indexed = {}
+            for row in rows:
+                key = (row["date"], row["round"], row["applicantGroup"], row["rawApplicantGroup"])
+                # 多份证据中只要有一份明确要求在所列日期前提交，就不能提示当天仍可申请。
+                if key not in indexed or row.get("beforeDate"):
+                    indexed[key] = row
+            return [indexed[k] for k in sorted(indexed)]
+
+        verification = _verification_status(statuses)
+        programs.append({
+            "id": project["project_id"], "universityId": university_id,
+            "campusId": project["campus_id"],
+            "subject": project.get("subject") or "General",
+            "dept": project.get("department") or "", "program": project["name"],
+            "cycleId": cycle["cycle_id"],
+            "timeline": sorted(timeline, key=lambda item: item["date"] or "9999"),
+            "deadlines": unique_dates(deadlines), "applicationWindows": unique_dates(windows),
+            "deadlineReviewed": bool(deadlines) and all(status == "verified" for status in deadline_statuses),
+            "materials": materials, "materialVerificationStatus": material_status,
+            **({"materialSourceUrl": material_url} if material_url else {}),
+            "requirements": _requirements_for_front(requirement),
+            **({"requirementNotes": requirement["notes"]} if requirement.get("notes") else {}),
+            "requirementStatus": {field: requirement[field + "_status"] for field in REQUIREMENT_FIELDS},
+            "requirementVerificationStatus": requirement_verification,
+            **({"requirementSourceUrl": requirement_url} if requirement_url else {}),
+            **({"requirementSourceUrls": field_urls} if field_urls else {}),
+            "fees": fees, "sourceUrl": source_url, "evidenceUrls": sorted(evidence_urls),
+            "verificationStatus": verification, "verified": verification == "verified",
+            "updatedAt": updated_by_university.get(university_id) or "",
+        })
     return programs
 
 
@@ -1352,9 +1539,25 @@ def _build_frontend_universities(
             "country": row["country"],
             "region": row["region"] or region_for(row["country"]),
             "website": row["website"],
+            **({"websiteConflict": True} if row["website"] and CONFLICTING_HOMEPAGES.get(university_id) == row["website"] else {}),
             "subjects": sorted(subjects_by_university.get(canonical, set()) | subjects_by_university.get(university_id, set())),
             "sources": sorted(sources_by_university.get(canonical, set())),
         }
+    # 旧版主库没有此表，仍可只读导出，不把本届指南带入下一届项目。
+    if conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='admission_guides'").fetchone():
+        current = {(aliases.get(p["universityId"], p["universityId"]), p["cycleId"]) for p in programs}
+        for item in conn.execute("""
+            SELECT g.*, s.url, s.retrieved_at, s.verification_status FROM admission_guides g
+            JOIN sources s USING(university_id, source_id)
+            WHERE s.verification_status IN ('needs_review','extracted','verified')
+            ORDER BY g.university_id, g.cycle_id, g.source_id
+        """):
+            uid = aliases.get(item["university_id"], item["university_id"])
+            if (uid, item["cycle_id"]) in current:
+                result[uid].setdefault("admissionGuides", []).append({
+                    "cycleId": item["cycle_id"], "summary": item["summary"], "url": item["url"],
+                    "retrievedAt": item["retrieved_at"], "verificationStatus": item["verification_status"],
+                })
     return result
 
 
@@ -1419,6 +1622,8 @@ def export_database(
     generated_dir: Optional[Path] = None,
     frontend_dir: Optional[Path] = None,
     write_frontend: bool = True,
+    *,
+    strict: bool = False,
 ) -> Dict[str, Any]:
     root = root.resolve()
     database_path = (database_path or root / "normalized" / "rankingselect.sqlite").resolve()
@@ -1467,12 +1672,18 @@ def export_database(
                 "SELECT severity, COUNT(*) FROM validation_issues GROUP BY severity ORDER BY severity"
             ).fetchall()
         )
+        if strict and issue_counts.get("error"):
+            raise PipelineError("主库包含校验错误，严格模式拒绝覆盖已发布的 JSON")
         unknown_timelines = conn.execute(
             "SELECT COUNT(*) FROM timelines WHERE date_type = 'unknown'"
         ).fetchone()[0]
         programs_with_deadline = sum(1 for program in programs if program.get("deadlines"))
         programs_with_requirement = sum(1 for program in programs if _has_requirement(program))
         programs_verified = sum(1 for program in programs if program.get("verified"))
+        exclusions = dict(conn.execute(
+            "SELECT code, COUNT(*) FROM validation_issues "
+            "WHERE code IN ('excluded_non_master','excluded_information_page') GROUP BY code"
+        ))
         data_manifest = {
             "schemaVersion": int(metadata["schema_version"]),
             "dataTimestamp": metadata["data_timestamp"],
@@ -1485,9 +1696,27 @@ def export_database(
                 "unknownTimelinePercent": round(unknown_timelines * 100 / max(counts["timelines"], 1), 2),
                 "programsWithDeadline": programs_with_deadline,
                 "programsWithRequirement": programs_with_requirement,
+                "universitiesWithGuides": sum(bool(u.get("admissionGuides")) for u in universities.values()),
+                "currentPrograms": len(programs),
+                "excludedPrograms": sum(exclusions.values()),
+                "excludedByReason": exclusions,
+                "programsWithMaterials": sum(bool(p["materials"]) for p in programs),
+                "programsWithFeeAmount": sum(any(f["amount"] is not None for f in p["fees"]) for p in programs),
+                "programsWithReviewedDeadline": sum(p["deadlineReviewed"] for p in programs),
+                "currentCycles": sorted({p["cycleId"] for p in programs}),
+                "timelineByDateType": dict(sorted(Counter(
+                    t["dateType"] for p in programs for t in p["timeline"]
+                ).items())),
                 "programsVerified": programs_verified,
             },
         }
+        # 检查时间并不意味着榜单或学校有更新，运行状态只进入报告。
+        refresh_path = root / "raw" / "rankings" / "refresh-status.json"
+        if refresh_path.is_file():
+            refresh = json.loads(refresh_path.read_text(encoding="utf-8"))
+            if not isinstance(refresh, dict) or refresh.get("schemaVersion") != 1 or not isinstance(refresh.get("sources"), dict):
+                raise PipelineError("榜单刷新状态文件不符合 v1 契约")
+            data_manifest["rankingRefresh"] = refresh
         alias_document = {
             "version": int(metadata.get("alias_version", "1")),
             "generatedAt": metadata["data_timestamp"],
@@ -1498,6 +1727,9 @@ def export_database(
         normalized_projects = _dict_rows(conn, "SELECT * FROM projects ORDER BY project_id")
         for row in normalized_projects:
             _decode_json_column(row, "teaching_language_json", [])
+        normalized_cycles = _dict_rows(conn, "SELECT * FROM admission_cycles ORDER BY project_id, cycle_id")
+        for row in normalized_cycles:
+            _decode_json_column(row, "materials_json", [])
         normalized_requirements = _dict_rows(conn, "SELECT * FROM requirements ORDER BY project_id, cycle_id")
         for row in normalized_requirements:
             _decode_json_column(row, "language_tests_json", [])
@@ -1511,7 +1743,7 @@ def export_database(
             "projects.json": normalized_projects,
             "programs.json": programs,
             "program_coverage.json": coverage,
-            "admission_cycles.json": _dict_rows(conn, "SELECT * FROM admission_cycles ORDER BY project_id, cycle_id"),
+            "admission_cycles.json": normalized_cycles,
             "timelines.json": _dict_rows(conn, "SELECT * FROM timelines ORDER BY project_id, cycle_id, timeline_id"),
             "requirements.json": normalized_requirements,
             "fees.json": _dict_rows(conn, "SELECT * FROM fees ORDER BY project_id, cycle_id, fee_id"),
@@ -1550,9 +1782,11 @@ def run_all(
     generated_dir: Optional[Path] = None,
     frontend_dir: Optional[Path] = None,
     write_frontend: bool = True,
+    *,
+    strict: bool = False,
 ) -> Dict[str, Any]:
-    build_database(root, database_path)
-    return export_database(root, database_path, generated_dir, frontend_dir, write_frontend)
+    build_database(root, database_path, strict=strict)
+    return export_database(root, database_path, generated_dir, frontend_dir, write_frontend, strict=strict)
 
 
 def _print_report(report: Mapping[str, Any]) -> None:
@@ -1569,6 +1803,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--no-frontend", action="store_true")
     parser.add_argument("--strict", action="store_true", help="return non-zero when validation errors exist")
     args = parser.parse_args(argv)
+    print(f"[{datetime.now(timezone.utc).isoformat(timespec='seconds')}] 数据流水线：{args.command}", file=sys.stderr)
     root = args.root.resolve()
     database = args.database or root / "normalized" / "rankingselect.sqlite"
     generated = args.generated_output or root / "generated"
@@ -1581,17 +1816,21 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if args.command == "validate":
         with tempfile.TemporaryDirectory(prefix="rankingselect-validate-") as temp_dir:
             temp_root = Path(temp_dir)
-            report = build_database(root, temp_root / "rankingselect.sqlite")
+            report = build_database(root, temp_root / "rankingselect.sqlite", strict=args.strict)
     elif args.command == "build":
-        report = build_database(root, database)
+        report = build_database(root, database, strict=args.strict)
     elif args.command == "export":
-        report = export_database(root, database, generated, frontend, not args.no_frontend)
+        report = export_database(root, database, generated, frontend, not args.no_frontend, strict=args.strict)
     else:
-        report = run_all(root, database, generated, frontend, not args.no_frontend)
+        report = run_all(root, database, generated, frontend, not args.no_frontend, strict=args.strict)
     _print_report(report)
     issue_counts = report.get("issuesBySeverity") or (report.get("quality") or {}).get("issuesBySeverity") or {}
     return 1 if args.strict and issue_counts.get("error", 0) else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except PipelineError as exc:
+        print(f"[{datetime.now(timezone.utc).isoformat(timespec='seconds')}] {exc}", file=sys.stderr)
+        sys.exit(1)

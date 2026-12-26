@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/en/EMCOSC/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "国际学历，须办理签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_emcosc",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_emcosc",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugpdf_emcosc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnl2_ugpdf_emcosc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +65,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 英语授课、国际学历申请人：仅计算机科学与工程方向：至少三年制大学工程理学学士或硕士，主修计算机科学与工程，或信息学学士、硕士或同等资格；个案评估。",
+            "source_id": "src_bnl2_ugpdf_emcosc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugpdf_emcosc",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 2027/28 对应英文项目，国际学历的校级材料另查。期限取自同一学年招生简章的秋季入学说明，官网采用严格早于该日的口径。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ugpdf_emcosc",
+        "verification_status": "needs_review",
+        "materials": [
+          "GRE General Test 数学成绩"
+        ],
+        "material_source_id": "src_bnl2_ugpdf_emcosc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +221,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Information Technology",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/EMELKT/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,17 +234,45 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
+          },
+          {
+            "timeline_id": "deadline_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "visa_required",
+            "round": "常规国际申请：需签证者 4 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "常规国际申请：无需签证者 6 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_emelkt",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,21 +288,80 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：工程科学本科，电子与信息技术或电气工程方向。",
+            "source_id": "src_bnl2_ugnl_emelkt",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_emelkt",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
-        "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eea",
+            "condition": "荷兰语项目，2027/28 首次注册非 EEA 学生，全日制标准路径。",
+            "amount": "12557.7",
+            "source_id": "src_bnl27_g_ingenieurswetenschappen-elektrotechniek",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_standard",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_standard",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 非助学金类别，身份按学校规则判定。",
+            "amount": "1229.7",
+            "source_id": "src_bnl27_g_ingenieurswetenschappen-elektrotechniek",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 助学金类别，身份按学校规则判定。",
+            "amount": "145",
+            "source_id": "src_bnl27_g_ingenieurswetenschappen-elektrotechniek",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_near_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_near_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 接近助学金标准类别，身份按学校规则判定。",
+            "amount": "647.7",
+            "source_id": "src_bnl27_g_ingenieurswetenschappen-elektrotechniek",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl2_ugnl_emelkt",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证书",
+          "必要时附宣誓翻译",
+          "护照（EU 申请人可用本国身份证）",
+          "文凭补充说明、成绩与课时；无补充说明时交官方课程大纲",
+          "适用语言证明（最迟注册时提交）",
+          "非 EEA 学历须交 GRE 成绩（有效期 5 年，按学历来源而非国籍）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "Dutch"
+    ]
   },
   {
     "project_id": "u_ghent_university_main_mech_eng",
@@ -322,7 +434,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/en/EMCIVI/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,27 +443,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "国际学历，须办理签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_emcivi",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_emcivi",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugpdf_emcivi",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnl2_ugpdf_emcivi",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -361,17 +492,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 英语授课、国际学历申请人：至少三年制大学工程理学学士或硕士，主修土木工程或同等资格；逐案审核，其他背景可能需预科或个别课程。",
+            "source_id": "src_bnl2_ugpdf_emcivi",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugpdf_emcivi",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 2027/28 对应英文项目，国际学历的校级材料另查。期限取自同一学年招生简章的秋季入学说明，官网采用严格早于该日的口径。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ugpdf_emcivi",
+        "verification_status": "needs_review",
+        "materials": [
+          "GRE General Test 数学成绩"
+        ],
+        "material_source_id": "src_bnl2_ugpdf_emcivi",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +522,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Department of Green Chemistry and Technology",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/en/EMCHEM/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,27 +531,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "国际学历，须办理签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_emchem",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_emchem",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugpdf_emchem",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnl2_ugpdf_emchem",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -424,17 +580,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 英语授课、国际学历申请人：至少三年制大学工程理学学士或硕士，主修化工或材料科学，或同等资格；逐案审核，其他背景可能需预科或个别课程。",
+            "source_id": "src_bnl2_ugpdf_emchem",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugpdf_emchem",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 2027/28 对应英文项目，国际学历的校级材料另查。期限取自同一学年招生简章的秋季入学说明，官网采用严格早于该日的口径。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ugpdf_emchem",
+        "verification_status": "needs_review",
+        "materials": [
+          "GRE General Test 数学成绩"
+        ],
+        "material_source_id": "src_bnl2_ugpdf_emchem",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +610,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Department of Human Structure and Repair",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/en/EMBIEN/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,27 +619,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "国际学历，须办理签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_embien",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证，严格早于该日",
+            "source_id": "src_bnl2_ugpdf_embien",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5（2026-01-21 以前考试为 92）"
+              }
+            ],
+            "source_id": "src_bnl2_ugpdf_embien",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnl2_ugpdf_embien",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -487,17 +672,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 英语授课、国际学历申请人：生物医学工程本科经个案审核，须相当于 UGent 或 VUB 同类学士。其他工程本科可能需先读预科。",
+            "source_id": "src_bnl2_ugpdf_embien",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugpdf_embien",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 2027/28 对应英文项目，国际学历的校级材料另查。期限取自同一学年招生简章的秋季入学说明，官网采用严格早于该日的口径。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ugpdf_embien",
+        "verification_status": "needs_review",
+        "materials": [
+          "GRE General Test 数学成绩"
+        ],
+        "material_source_id": "src_bnl2_ugpdf_embien",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +702,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/CMFYST/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -524,17 +715,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_cmfyst",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,16 +747,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：物理、物理与天文学本科（本项目为物理与天文学）。",
+            "source_id": "src_bnl2_ugnl_cmfyst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_cmfyst",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
+        "source_id": "src_bnl2_ugnl_cmfyst",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +772,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-chemistry-analytical-and-environmental-chemistry-en",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,47 +781,77 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "国际学历，须签证",
+            "source_id": "src_bnlm_mapug280_req",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证",
+            "source_id": "src_bnlm_mapug280_req",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug280_req",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug280_req",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug280",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 国际学历申请人：分析与环境化学方向，化学本科至少 180 学分，须提交 GRE General，EEA 高校学历豁免。另有动机与能力面试。",
+            "source_id": "src_bnlm_mapug280_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug280_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug280",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）",
+          "GRE General（EEA 高校学历豁免）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +865,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-biology-en",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,47 +874,77 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "国际学历，须签证",
+            "source_id": "src_bnlm_mapug258_req",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证",
+            "source_id": "src_bnlm_mapug258_req",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug258_req",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug258_req",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug258",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 国际学历申请人：生物学本科至少 180 学分；非 EEA 国家申请人须交 GRE。",
+            "source_id": "src_bnlm_mapug258_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug258_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug258",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）",
+          "GRE 成绩（非 EEA 申请人须交）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +958,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/CMWIKU/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,17 +971,45 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
+          },
+          {
+            "timeline_id": "deadline_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "visa_required",
+            "round": "常规国际申请：需签证者 4 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "常规国际申请：无需签证者 6 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_cmwiku",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,21 +1025,79 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：数学、数学与数据科学本科。",
+            "source_id": "src_bnl2_ugnl_cmwiku",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_cmwiku",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
-        "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eea",
+            "condition": "荷兰语项目，2027/28 首次注册非 EEA 学生，全日制标准路径。",
+            "amount": "12557.7",
+            "source_id": "src_bnl27_ug_mat",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_standard",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_standard",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 非助学金类别，身份按学校规则判定。",
+            "amount": "1229.7",
+            "source_id": "src_bnl27_ug_mat",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 助学金类别，身份按学校规则判定。",
+            "amount": "145",
+            "source_id": "src_bnl27_ug_mat",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_near_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_near_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 接近助学金标准类别，身份按学校规则判定。",
+            "amount": "647.7",
+            "source_id": "src_bnl27_ug_mat",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl2_ugnl_cmwiku",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证书",
+          "必要时附宣誓翻译",
+          "护照（EU 申请人可用本国身份证）",
+          "文凭补充说明、成绩与课时；无补充说明时交官方课程大纲",
+          "适用语言证明（最迟注册时提交）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "Dutch"
+    ]
   },
   {
     "project_id": "u_ghent_university_main_economics",
@@ -763,7 +1107,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economics and Business Administration",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-economics-FMEECO-en",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,47 +1116,75 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d4ce249b4e99",
+            "applicant_group": "visa_required",
+            "round": "国际学历，须签证",
+            "source_id": "src_bnlm_mapug300_req",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "国际学历，无需签证",
+            "source_id": "src_bnlm_mapug300_req",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug300_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug300",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug300",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 国际学历申请人：本科需具备经济学、数理和统计研究方法三方面基础。非 EEA 高校学历须交 GMAT 或 GRE，EEA 学历非强制。",
+            "source_id": "src_bnlm_mapug300_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug300_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug300",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）",
+          "非 EEA 高校学历：GMAT 或 GRE 成绩二选一（有效期五年）；EEA 高校学历建议提交"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1261,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-laws-in-laws",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -902,43 +1274,59 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapug454",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug454_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug454",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug454",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语项目，仅弗拉芒共同体学历直入路径：荷兰语法律硕士，法学本科。",
+            "source_id": "src_bnlm_mapug454_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug454_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug454",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1403,7 @@
     "name": "MSc Dentistry",
     "degree": "MSc",
     "department": "Faculty of Medicine and Health Sciences",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/DMTAND/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,17 +1416,45 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
+          },
+          {
+            "timeline_id": "deadline_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "visa_required",
+            "round": "常规国际申请：需签证者 4 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "常规国际申请：无需签证者 6 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_dmtand",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,21 +1470,79 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：牙科本科。",
+            "source_id": "src_bnl2_ugnl_dmtand",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_dmtand",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
-        "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eea",
+            "condition": "荷兰语项目，2027/28 首次注册非 EEA 学生，全日制标准路径。",
+            "amount": "12557.7",
+            "source_id": "src_bnl27_g_tandheelkunde",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_standard",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_standard",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 非助学金类别，身份按学校规则判定。",
+            "amount": "1229.7",
+            "source_id": "src_bnl27_g_tandheelkunde",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 助学金类别，身份按学校规则判定。",
+            "amount": "145",
+            "source_id": "src_bnl27_g_tandheelkunde",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_near_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_near_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 接近助学金标准类别，身份按学校规则判定。",
+            "amount": "647.7",
+            "source_id": "src_bnl27_g_tandheelkunde",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl2_ugnl_dmtand",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证书",
+          "必要时附宣誓翻译",
+          "护照（EU 申请人可用本国身份证）",
+          "文凭补充说明、成绩与课时；无补充说明时交官方课程大纲",
+          "适用语言证明（最迟注册时提交）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "Dutch"
+    ]
   },
   {
     "project_id": "u_ghent_university_main_pharmacy",
@@ -1204,7 +1678,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Faculty of Psychology and Educational Sciences",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-psychology-clinical-psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,43 +1691,59 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapug452",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug452_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug452",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug452",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语项目，仅弗拉芒共同体学历直入路径：临床心理学方向，心理学本科主修临床心理学。",
+            "source_id": "src_bnlm_mapug452_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug452_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug452",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1757,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Faculty of Political and Social Sciences",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/KMSOCI/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1280,17 +1770,45 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
+          },
+          {
+            "timeline_id": "deadline_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "visa_required",
+            "round": "常规国际申请：需签证者 4 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "常规国际申请：无需签证者 6 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_kmsoci",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,21 +1824,79 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：社会学、社会科学本科，或政治与社会科学等本科的社会学方向。",
+            "source_id": "src_bnl2_ugnl_kmsoci",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_kmsoci",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
-        "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eea",
+            "condition": "荷兰语项目，2027/28 首次注册非 EEA 学生，全日制标准路径。",
+            "amount": "12557.7",
+            "source_id": "src_bnl27_g_sociologie",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_standard",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_standard",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 非助学金类别，身份按学校规则判定。",
+            "amount": "1229.7",
+            "source_id": "src_bnl27_g_sociologie",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 助学金类别，身份按学校规则判定。",
+            "amount": "145",
+            "source_id": "src_bnl27_g_sociologie",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_near_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_near_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 接近助学金标准类别，身份按学校规则判定。",
+            "amount": "647.7",
+            "source_id": "src_bnl27_g_sociologie",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl2_ugnl_kmsoci",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证书",
+          "必要时附宣誓翻译",
+          "护照（EU 申请人可用本国身份证）",
+          "文凭补充说明、成绩与课时；无补充说明时交官方课程大纲",
+          "适用语言证明（最迟注册时提交）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "Dutch"
+    ]
   },
   {
     "project_id": "u_ghent_university_main_political_sci",
@@ -1330,7 +1906,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Political and Social Sciences",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-political-science-international-politics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1343,43 +1919,59 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapug448",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug448_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug448",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug448",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语项目，仅弗拉芒共同体学历直入路径：国际政治方向，政治学本科或政治与社会科学本科主修政治学。",
+            "source_id": "src_bnlm_mapug448_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug448_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug448",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1393,7 +1985,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Arts and Philosophy",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/AMSHIE/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1406,17 +1998,45 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
+          },
+          {
+            "timeline_id": "deadline_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "visa_required",
+            "round": "常规国际申请：需签证者 4 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "常规国际申请：无需签证者 6 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_amshie",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,21 +2052,79 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：历史本科。",
+            "source_id": "src_bnl2_ugnl_amshie",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_amshie",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
-        "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eea",
+            "condition": "荷兰语项目，2027/28 首次注册非 EEA 学生，全日制标准路径。",
+            "amount": "12557.7",
+            "source_id": "src_bnl27_g_geschiedenis",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_standard",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_standard",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 非助学金类别，身份按学校规则判定。",
+            "amount": "1229.7",
+            "source_id": "src_bnl27_g_geschiedenis",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 助学金类别，身份按学校规则判定。",
+            "amount": "145",
+            "source_id": "src_bnl27_g_geschiedenis",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_near_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_near_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 接近助学金标准类别，身份按学校规则判定。",
+            "amount": "647.7",
+            "source_id": "src_bnl27_g_geschiedenis",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl2_ugnl_amshie",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证书",
+          "必要时附宣誓翻译",
+          "护照（EU 申请人可用本国身份证）",
+          "文凭补充说明、成绩与课时；无补充说明时交官方课程大纲",
+          "适用语言证明（最迟注册时提交）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "Dutch"
+    ]
   },
   {
     "project_id": "u_ghent_university_main_philosophy",
@@ -1456,7 +2134,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Arts and Philosophy",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/infobrochure/nl/AMWYSB/2027",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1469,17 +2147,45 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_d4ce249b4e99",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
+          },
+          {
+            "timeline_id": "deadline_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "visa_required",
+            "round": "常规国际申请：需签证者 4 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "常规国际申请：无需签证者 6 月 1 日前；未标年份，预备年和已注册者另查",
+            "source_id": "src_bnl27_ug_dates",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ugnl_amwysb",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,21 +2201,79 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语授课项目，仅弗拉芒共同体学历直入路径：哲学或哲学与道德科学本科。",
+            "source_id": "src_bnl2_ugnl_amwysb",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ugnl_amwysb",
+          "verification_status": "needs_review",
+          "notes": "简章中直入学历仅适用于弗拉芒共同体文凭，其他地区学历须另作资格评估。"
         },
-        "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eea",
+            "condition": "荷兰语项目，2027/28 首次注册非 EEA 学生，全日制标准路径。",
+            "amount": "12557.7",
+            "source_id": "src_bnl27_g_wijsbegeerte",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_standard",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_standard",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 非助学金类别，身份按学校规则判定。",
+            "amount": "1229.7",
+            "source_id": "src_bnl27_g_wijsbegeerte",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 助学金类别，身份按学校规则判定。",
+            "amount": "145",
+            "source_id": "src_bnl27_g_wijsbegeerte",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_eea_near_grant",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eea_near_grant",
+            "condition": "荷兰语项目，2027/28 全日制标准路径，EEA 接近助学金标准类别，身份按学校规则判定。",
+            "amount": "647.7",
+            "source_id": "src_bnl27_g_wijsbegeerte",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl2_ugnl_amwysb",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证书",
+          "必要时附宣誓翻译",
+          "护照（EU 申请人可用本国身份证）",
+          "文凭补充说明、成绩与课时；无补充说明时交官方课程大纲",
+          "适用语言证明（最迟注册时提交）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "Dutch"
+    ]
   },
   {
     "project_id": "u_ghent_university_main_linguistics",
@@ -1519,7 +2283,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Faculty of Arts and Philosophy",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-arts-in-linguistics-and-literature-linguistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1532,43 +2296,53 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_fcb_fgl",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_fcb_fgl",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_fcb_fgl",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_fcb_fgl",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "非弗拉芒学历：2027/28 专业在线招生页列出语言学、语言与文学、翻译、口译或多语交流学士；应掌握所选语言的结构与使用、理论语言学各主要领域。所选语言须为本科主修语言之一。",
+            "source_id": "src_fcb_fglad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_fcb_fglad",
+          "verification_status": "needs_review",
+          "notes": "文哲学院 2027/28 MA Linguistics and Literature 的 Linguistics 正式方向，1 年 60 ECTS。同年 PDF 简章国际学历段另列英语语言、语言学与文学背景，与在线页不一致，须向学院确认。语言证明依所选语言组合而定，简章未单列本方向统一分数。国际学历常规申请须签证者在 4 月 1 日前、无需签证者在 6 月 1 日前提交完整材料；校级页未标年份，校内申请与荷兰语预科另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_fcb_fgl",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（按需附宣誓翻译件；应届生可先交注明预计毕业日期、学位名称的官方证明与最新成绩单）",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "按所选语言提交语言证明（最迟注册时）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1582,7 +2356,7 @@
     "name": "MSc Agriculture",
     "degree": "MSc",
     "department": "Faculty of Bioscience Engineering",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-bioscience-engineering-agricultural-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1595,43 +2369,59 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapug244",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug244_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug244",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug244",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语项目，仅弗拉芒共同体学历直入路径：农业科学方向，生物科学工程本科。",
+            "source_id": "src_bnlm_mapug244_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug244_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug244",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2435,7 @@
     "name": "MSc Environmental Science",
     "degree": "MSc",
     "department": "Faculty of Bioscience Engineering",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-environmental-science-and-technology-en",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1658,43 +2448,67 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapug302",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2（指定国籍且至少 60 ECTS 英授者，可凭原校签章证明申请豁免）"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5，单项 6.0，接受线上考试；有效期五年"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 86；此日起 4.5，接受 Home Edition；有效期五年"
+              }
+            ],
+            "source_id": "src_bnlm_mapug302_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug302",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug302",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 国际学历申请人：环境科学与技术项目：认可大学至少三年制本科、二等或同等及以上，逐案评审。",
+            "source_id": "src_bnlm_mapug302_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug302_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug302",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +2522,7 @@
     "name": "MSc Food Science",
     "degree": "MSc",
     "department": "Faculty of Bioscience Engineering",
-    "official_url": "https://www.ugent.be/en",
+    "official_url": "https://studiekiezer.ugent.be/2027/master-of-science-in-bioscience-engineering-food-science-and-nutrition",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1721,43 +2535,59 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_d4ce249b4e99",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapug246",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d4ce249b4e99",
+            "tests": [
+              {
+                "name": "荷兰语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnlm_mapug246_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug246",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_d4ce249b4e99",
+            "source_id": "src_bnlm_mapug246",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d4ce249b4e99",
+            "status": "required",
+            "description": "2027/28 荷兰语项目，仅弗拉芒共同体学历直入路径：食品科学与营养方向，生物科学工程本科。",
+            "source_id": "src_bnlm_mapug246_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d4ce249b4e99",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapug246_req",
+          "verification_status": "needs_review",
+          "notes": "仅适用于所列项目和学历类别，条件出自 2027/28 官方课程简章。上述校级材料仅用于须以国际学历申请者，弗拉芒直入注册另核。"
         },
         "fees": [],
-        "source_id": "src_d4ce249b4e99",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapug246",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_ug_documents",
+        "materials": [
+          "经核验的学位证及成绩单（在读者可先交官方预计毕业日期、学位名称证明及最新成绩单）",
+          "按需附宣誓翻译件",
+          "护照或认可身份证明",
+          "文凭附录或相应课程说明",
+          "授课语言证明（最迟注册时提供，豁免者除外）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

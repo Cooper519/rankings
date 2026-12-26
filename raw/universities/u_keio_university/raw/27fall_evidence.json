@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_keio_university",
+  "captured_at": "2026-12-26T12:01:16+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_keio_university_main_ee",
+    "u_keio_university_main_mech_eng",
+    "u_keio_university_main_physics",
+    "u_keio_university_main_chemistry",
+    "u_keio_university_main_biology",
+    "u_keio_university_main_mathematics",
+    "u_keio_university_main_business",
+    "u_keio_university_main_economics",
+    "u_keio_university_main_health_mgmt",
+    "u_keio_university_main_human_relations",
+    "u_keio_university_main_letters",
+    "u_keio_university_main_sociology",
+    "u_keio_university_main_law",
+    "u_keio_university_main_medicine",
+    "u_keio_university_main_pharmacy"
+  ],
+  "issues": [
+    "仅指 IGP 硕士所列导师课程方向，不将旧包计算机科学等名称推断为其他课程。2027 学费未公布，未套用 2026 年数据。",
+    "仅更新规范包，不另更新别名 u_keio。",
+    "本批按院系专业页或学位目录确认硕士方向。目录仅用于项目定位；未公布本届秋季时间的项目不沿用其他批次日期。项目旧称及学位缩写保留，正式学位以官网为准。",
+    "医药类原项目按院系授予的研究型硕士学位定位，官方学位名称、专业范围与招生条件参见各项目说明；不对应执业资格。"
+  ],
+  "pages": [
+    {
+      "requested_url": "https://www.keio.ac.jp/files/6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef",
+      "url": "https://www.keio.ac.jp/files/6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef",
+      "retrieved_at": "2026-12-26T02:51:16+00:00",
+      "http_status": 200,
+      "source_id": "src_27_keio_igp",
+      "class": "official_admission",
+      "content_hash": "sha256:6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef",
+      "content_type": "application/pdf",
+      "raw_file": "27fall/src_27_keio_igp.pdf.gz",
+      "locator": "PDF 文件页码：cycle 1；programs 5；timelines 9；academic 8,10；language 13；gre 10,13；materials 10,12,14,15,16,17；fees 11,18",
+      "markers": {
+        "cycle": [
+          "Master’s and Doctoral Programs April and September 2027 Enrollment"
+        ],
+        "programs": [
+          "Curriculum of Mathematics and Mathematical Sciences",
+          "Curriculum of Physics",
+          "Curriculum of Molecular Chemistry and Chemical Biology",
+          "Curriculum of Biosciences and Informatics",
+          "Curriculum of Mechanical Engineering",
+          "Curriculum of Electronics and Electrical Engineering"
+        ],
+        "timelines": [
+          "Enrollment April 2027 September 2027 September 2027",
+          "9:00, September 1 – 17:00, October 31, 2026",
+          "9:00, February 1 – 17:00, March 31, 2027",
+          "Document Submission September 1 – October 31, 2026 February 1 – March 31, 2027"
+        ],
+        "academic": [
+          "Completion of 16 Years of Schooling",
+          "Completion of 15 Years of Schooling",
+          "Individual Eligibility Review",
+          "receive permission to study under their supervision"
+        ],
+        "language": [
+          "TOEFL (iBT) or IELTS (Academic Module) Official Score Report",
+          "within two years of the application deadline",
+          "all instruction is conducted in English"
+        ],
+        "gre": [
+          "required to submit an official GRE",
+          "A desirable score is 160 or higher"
+        ],
+        "materials": [
+          "Financial Statement",
+          "Statement of Purpose",
+          "Two (2) Letters of Recommendation",
+          "Transcript Request Form",
+          "Online Verification Report of Higher Education Qualification Certificate"
+        ],
+        "fees": [
+          "application fee of 10,000 Japanese yen",
+          "Academic fees and expenses for AY2027 have yet to be determined"
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_ee",
+        "u_keio_university_main_mech_eng",
+        "u_keio_university_main_physics",
+        "u_keio_university_main_chemistry",
+        "u_keio_university_main_biology",
+        "u_keio_university_main_mathematics"
+      ]
+    },
+    {
+      "url": "https://www.kbs.keio.ac.jp/en/graduate/mba/application.html",
+      "requested_url": "https://www.kbs.keio.ac.jp/en/graduate/mba/application.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:02:03+00:00",
+      "source_id": "src_map27_keio_university_zkeio5_107",
+      "content_hash": "sha256:9c297e5e6faa876ea9cc9401796ad5aab3e567ac63f9802958b80dc6b1f38041",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_business"
+      ],
+      "markers": {
+        "programs": [
+          "mba program"
+        ],
+        "degree": [
+          "application guidelines"
+        ],
+        "language": [
+          "a good command of japanese is required"
+        ],
+        "academic": [
+          "university graduate, or expected to graduate from university"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_zkeio5_107.html.gz",
+      "class": "official_admission",
+      "locator": "官网目录或专业页：MBA"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/admissions/grad/master/",
+      "requested_url": "https://www.keio.ac.jp/en/admissions/grad/master/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T02:45:07+00:00",
+      "source_id": "src_map27_keio_university_keio5",
+      "content_hash": "sha256:ea84cc0241db7d59d78ca1766181f10b215d4dee699c8eceb8b39162b158c747",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_business",
+        "u_keio_university_main_economics",
+        "u_keio_university_main_health_mgmt",
+        "u_keio_university_main_human_relations",
+        "u_keio_university_main_letters"
+      ],
+      "markers": {
+        "programs": [
+          "graduate school of business administration",
+          "graduate school of economics",
+          "graduate school of health management",
+          "graduate school of human relations",
+          "graduate school of letters"
+        ],
+        "degree": [
+          "master's program admissions"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_keio5.html.gz",
+      "class": "official_program",
+      "locator": "官网目录或专业页：MBA；MSc Economics；MSc Health Management；MA Human Relations；MA Letters"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/admissions/grad/master/gsecon/",
+      "requested_url": "https://www.keio.ac.jp/en/admissions/grad/master/gsecon/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:04:47+00:00",
+      "source_id": "src_map27_keio_university_xkeio5_96",
+      "content_hash": "sha256:a1b82a7c553c14cb02e3f7ae9b2b8c7f5758f27296a4a966be561fc903edf916",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_economics"
+      ],
+      "markers": {
+        "programs": [
+          "graduate school of economics"
+        ],
+        "degree": [
+          "master's program"
+        ],
+        "cycle": [
+          "april 2027 / september 2027"
+        ],
+        "timelines": [
+          "10:00 a.m. on december 14 (mon) - 3:00 p.m. on december 24 (thu), 2026",
+          "11:00 p.m. on january 7 (thu), 2027"
+        ],
+        "materials": [
+          "research plan",
+          "checklist and pledge"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_xkeio5_96.html.gz",
+      "class": "official_admission",
+      "locator": "官网目录或专业页：MSc Economics"
+    },
+    {
+      "url": "https://www.keio.ac.jp/files/49b865ddffb54ef724523ac0c464e4f720054fede9b14cd9c81700fab2ce191e",
+      "requested_url": "https://www.keio.ac.jp/files/49b865ddffb54ef724523ac0c464e4f720054fede9b14cd9c81700fab2ce191e",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:06:32+00:00",
+      "source_id": "src_map27_keio_university_yxkeio5_96_96",
+      "content_hash": "sha256:49b865ddffb54ef724523ac0c464e4f720054fede9b14cd9c81700fab2ce191e",
+      "content_type": "application/pdf",
+      "project_ids": [
+        "u_keio_university_main_economics"
+      ],
+      "markers": {
+        "programs": [
+          "Graduate School of Economics"
+        ],
+        "academic": [
+          "minimum of 16 years of academic education outside Japan"
+        ],
+        "language": [
+          "TOEFL iBT",
+          "Japanese Language Proficiency Test (N1)",
+          "only by applicants from abroad"
+        ],
+        "gre": [
+          "GRE® GENERAL TEST"
+        ],
+        "materials": [
+          "Certificate of (Expected) Graduation",
+          "Thesis for Admission Screening",
+          "Summary of Thesis",
+          "Submission is optional (up to 2 reports)"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_yxkeio5_96_96.pdf.gz",
+      "class": "official_admission",
+      "locator": "PDF 第 4、7–10 页：MSc Economics"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/admissions/grad/master/gshm/",
+      "requested_url": "https://www.keio.ac.jp/en/admissions/grad/master/gshm/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:04:53+00:00",
+      "source_id": "src_map27_keio_university_xkeio5_105",
+      "content_hash": "sha256:bde4626abcba927f7720218727f1c816b766a30e669e2462b5282106983201be",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_health_mgmt"
+      ],
+      "markers": {
+        "programs": [
+          "graduate school of health management"
+        ],
+        "degree": [
+          "master's program"
+        ],
+        "language": [
+          "every classes and all academic procedures including admission examinations are conducted only in japanese"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_xkeio5_105.html.gz",
+      "class": "official_program",
+      "locator": "官网目录或专业页：MSc Health Management"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/admissions/grad/master/gshr/",
+      "requested_url": "https://www.keio.ac.jp/en/admissions/grad/master/gshr/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:04:50+00:00",
+      "source_id": "src_map27_keio_university_xkeio5_98",
+      "content_hash": "sha256:f7df551025d108ef901f63a1220843aafe9631210f2156fa7cb0e5907983a428",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_human_relations"
+      ],
+      "markers": {
+        "programs": [
+          "graduate school of human relations"
+        ],
+        "degree": [
+          "master's program"
+        ],
+        "language": [
+          "a high level of proficiency in japanese is required"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_xkeio5_98.html.gz",
+      "class": "official_admission",
+      "locator": "官网目录或专业页：MA Human Relations"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/gsl/",
+      "requested_url": "https://www.keio.ac.jp/en/gsl/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T06:06:53+00:00",
+      "source_id": "src_map27_keio_university_pkeio5_50",
+      "content_hash": "sha256:a2cf8346cd9b4ee90c721c9828a07fb285b2052b55e5d5ea158a14ce2deb9ccd",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_letters"
+      ],
+      "markers": {
+        "programs": [
+          "graduate school of letters"
+        ]
+      },
+      "raw_file": "27fall/src_map27_keio_university_pkeio5_50.html.gz",
+      "class": "official_program",
+      "locator": "官网目录或专业页：MA Letters"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/gshr/about/policy/sociology/",
+      "content_hash": "sha256:318e08757f4981c035b87214e47ef7c84040524615b37eb14f8c0126a02f4b33",
+      "retrieved_at": "2026-12-26T08:39:10+00:00",
+      "source_id": "src_map27_re_keisoc3",
+      "requested_url": "https://www.keio.ac.jp/en/gshr/about/policy/sociology/",
+      "content_type": "text/html",
+      "markers": {
+        "programme": [
+          "the three policies of major in sociology",
+          "graduate school of human relations",
+          "master of arts in sociology [m.a. (sociology)]",
+          "students who possess foundational academic abilities in the specialized field of sociology",
+          "students who possess japanese and foreign language proficiency suitable for conducting academic research",
+          "written test to assess english language proficiency",
+          "an essay examination to assess specialized knowledge in sociology",
+          "second-stage examination is an oral examination"
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_sociology"
+      ],
+      "raw_file": "27fall/src_map27_re_keisoc3.html.gz",
+      "title": "The Three Policies of Major in Sociology | Three Policies | Graduate School of Human Relations | Keio University"
+    },
+    {
+      "url": "https://www.keio.ac.jp/files/804000b94539b31b598be325e9bbd233fc4c497632309687e3084af993b6d225",
+      "content_hash": "sha256:804000b94539b31b598be325e9bbd233fc4c497632309687e3084af993b6d225",
+      "retrieved_at": "2026-12-26T08:40:52+00:00",
+      "source_id": "src_map27_re_keisoc2",
+      "requested_url": "https://www.keio.ac.jp/files/804000b94539b31b598be325e9bbd233fc4c497632309687e3084af993b6d225",
+      "content_type": "application/pdf",
+      "markers": {
+        "programme": [
+          "2027年度大学院社会学研究科 入学試験要項（一般入試）",
+          "修士課程出願資格",
+          "2027年3月31日までに卒業見込みの者",
+          "第 1 次試験 筆記試験 時間割 社会学専攻",
+          "1時限 9：00～10：30 英 語",
+          "2時限 11：15～13：15 社会学"
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_sociology"
+      ],
+      "raw_file": "27fall/src_map27_re_keisoc2.pdf.gz"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/gshr/about/degree/",
+      "content_hash": "sha256:37936cdc0aa078edc39aaf71b1c1cb59a2ef898c6b442aabd998501fd444dcd4",
+      "retrieved_at": "2026-12-26T08:39:08+00:00",
+      "source_id": "src_map27_re_keisoc1",
+      "requested_url": "https://www.keio.ac.jp/en/gshr/about/degree/",
+      "content_type": "text/html",
+      "markers": {
+        "programme": [
+          "degrees conferred master of arts in sociology",
+          "graduate school of human relations"
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_sociology"
+      ],
+      "raw_file": "27fall/src_map27_re_keisoc1.html.gz",
+      "title": "Degree | Graduate School of Human Relations | Keio University"
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/admissions/grad/professional/llm/",
+      "content_hash": "sha256:877119a7c4bf4190204ff55ef62ad8ff24e4a04706117f6d377998597057b62c",
+      "retrieved_at": "2026-12-26T08:35:18+00:00",
+      "source_id": "src_map27_re_evkei0",
+      "requested_url": "https://www.keio.ac.jp/en/admissions/grad/professional/llm/",
+      "content_type": "text/html",
+      "markers": {
+        "programme": [
+          "admission for ll.m. in global legal practice (law school)",
+          "application period ⅱ (april and september 2027 matriculation)",
+          "application for special recommendation (only for designated applicants)",
+          "oct.13 (tue) 10:00 - oct.27 (tue) 23:00, 2026 (japan time)",
+          "feb.23 (tue) 10:00 - mar.5 (fri) 23:00, 2027 (japan time)",
+          "overseas applicants: submitted documents must arrive at keio university during the period above. domestic applicants: submitted documents must be postmarked during the period above."
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_law"
+      ],
+      "raw_file": "27fall/src_map27_re_evkei0.html.gz",
+      "title": "Admission for LL.M. in Global Legal Practice (Law School) | Admissions System for Professional Degree Programs | Keio University"
+    },
+    {
+      "url": "https://www.keio.ac.jp/files/fbb9002f8c9340f5ef2c0380b78249f55fdcaa6534a478b6208e53102416f08b",
+      "content_hash": "sha256:fbb9002f8c9340f5ef2c0380b78249f55fdcaa6534a478b6208e53102416f08b",
+      "retrieved_at": "2026-12-26T08:36:06+00:00",
+      "source_id": "src_map27_re_evkeia",
+      "requested_url": "https://www.keio.ac.jp/files/fbb9002f8c9340f5ef2c0380b78249f55fdcaa6534a478b6208e53102416f08b",
+      "content_type": "application/pdf",
+      "markers": {
+        "programme": [
+          "ll.m. in global legal practice admissions for the april and september 2027 intakes (application periodⅱ)",
+          "all of the following requirements (1 and 2)",
+          "graduate from an undergraduate university program",
+          "16 years of academic education overseas",
+          "a bachelor’s degree in law or jurisprudence or a juris doctor degree",
+          "qualified to practice law in any country",
+          "a basic knowledge of jurisprudence",
+          "by sept. 21 on the year of entry",
+          "oct. 13 (tue) 10:00 – oct. 27 (tue) 23:00, 2026",
+          "personal statement",
+          "1,000 words or less for each prompt",
+          "submit at least one, but no more than two, recommendation letters",
+          "certificate of graduation or statement of expected graduation",
+          "transcript of undergraduate and graduate academic record",
+          "toefl ibt and ielts academic scores are encouraged, but toeic scores are also acceptable"
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_law"
+      ],
+      "raw_file": "27fall/src_map27_re_evkeia.pdf.gz"
+    },
+    {
+      "url": "https://www.keio.ac.jp/files/3d9303e3113f9d439fa708f25c2372b39c8b7931f43d49e26ddfddb87c406f40",
+      "content_hash": "sha256:3d9303e3113f9d439fa708f25c2372b39c8b7931f43d49e26ddfddb87c406f40",
+      "retrieved_at": "2026-12-26T08:36:08+00:00",
+      "source_id": "src_map27_re_evkei4",
+      "requested_url": "https://www.keio.ac.jp/files/3d9303e3113f9d439fa708f25c2372b39c8b7931f43d49e26ddfddb87c406f40",
+      "content_type": "application/pdf",
+      "markers": {
+        "programme": [
+          "september 2027 intake based on special recommendation",
+          "all of the following requirements (1, 2, 3)",
+          "selected and nominated by japan international cooperation agency (jica)",
+          "japanese grant aid for human resource development scholarship (jds)",
+          "web entry feb.23 (tue) 10:00 – mar.5 (fri) 23:00, 2027(japan time)",
+          "overseas applicants: submitted documents must arrive at keio university during the period above"
+        ]
+      },
+      "project_ids": [
+        "u_keio_university_main_law"
+      ],
+      "raw_file": "27fall/src_map27_re_evkei4.pdf.gz"
+    },
+    {
+      "url": "https://www.keio.ac.jp/ja/admissions/grad/faq/other/",
+      "requested_url": "https://www.keio.ac.jp/ja/admissions/grad/faq/other/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T09:52:48+00:00",
+      "source_id": "src_routes27_keio_university_wrk20",
+      "content_hash": "sha256:fdb1822e1a46fa85621552101845bfb0007a669a8cf8bfeef8306699acd5c61a",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_human_relations",
+        "u_keio_university_main_letters",
+        "u_keio_university_main_sociology"
+      ],
+      "markers": {
+        "intake": [
+          "文学・法学・社会学研究科の入学時期は4月のみです。経済学研究科は4月入学・9月入学を選択可能です。"
+        ]
+      },
+      "raw_file": "27fall/src_routes27_keio_university_wrk20.html.gz",
+      "locator": "庆应义塾大学研究生院入试问答：各研究科入学月份",
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.keio.ac.jp/ja/med/about/policy/master-medical-sciences/",
+      "requested_url": "https://www.keio.ac.jp/ja/med/about/policy/master-medical-sciences/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T10:56:38+00:00",
+      "source_id": "src_direct27_keio_university_wdjke3",
+      "content_hash": "sha256:e79de5a6c37a6a17468fe0d0b2e0850004ff804da78ef3b7812867a6bd00514b",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_medicine"
+      ],
+      "markers": {
+        "programs": [
+          "医学研究科医科学専攻"
+        ],
+        "degree": [
+          "修士（医科学）の学位を授与する"
+        ],
+        "academic": [
+          "自然科学や人文・社会科学等を学び、医学・生命科学に関する基礎知識を有する方",
+          "医学・生命科学の英文論文を読みこなし、理解・批判し建設的な議論ができる方"
+        ]
+      },
+      "raw_file": "27fall/src_direct27_keio_university_wdjke3.html.gz",
+      "class": "official_admission",
+      "locator": "庆应义塾大学医学研究科医科学硕士招生方针：MSc Medicine"
+    },
+    {
+      "url": "https://www.keio.ac.jp/ja/pha/about/policy/gs-ph-science-master/",
+      "requested_url": "https://www.keio.ac.jp/ja/pha/about/policy/gs-ph-science-master/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T11:00:04+00:00",
+      "source_id": "src_direct27_keio_university_wddph0",
+      "content_hash": "sha256:912d0d6c76e7da3e9f1d78aa5f5cda68b312ace0b2a6f9dcb5bb3253862b110e",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_pharmacy"
+      ],
+      "markers": {
+        "programs": [
+          "薬科学専攻 修士（薬科学）"
+        ],
+        "degree": [
+          "修士（薬科学）の学位を授与する"
+        ],
+        "academic": [
+          "薬科学専攻での学修に必要な確かな基礎学力",
+          "専門科目（有機化学系、物理・分析系、生命・生物系の3系から2系を選択解答する）と英語を課し"
+        ]
+      },
+      "raw_file": "27fall/src_direct27_keio_university_wddph0.html.gz",
+      "class": "official_admission",
+      "locator": "庆应义塾大学药学研究科药科学硕士招生方针：MSc Pharmacy"
+    },
+    {
+      "url": "https://www.kbs.keio.ac.jp/graduate/mba/application.html",
+      "requested_url": "https://www.kbs.keio.ac.jp/graduate/mba/application.html",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T12:01:16+00:00",
+      "source_id": "src_faculty27_keio_university_wfe50",
+      "content_hash": "sha256:fa0f900b7a0244c45ca0f531358ac978ba8e916605b1f25b9a81db62dbdfc7ce",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_business"
+      ],
+      "markers": {
+        "programs": [
+          "修士課程 「一般・企業派遣者対象」入学試験要項"
+        ],
+        "intake": [
+          "2027年度4月入学 経営管理専攻 140名（mbaプログラム(秋期・春期)、embaプログラム 合計）"
+        ]
+      },
+      "raw_file": "27fall/src_faculty27_keio_university_wfe50.html.gz",
+      "class": "official_admission",
+      "locator": "庆应商学院 MBA 2027 学年招生人数及入学时间：MBA"
+    },
+    {
+      "url": "https://www.keio.ac.jp/ja/gshm/about/policy/master-h-management/",
+      "requested_url": "https://www.keio.ac.jp/ja/gshm/about/policy/master-h-management/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-26T12:01:14+00:00",
+      "source_id": "src_faculty27_keio_university_wfe10",
+      "content_hash": "sha256:4e48e3b8b21094dd181476b0d8f7ce40f4a89fb03633ad1b7fdd5ec46a66a5fe",
+      "content_type": "text/html",
+      "project_ids": [
+        "u_keio_university_main_health_mgmt"
+      ],
+      "markers": {
+        "programs": [
+          "大学院健康マネジメント研究科"
+        ],
+        "degree": [
+          "修士（医療マネジメント学）"
+        ],
+        "academic": [
+          "大学を卒業した者および入学までに卒業見込みの者等を出願資格とし",
+          "出願書類，小論文試験，面接試験を総合して選抜する"
+        ]
+      },
+      "raw_file": "27fall/src_faculty27_keio_university_wfe10.html.gz",
+      "class": "official_admission",
+      "locator": "庆应健康管理研究科医疗管理学硕士招生方针：一般入试：MSc Health Management"
+    }
+  ],
+  "previous_cycle_for_listed_projects": {
+    "cycle_id": "27fall",
+    "academic_year": 2027,
+    "entry_term": "fall",
+    "status": "current",
+    "timelines": [
+      {
+        "event": "application_deadline",
+        "date_type": "unknown",
+        "date": null,
+        "date_end": null,
+        "applicant_group": null,
+        "round": null,
+        "source_id": "src_63ff7b0ebb7f",
+        "verification_status": "needs_review"
+      }
+    ],
+    "requirements": {
+      "language": {
+        "status": "required",
+        "tests": [],
+        "source_id": "src_63ff7b0ebb7f",
+        "verification_status": "needs_review"
+      },
+      "gre": {
+        "status": "unknown",
+        "min_score": null,
+        "source_id": "src_63ff7b0ebb7f",
+        "verification_status": "needs_review"
+      },
+      "gmat": {
+        "status": "unknown",
+        "min_score": null,
+        "source_id": "src_63ff7b0ebb7f",
+        "verification_status": "needs_review"
+      },
+      "academic": {
+        "status": "unknown",
+        "description": null,
+        "source_id": "src_63ff7b0ebb7f",
+        "verification_status": "needs_review"
+      },
+      "source_id": "src_63ff7b0ebb7f",
+      "verification_status": "needs_review"
+    },
+    "fees": [],
+    "source_id": "src_63ff7b0ebb7f",
+    "verification_status": "needs_review"
+  },
+  "catalog_links": {
+    "u_keio_university_main_sociology": {
+      "catalog_url": "https://www.keio.ac.jp/en/gshr/about/degree/",
+      "previous_url": "https://www.keio.ac.jp/en/",
+      "source_id": "src_map27_re_keisoc3"
+    },
+    "u_keio_university_main_law": {
+      "catalog_url": "https://www.keio.ac.jp/en/admissions/grad/professional",
+      "previous_url": "https://www.keio.ac.jp/en/",
+      "source_id": "src_map27_re_evkei0"
+    }
+  }
+}

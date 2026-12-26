@@ -142,22 +142,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_waseda_university_main_mech_eng_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Modern Mechanical Engineering，日本时间 10:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_mech_eng_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Modern Mechanical Engineering，仅一轮，日本时间 17:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_mech_eng_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Modern Mechanical Engineering，纸本须在期限内送达，现场递交截至日本时间 16:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +195,64 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须在入学前完成日本境外 16 年正规教育，或完成境外至少三年制本科并取得学士学位。日本本科须为英语授课学位并提交证明。其他资格须按指南个别审查，中国大陆专科单独不适用。",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_27_waseda_guide",
+          "verification_status": "extracted",
+          "notes": "9 月入学英语理工 AO · Modern Mechanical Engineering。强烈建议至少提前一个月携简历及研究计划联系导师。英语成绩须在申请期首日前两年内取得。英语考试无最低分，指南仅建议 TOEFL iBT 高于 79 或新制 4.5、IELTS Academic 高于 6.5、TOEIC 听读高于 800；符合英语授课等条件可豁免。须按期完成缴费、网申和材料送达；日本境内居住者审查费 30,000 日元，境外 15,000 日元，符合条件可减免。"
         },
-        "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_waseda_university_main_mech_eng_27fall_tuition_y1",
+            "type": "tuition",
+            "amount": "495500",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Modern Mechanical Engineering；第一年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_mech_eng_27fall_tuition_y2",
+            "type": "tuition",
+            "amount": "645500",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Modern Mechanical Engineering；第二年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_mech_eng_27fall_registration",
+            "type": "registration",
+            "amount": "300000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Modern Mechanical Engineering；曾为早稻田大学正规生者免收入学金。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_waseda_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及照片，填写对应导师的研究指导代码",
+          "毕业、预计毕业或在读证明；中国大陆学历须由 CSSD 在截止前直送相应英文学历、学位或学籍认证报告",
+          "各就读院校正式成绩单及评分标准",
+          "英语官方成绩或豁免证明",
+          "两位推荐人各一封密封推荐信（指定本校英语学位毕业生可免）",
+          "外籍申请人护照复印件",
+          "按身份提交在留卡、COE 申请、经费支付誓约及存款或奖学金证明等材料",
+          "申请材料清单"
+        ],
+        "material_source_id": "src_27_waseda_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -205,22 +275,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_waseda_university_main_civil_eng_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Civil and Environmental Engineering，日本时间 10:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_civil_eng_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Civil and Environmental Engineering，仅一轮，日本时间 17:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_civil_eng_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Civil and Environmental Engineering，纸本须在期限内送达，现场递交截至日本时间 16:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -235,17 +328,64 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须在入学前完成日本境外 16 年正规教育，或完成境外至少三年制本科并取得学士学位。日本本科须为英语授课学位并提交证明。其他资格须按指南个别审查，中国大陆专科单独不适用。",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_27_waseda_guide",
+          "verification_status": "extracted",
+          "notes": "9 月入学英语理工 AO · Civil and Environmental Engineering。强烈建议至少提前一个月携简历及研究计划联系导师。英语成绩须在申请期首日前两年内取得。英语考试无最低分，指南仅建议 TOEFL iBT 高于 79 或新制 4.5、IELTS Academic 高于 6.5、TOEIC 听读高于 800；符合英语授课等条件可豁免。须按期完成缴费、网申和材料送达；日本境内居住者审查费 30,000 日元，境外 15,000 日元，符合条件可减免。"
         },
-        "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_waseda_university_main_civil_eng_27fall_tuition_y1",
+            "type": "tuition",
+            "amount": "495500",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Civil and Environmental Engineering；第一年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_civil_eng_27fall_tuition_y2",
+            "type": "tuition",
+            "amount": "645500",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Civil and Environmental Engineering；第二年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_civil_eng_27fall_registration",
+            "type": "registration",
+            "amount": "300000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Civil and Environmental Engineering；曾为早稻田大学正规生者免收入学金。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_waseda_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及照片，填写对应导师的研究指导代码",
+          "毕业、预计毕业或在读证明；中国大陆学历须由 CSSD 在截止前直送相应英文学历、学位或学籍认证报告",
+          "各就读院校正式成绩单及评分标准",
+          "英语官方成绩或豁免证明",
+          "两位推荐人各一封密封推荐信（指定本校英语学位毕业生可免）",
+          "外籍申请人护照复印件",
+          "按身份提交在留卡、COE 申请、经费支付誓约及存款或奖学金证明等材料",
+          "申请材料清单"
+        ],
+        "material_source_id": "src_27_waseda_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -268,22 +408,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_waseda_university_main_physics_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Pure and Applied Physics，日本时间 10:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_physics_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Pure and Applied Physics，仅一轮，日本时间 17:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_physics_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Pure and Applied Physics，纸本须在期限内送达，现场递交截至日本时间 16:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +461,64 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须在入学前完成日本境外 16 年正规教育，或完成境外至少三年制本科并取得学士学位。日本本科须为英语授课学位并提交证明。其他资格须按指南个别审查，中国大陆专科单独不适用。",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_27_waseda_guide",
+          "verification_status": "extracted",
+          "notes": "9 月入学英语理工 AO · Pure and Applied Physics。强烈建议至少提前一个月携简历及研究计划联系导师。英语成绩须在申请期首日前两年内取得。英语考试无最低分，指南仅建议 TOEFL iBT 高于 79 或新制 4.5、IELTS Academic 高于 6.5、TOEIC 听读高于 800；符合英语授课等条件可豁免。须按期完成缴费、网申和材料送达；日本境内居住者审查费 30,000 日元，境外 15,000 日元，符合条件可减免。"
         },
-        "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_waseda_university_main_physics_27fall_tuition_y1",
+            "type": "tuition",
+            "amount": "541000",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Pure and Applied Physics；第一年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_physics_27fall_tuition_y2",
+            "type": "tuition",
+            "amount": "691000",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Pure and Applied Physics；第二年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_physics_27fall_registration",
+            "type": "registration",
+            "amount": "300000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Pure and Applied Physics；曾为早稻田大学正规生者免收入学金。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_waseda_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及照片，填写对应导师的研究指导代码",
+          "毕业、预计毕业或在读证明；中国大陆学历须由 CSSD 在截止前直送相应英文学历、学位或学籍认证报告",
+          "各就读院校正式成绩单及评分标准",
+          "英语官方成绩或豁免证明",
+          "两位推荐人各一封密封推荐信（指定本校英语学位毕业生可免）",
+          "外籍申请人护照复印件",
+          "按身份提交在留卡、COE 申请、经费支付誓约及存款或奖学金证明等材料",
+          "申请材料清单"
+        ],
+        "material_source_id": "src_27_waseda_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -331,22 +541,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_waseda_university_main_chemistry_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Chemistry and Biochemistry，日本时间 10:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_chemistry_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Chemistry and Biochemistry，仅一轮，日本时间 17:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_chemistry_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-24",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学英语理工 AO · Chemistry and Biochemistry，纸本须在期限内送达，现场递交截至日本时间 16:00",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -361,17 +594,64 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须在入学前完成日本境外 16 年正规教育，或完成境外至少三年制本科并取得学士学位。日本本科须为英语授课学位并提交证明。其他资格须按指南个别审查，中国大陆专科单独不适用。",
+            "source_id": "src_27_waseda_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_27_waseda_guide",
+          "verification_status": "extracted",
+          "notes": "9 月入学英语理工 AO · Chemistry and Biochemistry。强烈建议至少提前一个月携简历及研究计划联系导师。英语成绩须在申请期首日前两年内取得。英语考试无最低分，指南仅建议 TOEFL iBT 高于 79 或新制 4.5、IELTS Academic 高于 6.5、TOEIC 听读高于 800；符合英语授课等条件可豁免。须按期完成缴费、网申和材料送达；日本境内居住者审查费 30,000 日元，境外 15,000 日元，符合条件可减免。"
         },
-        "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_waseda_university_main_chemistry_27fall_tuition_y1",
+            "type": "tuition",
+            "amount": "541000",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Chemistry and Biochemistry；第一年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_chemistry_27fall_tuition_y2",
+            "type": "tuition",
+            "amount": "691000",
+            "currency": "JPY",
+            "period": "per_semester",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Chemistry and Biochemistry；第二年每学期，不含研讨费及其他杂费。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_waseda_university_main_chemistry_27fall_registration",
+            "type": "registration",
+            "amount": "300000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "9 月入学英语理工 AO · Chemistry and Biochemistry；曾为早稻田大学正规生者免收入学金。",
+            "source_id": "src_27_waseda_fees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_waseda_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及照片，填写对应导师的研究指导代码",
+          "毕业、预计毕业或在读证明；中国大陆学历须由 CSSD 在截止前直送相应英文学历、学位或学籍认证报告",
+          "各就读院校正式成绩单及评分标准",
+          "英语官方成绩或豁免证明",
+          "两位推荐人各一封密封推荐信（指定本校英语学位毕业生可免）",
+          "外籍申请人护照复印件",
+          "按身份提交在留卡、COE 申请、经费支付誓约及存款或奖学金证明等材料",
+          "申请材料清单"
+        ],
+        "material_source_id": "src_27_waseda_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -511,7 +791,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Graduate School of Business and Finance",
-    "official_url": "https://www.waseda.jp/top/en",
+    "official_url": "https://www.waseda.jp/fcom/wbs/en/admission",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,47 +800,91 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "u_waseda_university_main_business_27fall_application_deadline_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date": "2026-10-21",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "国际 MBA · 常规第 1 轮",
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_business_27fall_application_deadline_2",
+            "event": "application_deadline",
+            "date": "2027-01-20",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "国际 MBA · 常规第 2 轮",
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_business_27fall_application_deadline_3",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "国际 MBA · 常规第 3 轮",
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_business_27fall_application_deadline_4",
+            "event": "application_deadline",
+            "date": "2027-03-31",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "国际 MBA · 家族企业继任者",
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "入学前在日本境外完成 16 年正规教育等资格路径之一；建议有三年工作经验，非强制。",
+            "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+            "verification_status": "extracted"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+          "verification_status": "extracted",
+          "notes": "国际 MBA。常规通道须交五年内考场版 GMAT 或 GRE 其一，家族企业继任者通道可选，不能同时申请常规第三轮和继任者通道。非英语母语者一般须交英语成绩；已完成全英学位等可豁免。TOEIC 仅接受在日本参加的公开听读考试。 可用考试：TOEFL iBT、IELTS Academic、TOEIC Listening & Reading。"
         },
         "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_waseda_university_pwhwaseda2_74",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_waseda_university_pwhwaseda2_74",
+        "material_verification_status": "extracted",
+        "materials": [
+          "正式成绩单及毕业证明",
+          "英文短文",
+          "英语成绩（豁免除外）",
+          "常规通道 GMAT 或 GRE 成绩、两封英文推荐信",
+          "家族企业继任者通道预审表及三封推荐信"
+        ]
       }
     ],
     "status": "active",
@@ -574,7 +898,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Graduate School of Economics",
-    "official_url": "https://www.waseda.jp/top/en",
+    "official_url": "https://www.waseda.jp/fpse/gse/en/applicants/process/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,14 +907,48 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_waseda_university_main_economics_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-02-12",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "一般申请 · 日本时间 15:00 截止",
+            "source_id": "src_map27_waseda_university_vywhwaseda0_46_16",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_economics_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-02-19",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "一般申请 · 日本时间 15:00 截止",
+            "source_id": "src_map27_waseda_university_vywhwaseda0_46_16",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_economics_27fall_application_open_2",
+            "event": "application_open",
+            "date": "2027-03-26",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "仅限本校在读生校内推荐 · 日本时间 15:00 截止",
+            "source_id": "src_map27_waseda_university_vywhwaseda0_46_16",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_economics_27fall_application_deadline_2",
+            "event": "application_deadline",
+            "date": "2027-04-02",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "仅限本校在读生校内推荐 · 日本时间 15:00 截止",
+            "source_id": "src_map27_waseda_university_vywhwaseda0_46_16",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
@@ -613,17 +971,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_waseda_university_wewa73",
             "verification_status": "needs_review"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_waseda_university_wewa73",
+          "verification_status": "needs_review",
+          "notes": "英语项目；校内推荐仅限早稻田在读学生。材料为一般申请页面列项。 仅补《早稻田大学大学院学则》第 28 条部分通用资格，经济学研究科的具体条件另核。"
         },
         "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_waseda_university_vywhwaseda0_46_16",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_waseda_university_vywhwaseda0_46_16",
+        "material_verification_status": "extracted",
+        "materials": [
+          "教育背景表",
+          "目的陈述",
+          "网络口试同意书"
+        ]
       }
     ],
     "status": "active",
@@ -637,7 +1003,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law School",
-    "official_url": "https://www.waseda.jp/top/en",
+    "official_url": "https://www.waseda.jp/folaw/glaw/en/admission/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +1016,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_waseda_university_main_law_27fall_unknown"
           }
         ],
         "requirements": {
@@ -681,8 +1048,9 @@
             "source_id": "src_481ab61d0383",
             "verification_status": "needs_review"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_waseda_university_vywhwaseda0_47_14",
+          "verification_status": "needs_review",
+          "notes": "2027 学年仅 4 月入学，无 9 月入学。"
         },
         "fees": [],
         "source_id": "src_481ab61d0383",
@@ -700,7 +1068,7 @@
     "name": "MA Letters",
     "degree": "MA",
     "department": "Graduate School of Letters",
-    "official_url": "https://www.waseda.jp/top/en",
+    "official_url": "https://www.waseda.jp/flas/glas/en/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +1081,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_waseda_university_main_letters_27fall_unknown"
           }
         ],
         "requirements": {
@@ -739,13 +1108,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_waseda_university_wewa73",
             "verification_status": "needs_review"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_waseda_university_wewa73",
+          "verification_status": "needs_review",
+          "notes": "以上为《早稻田大学大学院学则》第 28 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_481ab61d0383",
@@ -763,7 +1133,7 @@
     "name": "MA Political Science",
     "degree": "MA",
     "department": "Graduate School of Political Science",
-    "official_url": "https://www.waseda.jp/top/en",
+    "official_url": "https://www.waseda.jp/fpse/gsps/en/appilicants/schedule/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,22 +1142,34 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_waseda_university_main_political_sci_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2027-01-29",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "政治学一般申请 · 日本时间中午 12:00 截止",
+            "source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_waseda_university_main_political_sci_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2027-02-17",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "政治学一般申请 · 日本时间中午 12:00 截止",
+            "source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -802,17 +1184,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "入学前在日本境外完成 16 年正规教育为资格路径之一，其他路径详见简章。",
+            "source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+            "verification_status": "extracted"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+          "verification_status": "extracted",
+          "notes": "政治学一般申请；英语为所在国官方语言且以英语为母语的该国公民免交成绩。不接受 TOEFL 家考或纸考、TOEIC IP、IELTS Online。 可用考试：TOEFL、TOEIC、IELTS。"
         },
         "fees": [],
-        "source_id": "src_481ab61d0383",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_waseda_university_hvywhwaseda0_45_18_69",
+        "material_verification_status": "extracted",
+        "materials": [
+          "目的陈述、导师志愿",
+          "成绩单及毕业证明",
+          "英语成绩（豁免除外）",
+          "两封英文推荐信，由导师或合资格推荐人通过邮件直送"
+        ]
       }
     ],
     "status": "active",
@@ -889,7 +1280,7 @@
     "name": "MSc Human Sciences",
     "degree": "MSc",
     "department": "Graduate School of Human Sciences",
-    "official_url": "https://www.waseda.jp/top/en",
+    "official_url": "https://www.waseda.jp/fhum/ghum/en/applicants/admission/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -902,10 +1293,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_481ab61d0383",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_waseda_university_main_human_sci_27fall_unknown"
           }
         ],
         "requirements": {
@@ -928,13 +1320,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_481ab61d0383",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_waseda_university_wewa73",
             "verification_status": "needs_review"
           },
-          "source_id": "src_481ab61d0383",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_waseda_university_wewa73",
+          "verification_status": "needs_review",
+          "notes": "以上为《早稻田大学大学院学则》第 28 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_481ab61d0383",

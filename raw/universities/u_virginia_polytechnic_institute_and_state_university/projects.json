@@ -15,41 +15,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c0110a823f6c",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-25",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_25"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-26",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_26"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -74,9 +40,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "非具体学位项目或同一页面重复入口，原日期和抓取记录见校内归档。"
   },
   {
     "project_id": "u_virginia_polytechnic_institute_and_state_university_main_program_contacts",
@@ -94,41 +60,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c0110a823f6c",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-25",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_25"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-26",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_26"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -153,18 +85,18 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "非具体学位项目或同一页面重复入口，原日期和抓取记录见校内归档。"
   },
   {
     "project_id": "u_virginia_polytechnic_institute_and_state_university_main_master_of_engineering",
     "university_id": "u_virginia_polytechnic_institute_and_state_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_engineering",
-    "name": "Master of Engineering",
-    "degree": "MasterofEngineering",
-    "subject": null,
+    "name": "Master of Engineering - Computer Science and Applications",
+    "degree": "MEng",
+    "subject": "Computer Science",
     "study_mode": null,
     "official_url": "https://iac.vt.edu/masters-degrees/meng-cs.html",
     "admission_cycles": [
@@ -175,37 +107,15 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "iac_rolling",
             "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
+            "date_type": "rolling",
+            "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c0110a823f6c",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-25",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_25"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-26",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_26"
+            "applicant_group": "all",
+            "round": "学院通用流程",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
@@ -214,27 +124,39 @@
             "tests": []
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "not_required",
+            "min_score": null,
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "description": "累计 GPA 至少 3.0；须有两个学期的编程课程或同等经历，具体对应课程见院方要求。",
+            "status": "required",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_c0110a823f6c",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "学院滚动受理，优先日期后仍可申请。申请费 75 美元。",
+          "source_id": "src_supp27_2"
         },
-        "fees": []
+        "fees": [],
+        "verification_status": "needs_review",
+        "source_id": "src_supp27_0",
+        "material_source_id": "src_supp27_2",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "推荐信（1 封）"
+        ]
       }
     ],
     "status": "active",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "以 Institute for Advanced Computing 公布的信息为准。"
   },
   {
     "project_id": "u_virginia_polytechnic_institute_and_state_university_main_meng",
@@ -252,41 +174,7 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-01-15",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c0110a823f6c",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_01_15"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-25",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_25"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2027-04-26",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d498de271953",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_exact_2027_04_26"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -311,8 +199,8 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "from official page; deadline:exact:2027-01-15"
+    "notes": "非具体学位项目或同一页面重复入口，原日期和抓取记录见校内归档。"
   }
 ]

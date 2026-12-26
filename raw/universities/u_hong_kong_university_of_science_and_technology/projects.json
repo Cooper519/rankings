@@ -70,7 +70,7 @@
     "name": "MSc Electronic Engineering",
     "degree": "MSc",
     "department": "Department of Electronic and Computer Engineering",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-eleg",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +79,112 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "applicant_group": "非本地全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "非本地全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_6",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_7",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_8",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usteleg",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_usteleg",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,21 +200,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。电气、电子、计算机工程或相关专业。",
+            "source_id": "src_27_ust_usteleg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_usteleg",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "298000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "258000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_usteleg",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_usteleg",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_mech_eng",
@@ -133,7 +258,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical and Aerospace Engineering",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-mech",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +267,134 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "applicant_group": "非本地全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "非本地全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_6",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_7",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 3",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_8",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_9",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_10",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 3",
+            "source_id": "src_27_ust_ustmech",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_ustmech",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,21 +410,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。机械、制造、工程管理、材料、电气电子、土木、环境工程或相关专业，二等荣誉。",
+            "source_id": "src_27_ust_ustmech",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_ustmech",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "249000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "216000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustmech",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_ustmech",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_civil_eng",
@@ -259,7 +531,7 @@
     "name": "MSc Chemical and Biomolecular Engineering",
     "degree": "MSc",
     "department": "Department of Chemical and Biomolecular Engineering",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-cee",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +540,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "applicant_group": "非本地全日制及非全日制",
+            "round": "第一轮",
+            "source_id": "src_27_ust_mmap109a1",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "非本地全日制及非全日制",
+            "round": "第二轮",
+            "source_id": "src_27_ust_mmap109a1",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地全日制及非全日制",
+            "round": "第一轮",
+            "source_id": "src_27_ust_mmap109a1",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-01",
+            "date_end": null,
+            "applicant_group": "本地全日制及非全日制",
+            "round": "第二轮",
+            "source_id": "src_27_ust_mmap109a1",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_mmap109a1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,21 +617,57 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "须持认可院校的化学工程、能源工程或相关领域学士学位，或认可的同等资格。非化学工程或能源工程本科背景者须修读至少五门基础课。",
+            "source_id": "src_27_ust_mmap109a1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_mmap109a1",
+          "verification_status": "needs_review",
+          "notes": "原 CBME 自 2023/24 秋季更名为 MSc in Chemical and Energy Engineering（化学工程及能源工程学，CEE）。雅思学术类单项均须达到 5.5；雅思及托福网考须单次达标，不接受居家考试。亦可交托福纸笔 550 或修订版纸笔三科合计 60。母语为英语或本科为英语授课者免交。申请费 600 港元，滚动审理。本硕衔接通道只供科大相关专业三年级及以上、成绩相当于二等荣誉或以上者申请，学费另按获批抵免学分核算。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "229000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "全日制",
+            "condition": "常规项目；本硕衔接学生按剩余学分缴费，最低按 21 学分计。",
+            "source_id": "src_27_ust_mmap109a1",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "177000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "非全日制",
+            "condition": "常规项目；本硕衔接学生按剩余学分缴费，最低按 21 学分计。",
+            "source_id": "src_27_ust_mmap109a1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_mmap109a1",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "个人简历",
+          "身份证明及适用的在港签证或入境许可",
+          "全部高等教育成绩单及已取得的学位证书，在读课程提交最新成绩单",
+          "院校评分标准",
+          "适用的英语成绩或英语授课证明",
+          "提名 2 至 5 名推荐人，由推荐人在线提交推荐意见"
+        ],
+        "material_source_id": "src_27_ust_rhscee",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "工程学院公告：化学及生物分子工程理学硕士（CBME）自 2023/24 秋季起更名为化学工程及能源工程学理学硕士（CEE）。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_biotech",
@@ -322,7 +677,7 @@
     "name": "MSc Biotechnology",
     "degree": "MSc",
     "department": "Division of Life Science",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-biot",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +686,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "非本地全日制",
             "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustbiot",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustbiot",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-15",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustbiot",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-15",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustbiot",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_ustbiot",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,21 +763,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。生物科学或相关领域，须具备生物技术基础。",
+            "source_id": "src_27_ust_ustbiot",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_ustbiot",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "168000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustbiot",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "152000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustbiot",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_ustbiot",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_env_sci",
@@ -385,7 +821,7 @@
     "name": "MSc Environmental Science and Management",
     "degree": "MSc",
     "department": "Division of Environment",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-evsm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +830,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "非本地全日制及非全日制",
             "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustevsm",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-30",
+            "date_end": null,
+            "applicant_group": "本地全日制及非全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustevsm",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_ustevsm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,21 +885,44 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "MSc(EVSM) 须有认可大学本科学位或获准的同等资格，项目另要求二等荣誉。",
+            "source_id": "src_27_ust_ustevsm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_ustevsm",
+          "verification_status": "needs_review",
+          "notes": "2027/28 名称为环境科学、管理及可持续发展；按项目代码 MSc(EVSM) 与旧名关联。雅思单项须达 5.5；须同场考试，不接受居家考。英语母语或本科以英语授课可豁免。滚动审理。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "198000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "不含额外学分。",
+            "source_id": "src_27_ust_ustevsm",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_ustevsm",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "其他按项目要求提供的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_physics",
@@ -448,7 +932,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-phys",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +941,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "非本地全日制及非全日制",
             "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_mnewphys",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-15",
+            "date_end": null,
+            "applicant_group": "本地全日制及非全日制",
+            "round": null,
+            "source_id": "src_27_ust_mnewphys",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_mnewphys",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,21 +996,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可院校物理、应用物理、光学、光子学、数学、材料科学、计算机科学、电子及电气工程或相关学科学士学位，或认可的同等学历。其他专业学士须在获得学历后具有至少两年相关全职工作经验。",
+            "source_id": "src_27_ust_mnewphys",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_mnewphys",
+          "verification_status": "needs_review",
+          "notes": "雅思学术类各项至少 5.5；须单次考出，不接受居家考试。母语英语或本科学位以英语授课者免交。亦认可托福纸笔考试 550 或修订版纸笔考试三项合计 60。滚动审理。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "190000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_ust_mnewphys",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_mnewphys",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_mathematics",
@@ -637,7 +1160,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "HKUST Business School",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://mba.hkust.edu.hk/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +1169,145 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "applicant_group": "全日制",
+            "round": "第1轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "全日制",
+            "round": "第2轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "全日制",
+            "round": "第3轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-25",
+            "date_end": null,
+            "applicant_group": "全日制",
+            "round": "第4轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-13",
+            "date_end": null,
+            "applicant_group": "全日制国际申请人",
+            "round": "滚动申请",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_6",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-14",
+            "date_end": null,
+            "applicant_group": "非全日制周班和双周班",
+            "round": "第1轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_7",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-31",
+            "date_end": null,
+            "applicant_group": "非全日制周班和双周班",
+            "round": "第2轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_8",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-11",
+            "date_end": null,
+            "applicant_group": "非全日制周班和双周班",
+            "round": "第3轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_9",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-29",
+            "date_end": null,
+            "applicant_group": "非全日制周班和双周班",
+            "round": "第4轮",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_10",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-27",
+            "date_end": null,
+            "applicant_group": "非全日制周班和双周班国际申请人",
+            "round": "滚动申请",
+            "source_id": "src_27_ust_arustb0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_11",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-24",
+            "date_end": null,
+            "applicant_group": "非全日制双周班本地申请人",
+            "round": "滚动申请",
+            "source_id": "src_27_ust_arustb0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_arustb0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,21 +1323,32 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "全日制 MBA 要求至少两年全职工作经验且必须提交 GMAT 或 GRE；非全日制周班和双周班至少三年，不要求 GMAT/GRE。",
+            "source_id": "src_27_ust_arustb0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_arustb0",
+          "verification_status": "needs_review",
+          "notes": "本科或研究生课程非英语授课者须交英语成绩。雅思单项至少 5.5；也可提交 DET 125。"
         },
         "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ust_arustb0",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人简历",
+          "身份证明、本科成绩单、毕业证明",
+          "两封推荐信",
+          "两篇短文",
+          "适用的英语及 GMAT/GRE 成绩"
+        ],
+        "material_source_id": "src_27_ust_arustb0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_finance",
@@ -700,7 +1358,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "HKUST Business School",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-fina",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,51 +1367,143 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-28",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "非本地全日制",
             "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustfina",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-02",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustfina",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustfina",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-02",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustfina",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_5",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-07-02",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "商学院优先轮",
+            "source_id": "src_27_ust_ustfina",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_6",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-08-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "商学院优先轮",
+            "source_id": "src_27_ust_ustfina",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_ustfina",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustfina",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustfina",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。全日制不要求工作经验；非全日制要求取得资格后一年全职工作经验。",
+            "source_id": "src_27_ust_ustfina",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_ustfina",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "460000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustfina",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_ustfina",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_accounting",
@@ -763,7 +1513,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "HKUST Business School",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-acct",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,51 +1522,122 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "非本地全日制",
             "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustacct",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustacct",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-07-02",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "商学院优先轮",
+            "source_id": "src_27_ust_ustacct",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-08-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "商学院优先轮",
+            "source_id": "src_27_ust_ustacct",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_ustacct",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustacct",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustacct",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。商科本科；非商科须本科统计课程成绩合格、通过认可 CPA 财务报告或会计科目、取得资格后两年全职会计相关工作经验三者满足其一。",
+            "source_id": "src_27_ust_ustacct",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_ustacct",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "428000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustacct",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_ustacct",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告",
+          "网申附加表格"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_economics",
@@ -826,7 +1647,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-econ",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1656,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "非本地全日制",
             "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "source_id": "src_27_ust_ustecon",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": null,
+            "source_id": "src_27_ust_ustecon",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-07-02",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "商学院优先轮",
+            "source_id": "src_27_ust_ustecon",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-08-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "商学院优先轮",
+            "source_id": "src_27_ust_ustecon",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_ustecon",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,21 +1733,44 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。",
+            "source_id": "src_27_ust_ustecon",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_ustecon",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "350000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_ustecon",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_ustecon",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_hong_kong_university_of_science_and_technology_main_global_business",
@@ -1078,7 +1969,7 @@
     "name": "MSc Telecommunications",
     "degree": "MSc",
     "department": "Department of Electronic and Computer Engineering",
-    "official_url": "https://hkust.edu.hk/",
+    "official_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-telecom",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1978,112 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8e247d2c40e5",
+            "applicant_group": "非本地全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "非本地全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "非本地非全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_6",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "本地全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_7",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 1",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_8",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "本地非全日制",
+            "round": "Round 2",
+            "source_id": "src_27_ust_usttelecom",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8e247d2c40e5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_ust_usttelecom",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,20 +2099,54 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8e247d2c40e5",
+            "status": "required",
+            "description": "认可大学本科或获准的同等资格。电子工程、工程、物理科学或相关领域。",
+            "source_id": "src_27_ust_usttelecom",
             "verification_status": "needs_review"
           },
-          "source_id": "src_8e247d2c40e5",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ust_usttelecom",
+          "verification_status": "needs_review",
+          "notes": "雅思单项至少 5.5；不接受居家考，须同次成绩。英语为母语或本科学位以英语授课可免交。非本地身份按校方签证定义。"
         },
-        "fees": [],
-        "source_id": "src_8e247d2c40e5",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "298000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "258000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "项目公布的全程费用。",
+            "source_id": "src_27_ust_usttelecom",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ust_usttelecom",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证明及适用签证",
+          "全部高等教育成绩单与已获学位证",
+          "评分体系说明",
+          "英语证明或适用豁免",
+          "项目另行要求的考试报告"
+        ],
+        "material_source_id": "src_27_ust_ustdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   }
 ]

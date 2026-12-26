@@ -70,7 +70,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "Miami Herbert Business School",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/business/master-business-administration-mba/full-time/two-year-mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,34 +92,57 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "94"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_mapus_p5x3",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_mapus_p5x3",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_mapus_p5x3",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可高校学士，入学前至少两年全职工作经历。双学位申请者可酌情计入实习、项目及领导经历。",
+            "source_id": "src_27_mapus_p5x3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p5x3",
+          "verification_status": "needs_review",
+          "notes": "适用于全日制两年制 MBA。非美国或英语为主要语言国家的学位持有者，若为国际申请人，需提供两年内英语成绩。选交的 GMAT/GRE 成绩须少于五年。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p5x3",
+        "verification_status": "needs_review",
+        "materials": [
+          "所有高等院校正式成绩单",
+          "国际申请人：境外学历认证",
+          "简历",
+          "个人陈述（不超过 600 词）及题目短文",
+          "一至三封推荐信"
+        ],
+        "material_source_id": "src_27_mapus_p5x3",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +156,7 @@
     "name": "MS Finance",
     "degree": "MS",
     "department": "Miami Herbert Business School",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/business/specialized-master-degrees/finance-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +178,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL（旧量表）",
+                "min_score": "94"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us3_m17",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +204,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可学士学位；国际生非美学历须经认可机构评估。",
+            "source_id": "src_27_us3_m17",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m17",
+          "verification_status": "needs_review",
+          "notes": "GMAT 或 GRE 二选一，可个案申请豁免。国际生未在美国或英语为主要语言的国家取得学位者须提交英语成绩。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us3_m17",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校正式成绩单",
+          "目的陈述及职业目标短文",
+          "简历",
+          "两至三封推荐信",
+          "GMAT 或 GRE（获豁免者除外）",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us3_m17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +239,7 @@
     "name": "MS Management",
     "degree": "MS",
     "department": "Miami Herbert Business School",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/business/specialized-master-degrees/management-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,20 +261,33 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "94"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_rusa_p5g",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_rusa_p5g",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_rusa_p5g",
             "verification_status": "needs_review"
           },
           "academic": {
@@ -240,12 +296,21 @@
             "source_id": "src_46a95ea5bec2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p5g",
+          "verification_status": "needs_review",
+          "notes": "该项目为混合授课。 未在美国或其他英语主要使用国家取得学位的国际生须提交两年内英语成绩。GMAT/GRE 可选，成绩须在五年内。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p5g",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "个人陈述（最多 600 词）及短文",
+          "推荐信 1–3 封",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_rusa_p5g",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +324,7 @@
     "name": "MS Marketing",
     "degree": "MS",
     "department": "Miami Herbert Business School",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/business/specialized-master-degrees/marketing-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,20 +346,33 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "94"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_rusa_p5m",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_rusa_p5m",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_rusa_p5m",
             "verification_status": "needs_review"
           },
           "academic": {
@@ -303,12 +381,21 @@
             "source_id": "src_46a95ea5bec2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p5m",
+          "verification_status": "needs_review",
+          "notes": "市场营销理学硕士。 未在美国或其他英语主要使用国家取得学位的国际生须提交两年内英语成绩。GMAT/GRE 可选，成绩须在五年内。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p5m",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "个人陈述（最多 600 词）及短文",
+          "推荐信 1–3 封",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_rusa_p5m",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +472,7 @@
     "name": "MS Taxation",
     "degree": "MS",
     "department": "Miami Herbert Business School",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/business/specialized-master-degrees/taxation-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,8 +494,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL（旧量表）",
+                "min_score": "94"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us3_m37",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +520,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可学士学位；国际生非美学历须经认可机构评估。会计本科生可获考虑豁免 12 学分会计基础课程。",
+            "source_id": "src_27_us3_m37",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m37",
+          "verification_status": "needs_review",
+          "notes": "GMAT 或 GRE 二选一，可个案申请豁免。国际生未在美国或英语为主要语言的国家取得学位者须提交英语成绩。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us3_m37",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校正式成绩单",
+          "目的陈述及职业目标短文",
+          "简历",
+          "一至三封推荐信",
+          "GMAT 或 GRE（获豁免者除外）",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us3_m37",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +555,7 @@
     "name": "MS Business Analytics",
     "degree": "MS",
     "department": "Miami Herbert Business School",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/business/specialized-master-degrees/business-analytics-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +577,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL（旧量表）",
+                "min_score": "94"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_us3_m6",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +603,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可学士学位；国际生非美学历须经认可机构评估。",
+            "source_id": "src_27_us3_m6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m6",
+          "verification_status": "needs_review",
+          "notes": "GMAT 或 GRE 二选一，可个案申请豁免。国际生未在美国或英语为主要语言的国家取得学位者须提交英语成绩。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us3_m6",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校正式成绩单",
+          "目的陈述及职业目标短文",
+          "简历",
+          "两至三封推荐信",
+          "GMAT 或 GRE（获豁免者除外）",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us3_m6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +638,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/computer-science/computer-science-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -550,16 +677,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "先修 24 学分或同等课程：编程 I 和 II、数据结构与算法分析、微积分 I、概率统计、线性代数及离散数学 I。",
+            "source_id": "src_27_us3_m10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m10",
+          "verification_status": "needs_review",
+          "notes": "通常允许最多欠缺 6 个先修学分，须在学位要求之外补齐。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_m10",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +702,7 @@
     "name": "MS Data Science",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/data-science/data-science-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +724,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "92"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_us3_m11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +750,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可学士或境外同等学历，本科累计 GPA 至少 3.0；先修概率统计、线性代数、编程 I 或同等课程。",
+            "source_id": "src_27_us3_m11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m11",
+          "verification_status": "needs_review",
+          "notes": "非英语国家学生提供英语成绩。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us3_m11",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "各校正式成绩单（非英文需认证翻译）",
+          "个人意向陈述",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us3_m11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +783,7 @@
     "name": "MS Electrical and Computer Engineering",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +805,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,16 +839,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可专业理学学士，累计 GPA 通常为 3.0/4.0。",
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_v4b60",
+          "verification_status": "needs_review",
+          "notes": "工程学院列名 MS 的统一要求；国际生需证明英语能力，TOEFL 换标日当天另核。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_v4b60",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +864,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -722,8 +886,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,16 +920,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可专业理学学士，累计 GPA 通常为 3.0/4.0。",
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_v4b60",
+          "verification_status": "needs_review",
+          "notes": "工程学院列名 MS 的统一要求；国际生需证明英语能力，TOEFL 换标日当天另核。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_v4b60",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +945,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -785,8 +967,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,16 +1001,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可专业理学学士，累计 GPA 通常为 3.0/4.0。",
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_v4b60",
+          "verification_status": "needs_review",
+          "notes": "工程学院列名 MS 的统一要求；国际生需证明英语能力，TOEFL 换标日当天另核。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_v4b60",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +1026,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -848,8 +1048,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,16 +1082,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可专业理学学士，累计 GPA 通常为 3.0/4.0。",
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_v4b60",
+          "verification_status": "needs_review",
+          "notes": "工程学院列名 MS 的统一要求；国际生需证明英语能力，TOEFL 换标日当天另核。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_v4b60",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +1107,7 @@
     "name": "MS Industrial Engineering",
     "degree": "MS",
     "department": "College of Engineering",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -911,8 +1129,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "125"
+              }
+            ],
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,16 +1163,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可专业理学学士，累计 GPA 通常为 3.0/4.0。",
+            "source_id": "src_27_us3_v4b60",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_v4b60",
+          "verification_status": "needs_review",
+          "notes": "工程学院列名 MS 的统一要求；国际生需证明英语能力，TOEFL 换标日当天另核。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_v4b60",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1188,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/physics/physics-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -974,14 +1210,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "80"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_us3_m30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_us3_m30",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -991,16 +1236,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "物理或相关专业理学学士，本科平均至少 B。",
+            "source_id": "src_27_us3_m30",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m30",
+          "verification_status": "needs_review",
+          "notes": "建议提交 GRE 普通及专项考试；非英语国家申请人即使曾在美国修课也要提交英语成绩。常规秋季截止 2 月 1 日（年份未标）。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_m30",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1261,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/chemistry/chemistry-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1054,16 +1300,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "持有认可院校学士或国际同等学历，并完成项目指定先修课。通常期望平均 B 或更高（GPA 3.0/4.0）。",
+            "source_id": "src_27_eusa_e5req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p5x4",
+          "verification_status": "needs_review",
+          "notes": "研究生院通则，B 为通常预期，具体要求由项目确定。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_mapus_p5x4",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1325,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/biology/biology-ms-thesis-three-year/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1117,17 +1364,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "相关理学学士可直接申请，申请信须注明意向生物系指导教师。",
+            "source_id": "src_27_us3_m3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m3",
+          "verification_status": "needs_review",
+          "notes": "常规截止 12 月 1 日（未标年份），列示申请费 85 美元。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us3_m3",
+        "verification_status": "needs_review",
+        "materials": [
+          "正式成绩单原件",
+          "注明研究方向及导师的申请信",
+          "已有研究成果副本",
+          "三封科学领域教师或主管推荐信",
+          "正式 TOEFL 成绩（非英语母语国际生）"
+        ],
+        "material_source_id": "src_27_us3_m3",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1398,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/mathematics/mathematics-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1180,16 +1437,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "至少完成 15 个编号为 200 或以上的数学课程学分。",
+            "source_id": "src_27_us3_m26",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m26",
+          "verification_status": "needs_review",
+          "notes": "按本校课程编号核对。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_us3_m26",
         "verification_status": "needs_review"
       }
     ],
@@ -1393,7 +1651,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/history/history-ma/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1420,9 +1678,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_us3_m18",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1437,12 +1695,23 @@
             "source_id": "src_46a95ea5bec2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us3_m18",
+          "verification_status": "needs_review",
+          "notes": "申请还取决于导师与研究方向是否匹配。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us3_m18",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "GRE 普通考试成绩",
+          "TOEFL 成绩（国际生）",
+          "正式成绩单",
+          "详细研究意向陈述",
+          "代表性写作样本"
+        ],
+        "material_source_id": "src_27_us3_m18",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1456,7 +1725,7 @@
     "name": "MM Music",
     "degree": "MM",
     "department": "Frost School of Music",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/music/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1500,11 +1769,12 @@
             "source_id": "src_46a95ea5bec2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_pru_miamim",
+          "verification_status": "needs_review",
+          "notes": "Frost 音乐学院授位目录列出 MM 下的合唱指挥、作曲、器乐表演和音乐教育等方向。申请条件、试演安排须按具体方向核对。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_map27_pru_miamim",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +1852,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "School of Law",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/law-academic-programs/llm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1604,8 +1874,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_46a95ea5bec2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "92"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_eusa_e5in",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,17 +1900,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "国际法与国际仲裁方向：本土生入学前须获 ABA 认可法学院 JD，国际生须有 JD 或境外同等学位。其他方向不套用。",
+            "source_id": "src_27_eusa_e5in",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p5x12",
+          "verification_status": "needs_review",
+          "notes": "国际法方向非英语母语者须交托福或雅思；语言最低分限国际法与国际仲裁两方向，其他方向另核。 国际仲裁另列托福新制 5.0 或 DET 125；有英语授课学历等证明者，可由项目主任酌情豁免。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p5x12",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际法与国际仲裁方向国际律师：全部就读院校正式成绩单、认证译本及毕业证书复印件",
+          "非英语母语者的英语能力证明（获豁免者除外）"
+        ],
+        "material_source_id": "src_27_eusa_e5arb",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +1994,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "School of Nursing and Health Studies",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/nursing-health-studies/nursing-msn-adult-gerontology-acute-care-nurse-practitioner/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1747,17 +2033,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可院校护理学学士，本科累计 GPA 至少 3.0，须修统计学入门；急重症护理方向须至少一年重症护理经验。",
+            "source_id": "src_27_mapus_p5x17",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
+          "source_id": "src_27_mapus_p5x17",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p5x17",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "目的陈述",
+          "最新简历",
+          "佛罗里达州或当前执业州、地区有效且无执业限制的 RN 执照"
+        ],
+        "material_source_id": "src_27_mapus_p5x17",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1771,7 +2065,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Miller School of Medicine",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/medicine/public-health/master-public-health-mph/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1810,16 +2104,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "持有认可院校学士或国际同等学历，并完成项目指定先修课。通常期望平均 B 或更高（GPA 3.0/4.0）。",
+            "source_id": "src_27_eusa_e5req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p5x20",
+          "verification_status": "needs_review",
+          "notes": "研究生院通则，B 为通常预期，具体要求由项目确定。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_mapus_p5x20",
         "verification_status": "needs_review"
       }
     ],
@@ -1960,7 +2255,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "School of Architecture",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/architecture/professional-degree-march/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1999,16 +2294,16 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "建筑学硕士要求累计 GPA 至少 3.0。",
+            "source_id": "src_27_mapus_p5x1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
+          "source_id": "src_27_mapus_p5x1",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_mapus_p5x1",
         "verification_status": "needs_review"
       }
     ],
@@ -2086,7 +2381,7 @@
     "name": "MS Atmospheric Science",
     "degree": "MS",
     "department": "Rosenstiel School of Marine and Atmospheric Science",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/marine-atmospheric-science/atmospheric-sciences/atmospheric-sciences-ms-phd/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2113,9 +2408,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_rusa_p5a",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -2125,16 +2420,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "须有扎实的物理科学基础，应具物理、数学、化学、气象、大气科学等相关学士或硕士学历；科学编程背景优先。",
+            "source_id": "src_27_rusa_p5a",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p5a",
+          "verification_status": "needs_review",
+          "notes": "非英语母语者需托福至少 550，项目未注明该分数的考试版本，不换算为 iBT。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_rusa_p5a",
         "verification_status": "needs_review"
       }
     ],
@@ -2149,7 +2445,7 @@
     "name": "MA Communication",
     "degree": "MA",
     "department": "School of Communication",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/communication/communication-studies/communication-studies-ma-communication-studies-track/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2159,13 +2455,25 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "award27_1",
+            "date_type": "exact",
+            "date": "2027-02-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_46a95ea5bec2",
-            "verification_status": "needs_review"
+            "round": "优先申请",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_miamic"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "award27_2",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "round": "最终申请截止",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_miamic"
           }
         ],
         "requirements": {
@@ -2176,9 +2484,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_27_mapus_p5x5",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -2188,17 +2496,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "须持认可高校学士学位。",
+            "source_id": "src_27_mapus_p5x5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
+          "source_id": "src_27_mapus_p5x5",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p5x5",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "500 词学术与职业目标陈述",
+          "全部本科及研究生正式成绩单（学校直送）",
+          "国际申请者另交学位证明及英译、官方 TOEFL 或 IELTS 成绩、护照副本"
+        ],
+        "material_source_id": "src_27_mapus_p5x5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2212,7 +2528,7 @@
     "name": "MFA Film",
     "degree": "MFA",
     "department": "School of Communication",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/communication/cinematic-arts/motion-pictures-mfa/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2222,13 +2538,25 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "award27_1",
+            "date_type": "exact",
+            "date": "2027-02-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_46a95ea5bec2",
-            "verification_status": "needs_review"
+            "round": "优先申请",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_miamif"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "award27_2",
+            "date_type": "exact",
+            "date": "2027-07-15",
+            "date_end": null,
+            "round": "最终申请截止",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_miamif"
           }
         ],
         "requirements": {
@@ -2251,17 +2579,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "须持区域认证院校学士学位。",
+            "source_id": "src_27_rusa_p5mf",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_awu_miamif",
+          "verification_status": "needs_review",
+          "notes": "电影创作 MFA 作品集：两页简历、500–700 词个人短文、至多 10 页独立署名写作样本，以及一项视觉表达样本（视频不超过 10 分钟、照片不超过 15 张或额外剧本不超过 30 页）。个人短文可与申请目的陈述相同。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p5mf",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "500 词学术及职业目标陈述",
+          "全部院校正式成绩单",
+          "作品集",
+          "国际生补交学位文件及翻译、TOEFL 或 IELTS 和护照复印件"
+        ],
+        "material_source_id": "src_27_rusa_p5mf",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2275,7 +2613,7 @@
     "name": "MA Journalism",
     "degree": "MA",
     "department": "School of Communication",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/communication/journalism-media-management/journalism-ma/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2285,13 +2623,25 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "award27_1",
+            "date_type": "exact",
+            "date": "2027-02-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_46a95ea5bec2",
-            "verification_status": "needs_review"
+            "round": "优先申请",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_miamij"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "award27_2",
+            "date_type": "exact",
+            "date": "2027-07-15",
+            "date_end": null,
+            "round": "最终申请截止",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_awu_miamij"
           }
         ],
         "requirements": {
@@ -2302,9 +2652,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_46a95ea5bec2",
+            "source_id": "src_map27_awu_miamij",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -2314,17 +2664,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "须持认可高校学士学位。",
+            "source_id": "src_27_mapus_p5x11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_awu_miamij",
+          "verification_status": "needs_review",
+          "notes": "新闻学 MA 不要求 GRE。作品集含两页简历、500–700 词个人短文及独立署名的写作样本。短文可与申请目的陈述相同。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p5x11",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "500 词学术与职业目标陈述",
+          "全部本科及研究生正式成绩单（学校直送）",
+          "国际申请者另交学位证明及英译、官方 TOEFL 或 IELTS 成绩、护照副本",
+          "作品集"
+        ],
+        "material_source_id": "src_27_mapus_p5x11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2338,7 +2698,7 @@
     "name": "MPA Public Administration",
     "degree": "MPA",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/political-science/masters-public-administration-mpa/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2377,17 +2737,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "认可高校学士，本科累计 GPA 达到 3.0。",
+            "source_id": "src_27_mapus_p5x19",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
+          "source_id": "src_27_mapus_p5x19",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p5x19",
+        "verification_status": "needs_review",
+        "materials": [
+          "两封推荐信",
+          "目的陈述"
+        ],
+        "material_source_id": "src_27_mapus_p5x19",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -2401,7 +2767,7 @@
     "name": "MA International Studies",
     "degree": "MA",
     "department": "College of Arts and Sciences",
-    "official_url": "https://www.miami.edu/",
+    "official_url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/international-studies/international-studies-ma/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -2440,16 +2806,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_46a95ea5bec2",
+            "status": "required",
+            "description": "持有认可院校学士或国际同等学历，并完成项目指定先修课。通常期望平均 B 或更高（GPA 3.0/4.0）。",
+            "source_id": "src_27_eusa_e5req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_46a95ea5bec2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_p5x10",
+          "verification_status": "needs_review",
+          "notes": "研究生院通则，B 为通常预期，具体要求由项目确定。"
         },
         "fees": [],
-        "source_id": "src_46a95ea5bec2",
+        "source_id": "src_27_mapus_p5x10",
         "verification_status": "needs_review"
       }
     ],

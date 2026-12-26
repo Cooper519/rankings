@@ -7,7 +7,7 @@
     "name": "MSc Business Administration",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.bwl.uni-hamburg.de/studium/master-studiengaenge/master-of-science-bwl/bewerbung.htm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha0",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语方向 IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "英语方向 TOEFL iBT",
+                "min_score": "95"
+              },
+              {
+                "name": "英语方向 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,16 +59,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhapdf",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "汉堡大学工商管理本科或相当的经管类、密切相关交叉学科学位。其他学位须具备研究与方法训练，其中数学、统计和微观经济学模块合计至少 24 ECTS。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha0",
+          "verification_status": "needs_review",
+          "notes": "英语方向须英语 C1，可用全英语授课大学学位或三年内的认可证书。普通方向须证明德语，并在网上自主确认学术英语能力，无须另交英语证书。常规冬季申请期 2 月 15 日至 3 月 31 日。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha0",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +84,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Business",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.wiso.uni-hamburg.de/studienbuero-volkswirtschaftslehre/studiengaenge/master-econ/mscecon-requirements-inhalt.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,15 +105,15 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha1",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_772f7a5b0375",
+            "status": "required",
+            "min_score": "V+Q 300; AW 3.5",
+            "source_id": "src_27_map_mha1",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -109,17 +123,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "首个大学学位至少 180 ECTS。接受经济学为主、经济学相关或强定量背景。经济学相关路径要求普通经济学 2 门、高级专题 3 门、数学／统计／计量经济学 3 门。所有申请者 GRE 语文与数学合计至少 300 分，写作至少 3.5。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha1",
+          "verification_status": "needs_review",
+          "notes": "3 月 31 日为常规申请截止，GRE 亦作为英语能力依据。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mha1",
+        "verification_status": "needs_review",
+        "materials": [
+          "未毕业者须于申请截止前交成绩单，录取后最迟首学期末补交学位证明",
+          "GRE General Test 成绩单"
+        ],
+        "material_source_id": "src_27_map_mha1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +154,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.jura.uni-hamburg.de/studium/studiengaenge/masterstudiengaenge/studiengang-deutsches-recht.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -154,10 +175,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_rghamp",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +193,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_rghamp",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持德国境外高校取得的法学职业资格学位，合计 240 LP；要求德语流利，学术表现能支持完成本项目。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_rgham",
+          "verification_status": "needs_review",
+          "notes": "法学 LL.M.（德国法），限境外法学毕业生。常规申请期 5 月 1 日至 6 月 15 日。官网未明确 2027 年秋季的具体申请日，须复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_rgham",
+        "verification_status": "needs_review",
+        "materials": [
+          "高校学位证明、逐科成绩单及德文或英文译本",
+          "德语证明",
+          "表格式简历、专业兴趣方向、动机信"
+        ],
+        "material_source_id": "src_27_map_rghamp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +288,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Psychology",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.uni-hamburg.de/campuscenter/studienorganisation/ordnungen-satzungen/zugangsvoraussetzungen/psychologie-u-bewegungswissenschaft/20260211-zugang-pb-23.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -280,10 +309,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha4p",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +332,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha4p",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "汉堡大学心理学理学本科或可比理学学位，至少 120 LP 相当心理学课程，其中研究方法与诊断至少 34 LP、至少 5 门基础领域共 36 LP、至少 2 门应用领域共 20 LP。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha4p",
+          "verification_status": "needs_review",
+          "notes": "独立 Psychology 硕士，录取规定第 2 条；与临床心理及心理治疗方向区分。依官网项目页及其现行规定，2027 年秋季适用性待复核。英语母语并在申请中声明或首个职业资格学位用英语授课者可免交语言证明。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mha4p",
+        "verification_status": "needs_review",
+        "materials": [
+          "心理学硕士课程对照表"
+        ],
+        "material_source_id": "src_27_map_mha4p",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +425,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.philosophie.uni-hamburg.de/philosophisches-seminar/studium/studienangebot/master.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -406,10 +446,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhagw",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -424,16 +464,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mhagw",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "哲学辅修背景路径要求可认定的哲学专业课程至少 50 ECTS。其他入学路径及例外情形须按德文原章程核对。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha6",
+          "verification_status": "needs_review",
+          "notes": "英文版该条首项另提及历史学，未据此认定可跨专业申请。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha6",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +489,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.geschichte.uni-hamburg.de/de/studium/studiengaenge/ma-geschichte.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -469,10 +510,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha7r",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "第一外语 CEFR",
+                "min_score": "B1"
+              },
+              {
+                "name": "第二外语 CEFR",
+                "min_score": "A2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,16 +537,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha7r",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "历史学本科或相当学历；辅修历史学路径须有至少 45 个可认定专业学分。须掌握两门外语，分别达到 B1、A2 或符合等效教育年限。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha7",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha7",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +751,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Biology",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.uni-hamburg.de/onTEAM/studiengaenge/Biologie-Bewerbung-fuumlr-den-Masterstudiengang-scharfes-Logo.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -721,10 +772,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha11",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -739,16 +799,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha11",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "生物学本科或符合要求的其他学位。按课程认定须有至少 60 LP 生物学，其中生物多样性、生态与进化和分子生物学、生物技术两个领域各至少占 40%。未毕业申请人须已获 150 LP。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha11",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha11",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +824,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.chemie.uni-hamburg.de/studium/master/chemistry-msc.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -784,10 +845,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha12r",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -802,16 +872,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha12r",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "英语授课 Chemistry 项目要求汉堡大学化学本科或其他院校同等学历，并通过本专业在线测试。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha12r",
+          "verification_status": "needs_review",
+          "notes": "英语项目常规申请期 2 月 15 日至 3 月 31 日。需区分另设的德语 Chemie 项目。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha12r",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +897,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.uni-hamburg.de/onTEAM/studiengaenge/physics.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -847,10 +918,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha13r",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -865,16 +945,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha13r",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "英语授课 Physics 要求本校物理学本科或其他大学相当学历，由选拔委员会评估。学位证尚未取得者可在硕士第一学期末前补交。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha13r",
+          "verification_status": "needs_review",
+          "notes": "英语路径常规冬季申请期 2 月 15 日至 3 月 31 日。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha13r",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +970,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.uni-hamburg.de/onTEAM/studiengaenge/mathematics.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -910,10 +991,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha14",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -928,16 +1018,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha14",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "数学、经济数学或相当本科；其他数学本科路径至少 90 个匹配学分。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha14",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha14",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1043,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.inf.uni-hamburg.de/de/studies/master/inf/msc-inf-application.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -973,10 +1064,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ha16",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -991,17 +1082,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ha16",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "Informatik：汉堡大学指定本科专业可直接满足背景要求；其他本科须在申请时具备与校内本科相当的计算机 72 LP、数学 18 LP。未毕业者可附条件申请，通常须提交已获 150 ECTS 和论文已注册证明，材料不齐时须交完成计划。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ha16",
+          "verification_status": "needs_review",
+          "notes": "常规冬季投递期 5 月 1 日至 6 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ha16",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书（已取得者）",
+          "完整成绩单",
+          "文凭补充文件",
+          "德文或英文材料，其他语言须附认证翻译"
+        ],
+        "material_source_id": "src_27_ha16",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1115,7 @@
     "name": "MSc Informatics",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.inf.uni-hamburg.de/de/studies/master/inf/msc-inf-application.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1036,10 +1136,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ha16",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1054,17 +1154,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ha16",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "Informatik：汉堡大学指定本科专业可直接满足背景要求；其他本科须在申请时具备与校内本科相当的计算机 72 LP、数学 18 LP。未毕业者可附条件申请，通常须提交已获 150 ECTS 和论文已注册证明，材料不齐时须交完成计划。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ha16",
+          "verification_status": "needs_review",
+          "notes": "常规冬季投递期 5 月 1 日至 6 月 15 日。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
-        "verification_status": "needs_review"
+        "source_id": "src_27_ha16",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科证书（已取得者）",
+          "完整成绩单",
+          "文凭补充文件",
+          "德文或英文材料，其他语言须附认证翻译"
+        ],
+        "material_source_id": "src_27_ha16",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1250,7 @@
     "name": "MSc Geosciences",
     "degree": "MSc",
     "department": "Geosciences",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.uni-hamburg.de/onTEAM/studiengaenge/geowissenschaften.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1162,10 +1271,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha18",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1180,16 +1289,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha18",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "地球科学或相当的本科。其他相关专业须证明有至少 90 LP 课程与地球科学本科课程相当；须确认具备阅读专业文献所需的英语能力。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha18",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha18",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1566,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-hamburg.de/en.html",
+    "official_url": "https://www.geschichte.uni-hamburg.de/de/studium/studiengaenge/ma-geschichte.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1477,10 +1587,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mha7r",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "第一外语 CEFR",
+                "min_score": "B1"
+              },
+              {
+                "name": "第二外语 CEFR",
+                "min_score": "A2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1495,16 +1614,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_772f7a5b0375",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mha7r",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "历史学本科或相当学历；辅修历史学路径须有至少 45 个可认定专业学分。须掌握两门外语，分别达到 B1、A2 或符合等效教育年限。"
           },
-          "source_id": "src_772f7a5b0375",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mha7",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_772f7a5b0375",
+        "source_id": "src_27_map_mha7",
         "verification_status": "needs_review"
       }
     ],

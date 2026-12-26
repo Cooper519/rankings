@@ -13,14 +13,24 @@ export interface University {
   country: string
   region: string
   website: string
+  websiteConflict?: boolean
   subjects: string[]
   sources: string[]
+  admissionGuides?: {
+    cycleId: string
+    summary: string
+    url: string
+    retrievedAt: string
+    verificationStatus: string
+  }[]
 }
 
 export interface Deadline {
   round: string
-  date: string // ISO date
-  applicantGroup?: 'EU' | 'Non-EU' | 'All' | 'Unknown'
+  date: string // ISO 日历日期
+  beforeDate?: boolean
+  applicantGroup?: 'EU' | 'Non-EU' | 'All' | 'International' | 'Domestic' | 'Unknown'
+  rawApplicantGroup?: string
 }
 
 export interface Requirements {
@@ -39,11 +49,30 @@ export interface ProgramFee {
   currency: string | null
   period: string | null
   applicantGroup?: string
+  rawApplicantGroup?: string
+  sourceUrl?: string
+  verificationStatus?: string
+  condition?: string
+}
+
+export type RequirementField = 'language' | 'gre' | 'gmat' | 'academic'
+export interface TimelineEvent {
+  event: string
+  dateType: string
+  date?: string | null
+  dateEnd?: string | null
+  beforeDate?: boolean
+  round?: string | null
+  applicantGroup: string
+  rawApplicantGroup?: string
+  verificationStatus: string
+  sourceUrl?: string
 }
 
 export interface Program {
   id: string
   universityId: string
+  campusId?: string
   subject: string
   dept: string
   program: string
@@ -52,6 +81,7 @@ export interface Program {
   requirements: Requirements
   fees?: ProgramFee[]
   sourceUrl: string
+  sourceConflict?: boolean
   verified: boolean
   updatedAt: string
   deadlineReviewed?: boolean
@@ -62,6 +92,17 @@ export interface Program {
     requirements?: string[]
   }
   applicationWindows?: Deadline[]
+  timeline?: TimelineEvent[]
+  cycleId?: string
+  verificationStatus?: string
+  materialSourceUrl?: string
+  materialVerificationStatus?: string
+  requirementSourceUrl?: string
+  requirementSourceUrls?: Partial<Record<RequirementField, string>>
+  requirementStatus?: Partial<Record<RequirementField, string>>
+  requirementVerificationStatus?: string
+  requirementNotes?: string
+  subjectInferred?: boolean
 }
 
 export type CaptureStatus = 'captured' | 'checked-no-program' | 'blocked' | 'needs-review' | 'pending'
@@ -153,6 +194,14 @@ export interface ProgramCoverage {
 }
 
 export interface DataManifest {
+  rankingRefresh?: {sources: Partial<Record<RankingSource, {
+    status: 'current' | 'candidate' | 'fallback'
+    checkedAt: string
+    fallback: boolean
+    reason: string
+    sourceUrl: string
+    discoveredYear: number | null
+  }>>}
   schemaVersion: number
   dataTimestamp: string
   corpusHash: string
@@ -176,6 +225,10 @@ export interface DataManifest {
     unknownTimelinePercent: number
     programsWithDeadline: number
     programsWithRequirement: number
+    currentPrograms: number
+    programsWithMaterials: number
+    programsWithFeeAmount: number
+    excludedPrograms?: number
     programsVerified: number
   }
 }
@@ -258,14 +311,15 @@ export type RankingSource = 'qs' | 'the' | 'arwu' | 'usnews' | 'csrankings'
 
 export const RANKING_SOURCES: RankingSource[] = ['qs', 'the', 'arwu', 'usnews', 'csrankings']
 
-/** Application flow: pending -> submitted -> result -> offer. */
+/** 院校申请流程：待处理 → 已投递 → 出结果 → 收到录取。 */
 export type AppStatus = 'pending' | 'submitted' | 'result' | 'offer'
 
 export const APP_STATUSES: AppStatus[] = ['pending', 'submitted', 'result', 'offer']
 
 export interface UserData {
-  likes: string[] // university ids
-  checklist: Record<string, string[]> // programId -> checked materials
-  status: Record<string, AppStatus> // universityId -> application status
-  settings: { language: string; sortBy: 'deadline' | 'name' | 'added' }
+  likes: string[] // 院校收藏使用规范 ID
+  savedPrograms: string[]
+  checklist: Record<string, string[]> // 项目 ID → 已备材料
+  status: Record<string, AppStatus> // 规范院校 ID → 申请状态
+  settings: { language: string; sortBy: 'deadline' | 'name' | 'added'; reminders: boolean }
 }

@@ -70,7 +70,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "College of Computer and Information Sciences",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://cs.ksu.edu.sa/en/cs/msc-thesis-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +92,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_99e6c4eb4b93",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_gulf_ksuth",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +114,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_99e6c4eb4b93",
+            "status": "required",
+            "description": "计算机科学正规学士，GPA 至少 3.25/5 或同等成绩。可接受计算机工程、信息系统、软件工程、电气工程、数学、统计或运筹等相关背景。Qiyas 至少 65。",
+            "source_id": "src_27_gulf_ksuth",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_ksuth",
+          "verification_status": "needs_review",
+          "notes": "论文或项目方向。院系另有旧版纯授课方向，勿混用考试门槛。 大学普通能力测试定量部分至少 70，或 GRE General 定量部分至少 140，二选一。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
+        "source_id": "src_27_gulf_ksuth",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +265,7 @@
     "name": "MSc Dentistry",
     "degree": "MSc",
     "department": "College of Dentistry",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://dent.ksu.edu.sa/en/node/497",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -303,16 +309,29 @@
             "source_id": "src_99e6c4eb4b93",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_nksdent0",
+          "verification_status": "needs_review",
+          "notes": "牙科理学硕士分七个方向，牙科公共卫生两年，其余三年。沙特籍与非沙特籍均可按校规申请，具体门槛以研究生院为准。学费未标学年，须复核 2027 秋适用性。"
         },
-        "fees": [],
-        "source_id": "src_99e6c4eb4b93",
+        "fees": [
+          {
+            "fee_id": "dentistry_tuition",
+            "type": "tuition",
+            "amount": "260000",
+            "currency": "SAR",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "牙科理学硕士全程学费，未标学年，须复核 2027 秋。",
+            "source_id": "src_map27_re_nksdent0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_map27_re_nksdent0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_saud_university_main_pharmacy",
@@ -322,7 +341,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "College of Pharmacy",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://pharmacy.ksu.edu.sa/en/node/3576",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +363,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_99e6c4eb4b93",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "5.0"
+              }
+            ],
+            "source_id": "src_map27_re_nkspha3",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,21 +385,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_99e6c4eb4b93",
+            "status": "required",
+            "description": "仅药理学和毒理学方向：沙特或其他认可大学的药学学士或药物科学理学学士，累计 GPA 至少 2.75/5。须通过系入学考试，PGAT 至少 65 或同等成绩。",
+            "source_id": "src_map27_re_nkspha3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_nkspha3",
+          "verification_status": "needs_review",
+          "notes": "IELTS 限学术类或同等成绩。仅适用于药理与毒理系两个 MSc Pharmacy 方向。生药学另要求认可大学药物科学学士或 PharmD、总评至少良好、专业课至少很好、TOEFL 480（未注明制式）或同等、境外学历等值认定、通过笔试和面试。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_re_nksphac",
+        "verification_status": "needs_review",
+        "materials": [
+          "仅药理学和毒理学：沙特境外取得的学位须提供沙特教育部出具的等值证明"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_nkspha3"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_saud_university_main_nursing",
@@ -385,7 +415,7 @@
     "name": "MSc Nursing",
     "degree": "MSc",
     "department": "College of Nursing",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://nursing.ksu.edu.sa/en/node/4813",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,8 +437,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_99e6c4eb4b93",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_gulf_ksun",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +459,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_99e6c4eb4b93",
+            "status": "required",
+            "description": "须持认可院校全日制护理学士，通常 GPA 至少 2.75/5；本科 2/5 且持护理或相关卫生领域高级文凭者，文凭 GPA 达到 3.75/5 可另审，相关专业须提前确认。须完成实习，有沙特卫生专业委员会职业分类及至少一年专业经验，院系笔试达 50%。",
+            "source_id": "src_27_gulf_ksun",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_ksun",
+          "verification_status": "needs_review",
+          "notes": "阿语版另列普通能力测验至少 70、专业课成绩 Very Good 及面试，英语页列有高级文凭例外，申请前应确认对应路径。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_ksun",
+        "verification_status": "needs_review",
+        "materials": [
+          "两封曾授课教师出具的学术推荐信",
+          "在职者的雇主同意函"
+        ],
+        "material_source_id": "src_27_gulf_ksunb",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +490,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "College of Business Administration",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://cba.ksu.edu.sa/en/Overveiw/MBA",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +512,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_99e6c4eb4b93",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "61"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_gulf_ksum",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -481,23 +532,30 @@
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_99e6c4eb4b93",
+            "source_id": "src_27_gulf_ksucs",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_99e6c4eb4b93",
+            "status": "required",
+            "description": "通常须持认可高校全日制工商管理学士，其他专业须事先咨询。最低总 GPA 2.75/5、专业课 GPA 3.75/5 或同等成绩，普通能力测验至少 70。",
+            "source_id": "src_27_gulf_ksucs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_ksum",
+          "verification_status": "needs_review",
+          "notes": "商学院通常要求本科成绩至少 Very Good，Good 可酌情考虑；研究生院另列分数线及考试条件。常规 MBA，非高管项目。 须通过项目委员会面试，具体轮次尚待核实。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_ksum",
+        "verification_status": "needs_review",
+        "materials": [
+          "五年内 GMAT 成绩报告",
+          "两年内 TOEFL iBT 或同等英语成绩（不接受 STEP）"
+        ],
+        "material_source_id": "src_27_gulf_ksucs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +569,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "College of Business Administration",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://cba.ksu.edu.sa/en/ECON/Master/overview",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -550,21 +608,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_99e6c4eb4b93",
+            "status": "required",
+            "description": "须符合研究生条例，具沙特国王大学工商管理学院经济学学士或同等学位；非经济学专业可获酌情考虑。须通过系笔试、面试及要求的先修课。",
+            "source_id": "src_map27_re_nks1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_nks1",
+          "verification_status": "needs_review",
+          "notes": "两版均更新于 2024 年 10 月。英文页要求完成强化英语课程或达到 TOEFL 门槛，机考 53 与纸考 475 的制式对应存疑。阿文页另列全日制本科、大学毕业生能力测验至少 70、阿语口笔能力、品行和健康要求；非沙特籍须有正式研究生奖学金。两版差异须向经济系确认。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_re_nks1",
+        "verification_status": "needs_review",
+        "material_source_id": "src_map27_re_nks0",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "阿文版：两份曾授课教师的学术推荐",
+          "阿文版：在职申请人须取得所在单位同意"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_saud_university_main_law",
@@ -826,7 +891,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "College of Architecture and Planning",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://cap.ksu.edu.sa/en/cap-departments/architecture/master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -870,16 +935,17 @@
             "source_id": "src_99e6c4eb4b93",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_nksarcen",
+          "verification_status": "needs_review",
+          "notes": "系目录将 Master of Science in Architecture 直接链接到建筑与建筑科学理学硕士。四个方向为建筑史与理论、设施设计、环境性能、施工技术与项目管理。页面所列学分、成绩与论文答辩是毕业要求。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
+        "source_id": "src_map27_re_nksarcen",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_saud_university_main_public_health",
@@ -889,7 +955,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "College of Public Health",
-    "official_url": "https://ksu.edu.sa/en",
+    "official_url": "https://medicine.ksu.edu.sa/en/node/5600",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -933,11 +999,12 @@
             "source_id": "src_99e6c4eb4b93",
             "verification_status": "needs_review"
           },
-          "source_id": "src_99e6c4eb4b93",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_ksuph",
+          "verification_status": "needs_review",
+          "notes": "医学院联合公共卫生硕士，当前页面仅明确项目和联系方式。"
         },
         "fees": [],
-        "source_id": "src_99e6c4eb4b93",
+        "source_id": "src_27_gulf_ksuph",
         "verification_status": "needs_review"
       }
     ],

@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_university_of_geneva",
+  "captured_at": "2026-12-26T10:02:47+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_university_of_geneva_main_economics",
+    "u_university_of_geneva_main_law",
+    "u_university_of_geneva_main_pharmacy",
+    "u_university_of_geneva_main_psychology",
+    "u_university_of_geneva_main_philosophy",
+    "u_university_of_geneva_main_history",
+    "u_university_of_geneva_main_english",
+    "u_university_of_geneva_main_french",
+    "u_university_of_geneva_main_biology",
+    "u_university_of_geneva_main_chemistry",
+    "u_university_of_geneva_main_physics",
+    "u_university_of_geneva_main_mathematics",
+    "u_university_of_geneva_main_computer_science",
+    "u_university_of_geneva_main_environmental_sci"
+  ],
+  "issues": [
+    "已按瑞士高校联合目录单专业记录核对院校、学位及官网直链。未将通用注册说明转为 2027 年秋季实际申请日期。"
+  ],
+  "pages": [
+    {
+      "source_id": "src_27_map_ch23433",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23433&language=en",
+      "retrieved_at": "2026-12-26T07:33:37+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Economics",
+      "content_hash": "sha256:4bb9e20f2275edb8c7c6a352903908778f28cb8bb6c0147016939d8d88d1f9ac",
+      "evidence_text": "Université de Genève … Economics … Master of Science in Economics … www.unige.ch/gsem/en/programs/masters/admissions",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23433&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Economics",
+          "Master of Science in Economics"
+        ],
+        "admissions_link": [
+          "www.unige.ch/gsem/en/programs/masters/admissions"
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23433.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url",
+      "catalog_href": "https://www.unige.ch/gsem/en/programs/masters/economics/",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch22101",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22101&language=en",
+      "retrieved_at": "2026-12-26T07:33:39+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Laws",
+      "content_hash": "sha256:2925885874670a720c8f4a58ef45c7b8cd3cec18fdac69492427eabb5ce71067",
+      "evidence_text": "Université de Genève … Law … Master of Laws … A Bachelor of Law from a Swiss university or an equivalent foreign law degree.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22101&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Law",
+          "Master of Laws"
+        ],
+        "academic": [
+          "A Bachelor of Law from a Swiss university or an equivalent foreign law degree."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch22101.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/droit/etudes/formation/master/d-1/",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23486",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23486&language=en",
+      "retrieved_at": "2026-12-26T07:33:42+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Pharmacy",
+      "content_hash": "sha256:4b267b19f2d4a328917bb25b6678c709f76d5872097c30cf6c54a606b5a3fb59",
+      "evidence_text": "Université de Genève … Pharmacy … Master of Science in Pharmacy … A Bachelor in Pharmaceutical Science from UNIGE or an equivalent degree.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23486&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Pharmacy",
+          "Master of Science in Pharmacy"
+        ],
+        "academic": [
+          "A Bachelor in Pharmaceutical Science from UNIGE or an equivalent degree."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23486.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/sciences/en/enseignements/formations/masters/pharmacy",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23416",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23416&language=en",
+      "retrieved_at": "2026-12-26T07:33:45+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Psychology",
+      "content_hash": "sha256:7c047ce0566efb18481071da72e917c0a1914a59d7563d1727bc9b68b83eab6d",
+      "evidence_text": "Université de Genève … Psychology … Master of Science in Psychology … A Bachelor's in psychology from a Swiss university or a degree deemed equivalent. The dean decides whether a degree is equivalent based on the degree programme, the grades obtained and any additional training.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23416&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Psychology",
+          "Master of Science in Psychology"
+        ],
+        "academic": [
+          "A Bachelor's in psychology from a Swiss university or a degree deemed equivalent. The dean decides whether a degree is equivalent based on the degree programme, the grades obtained and any additional training."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23416.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/fapse/lesetudes/maitrises/psycho/",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch22142",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22142&language=en",
+      "retrieved_at": "2026-12-26T07:33:47+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Arts in Philosophy",
+      "content_hash": "sha256:77515754fdcc9ef6ffca9af920b30e8e4dd4cfca1ef9f425b15d09ec60a78b9c",
+      "evidence_text": "Université de Genève … Philosophy … Master of Arts in Philosophy … A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22142&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Philosophy",
+          "Master of Arts in Philosophy"
+        ],
+        "academic": [
+          "A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch22142.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/lettres/etudes/plans/philosophie",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch22188",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22188&language=en",
+      "retrieved_at": "2026-12-26T07:33:49+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Arts in General History",
+      "content_hash": "sha256:9426b77aa541862c2174790bae83a659a4e49d94eb257d6baf7df243ef2d979e",
+      "evidence_text": "Université de Genève … General History … Master of Arts in General History … A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22188&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "General History",
+          "Master of Arts in General History"
+        ],
+        "academic": [
+          "A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch22188.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/lettres/etudes/plans/histoiregenerale",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch22183",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22183&language=en",
+      "retrieved_at": "2026-12-26T07:33:52+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Arts in English Studies",
+      "content_hash": "sha256:c45e86c58dda9fb8e9ab2ff2319cd4d40c3fa61fb1fd97e273974d8f8b4c3aea",
+      "evidence_text": "Université de Genève … English Studies … Master of Arts in English Studies … A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22183&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "English Studies",
+          "Master of Arts in English Studies"
+        ],
+        "academic": [
+          "A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch22183.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/lettres/etudes/plans/anglais",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch22198",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22198&language=en",
+      "retrieved_at": "2026-12-26T07:33:55+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Arts in French language and Literature",
+      "content_hash": "sha256:e0dd4e37e4c15441472f95b0a782b43ff7fd7e92ca9b616eacb093b83cdbf1c7",
+      "evidence_text": "Université de Genève … French language and Literature … Master of Arts in French language and Literature … A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=22198&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "French language and Literature",
+          "Master of Arts in French language and Literature"
+        ],
+        "academic": [
+          "A Bachelor of Arts with at least 60 credits in the given discipline, or an equivalent degree. Additional courses may be required depending on prior studies."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch22198.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/lettres/etudes/plans/francaismoderne",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23479",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23479&language=en",
+      "retrieved_at": "2026-12-26T07:33:57+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Biology",
+      "content_hash": "sha256:c033977ae7207f4098d54ecdba21d841acbc1c128ab284eb6694d35df0c879df",
+      "evidence_text": "Université de Genève … Biology … Master of Science in Biology … A Bachelor in Biology or an equivalent degree. Students are required to find a laboratory or group in which to conduct their research project.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23479&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Biology",
+          "Master of Science in Biology"
+        ],
+        "academic": [
+          "A Bachelor in Biology or an equivalent degree. Students are required to find a laboratory or group in which to conduct their research project."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23479.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/sciences/en/enseignements/formations/masters/biology/",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23480",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23480&language=en",
+      "retrieved_at": "2026-12-26T07:33:59+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Chemistry",
+      "content_hash": "sha256:d42de2e7dbe217df08c4b14a5443b6658d125d0afadf091d1a52b8a34f834423",
+      "evidence_text": "Université de Genève … Chemistry … Master of Science in Chemistry … A Bachelor in Chemistry or Biochemistry, or a degree deemed equivalent upon review of the application, subject to supplementary classes and prerequisites for certain degrees.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23480&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Chemistry",
+          "Master of Science in Chemistry"
+        ],
+        "academic": [
+          "A Bachelor in Chemistry or Biochemistry, or a degree deemed equivalent upon review of the application, subject to supplementary classes and prerequisites for certain degrees."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23480.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/sciences/en/enseignements/formations/masters/chemistry",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23487",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23487&language=en",
+      "retrieved_at": "2026-12-26T07:34:02+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Physics",
+      "content_hash": "sha256:07c12b81a6fd3dda9b97d951a027d83cb9f3b5d644f2633ade6598448c0f7fe6",
+      "evidence_text": "Université de Genève … Physics … Master of Science in Physics … A Bachelor in Physics, or an equivalent degree.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23487&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Physics",
+          "Master of Science in Physics"
+        ],
+        "academic": [
+          "A Bachelor in Physics, or an equivalent degree."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23487.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/sciences/en/enseignements/formations/masters/physics",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23482",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23482&language=en",
+      "retrieved_at": "2026-12-26T07:31:32+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Mathematics",
+      "content_hash": "sha256:ce59ea1d2d95307b5e03ee842fc7cebc9ef8494c94d033625936a338f9f80845",
+      "evidence_text": "Université de Genève … Mathematics … Master of Science in Mathematics … A Bachelor in Mathematics or in Mathematics, Computer Science and Numerical Sciences, or a degree deemed equivalent upon review of the application.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23482&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Mathematics",
+          "Master of Science in Mathematics"
+        ],
+        "academic": [
+          "A Bachelor in Mathematics or in Mathematics, Computer Science and Numerical Sciences, or a degree deemed equivalent upon review of the application."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23482.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/sciences/en/enseignements/formations/masters/maths/",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23481",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23481&language=en",
+      "retrieved_at": "2026-12-26T07:34:06+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Computer Science",
+      "content_hash": "sha256:037f522757f60088fa0ef1f35a54f5afdcadfd74b90a8340ebc62f53e0bcbf83",
+      "evidence_text": "Université de Genève … Science in Computer Science … Master of Science in Computer Science … A Bachelor in Computer Science, in Mathematics, Computer Science and Digital Sciences or an equivalent degree, as determined by a review of the candidate's application. Prerequisites may be required.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23481&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Science in Computer Science",
+          "Master of Science in Computer Science"
+        ],
+        "academic": [
+          "A Bachelor in Computer Science, in Mathematics, Computer Science and Digital Sciences or an equivalent degree, as determined by a review of the candidate's application. Prerequisites may be required."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23481.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/sciences/en/enseignements/formations/masters/info",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_ch23484",
+      "url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23484&language=en",
+      "retrieved_at": "2026-12-26T07:34:09+00:00",
+      "source_type": "official_api",
+      "verification_status": "extracted",
+      "title": "Master of Science in Environmental Sciences",
+      "content_hash": "sha256:4c0c830f18cbfa05cf8ffc499377a9688d2178fce40e3ac87170bb0f749e314f",
+      "evidence_text": "Université de Genève … Environmental Sciences … Master of Science in Environmental Sciences … A Bachelor degree in Science, Economics, Social Science, International Relations, Medicine, Law or another degree deemed to be equivalent. HES (University of Applied Sciences) students who are specializing in environmental sciences are eligible for this programme, provided that their application is accepted and that they successfully complete additional courses, which may be equivalent to a maximum of 30 credits. Merit-based admission.",
+      "requested_url": "https://api.studyprogrammes.ch/get_studyprogramme_details?id=23484&language=en",
+      "http_status": 200,
+      "content_type": "application/json",
+      "markers": {
+        "degree": [
+          "Université de Genève",
+          "Environmental Sciences",
+          "Master of Science in Environmental Sciences"
+        ],
+        "academic": [
+          "A Bachelor degree in Science, Economics, Social Science, International Relations, Medicine, Law or another degree deemed to be equivalent. HES (University of Applied Sciences) students who are specializing in environmental sciences are eligible for this programme, provided that their application is accepted and that they successfully complete additional courses, which may be equivalent to a maximum of 30 credits. Merit-based admission."
+        ]
+      },
+      "archive": "27fall/src_27_map_ch23484.html.gz",
+      "locator": "studyprogrammes.ch / data.institute / data.degree_name / data.url / data.admission_requirements",
+      "catalog_href": "https://www.unige.ch/muse/master-environmental-sciences/",
+      "studyprogrammes": true
+    },
+    {
+      "source_id": "src_27_map_rtswissfed",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-722-20240101-de-pdf-a.pdf",
+      "retrieved_at": "2026-12-26T10:00:47+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "1 / 6 verordnung des hochschulrates über die koordination der lehre an",
+      "content_hash": "sha256:3b52bd29e91cf5630e5b59abae69f805c0b48b5f207b7958088986448837ed5b",
+      "evidence_text": "1 / 6 verordnung des hochschulrates über die koordination der lehre an den schweizer hochschulen vom 29. november 2019 (stand am 1. januar 2024) … art. 2 geltungsbereich diese verordnung gilt für die hochschulen und die anderen institutionen des hoch- schulbereichs, die nach hfkg akkreditiert sind. … art. 7 zulassung zum masterstudium: allgemeine bestimmungen 1 die zulassung zum masterstudium setzt einen bachelorabschluss einer hochschule oder einer anderen institution des hochschulbereichs oder einen bachelorabschluss einer äquivalenten, im herkunftsland anerkannten oder akkreditierten ausländischen hochschule voraus. 2 die hochschulen und die anderen institutionen des hochschulbereichs können im rahmen der bestimmungen nach den artikeln 8 und 9 zusätzliche voraussetzungen für die zulassung zum masterstudium festlegen. 3 zulassungsbeschränkungen, die für alle studienbewerberinnen und -bewerber gel- ten, bleiben vorbehalten. 4 die hochschulen und die anderen institutionen des hochschulbereichs können an einen ausländischen vorbildungsausweis minimale qualitätsanforderungen bezüglich der studienpläne, der studieninhalte oder der mindestnote stellen, um die gleichwer- tigkeit mit dem entsprechenden schweizer vorbildungsausweis sicherzustellen.",
+      "markers": {
+        "academic": [
+          "1 / 6 verordnung des hochschulrates über die koordination der lehre an den schweizer hochschulen vom 29. november 2019 (stand am 1. januar 2024)",
+          "art. 2 geltungsbereich diese verordnung gilt für die hochschulen und die anderen institutionen des hoch- schulbereichs, die nach hfkg akkreditiert sind.",
+          "art. 7 zulassung zum masterstudium: allgemeine bestimmungen 1 die zulassung zum masterstudium setzt einen bachelorabschluss einer hochschule oder einer anderen institution des hochschulbereichs oder einen bachelorabschluss einer äquivalenten, im herkunftsland anerkannten oder akkreditierten ausländischen hochschule voraus. 2 die hochschulen und die anderen institutionen des hochschulbereichs können im rahmen der bestimmungen nach den artikeln 8 und 9 zusätzliche voraussetzungen für die zulassung zum masterstudium festlegen. 3 zulassungsbeschränkungen, die für alle studienbewerberinnen und -bewerber gel- ten, bleiben vorbehalten. 4 die hochschulen und die anderen institutionen des hochschulbereichs können an einen ausländischen vorbildungsausweis minimale qualitätsanforderungen bezüglich der studienpläne, der studieninhalte oder der mindestnote stellen, um die gleichwer- tigkeit mit dem entsprechenden schweizer vorbildungsausweis sicherzustellen."
+        ]
+      },
+      "requested_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-722-20240101-de-pdf-a.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "locator": "academic",
+      "archive": "27fall/src_27_map_rtswissfed.pdf.gz"
+    },
+    {
+      "source_id": "src_27_map_rtcredlist",
+      "url": "https://www.swissuniversities.ch/themen/lehre-studium/akkreditierte-schweizer-hochschulen",
+      "retrieved_at": "2026-12-26T10:02:47+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Akkreditierte Schweizer Hochschulen- swissuniversities",
+      "content_hash": "sha256:80f52af3dcd6d385932b623c8ab7b71c0385386d6664c1043f77c835108cd8ce",
+      "evidence_text": "Die untenstehende Liste der akkreditierten Schweizer Hochschulen wird von swissuniversities ausschliesslich zu Informationszwecken geführt. Die Zuständigkeit für die Akkreditierung liegt gemäss Hochschulförderungs- und koordinationsgesetz (HFKG) beim Schweizerischen Akkreditierungsrat, der als Entscheidungsinstanz über … Universitäre Hochschulen Ecole polytechnique fédérale de Lausanne EPFL Eidgenössische Technische Hochschule Zürich ETH Universität Basel Universität Bern UniBE Université de Fribourg Unifr Université de Genève UNIGE Université de Lausanne UNIL Universität Luzern Unilu Université de Neuchâtel UniNE Universität St. Gallen HSG Università della Svizzera italiana USI Universität Zürich UZH Fachhochschulen",
+      "markers": {
+        "degree": [
+          "Die untenstehende Liste der akkreditierten Schweizer Hochschulen wird von swissuniversities ausschliesslich zu Informationszwecken geführt. Die Zuständigkeit für die Akkreditierung liegt gemäss Hochschulförderungs- und koordinationsgesetz (HFKG) beim Schweizerischen Akkreditierungsrat, der als Entscheidungsinstanz über",
+          "Universitäre Hochschulen Ecole polytechnique fédérale de Lausanne EPFL Eidgenössische Technische Hochschule Zürich ETH Universität Basel Universität Bern UniBE Université de Fribourg Unifr Université de Genève UNIGE Université de Lausanne UNIL Universität Luzern Unilu Université de Neuchâtel UniNE Universität St. Gallen HSG Università della Svizzera italiana USI Universität Zürich UZH Fachhochschulen"
+        ]
+      },
+      "requested_url": "https://www.swissuniversities.ch/themen/lehre-studium/akkreditierte-schweizer-hochschulen",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "degree",
+      "archive": "27fall/src_27_map_rtcredlist.html.gz"
+    }
+  ]
+}

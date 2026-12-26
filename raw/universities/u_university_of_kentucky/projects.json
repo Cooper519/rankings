@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,52 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x11_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x11",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x11_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x11",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us5_kcs",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +71,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "计算机科学学士或相应背景，本科 GPA 至少 3.0/4.0。须修完一门微积分和两门编程课，建议修线性代数并掌握多种编程语言。委员会可个案放宽 GPA 或经历要求，跨专业者可能须补课。",
+            "source_id": "src_27_us5_kcs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x11",
+          "verification_status": "needs_review",
+          "notes": "专业要求另见计算机科学系网站。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 系里建议提交五年内的 GRE；英语成绩须在两年内。系页仅明确 2021–2022 接受多邻国，当前分数采用研究生院口径，提交前须确认新制。硕士不适用该系申请费减免。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c20x11",
+        "verification_status": "needs_review",
+        "materials": [
+          "所有就读过的高等院校成绩单",
+          "个人陈述（说明研究兴趣和未充分满足的录取条件）",
+          "三封推荐信",
+          "简历（可选）"
+        ],
+        "material_source_id": "src_27_us5_kcs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +104,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/electrical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,27 +113,45 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk10_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk10",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -109,16 +161,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk10",
+          "verification_status": "needs_review",
+          "notes": "电气工程网页国际生秋季日期仍为 2026 年，仅录入本土学生 2027 日期。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 希望获得助研或助教岗位者需在申请表注明。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_27_us_uk10",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +186,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +195,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk15_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk15",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk15_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk15",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,16 +254,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk15",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_27_us_uk15",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +279,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/civil-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +288,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x10_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x10",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x10_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x10",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,16 +347,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x10",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_27_us_c20x10",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +372,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "Department of Chemical Engineering",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/chemical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +381,39 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk4_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "all",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk4",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +429,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk4",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 2027 秋可直接提交研究生院网申，或先走院系免费初审。12 月 15 日起每月评审，入围可获正式申请费减免，不代表录取。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk4",
+        "verification_status": "needs_review",
+        "materials": [
+          "院系建议：最新简历",
+          "院系建议：最新成绩单（初审可用非正式件）",
+          "院系建议：推荐信（未指定数量）",
+          "院系建议：个人陈述"
+        ],
+        "material_source_id": "src_27_us5_kchea",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +462,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "Department of Biomedical Engineering",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/biomedical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +471,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x9_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x9",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x9_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x9",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,16 +530,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "须完成经 ABET 认证的工程学本科项目并获学士学位，或具备同等资格；不强制先修生物课。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_27_us5_kbmea",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x9",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 院系将 GRE 作为评定资助的因素之一，未据此判定为录取必交。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_27_us_c20x9",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +555,7 @@
     "name": "MS Materials Science",
     "degree": "MS",
     "department": "Department of Materials Science",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/materials-science-and-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +564,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk13_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk13",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk13_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk13",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +623,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk13",
+          "verification_status": "needs_review",
+          "notes": "按 Materials Science and Engineering MS 的招生页录入，需核实方向。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk13",
+        "verification_status": "needs_review",
+        "materials": [
+          "Plan A 论文方向：个人陈述须明确选择该方向并清楚说明研究兴趣"
+        ],
+        "material_source_id": "src_27_us5_kmsea",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +653,7 @@
     "name": "MS Mining Engineering",
     "degree": "MS",
     "department": "Department of Mining Engineering",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/mining-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +662,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x13_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x13",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x13_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x13",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,16 +721,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x13",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 研究生院 GRE 清单列采矿工程 MME 和 PhD，未明确列出本项目 MS，需与系里核实。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_27_us_c20x13",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +746,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +755,50 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk19_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk19",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk19_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk19",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +814,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk19",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 物理系不设 GRE 最低分，物理专项不强制但强烈建议考。硕士通常不获资助。院系秋季常规截止：申请资助 1 月 15 日；无资助国际生 2 月 1 日、本土 7 月 19 日，未注明年份。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk19",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单（申请时可用非正式件）",
+          "最新简历",
+          "个人陈述",
+          "已发表作品作为写作样本（可选）"
+        ],
+        "material_source_id": "src_27_us5_kphysfaq",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +847,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,13 +856,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk5_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk5",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk5_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk5",
             "verification_status": "needs_review"
           }
         ],
@@ -613,17 +898,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "化学系招生页注明研究生院要求本科 GPA 至少 2.75、已有研究生课程 GPA 至少 3.00。",
+            "source_id": "src_27_us_uk5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk5",
+          "verification_status": "needs_review",
+          "notes": "常规优先日为 12 月 15 日（未标年份）。院系评审参考 GPA 3.0 及口语 TOEFL 20、IELTS 7 或 Duolingo 130，均非自动淘汰线。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk5",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校成绩单",
+          "说明研究兴趣及目标导师的个人陈述",
+          "三封推荐信",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us_uk5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +931,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "Department of Biology",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,27 +940,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x8_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x8_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x8",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_c20x8",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -676,17 +999,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x8",
+          "verification_status": "needs_review",
+          "notes": "论文方向常规优先日为 12 月 15 日（未标年份），个人陈述须原创且不得使用 AI 辅助；非论文方向建议本科 GPA 至少 3.0。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 生物系建议论文方向提前联系导师以确认课题与名额，并非强制联系。非论文方向秋季滚动受理至当年 7 月 1 日，另须遵守适用的国际生截止日。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c20x8",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "论文方向：简历、三封推荐信",
+          "非论文方向：两封推荐信"
+        ],
+        "material_source_id": "src_27_us_c20x8",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1031,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "Department of Mathematics",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,27 +1040,45 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk14_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "all",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk14",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_c20x22",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -739,17 +1088,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk14",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 单独申请硕士且无独立经费者，应预先联系研究生项目主任。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 数学系要求非英语母语者由考试机构直送正式语言成绩，免试须另核。国际申请与资助截止为 1 月 15 日，助教优先考虑此前提交者。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk14",
+        "verification_status": "needs_review",
+        "materials": [
+          "所有高等院校成绩单",
+          "三封推荐信（建议至少两位推荐人熟悉申请人的数学能力）",
+          "简历",
+          "个人陈述（可选，强烈建议提交 1–2 页）",
+          "数学写作样本（可选）"
+        ],
+        "material_source_id": "src_27_us_c20x22",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1122,7 @@
     "name": "MS Statistics",
     "degree": "MS",
     "department": "Department of Statistics",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/statistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,27 +1131,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk23_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk23",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk23_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk23",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 后）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us5_kstata",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -802,17 +1190,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前须取得美国认可高校或受认可境外高校的学士学位。研究生院最低 GPA：本科 2.75/4.0，研究生阶段 3.0/4.0；项目可另设更高要求。线下统计学硕士先修要求为线性代数与多元微积分。申请全额资助至少须修三或四学期微积分及一门线性代数，建议具备概率或统计课程背景。",
+            "source_id": "src_27_us5_kstat",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk23",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。 研究生院接受已获美国认可高校学士及以上学位，或由正式成绩单、教务处直送信函证明学位课程仅以英语授课，作为英语能力证明。 统计系滚动录取，自动考虑奖助，常规 2 月 1 日前（含当日）收到的申请可获充分资助评审，未标年份。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk23",
+        "verification_status": "needs_review",
+        "materials": [
+          "正式成绩单",
+          "三位推荐人联系方式",
+          "个人陈述"
+        ],
+        "material_source_id": "src_27_us5_kstata",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1285,7 @@
     "name": "MS Economics",
     "degree": "MS",
     "department": "Department of Economics",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://gatton.uky.edu/programs/masters/master-science-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -911,8 +1307,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,16 +1337,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学时已获美国认证院校或外国认可院校学士学位，本科 GPA 最低 2.75/4，研究生 GPA（如适用）最低 3.0。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_usnext_xnextho7",
+          "verification_status": "needs_review",
+          "notes": "经济学 MS 通常为博士在读路径，不单独招生；非全日制、国际交换生等特殊情况可能例外。 仅获院系个案准许申请时的研究生院通用门槛，不表示独立招生。TOEFL 新制 4.0，旧制 79，Duolingo 可能还需英语专业人员评估。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_usnext_xnextho7",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1362,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Gatton College of Business",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://gatton.uky.edu/programs/mba/overview",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -974,9 +1384,26 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.0"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "79"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "115"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_supp27_2"
           },
           "gre": {
             "status": "unknown",
@@ -991,16 +1418,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "研究生院通则：入学前取得美国认可院校或境外获承认院校的学士学位，最低本科 GPA 2.75/4.0，研究生 GPA 3.0/4.0（如适用）。",
+            "verification_status": "needs_review",
+            "source_id": "src_supp27_2"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_2",
+          "verification_status": "needs_review",
+          "notes": "可通过美国认可院校学士及以上学位，或由正式成绩单、学校注册处直送证明确认英语为唯一授课语言等途径满足。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_supp27_2",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1443,7 @@
     "name": "MS Finance",
     "degree": "MS",
     "department": "Gatton College of Business",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,13 +1452,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk11_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk11",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk11_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk11",
             "verification_status": "needs_review"
           }
         ],
@@ -1042,29 +1482,38 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_uk11",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_uk11",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "本科 GPA 至少 2.75/4.0。",
+            "source_id": "src_27_us_uk11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk11",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_uk11",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单（可先交非正式版）",
+          "简历",
+          "英语能力证明（适用时）",
+          "两封推荐信（可选）"
+        ],
+        "material_source_id": "src_27_us_uk11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1527,7 @@
     "name": "MS Accounting",
     "degree": "MS",
     "department": "Gatton College of Business",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/accounting",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,13 +1536,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x7_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x7",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x7_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x7",
             "verification_status": "needs_review"
           }
         ],
@@ -1105,29 +1566,39 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_c20x7",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_c20x7",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "本科会计 GPA 至少 3.2/4.0，财务会计、中级会计、会计信息系统、审计、税务各至少 B；非会计桥梁项目专业 GPA 至少 3.0/4.0。",
+            "source_id": "src_27_us_c20x7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x7",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c20x7",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单（可先交非正式版）",
+          "简历",
+          "英语能力证明（适用时）",
+          "两封推荐信（本校会计本科生免）",
+          "个人陈述（800 至 900 词）"
+        ],
+        "material_source_id": "src_27_us_c20x7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1612,7 @@
     "name": "MS Marketing",
     "degree": "MS",
     "department": "Gatton College of Business",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,13 +1621,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_c20x12_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x12",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_c20x12_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_c20x12",
             "verification_status": "needs_review"
           }
         ],
@@ -1168,29 +1651,39 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_c20x12",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_27_us_c20x12",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "本科 GPA 至少 2.75/4.0。",
+            "source_id": "src_27_us_c20x12",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c20x12",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c20x12",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单（可先交非正式版）",
+          "简历",
+          "英语能力证明（适用时）",
+          "两封推荐信",
+          "个人陈述（800 至 900 词）"
+        ],
+        "material_source_id": "src_27_us_c20x12",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1823,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "College of Nursing",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://nursing.uky.edu/graduate-programs/msn",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1369,17 +1862,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "须持 CCNE 或 NLN 认证护理项目学士学位，本科 GPA 通常至少 3.0/4.0；在实习或临床所在美国州须持有效且无执业限制的 RN 执照。",
+            "source_id": "src_usnext_xnextho6q1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_usnext_xnextho6q1",
+          "verification_status": "needs_review",
+          "notes": "学院现行秋季申请期为 9 月 15 日至 6 月 15 日，未列年份。实践表现优异或完成研究生课程者，GPA 不足时可获个案有条件录取，首九学分须各科至少 B。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_usnext_xnextho6q1",
+        "verification_status": "needs_review",
+        "materials": [
+          "三名推荐人",
+          "个人面试",
+          "专业目标与健康系统议题短文",
+          "申请前三年内的护理相关学术写作样本",
+          "简历"
+        ],
+        "material_source_id": "src_usnext_xnextho6q1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2022,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "College of Public Health",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://cph.uky.edu/programs/master-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1546,29 +2049,39 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_usev_eexo12",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_c510517432f2",
+            "source_id": "src_usev_eexo12",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "本科 GPA 最低 2.75；有研究生阶段经历者，研究生 GPA 最低 3.0。",
+            "source_id": "src_usev_eexo12",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_usev_eexo12",
+          "verification_status": "needs_review",
+          "notes": "先经 SOPHAS 申请，获得录取后再申研究生院；还可选交 MCAT。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_usev_eexo12",
+        "verification_status": "needs_review",
+        "materials": [
+          "全部就读院校正式成绩单",
+          "简历",
+          "个人陈述",
+          "写作样本",
+          "三封推荐信"
+        ],
+        "material_source_id": "src_usev_eexo12",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2158,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "College of Social Work",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://academics.uky.edu/programs/masters/social-work",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,13 +2167,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_uk22_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_c510517432f2",
+            "applicant_group": "domestic",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk22",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_uk22_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "秋季申请截止",
+            "source_id": "src_27_us_uk22",
             "verification_status": "needs_review"
           }
         ],
@@ -1684,16 +2209,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "常规 60 学分：认可学士，全部学业 GPA 至少 3.0，未达需递交破格申请。进阶 30 学分：近七年获 CSWE 认可的 BASW 或 BSW，本科累计 GPA 至少 3.0、社会工作 GPA 至少 3.5、研究生 GPA 至少 3.0（如适用）。",
+            "source_id": "src_27_us_uk22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_uk22",
+          "verification_status": "needs_review",
+          "notes": "官网列出 2027 秋季申请日期，按申请人身份核对。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
+        "source_id": "src_27_us_uk22",
         "verification_status": "needs_review"
       }
     ],
@@ -1708,7 +2234,7 @@
     "name": "MM Music",
     "degree": "MM",
     "department": "School of Music",
-    "official_url": "https://www.uky.edu/",
+    "official_url": "https://finearts.uky.edu/music/graduate-admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1730,8 +2256,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_c510517432f2",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "4.0"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "115"
+              }
+            ],
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,17 +2286,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_c510517432f2",
+            "status": "required",
+            "description": "入学前取得美国认证院校或外国认可院校学士，本科 GPA 最低 2.75/4，研究生 GPA（如适用）最低 3.0/4。",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_c510517432f2",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_2",
+          "verification_status": "needs_review",
+          "notes": "须先申请研究生院，再按方向向音乐学院申请。音乐教育须面试；表演须试演；音乐治疗另有专门测试与面试。校方建议秋季 3 月 15 日前完成，部分预选在 12 月，未逐项列明年份。学历及语言为校级要求，旧制 TOEFL 79。"
         },
         "fees": [],
-        "source_id": "src_c510517432f2",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_2",
+        "verification_status": "needs_review",
+        "materials": [
+          "研究生院申请（Music 下选硕士方向）",
+          "音乐学院试演或考试预约及方向材料（按方向要求）"
+        ],
+        "material_source_id": "src_usproof_rl6q1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

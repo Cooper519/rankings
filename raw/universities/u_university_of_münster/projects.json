@@ -18,8 +18,8 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "exact",
-            "date": "2026-07-15",
+            "date_type": "unknown",
+            "date": null,
             "date_end": null,
             "applicant_group": null,
             "round": null,
@@ -42,8 +42,8 @@
             "min_score": null
           },
           "academic": {
-            "status": "required",
-            "description": "The bachelor's certificate must be submitted before the enrolment deadline, i."
+            "status": "unknown",
+            "description": null
           },
           "notes": "",
           "source_id": "src_2d12785c2d34",
@@ -54,6 +54,6 @@
     ],
     "status": "active",
     "verification_status": "extracted",
-    "notes": "from official page; deadline:exact:2026-07-15"
+    "notes": "旧提取错配，相关申请字段待核对。"
   }
 ]

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cucs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,21 +60,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。须计算机科学、计算机工程或相关领域本科学位。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cucs",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "300000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cucs",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "260000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cucs",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cucs",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_ee",
@@ -70,7 +119,7 @@
     "name": "MSc Electronic Engineering",
     "degree": "MSc",
     "department": "Department of Electronic Engineering",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-electronic-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +128,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-09-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "1st round",
+            "source_id": "src_27_cu_cu0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2nd round",
+            "source_id": "src_27_cu_cu0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-20",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "3rd round",
+            "source_id": "src_27_cu_cu0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-18",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "4th round",
+            "source_id": "src_27_cu_cu0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,21 +205,45 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。优先电子、电气、信息或计算机工程；物理、机械等专业须有电子工程经验与基础。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu0",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "270000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_cu_cu0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu0",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_physics",
@@ -133,7 +253,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +262,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-15",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu1",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,21 +306,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。理工本科，或其他本科且有充分物理基础。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu1",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "199200",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu1",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "99600",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu1",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_chemistry",
@@ -322,7 +491,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +500,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "Priority round",
+            "source_id": "src_27_cu_cu2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "Final round",
+            "source_id": "src_27_cu_cu2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,21 +555,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。视情况邀请面试。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu2",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "168960",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu2",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "84480",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu2",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu2",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_economics",
@@ -385,7 +614,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/social-science/msc-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +623,57 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-12",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "1st round",
+            "source_id": "src_27_cu_cu3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-14",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2nd round",
+            "source_id": "src_27_cu_cu3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "3rd round",
+            "source_id": "src_27_cu_cu3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,21 +689,45 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。数学或统计基础良好者优先，入围者须面试和笔试。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu3",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "358000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_cu_cu3",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu3",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_business",
@@ -448,7 +737,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "CUHK Business School",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +746,144 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "1st round",
+            "source_id": "src_27_cu_cu4",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2nd round",
+            "source_id": "src_27_cu_cu4",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "3rd round",
+            "source_id": "src_27_cu_cu4",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "4th round",
+            "source_id": "src_27_cu_cu4",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_5",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "5th round",
+            "source_id": "src_27_cu_cu4",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu4",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu4",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。取得资格后至少两年全职工作经验。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu4",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。4 月 30 日后仅按余位考虑。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "620000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu4",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "510000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu4",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu4",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_finance",
@@ -511,7 +893,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "CUHK Business School",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/msc-finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +902,111 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-31",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "全日制",
             "round": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu5",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "非全日制",
+            "round": null,
+            "source_id": "src_27_cu_cu5",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu5",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu5",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。非全日制优先考虑毕业后有两年全职工作经验者。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu5",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "460000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu5",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "365000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu5",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu5",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_accounting",
@@ -637,7 +1079,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "CUHK Business School",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/msc-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +1088,100 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-07-31",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
+            "round": "早轮",
+            "source_id": "src_27_cu_cu6",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu6",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu6",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu6",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu6",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "435000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_cu_cu6",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu6",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_marketing",
@@ -700,7 +1191,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "CUHK Business School",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/msc-marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,51 +1200,100 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-07-31",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
+            "round": "早轮",
+            "source_id": "src_27_cu_cu7",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu7",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu7",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu7",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu7",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "410000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_cu_cu7",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu7",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_law",
@@ -763,7 +1303,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/law",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +1312,57 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "第1轮",
+            "source_id": "src_27_cu_cu3l0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第2轮",
+            "source_id": "src_27_cu_cu3l0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-09",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第3轮",
+            "source_id": "src_27_cu_cu3l0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "88"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cu3l0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,21 +1378,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "除研究生院一般要求，须有居住地执业资格、LLB 或同等学位，或非法律本科及丰富法律相关工作经历。普通法方向的 LLB 通常须在非普通法辖区取得；法律史也接受历史、社会学、政治学或人类学等相关学士或硕士。",
+            "source_id": "src_27_cu_cu3l0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_culaw",
+          "verification_status": "needs_review",
+          "notes": "共同要求和日期适用于人工智能法、中国商业法、普通法、能源与环境法、国际经济法、法律史六个 LLM 项目，不含行政人员项目。滚动审理，末轮后仅可能按余位接受申请。本科未以英语授课和考核者须提供申请前两年内的英语成绩，接受托福家庭版或等同资格。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "211200",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "标准修读期全程费用。",
+            "source_id": "src_27_cu_cu3l0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_culaw",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_education",
@@ -826,7 +1416,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Faculty of Education",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/education/master-education",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1425,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-28",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_a7c50a9df622",
+            "source_id": "src_27_cu_cu8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_cu_cu8",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,21 +1480,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。优先考虑教育文凭或同等教学资格及相关经历，另有入学考核或面试。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu8",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "6600",
+            "currency": "HKD",
+            "period": "credit",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu8",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "6400",
+            "currency": "HKD",
+            "period": "credit",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu8",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu8",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_english",
@@ -889,7 +1539,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Department of English",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/arts/ma-english-applied-english-linguistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,13 +1548,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-11-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "应用英语语言学",
+            "round": "优先轮",
+            "source_id": "src_27_cu_rcuart0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-31",
+            "date_end": null,
+            "applicant_group": "应用英语语言学",
+            "round": "末轮",
+            "source_id": "src_27_cu_rcuart0",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-19",
+            "date_end": null,
+            "applicant_group": "文学研究",
+            "round": "第一轮",
+            "source_id": "src_27_cu_rcuart1",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-31",
+            "date_end": null,
+            "applicant_group": "文学研究",
+            "round": "第二轮",
+            "source_id": "src_27_cu_rcuart1",
             "verification_status": "needs_review"
           }
         ],
@@ -928,21 +1612,74 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "英语文学硕士按方向申请。应用英语语言学方向通常须英语或语言相关荣誉学位及应用语言学基础；文学研究方向认可其他专业优秀荣誉学位，须证明英语水平及文学兴趣。",
+            "source_id": "src_27_cu_rcuart0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_rcuart0",
+          "verification_status": "needs_review",
+          "notes": "除研究生院通用条件外，应用英语语言学方向对香港学位、英语授课学位、雅思 7.0 且单项 6.5 或托福 100/5 的申请人给予优先考虑，并可能满额早闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "210000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "应用英语语言学全日制",
+            "condition": "",
+            "source_id": "src_27_cu_rcuart0",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "105000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "应用英语语言学非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_rcuart0",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_3",
+            "type": "tuition",
+            "amount": "210000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "文学研究全日制",
+            "condition": "",
+            "source_id": "src_27_cu_rcuart1",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_4",
+            "type": "tuition",
+            "amount": "105000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "文学研究非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_rcuart1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_rcuart0",
+        "verification_status": "needs_review",
+        "materials": [
+          "应用英语语言学：500 词兴趣与目标陈述",
+          "文学研究：500 词陈述和 1000–1500 词文学学术写作样本"
+        ],
+        "material_source_id": "src_27_cu_rcuart0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_history",
@@ -1141,7 +1878,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Jockey Club School of Public Health",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/medicine/master-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1887,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "全日制",
+            "round": "Priority round",
+            "source_id": "src_27_cu_cu9",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "全日制",
+            "round": "Final round",
+            "source_id": "src_27_cu_cu9",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-15",
+            "date_end": null,
+            "applicant_group": "非全日制",
+            "round": "Priority round",
+            "source_id": "src_27_cu_cu9",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "非全日制",
+            "round": "Final round",
+            "source_id": "src_27_cu_cu9",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,21 +1964,45 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu9",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "237600",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_cu_cu9",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu9",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_nursing",
@@ -1204,7 +2012,7 @@
     "name": "MNurs Nursing",
     "degree": "MNurs",
     "department": "Nethersole School of Nursing",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/medicine/master-nursing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +2021,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "Priority round",
+            "source_id": "src_27_cu_cu10",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "Final round",
+            "source_id": "src_27_cu_cu10",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,21 +2076,45 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。护理本科，须注册护士，必要时面试。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu10",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "166400",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "",
+            "source_id": "src_27_cu_cu10",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu10",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_social_work",
@@ -1267,7 +2124,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "Department of Social Work",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/social-science/master-social-work",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,21 +2133,57 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-20",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "1st round",
+            "source_id": "src_27_cu_cu11",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-07",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2nd round",
+            "source_id": "src_27_cu_cu11",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "3rd round",
+            "source_id": "src_27_cu_cu11",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,21 +2199,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。通过网申提交 400–500 词英文个人陈述。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu11",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "208000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu11",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "183000",
+            "currency": "HKD",
+            "period": "total",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu11",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu11",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_architecture",
@@ -1330,7 +2258,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "School of Architecture",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/social-science/master-architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +2267,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "1st Round",
+            "source_id": "src_27_cu_cu12",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "2nd Round",
+            "source_id": "src_27_cu_cu12",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,21 +2322,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。须建筑学专业预备学位，另须通过建筑学院平台提交材料。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu12",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "49500",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "UGC 资助本地生",
+            "condition": "",
+            "source_id": "src_27_cu_cu12",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "250000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "自费生",
+            "condition": "",
+            "source_id": "src_27_cu_cu12",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu12",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_chinese_university_of_hong_kong_main_journalism",
@@ -1393,7 +2381,7 @@
     "name": "MA Journalism",
     "degree": "MA",
     "department": "School of Journalism and Communication",
-    "official_url": "https://www.cuhk.edu.hk/",
+    "official_url": "https://www.gs.cuhk.edu.hk/programmes/social-science/ma-journalism",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,21 +2390,46 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a7c50a9df622",
+            "applicant_group": "all",
+            "round": "Priority round",
+            "source_id": "src_27_cu_cu13",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-18",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "Final round",
+            "source_id": "src_27_cu_cu13",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a7c50a9df622",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,20 +2445,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a7c50a9df622",
+            "status": "required",
+            "description": "认可大学本科，通常至少二等荣誉或平均 B，或等同本科的专业等资格。懂粤语优先，另交 500 词英文个人陈述，说明媒体使用习惯和获取准确优质信息的策略。",
+            "source_id": "src_27_cu_cureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a7c50a9df622",
-          "verification_status": "needs_review"
+          "source_id": "src_27_cu_cu13",
+          "verification_status": "needs_review",
+          "notes": "香港高校学位、英语授课学位等也可证明英语；雅思及托福有效期两年。滚动审核，名额满后可能提前关闭。"
         },
-        "fees": [],
-        "source_id": "src_a7c50a9df622",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "240000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu13",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee27_2",
+            "type": "tuition",
+            "amount": "81000",
+            "currency": "HKD",
+            "period": "year",
+            "applicant_group": "非全日制",
+            "condition": "",
+            "source_id": "src_27_cu_cu13",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_cu_cu13",
+        "verification_status": "needs_review",
+        "materials": [
+          "学历及专业资格证书",
+          "历次高等教育正式成绩单及评分说明",
+          "内地学历另附学信网验证材料",
+          "英语能力证明",
+          "两份推荐报告",
+          "身份证明"
+        ],
+        "material_source_id": "src_27_cu_cudoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   }
 ]

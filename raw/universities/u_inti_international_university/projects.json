@@ -5,10 +5,10 @@
     "campus_id": "main",
     "normalized_program_code": "master_in_education_management",
     "name": "Master in Education Management",
-    "degree": "Masterin",
+    "degree": "Master",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-in-education-management",
+    "official_url": "https://newinti.edu.my/programme/master-in-education-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -18,11 +18,17 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_27_inti0",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
                 "name": "IELTS",
                 "min_score": "4.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "3"
               }
             ]
           },
@@ -35,30 +41,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti0",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "A Bachelor’s Degree (Level 6, MQF) in education fields with a minimum CGPA of 2."
+            "description": "教育学相关本科（MQF 6 级）CGPA 2.50；达到 2.00 可经严格内部评估。其他本科 2.50 须通过先修课，2.00 须同时通过内部评估和先修课；另接受政府认可的同等资格。"
           },
-          "notes": "",
-          "source_id": "src_9606659fb1dc",
-          "verification_status": "extracted"
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti0",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti0_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 44,726 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti0",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti0",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; lang:IELTS 4.0"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_in_education_management_online_learning",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_in_education_management_online_learning",
-    "name": "Master in Education Management (Online Learning) 无法访问此网站",
-    "degree": "Masterin",
+    "name": "Master in Education Management (Online Learning)",
+    "degree": "Master",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-in-education-management-online-learning",
+    "official_url": "https://newinti.edu.my/programme/master-in-education-management-online-learning/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -68,11 +90,17 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_27_inti1",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
                 "name": "IELTS",
                 "min_score": "4.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "3"
               }
             ]
           },
@@ -85,30 +113,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti1",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "A Bachelor’s Degree (Level 6, MQF) in education fields with a minimum CGPA of 2."
+            "description": "教育学相关本科（MQF 6 级）CGPA 2.50；达到 2.00 可经严格内部评估。其他本科 2.50 须通过先修课，2.00 须同时通过内部评估和先修课；另接受政府认可的同等资格。"
           },
-          "notes": "",
-          "source_id": "src_b251b2b502e1",
-          "verification_status": "extracted"
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti1",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti1_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 36,542 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti1",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; lang:IELTS 4.0"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_in_health_administration",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_in_health_administration",
-    "name": "Master in Health Administration 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "Masterin",
+    "name": "Master in Health Administration",
+    "degree": "Master",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-in-health-administration",
+    "official_url": "https://newinti.edu.my/programme/master-in-health-administration/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -118,8 +162,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_inti2",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "4"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -130,30 +185,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti2",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "A Bachelor's Degree in related fields with a minimum CGPA of 2."
+            "description": "相关专业本科 CGPA 2.50；2.00 至不足 2.50 须经严格内部评估。非相关本科至少 2.00，有相关工作经验须经评估，无相关经验须通过先修课；另有同等学历路径。"
           },
-          "notes": "",
-          "source_id": "src_011015b5f0f4",
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti2",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti2_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 44,730 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti2",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti2",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_in_health_sciences_physiotherapy_by_research",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_in_health_sciences_physiotherapy_by_research",
-    "name": "Master in Health Sciences (Physiotherapy) (by Research) 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "Masterin",
+    "name": "Master in Health Sciences (Physiotherapy) (by Research)",
+    "degree": "Master",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-in-health-sciences-physiotherapy-by-research",
+    "official_url": "https://newinti.edu.my/programme/master-in-health-sciences-physiotherapy-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -163,8 +234,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_inti3",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "5.5"
+              },
+              {
+                "name": "MUET",
+                "min_score": "4"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -175,30 +257,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti3",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "A Bachelor’s Degree in Physiotherapy or related fields with a minimum CGPA of 2."
+            "description": "物理治疗或相关本科 CGPA 2.75；2.50 至不足 2.75 须经严格内部评估，2.00 至不足 2.50 另须至少五年相关经验。"
           },
-          "notes": "",
-          "source_id": "src_4a5c71984d3b",
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti3",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti3_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 43,560 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti3",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti3",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_biotechnological_innovations_and_application_by_research",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_biotechnological_innovations_and_application_by_research",
-    "name": "Master of Biotechnological Innovations and Application (by Research) 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofBiotechnological",
+    "name": "Master of Biotechnological Innovations and Application (by Research)",
+    "degree": "Master",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-biotechnological-innovations-and-application-by-research",
+    "official_url": "https://newinti.edu.my/programme/master-of-biotechnological-innovations-and-application-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -208,8 +306,19 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_inti4",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "5.5"
+              },
+              {
+                "name": "MUET",
+                "min_score": "4"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -220,30 +329,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti4",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "A Bachelor’s Degree (Level 6, MQF) in Biotechnology or related field with a minimum CGPA of 2."
+            "description": "生物技术或相关本科（MQF 6 级）CGPA 2.75；2.50 至不足 2.75 须经内部评估，低于 2.50 须有至少五年相关经验。缺少相关背景或经验者还须按规定补先修课。"
           },
-          "notes": "",
-          "source_id": "src_75346f1ed7d8",
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti4",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti4_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 43,560 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti4",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti4",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_business_administration_business_analytics",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_business_administration_business_analytics",
-    "name": "Master of Business Administration (Business Analytics) 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofBusiness",
+    "name": "Master of Business Administration (Business Analytics)",
+    "degree": "MBA",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-business-analytics",
+    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-business-analytics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -253,6 +378,8 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_27_inti5",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
@@ -270,30 +397,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti5",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "A Bachelor’s Degree in related fields or its equivalent, with a minimum CGPA of 2."
+            "description": "相关本科 CGPA 2.50；2.00 至不足 2.50 须经严格内部评估。非相关本科至少 2.00、有相关工作经验并通过评估；另有 ACCA、同等资格及先修课程路径。"
           },
-          "notes": "",
-          "source_id": "src_91930bc20f22",
-          "verification_status": "extracted"
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti5",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti5_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 44,730 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti5",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti5",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; lang:IELTS 6.0"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_business_administration_mba",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_business_administration_mba",
-    "name": "Master of Business Administration (MBA) 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofBusiness",
+    "name": "Master of Business Administration (MBA)",
+    "degree": "MBA",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-mba-by-inti-international-university_1",
+    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-mba-by-inti-international-university_1/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -303,146 +446,17 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": []
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null
-          },
-          "academic": {
-            "status": "required",
-            "description": "A Bachelor’s Degree (Level 6, MQF) in related fields with a minimum CGPA of 2."
-          },
-          "notes": "",
-          "source_id": "src_1e329b0c5323",
-          "verification_status": "needs_review"
-        },
-        "fees": []
-      }
-    ],
-    "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
-  },
-  {
-    "project_id": "u_inti_international_university_main_master_of_business_administration_mba_in_collaboration_with_inti_international_u",
-    "university_id": "u_inti_international_university",
-    "campus_id": "main",
-    "normalized_program_code": "master_of_business_administration_mba_in_collaboration_with_inti_international_u",
-    "name": "Master of Business Administration (MBA) in collaboration with INTI International University 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofBusiness",
-    "subject": null,
-    "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-mba-in-collaboration-with-inti-international-university",
-    "admission_cycles": [
-      {
-        "cycle_id": "27fall",
-        "academic_year": 2027,
-        "entry_term": "fall",
-        "status": "current",
-        "timelines": [],
-        "requirements": {
-          "language": {
-            "status": "required",
-            "tests": []
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null
-          },
-          "academic": {
-            "status": "required",
-            "description": "A Bachelor’s Degree (Level 6, MQF) in related fields with a minimum CGPA of 2."
-          },
-          "notes": "",
-          "source_id": "src_1b59ea9b04d4",
-          "verification_status": "needs_review"
-        },
-        "fees": []
-      }
-    ],
-    "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
-  },
-  {
-    "project_id": "u_inti_international_university_main_master_of_business_administration_online_learning",
-    "university_id": "u_inti_international_university",
-    "campus_id": "main",
-    "normalized_program_code": "master_of_business_administration_online_learning",
-    "name": "Master of Business Administration (Online Learning) 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofBusiness",
-    "subject": null,
-    "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-mba-learning-simplified",
-    "admission_cycles": [
-      {
-        "cycle_id": "27fall",
-        "academic_year": 2027,
-        "entry_term": "fall",
-        "status": "current",
-        "timelines": [],
-        "requirements": {
-          "language": {
-            "status": "required",
-            "tests": []
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null
-          },
-          "academic": {
-            "status": "required",
-            "description": "A Bachelor’s Degree (Level 6, MQF) in related fields with a minimum CGPA of 2."
-          },
-          "notes": "",
-          "source_id": "src_4fcdeadba903",
-          "verification_status": "needs_review"
-        },
-        "fees": []
-      }
-    ],
-    "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
-  },
-  {
-    "project_id": "u_inti_international_university_main_master_of_education_in_learning_design_and_technology_by_research",
-    "university_id": "u_inti_international_university",
-    "campus_id": "main",
-    "normalized_program_code": "master_of_education_in_learning_design_and_technology_by_research",
-    "name": "Master of Education in Learning, Design and Technology (by Research) 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofEducation",
-    "subject": null,
-    "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-education-in-learning-design-and-technology",
-    "admission_cycles": [
-      {
-        "cycle_id": "27fall",
-        "academic_year": 2027,
-        "entry_term": "fall",
-        "status": "current",
-        "timelines": [],
-        "requirements": {
-          "language": {
+            "source_id": "src_27_inti6",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
                 "name": "IELTS",
-                "min_score": "4.0"
+                "min_score": "6.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "4"
               }
             ]
           },
@@ -455,19 +469,273 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti6",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "Entry Requirements A Bachelor’s Degree (Level 6, MQF) in education fields with a minimum CGPA of 2."
+            "description": "相关专业本科 CGPA 2.50；2.00 至不足 2.50 须经严格内部评估。非相关本科至少 2.00，有相关工作经验须经评估，无相关经验须通过先修课；另有同等学历路径。"
           },
-          "notes": "",
-          "source_id": "src_ab3ad29fed9b",
-          "verification_status": "extracted"
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。英语授课的第一学位须获学校认可。",
+          "source_id": "src_27_inti6",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti6_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "双学位官网估算约 50,882 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti6",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_inti6_1",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "单学位官网估算约 44,733 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti6",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti6",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; lang:IELTS 4.0"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
+  },
+  {
+    "project_id": "u_inti_international_university_main_master_of_business_administration_mba_in_collaboration_with_inti_international_u",
+    "university_id": "u_inti_international_university",
+    "campus_id": "main",
+    "normalized_program_code": "master_of_business_administration_mba_in_collaboration_with_inti_international_u",
+    "name": "Master of Business Administration (MBA) in collaboration with INTI International University",
+    "degree": "MBA",
+    "subject": null,
+    "study_mode": null,
+    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-mba-in-collaboration-with-inti-international-university/",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "timelines": [],
+        "requirements": {
+          "language": {
+            "source_id": "src_27_inti7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "4"
+              }
+            ]
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "academic": {
+            "source_id": "src_27_inti7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "相关专业本科 CGPA 2.50；2.00 至不足 2.50 须经严格内部评估。非相关本科至少 2.00，有相关工作经验须经评估，无相关经验须通过先修课；另有同等学历路径。"
+          },
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。英语授课的第一学位须获学校认可。",
+          "source_id": "src_27_inti7",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_inti7_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "Subang 校区官网估算约 44,733 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti7",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_inti7_1",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "Penang 校区官网估算约 36,751 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti7",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti7",
+        "verification_status": "needs_review"
+      }
+    ],
+    "status": "active",
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
+  },
+  {
+    "project_id": "u_inti_international_university_main_master_of_business_administration_online_learning",
+    "university_id": "u_inti_international_university",
+    "campus_id": "main",
+    "normalized_program_code": "master_of_business_administration_online_learning",
+    "name": "Master of Business Administration (Online Learning)",
+    "degree": "MBA",
+    "subject": null,
+    "study_mode": null,
+    "official_url": "https://newinti.edu.my/programme/master-of-business-administration-mba-learning-simplified/",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "timelines": [],
+        "requirements": {
+          "language": {
+            "source_id": "src_27_inti8",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "4"
+              }
+            ]
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "academic": {
+            "source_id": "src_27_inti8",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "相关专业本科 CGPA 2.50；2.00 至不足 2.50 须经严格内部评估。非相关本科至少 2.00，有相关工作经验须经评估，无相关经验须通过先修课；另有同等学历路径。"
+          },
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。英语授课的第一学位须获学校认可。",
+          "source_id": "src_27_inti8",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_inti8_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 36,543 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti8",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti8",
+        "verification_status": "needs_review"
+      }
+    ],
+    "status": "active",
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
+  },
+  {
+    "project_id": "u_inti_international_university_main_master_of_education_in_learning_design_and_technology_by_research",
+    "university_id": "u_inti_international_university",
+    "campus_id": "main",
+    "normalized_program_code": "master_of_education_in_learning_design_and_technology_by_research",
+    "name": "Master of Education in Learning, Design and Technology (by Research)",
+    "degree": "Master",
+    "subject": null,
+    "study_mode": null,
+    "official_url": "https://newinti.edu.my/programme/master-of-education-in-learning-design-and-technology/",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "timelines": [],
+        "requirements": {
+          "language": {
+            "source_id": "src_27_inti9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "4.0"
+              },
+              {
+                "name": "MUET",
+                "min_score": "3"
+              }
+            ]
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "academic": {
+            "source_id": "src_27_inti9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "教育本科 CGPA 2.75；2.50 可经内部评估，2.00 须另有至少三年教育工作经验。其他本科同类路径另须通过先修课；也接受政府认可同等资格。"
+          },
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti9",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_inti9_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 42,012 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti9",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti9",
+        "verification_status": "needs_review"
+      }
+    ],
+    "status": "active",
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_engineering_in_electrical_and_electronic_engineering_4_0_in_collaborat",
@@ -475,10 +743,10 @@
     "campus_id": "main",
     "normalized_program_code": "master_of_engineering_in_electrical_and_electronic_engineering_4_0_in_collaborat",
     "name": "Master of Engineering in Electrical and Electronic Engineering 4+0 in collaboration with Coventry University, UK",
-    "degree": "MasterofEngineering",
+    "degree": "MEng",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-engineering-in-electrical-and-electronic-engineering-40-in-collaboration-with-coventry-university-uk",
+    "official_url": "https://newinti.edu.my/programme/master-of-engineering-in-electrical-and-electronic-engineering-40-in-collaboration-with-coventry-university-uk/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -488,11 +756,17 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_27_inti10",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
                 "name": "IELTS",
                 "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "500"
               }
             ]
           },
@@ -505,30 +779,46 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti10",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "Recognised as equivalent to a Bachelor’s Degree (MQF Level 6) in Malaysia."
+            "description": "四年制一体化 MEng（4+0），非普通研究生入口。A-Level 需 3 个 B，包括数学及指定理科之一；IB 至少 26/42，含数学及一门理科，其他路径见官网。"
           },
-          "notes": "",
-          "source_id": "src_b2d5d5e3f241",
-          "verification_status": "extracted"
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti10",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti10_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 107,104 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti10",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti10",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; lang:IELTS 6.0"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_engineering_in_mechanical_engineering_4_0_in_collaboration_with_covent",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_engineering_in_mechanical_engineering_4_0_in_collaboration_with_covent",
-    "name": "Master of Engineering in Mechanical Engineering 4+0 in collaboration with Coventry University, UK 无法访问此网站 无法访问此网站 无法访问此网站",
-    "degree": "MasterofEngineering",
+    "name": "Master of Engineering in Mechanical Engineering 4+0 in collaboration with Coventry University, UK",
+    "degree": "MEng",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-engineering-in-mechanical-engineering-40-in-collaboration-with-coventry-university-uk",
+    "official_url": "https://newinti.edu.my/programme/master-of-engineering-in-mechanical-engineering-40-in-collaboration-with-coventry-university-uk/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -538,11 +828,17 @@
         "timelines": [],
         "requirements": {
           "language": {
+            "source_id": "src_27_inti11",
+            "verification_status": "needs_review",
             "status": "required",
             "tests": [
               {
                 "name": "IELTS",
                 "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "500"
               }
             ]
           },
@@ -555,26 +851,42 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti11",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "Recognised as equivalent to a Bachelor’s Degree (MQF Level 6) in Malaysia."
+            "description": "四年制一体化 MEng（4+0），非普通研究生入口。A-Level 需 3 个 C，包括数学和一门理科；IB 六科通过且至少 26/42，含数学及一门理科，其他路径见官网。"
           },
-          "notes": "",
-          "source_id": "src_28184c0be15c",
-          "verification_status": "extracted"
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti11",
+          "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti11_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 107,086 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti11",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti11",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; lang:IELTS 6.0"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_science_in_construction_management_building_information_modelling",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_science_in_construction_management_building_information_modelling",
-    "name": "Master of Science in Construction Management (Building Information Modelling) 无法访问此网站 无法访问此网站 无法访问此网站",
+    "name": "Master of Science in Construction Management (Building Information Modelling)",
     "degree": "MasterofScience",
     "subject": null,
     "study_mode": null,
@@ -610,20 +922,20 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "notes": "原入口跳转至同校线上建设管理项目，保留线上正式入口。"
   },
   {
     "project_id": "u_inti_international_university_main_master_of_science_in_construction_management_building_information_modelling_13",
     "university_id": "u_inti_international_university",
     "campus_id": "main",
     "normalized_program_code": "master_of_science_in_construction_management_building_information_modelling_13",
-    "name": "Master of Science in Construction Management (Building Information Modelling)",
-    "degree": "MasterofScience",
+    "name": "Master of Science in Construction Management (Building Information Modelling) – (Online Learning)",
+    "degree": "MSc",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://newinti.edu.my/programme/master-of-science-in-construction-management-building-information-modelling-fully-online",
+    "official_url": "https://newinti.edu.my/programme/master-of-science-in-construction-management-building-information-modelling-fully-online/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -633,8 +945,23 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "source_id": "src_27_inti13",
+            "verification_status": "needs_review",
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL",
+                "min_score": "500"
+              },
+              {
+                "name": "MUET",
+                "min_score": "3.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -645,19 +972,35 @@
             "min_score": null
           },
           "academic": {
+            "source_id": "src_27_inti13",
+            "verification_status": "needs_review",
             "status": "required",
-            "description": "3+0 in collaboration with Sheffield Hallam University, UKBA (Hons) Graphic Design 3+0 in collaboration with Sheffield Hallam University, UKBachelor of Art (Honours) Interior Architecture & Design 3."
+            "description": "工程、工程技术、施工管理、建筑或建筑技术本科或同等学历，CGPA 2.5；高于 2.0 但不足 2.5 须有至少五年相关经验。其他理工本科须按规定修读先修模块。"
           },
-          "notes": "",
-          "source_id": "src_fc5c87d5844d",
+          "notes": "英语可接受其他等效证明，具体按申请身份和学校认定。",
+          "source_id": "src_27_inti13",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [
+          {
+            "fee_id": "tuition_inti13_0",
+            "type": "tuition",
+            "amount": "unknown",
+            "currency": "MYR",
+            "period": "unknown",
+            "applicant_group": "本地及国际学生",
+            "condition": "项目官网估算约 36,540 MYR，计费周期未明确；国际生另加 6% SST。",
+            "source_id": "src_27_inti13",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_inti13",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "按具体项目页更新，申请轮次及费用仍待复核。"
   },
   {
     "project_id": "u_inti_international_university_main_biotechnology_life_sciences_catalog_listing",
@@ -700,9 +1043,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_business_catalog_listing",
@@ -745,9 +1088,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_education_catalog_listing",
@@ -790,9 +1133,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_engineering_catalog_listing",
@@ -835,9 +1178,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_fashion_design_catalog_listing",
@@ -880,9 +1223,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_graphic_design_catalog_listing",
@@ -925,9 +1268,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_health_sciences_catalog_listing",
@@ -970,9 +1313,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_interior_design_catalog_listing",
@@ -1015,9 +1358,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_multimedia_design_catalog_listing",
@@ -1060,9 +1403,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_social_science_catalog_listing",
@@ -1105,9 +1448,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_art_design_catalog_listing",
@@ -1150,9 +1493,9 @@
         "fees": []
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verification_status": "needs_review",
-    "notes": "official listing (facts pending review)"
+    "notes": "学科目录，非具体学位项目。"
   },
   {
     "project_id": "u_inti_international_university_main_bachelor_in_sports_management_honours_catalog_listing",

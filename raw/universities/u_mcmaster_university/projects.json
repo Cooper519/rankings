@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://gs.mcmaster.ca/program/computing-and-software/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -51,12 +51,19 @@
             "source_id": "src_b8cafe55e7a7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_mcadm",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_mcadm",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +392,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://physics.mcmaster.ca/graduate-studies/how-to-apply/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -424,17 +431,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "物理或工程物理荣誉理学学士，最后一年至少 B+，实际录取通常达 A-；其他理科荣誉学位须具备扎实物理基础。",
+            "source_id": "src_ca27b_mpa",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_mpa",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。 项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_mpa",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +462,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://gs.mcmaster.ca/program/chemistry/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -492,12 +506,19 @@
             "source_id": "src_b8cafe55e7a7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_mcadm",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_mcadm",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +532,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://biology.mcmaster.ca/graduate/prospective-students/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +541,42 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-31",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_b8cafe55e7a7",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27b_mc_bio",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27b_mc_bio",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_b8cafe55e7a7",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥ 5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "92"
+              }
+            ],
+            "source_id": "src_ca27b_mc_bio",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +592,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "生物、生化、遗传学、微生物或相关学科四年制荣誉理学学士，平均至少 B+。录取须有导师接收；国际申请人须在审核前联系潜在导师。",
+            "source_id": "src_ca27b_mc_bio",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_mc_bio",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。 非英语授课的国际申请人须提交两年内的语言成绩。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_mc_bio",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +623,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://math.mcmaster.ca/graduate/application-procedure/m-sc-program-in-mathematics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,17 +662,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "数学或相关专业荣誉学士，最后一年平均 B+。",
+            "source_id": "src_ca27b_maa",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_maa",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。 项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_maa",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +693,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Mathematics and Statistics",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://math.mcmaster.ca/graduate/application-procedure/m-sc-program-in-statistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -676,17 +732,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "荣誉文学或理学学士或同等学历，成绩 B+，须有良好的统计学和数学背景。",
+            "source_id": "src_ca27b_msa",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_msa",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。 项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_msa",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -697,10 +760,10 @@
     "university_id": "u_mcmaster_university",
     "campus_id": "main",
     "normalized_program_code": "psychology",
-    "name": "MA Psychology",
-    "degree": "MA",
+    "name": "MSc Psychology",
+    "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://pnb.mcmaster.ca/graduate/how-to-apply/graduate-application-requirements/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +772,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_b8cafe55e7a7",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_mpg",
             "verification_status": "needs_review"
           }
         ],
@@ -739,16 +803,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "心理学硕士或荣誉学士，通常至少 B+；相关背景可酌情考虑。",
+            "source_id": "src_ca27b_mpg2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_mpg2",
+          "verification_status": "needs_review",
+          "notes": "校方列示的心理学硕士学位为 MSc。 2026-09-15 开放，截止日 23:59 关闭。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
+        "source_id": "src_ca27b_mpg2",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +828,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://economics.mcmaster.ca/graduate-programs/ma-economics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -802,17 +867,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "通常需经济学荣誉学士，最后两年相关课程平均 B+，修读高级微观和宏观经济学以及一门三年级及以上统计学或计量经济学课程。",
+            "source_id": "src_ca27b_meco",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_meco",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。 项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_meco",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +898,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "DeGroote School of Business",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://mbarecruit.degroote.mcmaster.ca/admissions/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,13 +907,47 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-10-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_b8cafe55e7a7",
+            "round": "全日制 MBA 第 1 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_mbaa",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-25",
+            "date_end": null,
+            "round": "全日制 MBA 第 2 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_mbaa",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-14",
+            "date_end": null,
+            "round": "全日制 MBA 第 3 轮",
+            "applicant_group": "all",
+            "source_id": "src_ca27b_mbaa",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "round": "全日制 MBA 第 4 轮",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27b_mbaa",
             "verification_status": "needs_review"
           }
         ],
@@ -865,17 +971,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b8cafe55e7a7",
+            "status": "required",
+            "description": "全日制 MBA：认可大学荣誉学士学位，通常要求毕业后至少两年工作经验，优秀者可酌情放宽。建议最近两年平均 B（8.0/12）或以上。",
+            "source_id": "src_ca27b_mbaa",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_mbaa",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。 仅全日制常规 MBA；第三轮为国际最终期限。勿沿用网页中 2026 秋季的考试豁免说明。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_mbaa",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1128,7 @@
     "name": "MSc Nursing",
     "degree": "MSc",
     "department": "School of Nursing",
-    "official_url": "https://www.mcmaster.ca/",
+    "official_url": "https://gs.mcmaster.ca/program/nursing/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1059,12 +1172,19 @@
             "source_id": "src_b8cafe55e7a7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b8cafe55e7a7",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27_mcadm",
+          "verification_status": "needs_review",
+          "notes": "校级通用材料，项目附加要求见院系。"
         },
         "fees": [],
-        "source_id": "src_b8cafe55e7a7",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27_mcadm",
+        "verification_status": "needs_review",
+        "materials": [
+          "校级：各高等院校成绩单",
+          "校级：通常至少两位熟悉学业的教师推荐人，个别项目须三位或职业、临床推荐人"
+        ],
+        "material_source_id": "src_ca27_mcadm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

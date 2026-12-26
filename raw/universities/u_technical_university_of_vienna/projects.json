@@ -70,7 +70,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Faculty of Informatics",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/informatics/data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,22 +79,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_data_science",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,21 +115,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tw13",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "持其他院校学位者须为认可院校相关本科学历或同层次学历，至少 180 ECTS。数据科学须涵盖算法与数据结构、编程入门、代数、微积分、统计学及概率论。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tw13",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Dipl.-Ing.，校方注明国际上可比 MSc。此处为其他院校本科申请路径，须邮寄或亲交材料。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tw13",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "英语 B2 证明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_ee",
@@ -196,7 +215,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Mechanical Engineering",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/mechanical-and-industrial-engineering/mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +224,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_mechanical_engineering",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
+            "tests": [
+              {
+                "name": "德语 CEFR",
+                "min_score": "A2 / C1"
+              }
+            ],
+            "source_id": "src_27_twext",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +260,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_fvie3",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持认可院校的相关本科或同层级及以上相关学历。维也纳工大机械工程本科明确符合条件。如存在显著专业差异，学校可要求在硕士第二学期末前完成最多 30 ECTS 的补充考试。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_fvie3",
+          "verification_status": "needs_review",
+          "notes": "学位为 Dipl.-Ing.，校方注明国际上可比 MSc。外校申请者前置学习至少 180 ECTS，须邮寄或亲交材料。非德语母语申请人须证明德语能力。部分课程使用英语，英语 B2 仅为建议。培养方案自 2026 年 10 月起生效，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_tw11",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "经认证的德语 A2 和／或 C1 证明",
+          "已修课程的官方课程大纲及评分制度说明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +295,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Faculty of Civil Engineering",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/civil-and-environmental-engineering/civil-engineering-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,22 +304,23 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_civil_eng",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -298,21 +335,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tz4",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "持其他院校学位者须为认可院校相关本科学历或同层次学历，至少 180 ECTS。土木工程科学要求相关专业学士或 Diplom 学位，逐人审核，必要时补考。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tz4",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Dipl.-Ing.，校方注明国际上可比 MSc。此处为其他院校本科申请路径，须邮寄或亲交材料。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tz4",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "德语 A2 和／或 C1 证明，依申请阶段核对"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_chemical_eng",
@@ -322,7 +372,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Faculty of Technical Chemistry",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/mechanical-and-industrial-engineering/chemical-and-process-engineering-for-sustainable-production",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,22 +381,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_process",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：须在窗口内提交完整申请、材料及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR",
+                "min_score": "A2 / C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -361,21 +417,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_tached",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持认可院校相关专业本科或同等以上学历。本校过程工程本科明确符合专业背景要求。若有实质性专业差异，学校可要求在硕士第二学期结束前通过至多 30 ECTS 的补充考试。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_tache",
+          "verification_status": "needs_review",
+          "notes": "正式项目为化学与过程工程（可持续生产，UE 066 473），技术化学与机械和工业工程两院联合开设。授予 Dipl.-Ing.，校方明确其国际上可比 MSc。非德语母语者须提交德语证明，英语 B2 为建议水平。外校申请人前置学习至少 180 ECTS，须邮寄或亲交材料；以下申请窗口仅适用非欧盟／欧洲经济区公民。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_tache",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并附有效邮箱",
+          "经认证并附正式译文的毕业证明、文凭补充材料、成绩单及注明 ECTS 和课时的课程清单",
+          "护照复印件",
+          "非欧盟／欧洲经济区公民在奥地利有住址者附住址登记证明",
+          "经认证的德语 A2 和／或 C1 证明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_materials_eng",
@@ -385,7 +454,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Faculty of Technical Chemistry",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/mechanical-and-industrial-engineering/materials-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,22 +463,23 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_materials_eng",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -424,21 +494,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tz6",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "持其他院校学位者须为认可院校相关本科学历或同层次学历，至少 180 ECTS。材料科学可接受的本校本科示例包括土木、化工与过程工程、电气与信息技术、机械、技术化学。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tz6",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Dipl.-Ing.，校方注明国际上可比 MSc。此处为其他院校本科申请路径，须邮寄或亲交材料。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tz6",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "德语 A2 和／或 C1 证明，依申请阶段核对"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_architecture",
@@ -511,7 +594,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Physics",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/studium/studienangebot/masterstudien/physik/technische-physik",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,22 +603,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_physics",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：须在窗口内提交完整申请、材料及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -550,21 +639,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_taphd",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持认可院校相关专业本科或同等以上学历。本校、格拉茨工大和林茨大学技术物理本科，或格拉茨大学物理学本科明确符合。若有实质性专业差异，学校可要求在硕士第二学期结束前通过至多 30 ECTS 的补充考试。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_taph",
+          "verification_status": "needs_review",
+          "notes": "正式项目为技术物理（UE 066 461）。授予 Dipl.-Ing.，校方明确其国际上可比 MSc。英语授课，非英语母语者须提交英语能力证明。外校申请人前置学习至少 180 ECTS，须邮寄或亲交材料；以下申请窗口仅适用非欧盟／欧洲经济区公民。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_taph",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并附有效邮箱",
+          "经认证并附正式译文的毕业证明、文凭补充材料、成绩单及注明 ECTS 和课时的课程清单",
+          "护照复印件",
+          "非欧盟／欧洲经济区公民在奥地利有住址者附住址登记证明",
+          "经认证的英语 B2 证明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_mathematics",
@@ -574,7 +676,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Mathematics",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/studium/studienangebot/masterstudien/mathematik-und-geoinformation/technische-mathematik",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,22 +685,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_math",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "2027/28 冬季：须在窗口内提交完整申请、材料及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 CEFR",
+                "min_score": "A2 / C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -613,21 +721,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_tamats",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持认可院校相关专业本科或同等以上学历。本校金融与保险数学、统计与经济数学、技术数学、电气工程、技术物理本科均明确符合。若有实质性专业差异，学校可要求在硕士第二学期结束前通过至多 30 ECTS 的补充考试。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_tamat",
+          "verification_status": "needs_review",
+          "notes": "正式项目为技术数学（UE 066 394）。授予 Dipl.-Ing.，校方明确其国际上可比 MSc。非德语母语者须提交德语证明，英语 B2 为建议水平。外校申请人前置学习至少 180 ECTS，须邮寄或亲交材料；以下申请窗口仅适用非欧盟／欧洲经济区公民。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_tamat",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并附有效邮箱",
+          "经认证并附正式译文的毕业证明、文凭补充材料、成绩单及注明 ECTS 和课时的课程清单",
+          "护照复印件",
+          "非欧盟／欧洲经济区公民在奥地利有住址者附住址登记证明",
+          "经认证的德语 A2 和／或 C1 证明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_geodesy",
@@ -637,7 +758,7 @@
     "name": "MSc Geodesy",
     "degree": "MSc",
     "department": "Faculty of Geodesy",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/mathematics-and-geoinformation/geodesy-and-geoinformation",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +767,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_geodesy",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_twext",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +803,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_fvie10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持认可院校的相关本科或同层级及以上相关学历。须具备数学、物理或计算机等学科基础。维也纳工大大地测量与地理信息本科、格拉茨工大大地测量本科明确符合条件。如存在显著专业差异，学校可要求在硕士第二学期末前完成最多 30 ECTS 的补充考试。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_fvie10",
+          "verification_status": "needs_review",
+          "notes": "学位为 Dipl.-Ing.，校方注明国际上可比 MSc。外校申请者前置学习至少 180 ECTS，须邮寄或亲交材料。非英语母语申请人可按校方规定证明英语水平，或以本科阶段已通过的相关专业英语授课课程证明。无需德语。培养方案自 2026 年 10 月起生效，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mtw10",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "英语 B2 证明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +837,7 @@
     "name": "MSc Environmental Engineering",
     "degree": "MSc",
     "department": "Faculty of Civil Engineering",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/civil-and-environmental-engineering/environmental-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,22 +846,23 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_environmental_eng",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -739,21 +877,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tw10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "持其他院校学位者须为认可院校相关本科学历或同层次学历，至少 180 ECTS。环境工程要求相关学士或 Diplom，差异课程最多 30 ECTS，须在第二学期末前完成。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tw10",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Dipl.-Ing.，校方注明国际上可比 MSc。此处为其他院校本科申请路径，须邮寄或亲交材料。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tw10",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "德语 A2 和／或 C1 证明，依申请阶段核对"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_biomedical_eng",
@@ -763,7 +914,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Faculty of Electrical Engineering",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/electrical-engineering-and-information-technology/biomedical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,22 +923,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_biomedical_eng",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -802,21 +959,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tw4",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "持其他院校学位者须为认可院校相关本科学历或同层次学历，至少 180 ECTS。生物医学工程要求在数学、物理、化学、电气工程及／或力学方面均衡掌握技能，合计至少 30 ECTS。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tw4",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Dipl.-Ing.，校方注明国际上可比 MSc。此处为其他院校本科申请路径，须邮寄或亲交材料。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tw4",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "英语 B2 证明",
+          "注明希望攻读的生物医学工程方向"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_software_eng",
@@ -826,7 +997,7 @@
     "name": "MSc Software Engineering",
     "degree": "MSc",
     "department": "Faculty of Informatics",
-    "official_url": "https://www.tuwien.at/en/",
+    "official_url": "https://www.tuwien.at/en/studies/studies/master-programmes/informatics/software-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,22 +1006,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e6c5edf7edcc",
+            "timeline_id": "tl_27_twcal_software_eng",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-16",
+            "date_end": "2027-07-15",
+            "applicant_group": "非欧盟／欧洲经济区公民",
+            "round": "冬季 2027/28：须在窗口内提交完整申请、文件及认证",
+            "source_id": "src_27_twcal",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_twext",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -865,21 +1042,34 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6c5edf7edcc",
-            "verification_status": "needs_review"
+            "source_id": "src_27_tw14",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "持其他院校学位者须为认可院校相关本科学历或同层次学历，至少 180 ECTS。软件工程要求数学与计算机领域至少 120 ECTS，其中数学统计 20、算法数据结构及编程 25、计算机理论技术及实践基础 20 ECTS。"
           },
-          "source_id": "src_e6c5edf7edcc",
-          "verification_status": "needs_review"
+          "source_id": "src_27_tw14",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Dipl.-Ing.，校方注明国际上可比 MSc。此处为其他院校本科申请路径，须邮寄或亲交材料。按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_e6c5edf7edcc",
-        "verification_status": "needs_review"
+        "source_id": "src_27_tw14",
+        "verification_status": "needs_review",
+        "materials": [
+          "签署申请表并填写有效邮箱",
+          "经认证附正式译文的学位证明、文凭补充材料、成绩单和注明 ECTS 与课时的清单",
+          "护照复印件",
+          "非欧盟或欧洲经济区且在奥地利有住址者提供住址登记证明",
+          "英语 B2 证明"
+        ],
+        "material_source_id": "src_27_twext",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_technical_university_of_vienna_main_media_tech",

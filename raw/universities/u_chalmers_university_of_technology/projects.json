@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science and Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/computer-science-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,51 +16,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_ccomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_ccomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "理、工或技术类本科。数学 ≥18 学分，含微积分、线性代数各 ≥6；计算机工程／计算机科学／数据科学 ≥18 学分，含通用编程与算法或数据结构各 ≥6。",
+            "status": "required",
+            "source_id": "src_27_chalm_ccomputer_science",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_chalm_ccomputer_science",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_chalm_ccomputer_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_software_eng",
@@ -70,7 +126,7 @@
     "name": "MSc Software Engineering",
     "degree": "MSc",
     "department": "Department of Computer Science and Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/software-engineering-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,51 +135,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_csoftware_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_csoftware_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "软件、计算机、工业或机电相关本科。数学 ≥12 学分含离散数学 ≥6；编程 ≥18 学分含面向对象 ≥6；算法或数据结构、基础软件工程各 ≥6 学分。",
+            "status": "required",
+            "source_id": "src_27_chalm_csoftware_engineering",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_chalm_csoftware_engineering",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_chalm_csoftware_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Software Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_data_science",
@@ -196,7 +308,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science and Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/artificial-intelligence-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +317,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cartificial_intelligence",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cartificial_intelligence",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "理、工或技术类本科。数学 ≥30 学分（多元分析、线性代数和数理统计）；编程、算法或数据结构、数据科学／AI／机器学习各 ≥6 学分。",
+            "status": "required",
+            "source_id": "src_27_chalm_cartificial_intelligence",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_chalm_cartificial_intelligence",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_chalm_cartificial_intelligence",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Artificial Intelligence",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_cyber_security",
@@ -259,7 +427,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "Department of Computer Science and Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/specialisations/computing-systems-cybersecurity/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,51 +436,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "round": "所属硕士申请，入读后分方向",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_mch4",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "所属硕士申请，入读后分方向",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_mch4",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
+          "source_id": "src_27_chalm_ccomputing_systems",
+          "verification_status": "needs_review",
+          "notes": "Computing Systems 硕士网络安全方向。须先申请并入读所属硕士，再选择方向，非独立招生。",
+          "academic": {
             "status": "required",
+            "description": "理工科本科，数学至少 18 学分（微积分、线代及离散数学或数理统计或概率论各至少 6）；计算机或数据科学至少 18 学分，其中硬件及通用编程各至少 6。",
+            "source_id": "src_27_chalm_ccomputing_systems",
+            "verification_status": "extracted"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_896aea68a895",
+            "source_id": "src_n27_5_mch4",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_mch4",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "Computing Systems 硕士网络安全方向。须先申请并入读所属硕士，再选择方向，非独立招生。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_ee",
@@ -511,7 +692,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "Department of Architecture and Civil Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/architectural-design-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +701,80 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_ceu11",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "国际申请第一轮",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_ceu11",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_5_ceu11",
+          "verification_status": "needs_review",
+          "notes": "Architectural Design 授予主修建筑学的两年制理学硕士（120 ECTS），区别于五年制职业建筑师学位。英语要求为瑞典 English 6/Level 2 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "须有建筑学、建筑与工程或室内建筑学本科；建成环境理学学士及工程理学学士不满足条件。建筑、室内建筑及城市设计课合计须占学位学分至少 50%，其中相关项目设计实践须占学位总学分至少 30%；两类要求均不能只用城市设计课程满足。",
+            "source_id": "src_n27_5_ceu11",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_5_ceu11",
+        "verification_status": "needs_review",
+        "materials": [
+          "按项目要求补充作品集，至少四个项目；团队作品须说明个人贡献",
+          "动机信"
+        ],
+        "material_source_id": "src_n27_5_ceu11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "Architectural Design 授予主修建筑学的两年制理学硕士（120 ECTS），区别于五年制职业建筑师学位。英语要求为瑞典 English 6/Level 2 或同等水平。",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_chemical_eng",
@@ -574,7 +784,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Chemistry and Chemical Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/innovative-and-sustainable-chemical-engineering-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,51 +793,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "round": "仅限 MPISC；第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_ceu8",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "仅限 MPISC；第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_ceu8",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": "仅限 MPISC；第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "applicant_group": "all",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_5_ceu8",
+          "verification_status": "needs_review",
+          "notes": "仅限 2027 年秋季硕士目录中的化工方向 Innovative and Sustainable Chemical Engineering（MPISC），授予理学硕士，不是另设的 MSc Chemical Engineering。英语须达瑞典 English 6 / Level 2 或同等水平。",
+          "academic": {
+            "status": "required",
+            "description": "仅限 MPISC：须具备化工、化学、过程工程、材料工程、生物工程学士或同等背景。数学至少 30 学分（含线性代数、数理统计、一元及多元微积分），并须修过热力学、传热传质、流体动力学与化学反应工程。",
+            "source_id": "src_n27_5_ceu8",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "仅适用于欧盟、欧洲经济区及瑞士以外且不符合豁免条件的学生。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_5_ceu8",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ],
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "仅限 2027 年秋季硕士目录中的化工方向 Innovative and Sustainable Chemical Engineering（MPISC），授予理学硕士，不是另设的 MSc Chemical Engineering。英语须达瑞典 English 6 / Level 2 或同等水平。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_biotechnology",
@@ -637,7 +902,7 @@
     "name": "MSc Biotechnology",
     "degree": "MSc",
     "department": "Biology and Biological Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/biotechnology-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +911,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cbio",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cbio",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "生物工程、生物技术、化工或化学本科；数学 ≥25、化学 ≥30、生物科学 ≥7.5 学分。兽医、兽医学或药学学位不符合要求。",
+            "status": "required",
+            "source_id": "src_27_n5_cbio",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_n5_cbio",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n5_cbio",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Biotechnology",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_materials_sci",
@@ -700,60 +1021,59 @@
     "name": "MSc Materials Engineering",
     "degree": "MSc",
     "department": "Industrial and Materials Science",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/programme-overview/MPAEM/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_27_chalm_cdocs",
+          "verification_status": "needs_review",
+          "notes": "该页为 2026/27 学年英语授课培养方案（MPAEM，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+          "academic": {
+            "status": "required",
+            "description": "校级资格：须有相当于瑞典学士学位的理学、工程、技术或建筑学学位，至少三年、180 瑞典高等教育学分。",
+            "source_id": "src_27_chalm_cdocs",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_chpmpaem",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "该页为 2026/27 学年英语授课培养方案（MPAEM，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_industrial_mgmt",
@@ -952,60 +1272,59 @@
     "name": "MSc Applied Mechanics",
     "degree": "MSc",
     "department": "Mechanics and Maritime Sciences",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/programme-overview/MPAME/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_27_chalm_cdocs",
+          "verification_status": "needs_review",
+          "notes": "该页为 2026/27 学年英语授课培养方案（MPAME，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+          "academic": {
+            "status": "required",
+            "description": "校级资格：须有相当于瑞典学士学位的理学、工程、技术或建筑学学位，至少三年、180 瑞典高等教育学分。",
+            "source_id": "src_27_chalm_cdocs",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_chpmpame",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "该页为 2026/27 学年英语授课培养方案（MPAME，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_automation",
@@ -1015,7 +1334,7 @@
     "name": "MSc Automation and Mechatronics",
     "degree": "MSc",
     "department": "Electrical Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/specialisations/systems-learning-and-control-mechatronics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1343,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "round": "所属硕士申请，入读后分方向",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_mch16",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "所属硕士申请，入读后分方向",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_mch16",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
+          "source_id": "src_n27_5_mchslc",
+          "verification_status": "needs_review",
+          "notes": "学校列在 Automation and Mechatronics 领域的 Systems, Learning and Control 硕士机电方向。须先申请并入读所属硕士，再选择方向，非独立招生。",
+          "academic": {
             "status": "required",
+            "description": "机电、机械、电气、工程物理、化工、计算机工程或工程数学本科；数学 30 学分（含线代、多元分析、变换和数理统计），另须自动控制、物理与基础编程。",
+            "source_id": "src_n27_5_mchslc",
+            "verification_status": "extracted"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_896aea68a895",
+            "source_id": "src_n27_5_mch16",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_mch16",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "学校列在 Automation and Mechatronics 领域的 Systems, Learning and Control 硕士机电方向。须先申请并入读所属硕士，再选择方向，非独立招生。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_biomedical_eng",
@@ -1078,7 +1410,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Electrical Engineering",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/biomedical-engineering-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,51 +1419,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cm9",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cm9",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "生物医学、电气、机电、计算机工程、工程物理、工程数学或同等本科。数学至少 24 学分（多元分析、线代、概率统计），信号与系统或信号处理、电路理论、通用语言编程各至少 6 学分。",
+            "status": "required",
+            "source_id": "src_27_n5_cm9",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_n5_cm9",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n5_cm9",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Biomedical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_nanotechnology",
@@ -1141,60 +1529,59 @@
     "name": "MSc Nanotechnology",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/programme-overview/MPNAT/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_27_chalm_cdocs",
+          "verification_status": "needs_review",
+          "notes": "该页为 2026/27 学年英语授课培养方案（MPNAT，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+          "academic": {
+            "status": "required",
+            "description": "校级资格：须有相当于瑞典学士学位的理学、工程、技术或建筑学学位，至少三年、180 瑞典高等教育学分。",
+            "source_id": "src_27_chalm_cdocs",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_chpmpnat",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "该页为 2026/27 学年英语授课培养方案（MPNAT，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_sustainable_energy",
@@ -1204,60 +1591,59 @@
     "name": "MSc Sustainable Energy Systems",
     "degree": "MSc",
     "department": "Space, Earth and Environment",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/programme-overview/MPSES/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_27_chalm_cdocs",
+          "verification_status": "needs_review",
+          "notes": "该页为 2026/27 学年英语授课培养方案（MPSES，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+          "academic": {
+            "status": "required",
+            "description": "校级资格：须有相当于瑞典学士学位的理学、工程、技术或建筑学学位，至少三年、180 瑞典高等教育学分。",
+            "source_id": "src_27_chalm_cdocs",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_chpmpses",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "该页为 2026/27 学年英语授课培养方案（MPSES，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_design",
@@ -1330,7 +1716,7 @@
     "name": "MSc Maritime Management",
     "degree": "MSc",
     "department": "Mechanics and Maritime Sciences",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/maritime-management-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,51 +1725,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cm20",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cm20",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "轮机工程、海事技术、海洋技术或物流本科；运输物流 ≥7.5 学分，海商法、海运经济学、工业经济学或等同课程合计至少 7.5 学分。",
+            "status": "required",
+            "source_id": "src_27_n5_cm20",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_n5_cm20",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n5_cm20",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Maritime Management",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_structural_eng",
@@ -1645,60 +2087,59 @@
     "name": "MSc Quality and Operations Management",
     "degree": "MSc",
     "department": "Technology Management and Economics",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/programme-overview/MPQOM/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_27_chalm_cdocs",
+          "verification_status": "needs_review",
+          "notes": "该页为 2026/27 学年英语授课培养方案（MPQOM，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+          "academic": {
+            "status": "required",
+            "description": "校级资格：须有相当于瑞典学士学位的理学、工程、技术或建筑学学位，至少三年、180 瑞典高等教育学分。",
+            "source_id": "src_27_chalm_cdocs",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_chpmpqom",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "该页为 2026/27 学年英语授课培养方案（MPQOM，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_supply_chain",
@@ -1708,60 +2149,59 @@
     "name": "MSc Supply Chain Management",
     "degree": "MSc",
     "department": "Technology Management and Economics",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/programme-overview/MPSCM/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
+          "source_id": "src_27_chalm_cdocs",
+          "verification_status": "needs_review",
+          "notes": "该页为 2026/27 学年英语授课培养方案（MPSCM，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+          "academic": {
+            "status": "required",
+            "description": "校级资格：须有相当于瑞典学士学位的理学、工程、技术或建筑学学位，至少三年、180 瑞典高等教育学分。",
+            "source_id": "src_27_chalm_cdocs",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_896aea68a895",
+        "source_id": "src_n27_5_chpmpscm",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "该页为 2026/27 学年英语授课培养方案（MPSCM，120 学分）。学校 2027/28 招生规定第 6 页的新设及继续招生名单均未列出该代码，不能据此旧计划申请 2027 秋入学。以下仅为校级资格；英语须达瑞典 English 6 / Level 2 或同等水平，考试是证明方式之一。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_production_eng",
@@ -1771,7 +2211,7 @@
     "name": "MSc Production Engineering",
     "degree": "MSc",
     "department": "Industrial and Materials Science",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/production-engineering-msc/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,51 +2220,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cm27",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_n5_cm27",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "机械、机电或工业工程本科；数学 ≥24 学分（线代、数理统计），制造工艺、材料工程、控制或自动化或虚拟生产、工业经济学和编程。",
+            "status": "required",
+            "source_id": "src_27_n5_cm27",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_n5_cm27",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n5_cm27",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Production Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_chalmers_university_of_technology_main_vehicle_eng",
@@ -1834,7 +2330,7 @@
     "name": "MSc Vehicle Engineering",
     "degree": "MSc",
     "department": "Mechanics and Maritime Sciences",
-    "official_url": "https://www.chalmers.se/en/",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/specialisations/mobility-engineering-automotive-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1843,50 +2339,181 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_896aea68a895",
+            "round": "所属硕士申请，入读后分方向",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_mch28",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "round": "所属硕士申请，入读后分方向",
+            "applicant_group": "all",
+            "source_id": "src_n27_5_mch28",
+            "verification_status": "extracted"
+          }
+        ],
+        "requirements": {
+          "source_id": "src_n27_5_ceu28",
+          "verification_status": "needs_review",
+          "notes": "Mobility Engineering 硕士汽车工程（车辆工程）方向。须先申请并入读所属硕士，再选择方向，非独立招生。",
+          "academic": {
+            "status": "required",
+            "description": "机械、机电、电气、车辆、航空、土木、工程物理、工程数学、船舶工程或同等本科；数学至少 24 学分，另须力学、控制与编程。",
+            "source_id": "src_n27_5_ceu28",
+            "verification_status": "extracted"
+          },
+          "language": {
+            "status": "unknown",
+            "tests": [],
+            "source_id": "src_n27_5_mch28",
             "verification_status": "needs_review"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
+        },
+        "fees": [],
+        "source_id": "src_n27_5_mch28",
+        "verification_status": "needs_review"
+      }
+    ],
+    "status": "active",
+    "verification_status": "extracted",
+    "notes": "Mobility Engineering 硕士汽车工程（车辆工程）方向。须先申请并入读所属硕士，再选择方向，非独立招生。",
+    "teaching_language": [
+      "English"
+    ]
+  },
+  {
+    "project_id": "u_chalmers_university_of_technology_main_computing_systems",
+    "university_id": "u_chalmers_university_of_technology",
+    "campus_id": "main",
+    "normalized_program_code": "computing_systems",
+    "name": "MSc Computing Systems",
+    "degree": "MSc",
+    "status": "active",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "source_id": "src_27_chalm_ccomputing_systems",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_chalm_cdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "申请课程大纲",
+          "简历"
+        ],
+        "timelines": [
+          {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-16",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_ccomputing_systems",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_ccomputing_systems",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一轮（不含本校本科在读三年级及本校本科毕业生）",
+            "source_id": "src_27_chalm_cdates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥90、写作 ≥20"
+              }
+            ],
+            "source_id": "src_27_chalm_selang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "理、工或技术类本科。数学和计算机相关学科分别 ≥18 学分；需覆盖微积分、线代、离散数学或数理统计或概率论、计算机硬件及编程。",
+            "status": "required",
+            "source_id": "src_27_chalm_ccomputing_systems",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_896aea68a895",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_896aea68a895",
+          "notes": "仅列校方通用材料；核对项目附加文档及豁免条件。",
+          "source_id": "src_27_chalm_ccomputing_systems",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_896aea68a895",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "380000",
+            "currency": "SEK",
+            "period": "total",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟、欧洲经济区及瑞士公民，豁免情形以官网为准。",
+            "source_id": "src_27_chalm_cfees",
+            "verification_status": "extracted"
+          }
+        ]
       }
     ],
-    "status": "active",
-    "verification_status": "needs_review"
+    "subject": "Computer Engineering",
+    "official_url": "https://www.chalmers.se/en/education/find-masters-programme/computing-systems-msc/",
+    "teaching_language": [
+      "English"
+    ],
+    "verification_status": "extracted",
+    "study_mode": "full_time"
   }
 ]

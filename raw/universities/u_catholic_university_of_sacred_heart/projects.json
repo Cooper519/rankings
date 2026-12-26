@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economics",
-    "official_url": "https://www.unicatt.it/",
+    "official_url": "https://international.unicatt.it/ucscinternational-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,47 +16,116 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7ba6682fe58c",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-18",
+            "date_end": "2027-01-20",
+            "applicant_group": "境外学历国际申请人",
+            "round": "第一轮",
+            "source_id": "src_27_south_catte_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-21",
+            "date_end": "2027-03-10",
+            "applicant_group": "境外学历国际申请人",
+            "round": "第二轮",
+            "source_id": "src_27_south_catte_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-11",
+            "date_end": "2027-05-05",
+            "applicant_group": "境外学历国际申请人",
+            "round": "第三轮，境外非欧盟申请人的最后一轮",
+            "source_id": "src_27_south_catte_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-06",
+            "date_end": "2027-06-23",
+            "applicant_group": "境外学历欧盟或已在意大利的非欧盟申请人",
+            "round": "第四轮，仅有剩余名额时开放",
+            "source_id": "src_27_south_catte_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7ba6682fe58c",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Cambridge English",
+                "min_score": "173"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "65"
+              },
+              {
+                "name": "Oxford Test of English Advanced",
+                "min_score": "111"
+              }
+            ],
+            "source_id": "src_27_south_catt_lang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7ba6682fe58c",
+            "source_id": "src_27_south_catte_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7ba6682fe58c",
+            "source_id": "src_27_south_catte_doc",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7ba6682fe58c",
+            "status": "required",
+            "description": "经济与定量方法或相关本科，如数学、统计及商科。工程、物理等定量背景可申请，数学或经济基础不足者可能须参加入学预备课。境外学历须在 2027 年 7 月 31 日前取得；获认可的学术本科含研究内容，学制至少三年（180 ECTS）、总教育年限至少 15 年，并可衔接相关硕士。",
+            "source_id": "src_27_south_catte_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7ba6682fe58c",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_catte_req",
+          "verification_status": "needs_review",
+          "notes": "英语证书须在 2025 年 1 月 1 日或之后取得且申请时上传，符合豁免者除外。申请费 100 欧元，不退；付款后须回门户签名提交。"
         },
         "fees": [],
-        "source_id": "src_7ba6682fe58c",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_catte",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证",
+          "最新简历",
+          "高中毕业证",
+          "已获本科学位证或在读与预计毕业证明",
+          "成绩单含分数及学分制度说明（在读者须列剩余课程）",
+          "打印的动机信",
+          "学术推荐信",
+          "英语证明或豁免依据",
+          "GRE 或 GMAT（如有）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_catte_doc"
       }
     ],
     "status": "active",
@@ -196,7 +265,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Faculty of Economics",
-    "official_url": "https://www.unicatt.it/",
+    "official_url": "https://international.unicatt.it/ucscinternational-graduate-programs-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,47 +274,116 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7ba6682fe58c",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-18",
+            "date_end": "2027-01-20",
+            "applicant_group": "境外学历国际申请人",
+            "round": "第一轮",
+            "source_id": "src_27_south_catt_mg_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-21",
+            "date_end": "2027-03-10",
+            "applicant_group": "境外学历国际申请人",
+            "round": "第二轮",
+            "source_id": "src_27_south_catt_mg_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-11",
+            "date_end": "2027-05-05",
+            "applicant_group": "境外学历国际申请人",
+            "round": "第三轮，境外非欧盟申请人的最后一轮",
+            "source_id": "src_27_south_catt_mg_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-06",
+            "date_end": "2027-06-23",
+            "applicant_group": "境外学历欧盟或已在意大利的非欧盟申请人",
+            "round": "第四轮，仅有剩余名额时开放",
+            "source_id": "src_27_south_catt_mg_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7ba6682fe58c",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Cambridge English",
+                "min_score": "173"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "65"
+              },
+              {
+                "name": "Oxford Test of English Advanced",
+                "min_score": "111"
+              }
+            ],
+            "source_id": "src_27_south_catt_lang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7ba6682fe58c",
+            "source_id": "src_27_south_catt_mg_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7ba6682fe58c",
+            "source_id": "src_27_south_catt_mg_doc",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7ba6682fe58c",
+            "status": "required",
+            "description": "须有经济、管理或商业研究本科，商法、财务管理、市场营销、企业组织、管理会计五门中至少修过四门。境外学历须在 2027 年 7 月 31 日前取得；获认可的学术本科含研究内容，学制至少三年（180 ECTS）、总教育年限至少 15 年，并可衔接相关硕士。",
+            "source_id": "src_27_south_catt_mg_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7ba6682fe58c",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_catt_mg_req",
+          "verification_status": "needs_review",
+          "notes": "英语证书须在 2025 年 1 月 1 日或之后取得且申请时上传，符合豁免者除外。申请费 100 欧元，不退；付款后须回门户签名提交。"
         },
         "fees": [],
-        "source_id": "src_7ba6682fe58c",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_catt_mg",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证",
+          "最新简历",
+          "高中毕业证",
+          "已获本科学位证或在读与预计毕业证明",
+          "成绩单含分数及学分制度说明（在读者须列剩余课程）",
+          "打印的动机信",
+          "学术推荐信",
+          "英语证明或豁免依据",
+          "GRE 或 GMAT（如有）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_catt_mg_doc"
       }
     ],
     "status": "active",
@@ -385,7 +523,7 @@
     "name": "MSc Nursing",
     "degree": "MSc",
     "department": "Faculty of Medicine",
-    "official_url": "https://www.unicatt.it/",
+    "official_url": "https://www.unicatt.it/corsi/magistrale/scienze-infermieristiche-e-ostetriche-roma.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,10 +536,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7ba6682fe58c",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_398946d63c4e"
           }
         ],
         "requirements": {
@@ -429,11 +568,12 @@
             "source_id": "src_7ba6682fe58c",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7ba6682fe58c",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_mt_ucn",
+          "verification_status": "needs_review",
+          "notes": "对应罗马医学院护理及助产学硕士护理方向（LM/SNT1）。专业页仅确认项目归属，未沿用往届申请要求或期限；2027/28 年度待核。"
         },
         "fees": [],
-        "source_id": "src_7ba6682fe58c",
+        "source_id": "src_27_south_mt_ucn",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +966,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Philosophy",
-    "official_url": "https://www.unicatt.it/",
+    "official_url": "https://www.unicatt.it/corsi/magistrale/filosofia-milano.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +975,42 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7ba6682fe58c",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-02-17",
+            "date_end": "2027-05-05",
+            "applicant_group": "境外学历申请人",
+            "round": "常规第一轮，需签证非欧盟申请人末轮",
+            "source_id": "src_27_south_catti_dates",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-06",
+            "date_end": "2027-06-23",
+            "applicant_group": "境外学历、不需签证申请人",
+            "round": "常规第二轮",
+            "source_id": "src_27_south_catti_dates",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7ba6682fe58c",
+            "tests": [
+              {
+                "name": "意大利语 CILS 或 PLIDA",
+                "min_score": "B2"
+              },
+              {
+                "name": "意大利语 CELI",
+                "min_score": "3"
+              }
+            ],
+            "source_id": "src_27_south_catti_req",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1026,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7ba6682fe58c",
+            "status": "required",
+            "description": "境外学历意语两年制硕士渠道：2027 年 7 月 31 日前取得获认可的相关学术本科，含研究训练且可衔接硕士，至少三年 180 ECTS，总教育至少 15 年。",
+            "source_id": "src_27_south_catti_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7ba6682fe58c",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_catti_req",
+          "verification_status": "needs_review",
+          "notes": "米兰意语 LM-78；官网按意语硕士渠道列日期，专业额外先修须另核。意语证书须自 2025 年 1 月起签发，可能追加口试。申请费 100 欧元，不退。"
         },
         "fees": [],
-        "source_id": "src_7ba6682fe58c",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_uc_filosofia",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证",
+          "高中毕业证",
+          "学位或在读及预计毕业证明",
+          "成绩单（在读者列未修完的考试）",
+          "意大利语证明",
+          "最新简历",
+          "动机信",
+          "税号及居留证明（适用者）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_catti_steps"
       }
     ],
     "status": "active",
@@ -889,7 +1063,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Faculty of Linguistic Sciences",
-    "official_url": "https://www.unicatt.it/",
+    "official_url": "https://international.unicatt.it/ucscinternational-2-year-graduate-degrees-languages-for-international-relations",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,47 +1072,118 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7ba6682fe58c",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-18",
+            "date_end": "2027-01-20",
+            "applicant_group": "国际关系语言方向，境外学历申请人",
+            "round": "第一轮",
+            "source_id": "src_27_south_ppuct",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-21",
+            "date_end": "2027-03-10",
+            "applicant_group": "国际关系语言方向，境外学历申请人",
+            "round": "第二轮",
+            "source_id": "src_27_south_ppuct",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-11",
+            "date_end": "2027-05-05",
+            "applicant_group": "国际关系语言方向，境外学历申请人",
+            "round": "第三轮，需签证的非欧盟申请人最后一轮",
+            "source_id": "src_27_south_ppuct",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-06",
+            "date_end": "2027-06-23",
+            "applicant_group": "国际关系语言方向，境外学历欧盟公民或已在意大利居住的非欧盟申请人",
+            "round": "第四轮，仅有剩余名额时开放",
+            "source_id": "src_27_south_ppuct",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7ba6682fe58c",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Cambridge English",
+                "min_score": "173"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "65"
+              },
+              {
+                "name": "Oxford Test of English Advanced",
+                "min_score": "111"
+              }
+            ],
+            "source_id": "src_27_south_catt_lang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7ba6682fe58c",
+            "source_id": "src_27_south_ppucp",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7ba6682fe58c",
+            "source_id": "src_27_south_ppucp",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7ba6682fe58c",
+            "status": "required",
+            "description": "优先考虑现代语言与文化、语言中介本科，也接受国际关系、全球或区域研究、国际发展背景。须在 2027 年 7 月 31 日前获得含研究内容的认可本科学位，至少三年、180 ECTS，总教育年限至少 15 年，可衔接相关硕士。",
+            "source_id": "src_27_south_ppucr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7ba6682fe58c",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ppucr",
+          "verification_status": "needs_review",
+          "notes": "原 MA Linguistics 对应法定授位 Laurea magistrale in Scienze linguistiche。本条仅适用米兰国际关系语言方向（官网英文 MSc in Languages for International Relations）境外学历申请人。提交时另须证明法、德、西、阿、俄、中任一语言能力：C1 证书、大学修读至少 5 学期或大学授课语言证明三选一。英语证书须于 2025 年 1 月 1 日起取得，符合豁免条件者除外。非意、英、法、西语学历文件附认证英译或意译。申请费 100 欧元不退。"
         },
         "fees": [],
-        "source_id": "src_7ba6682fe58c",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ppuc",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或身份证（双重国籍按要求交两本护照）",
+          "最新简历",
+          "高中毕业证",
+          "已获本科学位证或在读与预计毕业证明",
+          "成绩单含分数及学分制度说明，在读者须列剩余考试",
+          "打印的动机信",
+          "学术推荐信",
+          "英语证明或豁免依据",
+          "第二外语证明",
+          "GRE 或 GMAT（如有）",
+          "意大利税号和居留证（如适用）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ppucp"
       }
     ],
     "status": "active",

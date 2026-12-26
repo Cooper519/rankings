@@ -133,7 +133,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/konetekniikka",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +142,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou2",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou2",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou2",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_civil_eng",
@@ -196,7 +214,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/rakennus-ja-yhdyskuntatekniikka",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +223,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou3",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou3",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou3",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_architecture",
@@ -259,7 +295,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/en/apply/masters-architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,51 +304,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "联合申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ohb4",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "联合申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ohb4",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "联合申请材料（15:00，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_oulu_odates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
+          "source_id": "src_27_oulu_olang",
+          "verification_status": "needs_review",
+          "notes": "该项目为英语授课硕士。适用奥卢大学硕士英语证明要求；考试为证明方式之一，亦可用符合条件的既往教育经历。建筑学专业附加条件仍须查 Studyinfo。材料列出通用部分，项目附加材料另计。",
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_18_ohb4",
+            "verification_status": "extracted"
           },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92"
+              }
+            ],
+            "source_id": "src_27_oulu_olang",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_8070999eac75",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_18_ohb4",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_18_ohb4",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明（如已毕业）",
+          "最新成绩单",
+          "英语能力证明",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_oulu_odocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "teaching_language": [
+      "English"
+    ],
+    "notes": "该项目为英语授课硕士。适用奥卢大学硕士英语证明要求；考试为证明方式之一，亦可用符合条件的既往教育经历。建筑学专业附加条件仍须查 Studyinfo。材料列出通用部分，项目附加材料另计。"
   },
   {
     "project_id": "u_university_of_oulu_main_biology",
@@ -322,7 +411,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/biologia",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +420,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou5",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou5",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou5",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_chemistry",
@@ -385,7 +492,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/en/apply/masters-chemistry-sustainable-processes-and-materials",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,51 +501,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "联合申请（15:00，UTC+2 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ochem",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "联合申请（15:00，UTC+2 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ochem",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "联合申请材料（15:00，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_oulu_odates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ochem",
+          "verification_status": "needs_review",
+          "notes": "化学硕士，正式名称为 Chemistry of Sustainable Processes and Materials，120 ECTS，2027 年秋入学。材料列出通用部分，附加条件须查 Studyinfo。英语考试为证明方式之一，符合条件的既往教育经历也可证明。",
+          "academic": {
+            "status": "required",
+            "description": "项目要求化学或紧密相关领域（如化学技术、化学工程）学士学位，宜有扎实的化学基础。",
+            "source_id": "src_n27_18_ochem",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92"
+              }
+            ],
+            "source_id": "src_27_oulu_olang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_8070999eac75",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_18_ochem",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_18_ochem",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明（如已毕业）",
+          "最新成绩单",
+          "英语能力证明",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_oulu_odocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "化学硕士，正式名称为 Chemistry of Sustainable Processes and Materials，120 ECTS，2027 年秋入学。材料列出通用部分，附加条件须查 Studyinfo。英语考试为证明方式之一，符合条件的既往教育经历也可证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_physics",
@@ -448,7 +608,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/fysiikka",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +617,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou7",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou7",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou7",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_geography",
@@ -511,7 +689,7 @@
     "name": "MSc Geography",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/maantiede",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +698,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou8",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou8",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou8",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_medicine",
@@ -700,7 +896,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Faculty of Education",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/yleinen-kasvatustiede",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,51 +905,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou11",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou11",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou11",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_economics",
@@ -763,7 +977,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Oulu Business School",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/en/apply/masters-responsible-economics-and-finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,51 +986,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "仅限 REF；联合申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ohb12",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "仅限 REF；联合申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ohb12",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "仅限 REF；联合申请材料（15:00，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_oulu_odates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohb12",
+          "verification_status": "needs_review",
+          "notes": "校方确认 Responsible Economics and Finance（REF）是改版后的经济学硕士项目，授予 Master of Science (Economics and Business Administration)。仅对应 REF，不是另设的 MSc Economics。学历、英语与材料为校方通用要求，英语亦可凭符合条件的教育经历证明。专业附加条件须在 Studyinfo 复核。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少三年全日制学习（180 ECTS）的学位，且该学位须可用于申请授予国研究型大学的硕士课程。",
+            "source_id": "src_27_oulu_oelig",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92"
+              }
+            ],
+            "source_id": "src_27_oulu_olang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_8070999eac75",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_18_ohb12",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_18_ohb12",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明（如已毕业）",
+          "最新成绩单",
+          "英语能力证明",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_oulu_odocs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "校方确认 Responsible Economics and Finance（REF）是改版后的经济学硕士项目，授予 Master of Science (Economics and Business Administration)。仅对应 REF，不是另设的 MSc Economics。学历、英语与材料为校方通用要求，英语亦可凭符合条件的教育经历证明。专业附加条件须在 Studyinfo 复核。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_accounting",
@@ -826,7 +1093,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "Oulu Business School",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/laskentatoimi",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,51 +1102,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou13",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou13",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou13",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_marketing",
@@ -889,7 +1174,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Oulu Business School",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/en/apply/masters-sustainable-marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,51 +1183,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "联合申请（15:00，UTC+2 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ohb14",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "联合申请（15:00，UTC+2 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_ohb14",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "联合申请材料（15:00，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_oulu_odates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohb14",
+          "verification_status": "needs_review",
+          "notes": "校方正式项目为 Sustainable Marketing（市场营销硕士），授予经济与工商管理理学硕士。学历和材料为校方通用要求，专业附加条件须在 Studyinfo 复核。英语考试为证明方式之一，也接受符合条件的教育经历。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少三年全日制学习（180 ECTS）的学位，且该学位须可用于申请授予国研究型大学的硕士课程。",
+            "source_id": "src_27_oulu_oelig",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92"
+              }
+            ],
+            "source_id": "src_27_oulu_olang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_8070999eac75",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_18_ohb14",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_18_ohb14",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证明（如已毕业）",
+          "最新成绩单",
+          "英语能力证明",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_oulu_odocs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "校方正式项目为 Sustainable Marketing（市场营销硕士），授予经济与工商管理理学硕士。学历和材料为校方通用要求，专业附加条件须在 Studyinfo 复核。英语考试为证明方式之一，也接受符合条件的教育经历。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_english",
@@ -952,7 +1290,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Faculty of Humanities",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/englannin-kieli",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,51 +1299,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou15",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou15",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou15",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_history",
@@ -1015,7 +1371,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Humanities",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/historia",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1380,69 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou16",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou16",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_8070999eac75",
+        "source_id": "src_n27_18_mou16",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_university_of_oulu_main_cultural_anth",
@@ -1078,7 +1452,7 @@
     "name": "MA Cultural Anthropology",
     "degree": "MA",
     "department": "Faculty of Humanities",
-    "official_url": "https://www.oulu.fi/en",
+    "official_url": "https://www.oulu.fi/fi/hae/maisteriohjelmat/kulttuuriantropologia",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,50 +1461,298 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_8070999eac75",
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou17",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "春季第二轮联合申请（芬兰语）",
+            "applicant_group": "all",
+            "source_id": "src_n27_18_mou17",
+            "verification_status": "extracted"
+          }
+        ],
+        "requirements": {
+          "source_id": "src_n27_18_ohelig",
+          "verification_status": "needs_review",
+          "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "芬兰语硕士联合申请的校级要求：须有相关大学学士、应用科学大学学位，或在授予国具有相应升学资格的相关海外学历。申请当年春季毕业者可申请。已在奥卢大学就读或完成同领域且内容相当的项目，不重复授予就读资格。",
+            "source_id": "src_n27_18_ohelig",
             "verification_status": "needs_review"
+          },
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "中级四项均 4，或高级 5–6 级至少三项通过；可合并考试场次"
+              }
+            ],
+            "source_id": "src_n27_18_ohelig",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
+        },
+        "fees": [],
+        "source_id": "src_n27_18_mou17",
+        "verification_status": "needs_review"
+      }
+    ],
+    "status": "active",
+    "verification_status": "extracted",
+    "notes": "芬兰语项目，适用春季第二轮联合申请，专业先修要求以 Opintopolku 为准。学校明确该规则适用于所有芬兰语授课项目；YKI 为可选证明之一，亦可凭认可的教育经历证明。",
+    "teaching_language": [
+      "Finnish"
+    ]
+  },
+  {
+    "project_id": "u_university_of_oulu_main_computer_science_engineering",
+    "university_id": "u_university_of_oulu",
+    "campus_id": "main",
+    "normalized_program_code": "computer_science_engineering",
+    "name": "Computer Science and Engineering",
+    "degree": "MSc",
+    "status": "active",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "source_id": "src_27_oulu_ocomputer_science_and_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_oulu_odocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "毕业文凭（已毕业者）",
+          "最新成绩单",
+          "英语能力证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ],
+        "timelines": [
+          {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请（截止当日 15:00，UTC+2）",
+            "source_id": "src_27_oulu_ocomputer_science_and_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请（截止当日 15:00，UTC+2）",
+            "source_id": "src_27_oulu_ocomputer_science_and_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请（截止当日 15:00，UTC+2）",
+            "source_id": "src_27_oulu_odates",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92"
+              }
+            ],
+            "source_id": "src_27_oulu_olang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级条件：正规高校本科或同等学历，通常至少 3 年全日制（180 ECTS），在授予国具备进入研究型大学攻读硕士的资格。",
+            "status": "required",
+            "source_id": "src_27_oulu_oelig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_8070999eac75",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_8070999eac75",
+          "notes": "仅列国际硕士的通用条件，具体方向和附加材料请在 Studyinfo 确认。",
+          "source_id": "src_27_oulu_oelig",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_8070999eac75",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_oulu_ocomputer_science_and_engineering",
+            "verification_status": "extracted"
+          }
+        ]
       }
     ],
+    "subject": "Computer Science",
+    "official_url": "https://www.oulu.fi/en/apply/masters-computer-science-and-engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "verification_status": "extracted"
+  },
+  {
+    "project_id": "u_university_of_oulu_main_software_engineering_information_systems",
+    "university_id": "u_university_of_oulu",
+    "campus_id": "main",
+    "normalized_program_code": "software_engineering_information_systems",
+    "name": "Software Engineering and Information Systems",
+    "degree": "MSc",
     "status": "active",
-    "verification_status": "needs_review"
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "source_id": "src_27_oulu_osoftware_engineering_and_information_systems",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_oulu_odocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "毕业文凭（已毕业者）",
+          "最新成绩单",
+          "英语能力证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ],
+        "timelines": [
+          {
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请（截止当日 15:00，UTC+2）",
+            "source_id": "src_27_oulu_osoftware_engineering_and_information_systems",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请（截止当日 15:00，UTC+2）",
+            "source_id": "src_27_oulu_osoftware_engineering_and_information_systems",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请（截止当日 15:00，UTC+2）",
+            "source_id": "src_27_oulu_odates",
+            "verification_status": "extracted"
+          }
+        ],
+        "requirements": {
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92"
+              }
+            ],
+            "source_id": "src_27_oulu_olang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级条件：正规高校本科或同等学历，通常至少 3 年全日制（180 ECTS），在授予国具备进入研究型大学攻读硕士的资格。",
+            "status": "required",
+            "source_id": "src_27_oulu_oelig",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "仅列国际硕士的通用条件，具体方向和附加材料请在 Studyinfo 确认。",
+          "source_id": "src_27_oulu_oelig",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_oulu_osoftware_engineering_and_information_systems",
+            "verification_status": "extracted"
+          }
+        ]
+      }
+    ],
+    "subject": "Software Engineering",
+    "official_url": "https://www.oulu.fi/en/apply/masters-software-engineering-and-information-systems",
+    "teaching_language": [
+      "English"
+    ],
+    "verification_status": "extracted"
   }
 ]

@@ -56,26 +56,12 @@ export async function loadSchoolUrls(): Promise<SchoolUrlIndex> {
   return loadJson<SchoolUrlIndex>('data/school_urls.json')
 }
 
-/** Normalize names for matching universities across rankings and programs. */
-export function normalizeName(name: string): string {
-  return (name || '')
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/\s*\(.*?\)\s*/g, ' ')      // Remove parenthetical aliases such as (MIT).
-    .replace(/[^\w\s]/g, ' ')            // Remove punctuation.
-    .replace(/\b(the|of|university|universite|universitat|universidad|institute|technology|technische|technical|royal|school)\b/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-}
-
 export interface RankSummary {
   source: RankingSource
   rank: number
   score?: number | null
   year: number
 }
-
 export interface UniIndexEntry {
   id: string
   name: string
@@ -83,78 +69,30 @@ export interface UniIndexEntry {
   region: string
   ranks: RankSummary[]
 }
-
 export interface UniIndex {
   byId: Record<string, UniIndexEntry>
-  byName: Record<string, UniIndexEntry>
 }
 
-export async function buildUniversityIndex(
+/** 学校只按明确的规范 ID 归组。名称和译名即使完全相同也不能用来拼接排名。 */
+export function buildUniversityIndex(
   unis: Record<string, University>,
   rankings: Record<RankingSource, RankingEntry[]>,
   canonicalById: Record<string, string> = {},
-): Promise<UniIndex> {
-  const byId: Record<string, UniIndexEntry> = {}
-  // 院校规范名可能是 constructor，名称索引不能继承 Object 的同名属性。
-  const byName: Record<string, UniIndexEntry> = Object.create(null)
-  const upsert = (name: string, country: string, region: string, id: string): UniIndexEntry => {
-    const key = normalizeName(name)
-    if (!byName[key]) {
-      byName[key] = { id, name, country, region, ranks: [] }
-    }
-    return byName[key]
-  }
+): UniIndex {
+  const byId: UniIndex['byId'] = Object.create(null)
   for (const u of Object.values(unis)) {
-    upsert(u.name.en, u.country, u.region, u.id).id = u.id
-    byId[u.id] = byName[normalizeName(u.name.en)]!
+    const id = canonicalById[u.id] || u.id
+    const school = unis[id] || u
+    byId[u.id] = byId[id] ??= { id, name: school.name.en, country: school.country, region: school.region, ranks: [] }
   }
-  for (const s of RANKING_SOURCES) {
-    for (const e of rankings[s] || []) {
-      const entry = upsert(e.name, e.country, '', e.universityId)
-      entry.ranks.push({ source: s, rank: e.rank, score: e.score, year: e.year })
-      if (!byId[e.universityId]) byId[e.universityId] = entry
-    }
-  }
-  // Merge alias groups so every alias id resolves to one canonical entry with the full rank set.
-  const groupMembers = new Map<string, Map<string, UniIndexEntry>>()
-  const allIds = new Set<string>([...Object.keys(unis), ...Object.keys(canonicalById)])
-  for (const s of RANKING_SOURCES) for (const e of rankings[s] || []) allIds.add(e.universityId)
-  for (const id of allIds) {
-    const cid = canonicalById[id] || id
-    const entry = byId[id]
-    if (!entry) continue
-    if (!groupMembers.has(cid)) groupMembers.set(cid, new Map())
-    groupMembers.get(cid)!.set(id, entry)
-  }
-  for (const [cid, members] of groupMembers) {
-    if (members.size < 2) continue
-    const canonicalEntry = byId[cid] || members.values().next().value
-    const seenSource = new Set<RankingSource>()
-    const merged: RankSummary[] = []
-    for (const entry of members.values()) {
-      for (const r of entry.ranks) {
-        if (seenSource.has(r.source)) continue
-        seenSource.add(r.source)
-        merged.push(r)
+  for (const source of RANKING_SOURCES) {
+    for (const row of rankings[source]) {
+      const entry = byId[row.universityId]
+      if (!entry || entry.ranks.some(r => r.source === source)) {
+        throw new Error('榜单院校 ID 缺失或冲突：' + source + ' / ' + row.universityId)
       }
+      entry.ranks.push({source, rank: row.rank, score: row.score, year: row.year})
     }
-    merged.sort((a, b) => RANKING_SOURCES.indexOf(a.source) - RANKING_SOURCES.indexOf(b.source))
-    canonicalEntry.ranks = merged
-    for (const id of members.keys()) byId[id] = canonicalEntry
   }
-  return { byId, byName }
-}
-
-/** Match programs to a target university by normalized name. */
-export function programsByUniversity(
-  programs: Program[],
-  unis: Record<string, University>,
-  targetName: string,
-): Program[] {
-  const t = normalizeName(targetName)
-  return programs.filter((p) => {
-    const uni = unis[p.universityId]
-    const nm = uni ? uni.name.en : p.universityId.replace(/^u_/, '').replace(/_/g, ' ')
-    return normalizeName(nm) === t
-  })
+  return { byId }
 }

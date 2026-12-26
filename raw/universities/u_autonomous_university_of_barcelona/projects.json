@@ -196,7 +196,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Faculty of Economics and Business",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/informacio-general/economia-i-administracio-d-empreses-/-economics-and-business-administration-1096480139517.html?param1=1268033942048",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +205,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-11",
+            "date_end": "2027-02-28",
+            "applicant_group": "全体申请人",
+            "round": "第一轮预报名",
+            "source_id": "src_27_south_xfindt",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "全体申请人",
+            "round": "第二轮预报名",
+            "source_id": "src_27_south_xfindt",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-01",
+            "date_end": "2027-06-15",
+            "applicant_group": "全体申请人",
+            "round": "第三轮预报名",
+            "source_id": "src_27_south_xfindt",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_904e50a95002",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_xfinac",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +263,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "需持有能在颁发国申请硕士的大学学位。优先经济学、工商管理，接受其他经济或商科、物理、数学、土木或工业工程及相关背景。重视统计、微积分和线性代数基础。",
+            "source_id": "src_27_south_xfinac",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_xfinac",
+          "verification_status": "needs_review",
+          "notes": "经济与工商管理硕士（MEBA）下的金融正式方向（20 ECTS），非独立金融学位。英语接受 IELTS、TOEFL、TOEIC 或 Cambridge FCE、CAE、CPE。超额时按均分 40%、定量分析课程 25%、GMAT Focus 或 GRE General 第 80 百分位及以上 25%、英语 C1 及以上 5%、两名大学教师直接提交的推荐 5% 评选。三轮结果依次于 2027 年 3 月 16 日、5 月 18 日、6 月 30 日公布。录取后须按时预缴保留名额；非欧盟学历录取预缴后须办理学位及成绩单认证，注册时携带原件。官网未分年度列出该条件，2027/28 年度须复核。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_xfinabt",
+        "verification_status": "needs_review",
+        "materials": [
+          "项目专用申请表",
+          "成绩单（含所修课程、ECTS 学分或学时、已用考试次数、各科及总成绩）",
+          "对应学位证书（在读者在系统中标明待毕业）",
+          "英语 B2 或以上官方证明",
+          "非加泰罗尼亚语、西班牙语、英语、法语、意大利语或葡萄牙语材料须附加泰罗尼亚语或西班牙语宣誓译本"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_xfinmat"
       }
     ],
     "status": "active",
@@ -259,7 +297,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Faculty of Economics and Business",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/admissio/requisits-i-criteris/marqueting-1096480139523.html?param1=1296632381912",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,17 +310,27 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_9a25ea6c3888"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_904e50a95002",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2.1"
+              },
+              {
+                "name": "非西语母语的外国学生：西语 DELE 或 SIELE",
+                "min_score": "C1"
+              }
+            ],
+            "source_id": "src_27_south_uabb0cr",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +346,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "须持正式本科学位，部分传播、人文、工程或科学背景可能需补课。遴选中成绩占 50%，语言 25%，工作经历 15%，其他进修 10%。",
+            "source_id": "src_27_south_uabb0cr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_uabb0cr",
+          "verification_status": "needs_review",
+          "notes": "要求页列英语 B2.1，材料页将英语证书列为选交，须向校方确认。常设条件，秋季适用性待核。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_uabb0cr",
+        "verification_status": "needs_review",
+        "materials": [
+          "大学详细成绩单",
+          "学位证（可后补）",
+          "附成果证明的简历（职业方向须有工作经验）",
+          "西语证明（适用者）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_uabb0docs"
       }
     ],
     "status": "active",
@@ -448,7 +505,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Political Science and Sociology",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/admissio/requisits-i-criteris/ciencia-politica-/-political-science-1096480139523.html?param1=1326193595698",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +514,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-11",
+            "date_end": "2027-02-28",
+            "applicant_group": "常规申请人",
+            "round": "预报名第一轮",
+            "source_id": "src_27_south_uabb1time",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-04-30",
+            "applicant_group": "常规申请人",
+            "round": "预报名第二轮",
+            "source_id": "src_27_south_uabb1time",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-01",
+            "date_end": "2027-06-30",
+            "applicant_group": "常规申请人",
+            "round": "预报名第三轮",
+            "source_id": "src_27_south_uabb1time",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_904e50a95002",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_uabb1cr",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +572,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "须持大学学位、文凭或经认可的同等学历，优先政治、社会、经济、历史等相关专业。不相近学历可能需补修，至多为总学分的 20%。人数超额时按成绩、简历、相关学科经历与动机信各 25% 评分。",
+            "source_id": "src_27_south_uabb1cr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_uabb1cr",
+          "verification_status": "needs_review",
+          "notes": "可用官方语言证书或大学英语授课经历证明语言能力；轮次为在线提交申请，不含录取后的占位费期限。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_uabb1cr",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证或有效护照",
+          "大学详细成绩单",
+          "学位证（可后补）",
+          "附成果证明的简历",
+          "动机信",
+          "英语水平证明",
+          "外国学生的平均成绩换算证明"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_uabb1docs"
       }
     ],
     "status": "active",
@@ -952,7 +1049,7 @@
     "name": "MA English Studies",
     "degree": "MA",
     "department": "Faculty of Philosophy and Letters",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/admissio/requisits-i-criteris-1096480139523.html?param1=1345898380617",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,17 +1062,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_7b75d634813d"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_904e50a95002",
+            "tests": [
+              {
+                "name": "英语 CEFR（四项）",
+                "min_score": "C1"
+              }
+            ],
+            "source_id": "src_27_south_uab_eng2",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,17 +1094,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "优先英语研究、现代语言文学、应用语言等专业。语言学、文学理论、翻译及小学英语教育等相关背景须证明修过语言学或英语文学理论课程。英语四项均需达到 C1。",
+            "source_id": "src_27_south_uab_eng2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_uab_eng2",
+          "verification_status": "needs_review",
+          "notes": "认可 Cambridge、IELTS 或 TOEFL 证明；超额时按成绩 60%、动机信及简历 20%、学术推荐信和相关教学研究经历各 10% 评分。项目常设条件，秋季日期待核。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_uab_eng2",
+        "verification_status": "needs_review",
+        "materials": [
+          "大学成绩单",
+          "学位证明（可后补）",
+          "附成果证明的简历",
+          "英语四项 C1 证明（英语国家母语者依校方规定豁免）",
+          "动机信",
+          "一封学术推荐信"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_uab_engdoc"
       }
     ],
     "status": "active",
@@ -1015,7 +1129,7 @@
     "name": "MA Spanish Language and Literature",
     "degree": "MA",
     "department": "Faculty of Philosophy and Letters",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/informacio-general/llengua-espanyola-literatura-hispanica-i-espanyol-com-a-llengua-estrangera-1096480139517.html?param1=1345648442230",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,14 +1138,15 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-11",
+            "date_end": "2027-10-04",
+            "applicant_group": "全体申请者",
+            "round": "预报名",
+            "source_id": "src_27_south_mab_1345648442230c",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
@@ -1054,17 +1169,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "须有可申请硕士的大学学历。优先西班牙语及文学背景，也考虑外语、翻译、人文学科、新闻或传播专业。",
+            "source_id": "src_27_south_mab_1345648442230r",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_mab_1345648442230r",
+          "verification_status": "needs_review",
+          "notes": "项目含西班牙语、文学与对外西语方向。额满可能提前关闭。外籍生要求页列 DELE/SIELE C1，部分标准尚在评估；材料页列 DELE B2/C1 或校内考试，提交前向学院核准。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mab_1345648442230",
+        "verification_status": "needs_review",
+        "materials": [
+          "详细成绩单与学历证明（未毕业者注明状态）",
+          "附资历证明的简历",
+          "致项目负责人的动机信",
+          "推荐信",
+          "外籍申请人西班牙语证明（具体等级须核实）",
+          "非加泰、西、英、法、意或葡语文件须附加泰语或西语宣誓翻译"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_mab_1345648442230d"
       }
     ],
     "status": "active",
@@ -1330,7 +1456,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/informacio-general/advanced-mathematics-1096480139517.html?param1=1345898372570",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1343,10 +1469,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_ce15c91876d7"
           }
         ],
         "requirements": {
@@ -1369,16 +1496,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "联合项目基本资格：西班牙官方学士学位，或其他高等教育机构颁发且可在颁发国升读研究生的学士学位。",
+            "source_id": "src_27_south_evuabmat",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evuabmat",
+          "verification_status": "needs_review",
+          "notes": "UB、UAB 联合开设的 Advanced Mathematics，专业准入页只列基础学历资格；尚未核实 2027/28 的细分选拔条件和日期。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
+        "source_id": "src_27_south_mab_1345898372570",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1584,7 @@
     "name": "MSc Biotechnology",
     "degree": "MSc",
     "department": "Faculty of Biosciences",
-    "official_url": "https://www.uab.cat/",
+    "official_url": "https://www.uab.cat/web/estudiar/l-oferta-de-masters-oficials/informacio-general/biotecnologia-avancada-1096480139517.html?param1=1345648395231",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1465,21 +1593,31 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_904e50a95002",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-11",
+            "date_end": "2027-05-14",
+            "applicant_group": "全体申请者",
+            "round": "预报名",
+            "source_id": "src_27_south_mab_1345648395231c",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_904e50a95002",
+            "tests": [
+              {
+                "name": "西班牙语或加泰罗尼亚语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_mab_1345648395231r",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +1633,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_904e50a95002",
+            "status": "required",
+            "description": "须有可申请硕士的大学学历。优先考虑生物技术、微生物、生化、化学、化工、食品、纳米科技及生物医学相关背景，其他专业可证明相应能力。",
+            "source_id": "src_27_south_mab_1345648395231r",
             "verification_status": "needs_review"
           },
-          "source_id": "src_904e50a95002",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_mab_1345648395231r",
+          "verification_status": "needs_review",
+          "notes": "对应生物科学学院 Biotecnologia Avançada。截止日为预报名结束日，不是录取后预缴费用的期限。"
         },
         "fees": [],
-        "source_id": "src_904e50a95002",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mab_1345648395231",
+        "verification_status": "needs_review",
+        "materials": [
+          "西班牙学历提交详细成绩单，境外学历必须提交均分等值证明",
+          "学位证（未毕业可后补）",
+          "简历",
+          "加泰罗尼亚语或西班牙语 C1 证明、英语 B2 证明",
+          "推荐信（非必需，建议提供）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_mab_1345648395231d"
       }
     ],
     "status": "active",

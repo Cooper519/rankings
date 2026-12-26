@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_university_of_antwerp",
+  "captured_at": "2026-12-26T13:57:07+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_university_of_antwerp_main_chemistry",
+    "u_university_of_antwerp_main_biology",
+    "u_university_of_antwerp_main_comp_sci",
+    "u_university_of_antwerp_main_history",
+    "u_university_of_antwerp_main_mathematics",
+    "u_university_of_antwerp_main_physics",
+    "u_university_of_antwerp_main_philosophy",
+    "u_university_of_antwerp_main_political_sci",
+    "u_university_of_antwerp_main_sociology",
+    "u_university_of_antwerp_main_law",
+    "u_university_of_antwerp_main_linguistics",
+    "u_university_of_antwerp_main_data_sci"
+  ],
+  "issues": [
+    "只列有证据的条件；通用入学要求未标学年时须核对适用周期。无明确年份的日期不启动倒计时。",
+    "仅确认目录及专业页的条目不代表录取要求已公布；方向与学年按项目备注复核。"
+  ],
+  "pages": [
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-chemistry/admission-and-enrolment/",
+      "retrieved_at": "2026-12-26T02:38:34+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-chemistry/admission-and-enrolment/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Admission and enrolment | Master of Chemistry | University of Antwerp",
+      "source_id": "src_bnl27_antchem",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:9e504ac75c952d3e232b6e2bfb7a5d0eb9d0ac2f3cb307647506e442740ac74f",
+      "evidence_text": "Bachelor or Master degree in Chemistry from a Belgian … before 1 March. Students from the European Economic Area … until 15 May. If you hold a relevant Bachelor's or Master's",
+      "markers": {
+        "academic": [
+          "Bachelor or Master degree in Chemistry from a Belgian",
+          "before 1 March. Students from the European Economic Area",
+          "until 15 May. If you hold a relevant Bachelor's or Master's"
+        ]
+      },
+      "locator": "正文：以 markers 内原文定位",
+      "file": "27fall/src_bnl27_antchem.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/biology-programmes/master-biology/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/biology-programmes/master-biology/",
+      "title": "Master in Biology | Biology | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:17+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant43_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:2f50803460badc38a929a6c88c510652f31e547a0d7e4bb44a6e66d21bf99bcc",
+      "evidence_text": "Master in Biology",
+      "markers": {
+        "program": [
+          "Master in Biology"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant43_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/computer-science/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/computer-science/master/",
+      "title": "Master of Computer Science | Computer Science | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:18+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_anta_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:1fa3d94d17c253f7f63d5b294fcb8ec81b1322789d1efa3e7b0ffa755b22a458",
+      "evidence_text": "Master of Computer Science",
+      "markers": {
+        "program": [
+          "Master of Computer Science"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_anta_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/history-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/history-programmes/master/",
+      "title": "Master of History | History | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:20+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant128_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:274d5e17d31c717d1958e9ea90887d102332ab44c62efa3a37cc373fc83a2c93",
+      "evidence_text": "Master of History",
+      "markers": {
+        "program": [
+          "Master of History"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant128_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/mathematics-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/mathematics-programmes/master/",
+      "title": "Master of Mathematics | Mathematics | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:26+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant162_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:d0941a0e51d8f5b9cbf94290bf4b8768497f9e1db3e75ef1e14f00232e7b9e02",
+      "evidence_text": "Master of Mathematics",
+      "markers": {
+        "program": [
+          "Master of Mathematics"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant162_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-physics/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-physics/",
+      "title": "Master of Physics | Master of Physics | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:01:11+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant187",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:678a10a268b7ffd6e1d282940631843390c324d3425cad9306c951220b8159e2",
+      "evidence_text": "Master of Physics",
+      "markers": {
+        "program": [
+          "Master of Physics"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant187.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/philosophy-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/philosophy-programmes/master/",
+      "title": "Master of Philosophy | Philosophy | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:23+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant182_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:65e9ff1fbccb59feeb843f9841978e0907a19fe3dc9d266d20fd4ca375f19f9b",
+      "evidence_text": "Master of Philosophy",
+      "markers": {
+        "program": [
+          "Master of Philosophy"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant182_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-political-science/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-political-science/",
+      "title": "Political Science | Master of Political Science | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:01:15+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant190",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:51bcfefe5107789c1854bc3928a0461eb54fcdeb4a895dc5c184ecb73c1ea15a",
+      "evidence_text": "Political Science … English-language Master Political Science will be organised for the last time in academic year 2026-2027 … From academic year 2027–2028, a new Dutch-language",
+      "markers": {
+        "program": [
+          "Political Science",
+          "English-language Master Political Science will be organised for the last time in academic year 2026-2027",
+          "From academic year 2027–2028, a new Dutch-language"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant190.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/sociology-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/sociology-programmes/master/",
+      "title": "Master of Sociology | Sociology | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:24+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant213_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:4bc823c53b158f05469f75ccd9776667554fc8dc9219265f3b65f477e639ad5f",
+      "evidence_text": "Master of Sociology",
+      "markers": {
+        "program": [
+          "Master of Sociology"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant213_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-laws/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-laws/",
+      "title": "Master of Laws | Master of Laws (LL.M) | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:00:56+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant147",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:204c47d24de0997760066d614f313bdd1c11ed756dbbd5542c68432adbb04235",
+      "evidence_text": "Master of Laws",
+      "markers": {
+        "program": [
+          "Master of Laws"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant147.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-laws/admission-and-enrolment/admission/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-laws/admission-and-enrolment/admission/",
+      "title": "Admission requirements | Master of Laws (LL.M) | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:04:08+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlm_mapant147_r_r",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:7101355680924fdb9dde112f71af7fa457aab65046145769b534625433c54947",
+      "evidence_text": "Bachelor of Laws (academic degree, minimum 180 ECTS) … Belgium, the Netherlands or Luxembourg can enrol directly … before 28 February 2027 … before 31 May 2027 … on or after 1 January 2025 … minimum score 90 … 4.5 (exams on or after 21 January 2026) … overall score of at least 6.5 and minimum score of 6.0",
+      "markers": {
+        "academic": [
+          "Bachelor of Laws (academic degree, minimum 180 ECTS)",
+          "Belgium, the Netherlands or Luxembourg can enrol directly",
+          "before 28 February 2027",
+          "before 31 May 2027",
+          "on or after 1 January 2025",
+          "minimum score 90",
+          "4.5 (exams on or after 21 January 2026)",
+          "overall score of at least 6.5 and minimum score of 6.0"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlm_mapant147_r_r.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "title": "How and when to apply | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:40:53+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_xb_anttime",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:78d186d5757c76455f77ea58cf01be29f89e678f51d7364236a64b913ece5fe3",
+      "evidence_text": "2027-2028 will open on 4 November 2026 … before the date of Objective 1 … European Economic Area or of Switzerland … valid* Belgian residence permit … 28 February 2027 31 May 2027 … 31 May 2027 30 June 2027 … at least valid until and including August 2027",
+      "markers": {
+        "deadline": [
+          "2027-2028 will open on 4 November 2026",
+          "before the date of Objective 1",
+          "European Economic Area or of Switzerland",
+          "valid* Belgian residence permit",
+          "28 February 2027 31 May 2027",
+          "31 May 2027 30 June 2027",
+          "at least valid until and including August 2027"
+        ],
+        "materials": [
+          "The following minimum documents are required",
+          "a color copy of a valid passport or identity card a curriculum vitae a motivation letter",
+          "a color copy of an original degree certificate",
+          "an original and signed letter",
+          "in the case of a master: a color copy of the original academic transcripts and course descriptions",
+          "an English language certificate indicating the level"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_xb_anttime.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/master-and-advanced-master/admission-requirements/",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/master-and-advanced-master/admission-requirements/",
+      "title": "Master programmes | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:39:38+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_xb_ant_req",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:82f78427f0fc0a99f378d149720e799b3843e1be94190de8987a7e342626f9ff",
+      "evidence_text": "Dutch language proficiency can be shown in two ways … at least one complete year (= 60 credits) … Interuniversitaire Taaltest Nederlands voor Anderstaligen … level B2 for all other programmes … 2027-2028 should be at least 1 January 2025",
+      "markers": {
+        "language": [
+          "Dutch language proficiency can be shown in two ways",
+          "at least one complete year (= 60 credits)",
+          "Interuniversitaire Taaltest Nederlands voor Anderstaligen",
+          "level B2 for all other programmes",
+          "2027-2028 should be at least 1 January 2025",
+          "a minimum score of at least 6.5, and on each part minimum 6.0",
+          "of 80 (exams before 21 January 2026) or 4.5 (exams on or after 21 January 2026)",
+          "for Master's programmes taught in Dutch",
+          "level C1 for all language related programmes",
+          "academic year 2027-2028 should be at least 1 January 2025"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_xb_ant_req.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/education/education-and-training/master-of-physics/programme-info/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-physics/programme-info/",
+      "title": "Programme info | Master of Physics | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:04:04+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_mapant187_r_r",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:5ee653500dddca7f3f096723619feaeb39e5272040d3243a0b448fbb6ac69bb5",
+      "evidence_text": "academic bachelor of physics … After permission other academic bachelors … Quantum Mechanics … Solid State Physics",
+      "markers": {
+        "academic": [
+          "academic bachelor of physics",
+          "After permission other academic bachelors",
+          "Quantum Mechanics",
+          "Solid State Physics"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_mapant187_r_r.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/mathematics-programmes/master/fundamental-mathematics/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/mathematics-programmes/master/fundamental-mathematics/",
+      "title": "Master of Mathematics: Fundamental Mathematics | Mathematics | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:40:55+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_xb_antmath",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:e741e04286b59250f722d32b88fc5e86e8d91b718e3162b747591f80a40217da",
+      "evidence_text": "Direct: academic bachelor of mathematics … Other bachelors can be admitted with a preparatory programme",
+      "markers": {
+        "academic": [
+          "Direct: academic bachelor of mathematics",
+          "Other bachelors can be admitted with a preparatory programme"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_xb_antmath.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/sociology-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/sociology-programmes/master/",
+      "title": "Master of Sociology | Sociology | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:24+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_mapant213_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:4bc823c53b158f05469f75ccd9776667554fc8dc9219265f3b65f477e639ad5f",
+      "evidence_text": "Direct: bachelor of sociology, communication studies … With preparatory programme: other academic bachelors",
+      "markers": {
+        "academic": [
+          "Direct: bachelor of sociology, communication studies",
+          "With preparatory programme: other academic bachelors"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_mapant213_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/history-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/history-programmes/master/",
+      "title": "Master of History | History | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:20+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_mapant128_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:274d5e17d31c717d1958e9ea90887d102332ab44c62efa3a37cc373fc83a2c93",
+      "evidence_text": "Direct: academic bachelor of history … With permission: other academic bachelors … With bridging programme",
+      "markers": {
+        "academic": [
+          "Direct: academic bachelor of history",
+          "With permission: other academic bachelors",
+          "With bridging programme"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_mapant128_m.html.gz"
+    },
+    {
+      "requested_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/philosophy-programmes/master/",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/philosophy-programmes/master/",
+      "title": "Master of Philosophy | Philosophy | University of Antwerp",
+      "content_type": "text/html",
+      "retrieved_at": "2026-12-26T06:02:23+00:00",
+      "http_status": 200,
+      "source_id": "src_bnlx_mapant182_m",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:65e9ff1fbccb59feeb843f9841978e0907a19fe3dc9d266d20fd4ca375f19f9b",
+      "evidence_text": "Direct: academic bachelor of philosophy … After permission: all academic bachelors",
+      "markers": {
+        "academic": [
+          "Direct: academic bachelor of philosophy",
+          "After permission: all academic bachelors"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_bnlx_mapant182_m.html.gz"
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/biology-biodiversity-conservation-restoration/programme-info/admission-requirements/",
+      "retrieved_at": "2026-12-26T08:00:34+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/biology-biodiversity-conservation-restoration/programme-info/admission-requirements/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Admission requirements | Master of Biology: Biodiversity: Conservation and Restoration | University of Antwerp",
+      "source_id": "src_ebnl_antbioreq",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:20f3c025bc1e9a657622b9d79cfd664f22af8a9d6461ec1f17f20ff6b7dc82bd",
+      "evidence_text": "Biodiversity: Conservation and Restoration … All Bachelor degrees, issued by a university … Science, Applied Sciences or Life Sciences that have a strong focus on biology … Direct admission holders of a Bachelor in Biology degree … does not provide a bridging or pre-Master programme",
+      "markers": {
+        "academic": [
+          "Biodiversity: Conservation and Restoration",
+          "All Bachelor degrees, issued by a university",
+          "Science, Applied Sciences or Life Sciences that have a strong focus on biology",
+          "Direct admission holders of a Bachelor in Biology degree",
+          "does not provide a bridging or pre-Master programme"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_ebnl_antbioreq.html.gz"
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/linguistics-literary-studies-programmes/master/linguistics/",
+      "retrieved_at": "2026-12-26T09:10:53+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/linguistics-literary-studies-programmes/master/linguistics/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Linguistics and Literary Studies: Linguistics | Linguistics and Literary Studies | University of Antwerp",
+      "source_id": "src_lwr_antli",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:758ef7f889696c775ce2140ce79ca2af1a9d4c77e02d460fe2ccf7f4af9d2212",
+      "evidence_text": "Master of Linguistics and Literary Studies: Linguistics … Faculty of Arts … 60 ECTS-credits … Direct: academic bachelor of linguistics and literature … NL: bachelor X language and culture … With permission: other academic bachelors … With bridging programme",
+      "markers": {
+        "program": [
+          "Master of Linguistics and Literary Studies: Linguistics",
+          "Faculty of Arts",
+          "60 ECTS-credits"
+        ],
+        "academic": [
+          "Direct: academic bachelor of linguistics and literature",
+          "NL: bachelor X language and culture",
+          "With permission: other academic bachelors",
+          "With bridging programme"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_lwr_antli.html.gz"
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/",
+      "retrieved_at": "2026-12-26T09:14:16+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master Computer Science: specialisation Data Science and Artificial Intelligence | Master of Computer Science: Data Science and Artificial Intelligence | University of Antwerp",
+      "source_id": "src_lwr_anthome",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:7c84b7c99392b0a4d6e0550fc0d7756ea70faac32f3c8745a7fafc4fa1e3f639",
+      "evidence_text": "Master Computer Science: specialisation Data Science and Artificial Intelligence",
+      "markers": {
+        "program": [
+          "Master Computer Science: specialisation Data Science and Artificial Intelligence"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_lwr_anthome.html.gz"
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/admission-and-enrolment/admissionrequirements/",
+      "retrieved_at": "2026-12-26T09:15:26+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/admission-and-enrolment/admissionrequirements/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Admission requirements | Master of Computer Science: Data Science and Artificial Intelligence | University of Antwerp",
+      "source_id": "src_lwr_antgrad",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:9cb1c089fe2f4f89cb472959861e54d43f357d9046ccefd15c053272b20ee921",
+      "evidence_text": "Direct admission: academic bachelor of Information Sciences … academic bachelor of Computer Science … academic bachelor of Engineering Sciences: Computer Science … outside the Benelux … Computer Science or Artificial Intelligence",
+      "markers": {
+        "academic": [
+          "Direct admission: academic bachelor of Information Sciences",
+          "academic bachelor of Computer Science",
+          "academic bachelor of Engineering Sciences: Computer Science",
+          "outside the Benelux",
+          "Computer Science or Artificial Intelligence"
+        ],
+        "materials": [
+          "prescreening form is an essential part of the admission process"
+        ],
+        "language": [
+          "outside Flanders must provide proof of English language proficiency"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_lwr_antgrad.html.gz"
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/programme-info/",
+      "retrieved_at": "2026-12-26T09:10:56+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/programme-info/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Programme info | Master of Computer Science: Data Science and Artificial Intelligence | University of Antwerp",
+      "source_id": "src_lwr_antds",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:d68ca07a71cac718d15f38b07458c7904eea93ec561895855233779cc2c02242",
+      "evidence_text": "Faculty of Science … Department of Mathematics and Computer Science … You can choose between three majors: Computer Networks Data Science Software Engineering",
+      "markers": {
+        "program": [
+          "Faculty of Science",
+          "Department of Mathematics and Computer Science",
+          "You can choose between three majors: Computer Networks Data Science Software Engineering"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_lwr_antds.html.gz"
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/computer-science/master/computer-networks/",
+      "retrieved_at": "2026-12-26T13:57:07+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/computer-science/master/computer-networks/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master of Computer Science: Computer Networks | Computer Science | University of Antwerp",
+      "source_id": "src_p11_p11antco",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:da0513df738d9fc4b9e98cc004ad9f8862dedbb6b4d55146a5ff4a82791630bc",
+      "evidence_text": "Master of Computer Science: Computer Networks … Taught in Dutch … Direct academic bachelor of: Information Sciences Computer Science Engineering Sciences: Computer Science After permission other academic bachelors",
+      "markers": {
+        "academic": [
+          "Master of Computer Science: Computer Networks",
+          "Taught in Dutch",
+          "Direct academic bachelor of: Information Sciences Computer Science Engineering Sciences: Computer Science After permission other academic bachelors"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_p11_p11antco.html.gz",
+      "project_ids": [
+        "u_university_of_antwerp_main_comp_sci"
+      ]
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/admission-and-enrolment/application/",
+      "retrieved_at": "2026-12-26T13:57:05+00:00",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/admission-and-enrolment/application/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Application | Master of Computer Science: Data Science and Artificial Intelligence | University of Antwerp",
+      "source_id": "src_p11_p11antda",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:5f8dea8cfd695ec6ee40a0ed5703c01647bdc1ce473e40891ced26a20153f022",
+      "evidence_text": "grants direct admission AND you are not required to have a visa … OUTSIDE Belgium, the Netherlands or Luxembourg, you need to submit an online application via Mobility Online",
+      "markers": {
+        "application": [
+          "grants direct admission AND you are not required to have a visa",
+          "OUTSIDE Belgium, the Netherlands or Luxembourg, you need to submit an online application via Mobility Online"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_p11_p11antda.html.gz",
+      "project_ids": [
+        "u_university_of_antwerp_main_data_sci"
+      ]
+    },
+    {
+      "request_url": "https://www.uantwerpen.be/nl/studeren/aanbod/alle-opleidingen/politieke-wetenschappen/master/politieke-wetenschappen/",
+      "retrieved_at": "2026-12-26T13:53:47+00:00",
+      "url": "https://www.uantwerpen.be/nl/studeren/aanbod/alle-opleidingen/politieke-wetenschappen/master/politieke-wetenschappen/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Master in de politieke wetenschappen | Politieke wetenschappen | Universiteit Antwerpen",
+      "source_id": "src_p11_p11pol",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:0270e2d75a595d2ef2df79bffe5647ec9da985c1a5a0ec116856c3a5b5447f6d",
+      "evidence_text": "Master in de politieke wetenschappen … Vernieuwd programma vanaf academiejaar 2027-2028 … 1 jaar voltijds studeren (60 studiepunten) In het Nederlands Aan de Faculteit Sociale Wetenschappen",
+      "markers": {
+        "program": [
+          "Master in de politieke wetenschappen",
+          "Vernieuwd programma vanaf academiejaar 2027-2028",
+          "1 jaar voltijds studeren (60 studiepunten) In het Nederlands Aan de Faculteit Sociale Wetenschappen"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_p11_p11pol.html.gz",
+      "project_ids": [
+        "u_university_of_antwerp_main_political_sci"
+      ]
+    }
+  ]
+}

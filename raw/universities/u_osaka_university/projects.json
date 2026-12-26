@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Graduate School of Information Science and Technology",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.ist.osaka-u.ac.jp/english/majors/cs.php",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -20,10 +20,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_comp_sci_27fall_unknown"
           }
         ],
         "requirements": {
@@ -46,13 +47,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -79,22 +81,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_osaka_university_main_ee_27fall_spring_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-19",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 电气、电子与信息通信工程全球科学与工程课程 · 春季考试，日本时间 开始收件",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_ee_27fall_spring_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 电气、电子与信息通信工程全球科学与工程课程 · 春季考试，日本时间 15:00 纸本必达",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_ee_27fall_spring_payment_deadline",
+            "event": "payment_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 电气、电子与信息通信工程全球科学与工程课程 · 春季考试，日本时间 14:00 申请费支付截止",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +134,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "截至 2027-09-30 已从日本或外国大学毕业，或取得境外至少三年制课程的学士或同等学位；满 22 岁的同等学力申请者须先通过资格预审。申请前须征得导师许可并在表中填其姓名。外国申请人须持有或在入学前取得留学在留资格。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_27_osaka_eng",
+          "verification_status": "extracted",
+          "notes": "10 月入学工学研究科英语硕士 · 电气、电子与信息通信工程全球科学与工程课程。官方授予 Master of Engineering，不适用于大学推荐 MEXT 特别项目。仅春季考试。可交 TOEFL iBT、TOEIC 听读、IELTS 或 Cambridge CPE。母语为英语、符合指南所列英语官方语言地区学历条件或英语授课学位持有人可豁免，英语授课须校方证明。申请费 30,000 日元，缴费比交件早一小时截止。"
         },
-        "fees": [],
-        "source_id": "src_73b3b3230f41",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_osaka_university_main_ee_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学工学研究科英语硕士 · 电气、电子与信息通信工程全球科学与工程课程；全年学费，标准可能调整。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_osaka_university_main_ee_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学工学研究科英语硕士 · 电气、电子与信息通信工程全球科学与工程课程；入学金，标准可能调整。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_osaka_eng",
+        "verification_status": "extracted",
+        "materials": [
+          "入学申请表及三个月内拍摄的 4×3 厘米证件照",
+          "含研究计划的申请动机陈述（A4，不超过两页）",
+          "英文毕业或预计毕业及学位证明、正式成绩单纸质原件；如适用附认证译文或合规认证件",
+          "英语官方成绩或豁免证明",
+          "导师或雇主等出具的推荐信",
+          "外籍申请人提交国籍证明或护照复印件；居日者按要求提交在留卡复印件、准考证和照片卡",
+          "毕业论文摘要或同等材料（含图表不超过两页）",
+          "申请费收据（已认定的 MEXT 奖学金学生除外）"
+        ],
+        "material_source_id": "src_27_osaka_eng",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -142,22 +203,45 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_osaka_university_main_mech_eng_27fall_winter_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-26",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 机械工程国际项目 · 冬季考试，日本时间 开始收件",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_mech_eng_27fall_winter_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-06",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 机械工程国际项目 · 冬季考试，日本时间 15:00 纸本必达",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_mech_eng_27fall_winter_payment_deadline",
+            "event": "payment_deadline",
+            "date_type": "exact",
+            "date": "2026-11-06",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 机械工程国际项目 · 冬季考试，日本时间 14:00 申请费支付截止",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +256,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "截至 2027-09-30 已从日本或外国大学毕业，或取得境外至少三年制课程的学士或同等学位；满 22 岁的同等学力申请者须先通过资格预审。申请前须征得导师许可并在表中填其姓名。外国申请人须持有或在入学前取得留学在留资格。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_27_osaka_eng",
+          "verification_status": "extracted",
+          "notes": "10 月入学工学研究科英语硕士 · 机械工程国际项目。官方授予 Master of Engineering，不适用于大学推荐 MEXT 特别项目。仅冬季考试，须向导师确认考试细节。可交 TOEFL iBT、TOEIC 听读、IELTS 或 Cambridge CPE。母语为英语、符合指南所列英语官方语言地区学历条件或英语授课学位持有人可豁免，英语授课须校方证明。申请费 30,000 日元，缴费比交件早一小时截止。"
         },
-        "fees": [],
-        "source_id": "src_73b3b3230f41",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_osaka_university_main_mech_eng_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学工学研究科英语硕士 · 机械工程国际项目；全年学费，标准可能调整。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_osaka_university_main_mech_eng_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学工学研究科英语硕士 · 机械工程国际项目；入学金，标准可能调整。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_osaka_eng",
+        "verification_status": "extracted",
+        "materials": [
+          "入学申请表及三个月内拍摄的 4×3 厘米证件照",
+          "含研究计划的申请动机陈述（A4，不超过两页）",
+          "英文毕业或预计毕业及学位证明、正式成绩单纸质原件；如适用附认证译文或合规认证件",
+          "英语官方成绩或豁免证明",
+          "导师或雇主等出具的推荐信",
+          "外籍申请人提交国籍证明或护照复印件；居日者按要求提交在留卡复印件、准考证和照片卡",
+          "毕业论文摘要或同等材料（含图表不超过两页）",
+          "申请费收据（已认定的 MEXT 奖学金学生除外）"
+        ],
+        "material_source_id": "src_27_osaka_eng",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -331,22 +451,78 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_osaka_university_main_materials_eng_27fall_winter_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-26",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目 · 冬季考试，日本时间 开始收件",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_materials_eng_27fall_winter_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-11-06",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目 · 冬季考试，日本时间 15:00 纸本必达",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_materials_eng_27fall_winter_payment_deadline",
+            "event": "payment_deadline",
+            "date_type": "exact",
+            "date": "2026-11-06",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目 · 冬季考试，日本时间 14:00 申请费支付截止",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_materials_eng_27fall_spring_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-19",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目 · 春季考试，日本时间 开始收件",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_materials_eng_27fall_spring_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目 · 春季考试，日本时间 15:00 纸本必达",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_osaka_university_main_materials_eng_27fall_spring_payment_deadline",
+            "event": "payment_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目 · 春季考试，日本时间 14:00 申请费支付截止",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -361,17 +537,53 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "截至 2027-09-30 已从日本或外国大学毕业，或取得境外至少三年制课程的学士或同等学位；满 22 岁的同等学力申请者须先通过资格预审。申请前须征得导师许可并在表中填其姓名。外国申请人须持有或在入学前取得留学在留资格。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_27_osaka_eng",
+          "verification_status": "extracted",
+          "notes": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目。官方授予 Master of Engineering，不适用于大学推荐 MEXT 特别项目。冬季和春季均招生。可交 TOEFL iBT、TOEIC 听读、IELTS 或 Cambridge CPE。母语为英语、符合指南所列英语官方语言地区学历条件或英语授课学位持有人可豁免，英语授课须校方证明。申请费 30,000 日元，缴费比交件早一小时截止。"
         },
-        "fees": [],
-        "source_id": "src_73b3b3230f41",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_osaka_university_main_materials_eng_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目；全年学费，标准可能调整。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_osaka_university_main_materials_eng_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学工学研究科英语硕士 · 材料与制造科学国际项目；入学金，标准可能调整。",
+            "source_id": "src_27_osaka_eng",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_osaka_eng",
+        "verification_status": "extracted",
+        "materials": [
+          "入学申请表及三个月内拍摄的 4×3 厘米证件照",
+          "含研究计划的申请动机陈述（A4，不超过两页）",
+          "英文毕业或预计毕业及学位证明、正式成绩单纸质原件；如适用附认证译文或合规认证件",
+          "英语官方成绩或豁免证明",
+          "导师或雇主等出具的推荐信",
+          "外籍申请人提交国籍证明或护照复印件；居日者按要求提交在留卡复印件、准考证和照片卡",
+          "毕业论文摘要或同等材料（含图表不超过两页）",
+          "申请费收据（已认定的 MEXT 奖学金学生除外）"
+        ],
+        "material_source_id": "src_27_osaka_eng",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -385,7 +597,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.sci.osaka-u.ac.jp/en/graduate-schools/physics-grad/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,28 +606,29 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "u_osaka_university_main_physics_27fall_application_deadline_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date": "2026-11-06",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "IPC 十月入学 · 含评价信须在此日前送达",
+            "source_id": "src_map27_osaka_university_vywoskam5_35_65",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_osaka_university_vywoskam5_35_65",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_osaka_university_vywoskam5_35_65",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -424,17 +637,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "入学前日本大学毕业，或取得符合简章要求的海外学士学位等途径之一。",
+            "source_id": "src_map27_osaka_university_vywoskam5_35_65",
+            "verification_status": "extracted"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_osaka_university_vywoskam5_35_65",
+          "verification_status": "extracted",
+          "notes": "仅国际物理课程 IPC。英语无最低分，母语者及符合英文授课等条件者可免。可选择 GRE 物理专项或 IPC 笔试，提交 GRE 后导师仍可能要求补试。 可用考试：TOEFL iBT、TOEIC、IELTS。"
         },
         "fees": [],
-        "source_id": "src_73b3b3230f41",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_osaka_university_vywoskam5_35_65",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_osaka_university_vywoskam5_35_65",
+        "material_verification_status": "extracted",
+        "materials": [
+          "导师有条件接收函、申请表",
+          "成绩单及毕业或预毕业证明",
+          "目的陈述",
+          "英语成绩（豁免除外）",
+          "评价人直接发送的评价信"
+        ]
       }
     ],
     "status": "active",
@@ -448,7 +671,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.sci.osaka-u.ac.jp/en/graduate-schools/chemistry-grad/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,10 +684,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_chemistry_27fall_unknown"
           }
         ],
         "requirements": {
@@ -487,13 +711,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -511,7 +736,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.sci.osaka-u.ac.jp/en/graduate-schools/biology-grad/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -524,10 +749,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_biology_27fall_unknown"
           }
         ],
         "requirements": {
@@ -550,13 +776,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -574,7 +801,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Graduate School of Science",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.sci.osaka-u.ac.jp/en/graduate-schools/mathematics-grad/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,10 +814,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_mathematics_27fall_unknown"
           }
         ],
         "requirements": {
@@ -613,13 +841,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -637,7 +866,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Graduate School of Medicine",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.med.osaka-u.ac.jp/wp-content/uploads/2026/03/1180d71d56203ac99080a4b52cf7e710.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +879,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_medicine_27fall_unknown"
           }
         ],
         "requirements": {
@@ -676,13 +906,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "仅对应医科学专攻的医科学课程，授予修士（医科学）。不采用该简章的其他批次安排。 入学资格依据大阪大学大学院学则第 20 条。 入学资格依据大阪大学大学院学则第 20 条。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -763,7 +994,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Graduate School of Pharmaceutical Sciences",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.osaka-u.ac.jp/ja/education/announcement/main/policies/g-pharmaceutical_policy.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,10 +1007,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_pharmacy_27fall_unknown"
           }
         ],
         "requirements": {
@@ -802,13 +1034,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "仅对应创成药学专攻博士前期的研究型修士（薬科学）。 入学资格依据大阪大学大学院学则第 20 条。 入学资格依据大阪大学大学院学则第 20 条。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -826,7 +1059,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Graduate School of Law and Politics",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.osaka-u.ac.jp/en/education/announcement/main/academic_degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,10 +1072,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_law_27fall_unknown"
           }
         ],
         "requirements": {
@@ -865,13 +1099,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -889,7 +1124,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Graduate School of Economics",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.osaka-u.ac.jp/en/education/announcement/main/academic_degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -902,10 +1137,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_economics_27fall_unknown"
           }
         ],
         "requirements": {
@@ -928,13 +1164,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -952,7 +1189,7 @@
     "name": "MA Letters",
     "degree": "MA",
     "department": "Graduate School of Letters",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.let.osaka-u.ac.jp/en/graduate",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,10 +1202,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_letters_27fall_unknown"
           }
         ],
         "requirements": {
@@ -997,7 +1235,8 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "大阪大学旧文学研究科档案列 M.A. 项目，研究科规程第 2 条明确博士前期两年按硕士课程办理。历史资料仅用于确认原学位，2027 年秋季招生待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -1015,7 +1254,7 @@
     "name": "MSc Human Sciences",
     "degree": "MSc",
     "department": "Graduate School of Human Sciences",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.osaka-u.ac.jp/en/education/announcement/main/academic_degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,10 +1267,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_human_sci_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1054,13 +1294,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",
@@ -1078,7 +1319,7 @@
     "name": "MSc International Public Policy",
     "degree": "MSc",
     "department": "Graduate School of International Public Policy",
-    "official_url": "https://www.osaka-u.ac.jp/en/",
+    "official_url": "https://www.osipp.osaka-u.ac.jp/en/admissions/masters-program/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1091,10 +1332,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_73b3b3230f41",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_osaka_university_main_international_public_policy_27fall_unknown"
           }
         ],
         "requirements": {
@@ -1117,13 +1359,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_73b3b3230f41",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_osaka_university_weosaka0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_73b3b3230f41",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_osaka_university_weosaka0",
+          "verification_status": "needs_review",
+          "notes": "以上为《大阪大学大学院学则》第 20 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_73b3b3230f41",

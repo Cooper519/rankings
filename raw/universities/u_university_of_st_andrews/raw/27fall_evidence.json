@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_university_of_st_andrews",
+  "captured_at": "2026-12-26T02:50:33+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_university_of_st_andrews_main_comp_sci",
+    "u_university_of_st_andrews_main_ai",
+    "u_university_of_st_andrews_main_mathematics",
+    "u_university_of_st_andrews_main_statistics",
+    "u_university_of_st_andrews_main_economics",
+    "u_university_of_st_andrews_main_finance",
+    "u_university_of_st_andrews_main_philosophy",
+    "u_university_of_st_andrews_main_data_science",
+    "u_university_of_st_andrews_main_chemistry",
+    "u_university_of_st_andrews_main_psychology",
+    "u_university_of_st_andrews_main_management",
+    "u_university_of_st_andrews_main_marketing"
+  ],
+  "issues": [
+    {
+      "project_id": "u_university_of_st_andrews_main_comp_sci",
+      "field": "requirements.language",
+      "source_id": "src_27_uk_standrews_computer-science",
+      "status": "needs_review",
+      "reason": "项目页英语选择器为 7-D（IELTS 6.5），学科总表为 5-D（7.0），各单项均为 6.0。标准冲突，请向学院确认。",
+      "other_source_id": "src_27_uk_sta_subjects",
+      "profile_source_ids": [
+        "src_27_uk_sta_lang",
+        "src_27_uk_sta_lang7"
+      ]
+    },
+    {
+      "project_id": "u_university_of_st_andrews_main_ai",
+      "field": "fees",
+      "source_id": "src_27_uk_standrews_artificial-intelligence",
+      "status": "needs_review",
+      "reason": "当前归档未获得可明确归属该项目的 2027 秋季学费金额。"
+    },
+    {
+      "project_id": "u_university_of_st_andrews_main_ai",
+      "field": "requirements.language",
+      "source_id": "src_27_uk_standrews_artificial-intelligence",
+      "status": "needs_review",
+      "reason": "项目页英语选择器为 7-D（IELTS 6.5），学科总表为 5-D（7.0），各单项均为 6.0。标准冲突，请向学院确认。",
+      "other_source_id": "src_27_uk_sta_subjects",
+      "profile_source_ids": [
+        "src_27_uk_sta_lang",
+        "src_27_uk_sta_lang7"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "url": "https://www.st-andrews.ac.uk/subjects/computer-science/computer-science-msc/",
+      "retrieved_at": "2026-12-26T02:41:52+00:00",
+      "title": "Computer Science MSc - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/computer-science/computer-science-msc/",
+      "source_id": "src_27_uk_standrews_computer-science",
+      "raw_file": "27fall/src_27_uk_standrews_computer-science.html.gz",
+      "content_hash": "sha256:0899b0c27f74f1d985e9c12fbe8925f0c18cdddd19b57888210cb459e2733f0a",
+      "anchor": "",
+      "locator": "Computer Science MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Computer Science (MSc) 2027 entry"
+        ],
+        "academic": [
+          "a 2.1 Honours undergraduate degree in Computer Science.",
+          "applicants to this programme are expected to be competent programmers with prior practical experience in a programming language such as Java, C, Python, C++ or JavaScript"
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "tuition": [
+          "September 2027 entry UK £12,880 Rest of the world £32,700"
+        ],
+        "materials": [
+          "CV or résumé. This should include your personal details with a history of your education and employment to date.",
+          "Personal statement (optional).",
+          "One original signed academic reference.",
+          "academic transcripts and degree certificates that confirm your current or final marks. If your transcripts are not in English, please provide certified translations. Do not send original documents as they cannot be returned. Please only provide certified copies with official English translations if applicable. Do not send original documents as they cannot be returned."
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"7-d\"]"
+    },
+    {
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/postgraduate/",
+      "retrieved_at": "2026-12-26T02:41:56+00:00",
+      "title": "Postgraduate - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/postgraduate/",
+      "source_id": "src_27_uk_sta_subjects",
+      "raw_file": "27fall/src_27_uk_sta_subjects.html.gz",
+      "content_hash": "sha256:24173609e101e55312c0d8b552795879693f04814af7dc7991916af4d379484b",
+      "anchor": "",
+      "locator": "Postgraduate - Subjects - University of St Andrews",
+      "markers": {
+        "language": [
+          "Computer science Profile 5-D",
+          "Mathematics Profile 5-D",
+          "Statistics Profile 5-D",
+          "Economics and finance Profile 5-D",
+          "Philosophy Profile 3-D",
+          "Chemistry Profile 7-D",
+          "Psychology Profile 4-D",
+          "The minimum requirements for any postgraduate research student are detailed in Profile 7-D . Schools will normally require the same English language test scores as those stated for their postgraduate taught programmes, however, individual Schools reserve the right to request higher test scores than this. Current exceptions are:"
+        ]
+      },
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=5-d",
+      "retrieved_at": "2026-12-26T02:48:22+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "English language profiles - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/profiles/5-d/",
+      "source_id": "src_27_uk_sta_lang",
+      "raw_file": "27fall/src_27_uk_sta_lang.html.gz",
+      "content_hash": "sha256:b7adfd020f4b0a3c43745e1870568fabaa5e91ed7baeeafe975c9d5fd6dd6ad9",
+      "anchor": "",
+      "locator": "English language profiles - Subjects - University of St Andrews",
+      "markers": {
+        "language": [
+          "IELTS Academic (including IELTS One Skill retake) 7.0 6.0 6.0 6.0 6.0",
+          "Name Overall Reading Writing Listening Speaking"
+        ]
+      },
+      "class": "official_admission"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=7-d",
+      "retrieved_at": "2026-12-26T02:50:31+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "English language profiles - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=7-d",
+      "source_id": "src_27_uk_sta_lang7",
+      "raw_file": "27fall/src_27_uk_sta_lang7.html.gz",
+      "content_hash": "sha256:1419f36e42e6b2cf592f85bb4d6846cd578862169ff31758b956d8f5d0d4925e",
+      "anchor": "",
+      "locator": "English language profiles - Subjects - University of St Andrews",
+      "markers": {
+        "language": [
+          "IELTS Academic (including IELTS One Skill retake) 6.5 6.0 6.0 6.0 6.0",
+          "English language profile 7-d",
+          "Name Overall Reading Writing Listening Speaking"
+        ]
+      },
+      "class": "official_admission"
+    },
+    {
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/",
+      "retrieved_at": "2026-12-26T02:41:50+00:00",
+      "title": "Artificial Intelligence MSc - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/",
+      "source_id": "src_27_uk_standrews_artificial-intelligence",
+      "raw_file": "27fall/src_27_uk_standrews_artificial-intelligence.html.gz",
+      "content_hash": "sha256:22ceed4e0eb2fd22021702c62b0ba391b8a24e06b3158ea644426cdb45f2a6ee",
+      "anchor": "",
+      "locator": "Artificial Intelligence MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Artificial Intelligence (MSc) September and January entry"
+        ],
+        "academic": [
+          "a 2.1 Honours undergraduate degree in Computer Science.",
+          "applicants to this programme are expected to be competent programmers with prior practical experience in a programming language such as Java, C, Python, C++ or JavaScript"
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "materials": [
+          "CV, which should include your personal details with a history of your education and employment to date",
+          "Personal statement (optional)",
+          "One original signed academic reference",
+          "academic transcripts and degree certificates that confirm your current or final marks. If your transcripts are not in English, please provide certified translations. Do not send original documents as they cannot be returned. Please only provide certified copies with official English translations if applicable. Do not send original documents as they cannot be returned."
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"7-d\"]"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/mathematics/mathematics-msc/",
+      "retrieved_at": "2026-12-26T02:49:12+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Mathematics MSc - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/mathematics/mathematics-msc/",
+      "source_id": "src_27_uk_standrews_mathematics",
+      "raw_file": "27fall/src_27_uk_standrews_mathematics.html.gz",
+      "content_hash": "sha256:7ff35c86ae59c3fff13339717a6d0e884c55bacfc91ce28fb84b0c74db23bdee",
+      "anchor": "",
+      "locator": "Mathematics MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Mathematics (MSc) 2027 entry"
+        ],
+        "academic": [
+          "A 2.1 undergraduate Honours degree in Mathematics, Statistics or a closely related subject area."
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "entry": [
+          "2027 entry"
+        ],
+        "tuition": [
+          "UK : £12,880",
+          "Rest of the world : £27,750"
+        ],
+        "materials": [
+          "CV",
+          "Personal statement of 500 words",
+          "one original signed academic reference",
+          "academic transcripts and degree certificates"
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"5-d\"]"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/statistics/statistics-msc/",
+      "retrieved_at": "2026-12-26T02:48:24+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Statistics MSc - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/statistics/statistics-msc/",
+      "source_id": "src_27_uk_standrews_statistics",
+      "raw_file": "27fall/src_27_uk_standrews_statistics.html.gz",
+      "content_hash": "sha256:524bbf937c09da266e39e9cea31c1b8c44e51bfb646bc55798832ca194c80b81",
+      "anchor": "",
+      "locator": "Statistics MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Statistics (MSc) 2027 entry"
+        ],
+        "academic": [
+          "A 2.1 undergraduate Honours degree in mathematics, statistics or a closely related subject area."
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "entry": [
+          "2027 entry"
+        ],
+        "tuition": [
+          "UK : £12,880",
+          "Rest of the world : £27,750"
+        ],
+        "materials": [
+          "CV",
+          "Personal statement of 500 words",
+          "one original signed academic reference",
+          "academic transcripts and degree certificates"
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"5-d\"]"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/economics/economics-msc/",
+      "retrieved_at": "2026-12-26T02:49:07+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Economics MSc - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/economics/economics-msc/",
+      "source_id": "src_27_uk_standrews_economics",
+      "raw_file": "27fall/src_27_uk_standrews_economics.html.gz",
+      "content_hash": "sha256:70531181a23338a12faa554d4a234411eea37c5579fb5d1ff46f085ee382dd3d",
+      "anchor": "",
+      "locator": "Economics MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Economics (MSc) 2027 entry"
+        ],
+        "academic": [
+          "A 2.1 Honours degree from a recognised UK university in Economics or Finance with a significant Economics component; or a 2.1 joint Honours in Economics and another subject that includes substantial training in microeconomics, macroeconometrics and econometrics. We will also consider applications from students without any training in Economics but who have a degree in a highly quantitative subject such as Mathematics, Physics and Statistics."
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "entry": [
+          "2027 entry"
+        ],
+        "tuition": [
+          "UK : £12,880",
+          "Rest of the world : £27,750"
+        ],
+        "materials": [
+          "CV",
+          "a detailed personal statement which includes an explanation of why you want to study the programme, why you want to enrol at St Andrews, and future career plans.",
+          "an original signed academic reference",
+          "academic transcripts and degree certificates"
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"5-d\"]"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/finance/finance-msc/",
+      "retrieved_at": "2026-12-26T02:49:09+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Finance MSc - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/finance/finance-msc/",
+      "source_id": "src_27_uk_standrews_finance",
+      "raw_file": "27fall/src_27_uk_standrews_finance.html.gz",
+      "content_hash": "sha256:e13b6c9cdcd661485a0fbacb6f96a6fce070ca5ea6af88be58d99d2c5f7e5806",
+      "anchor": "",
+      "locator": "Finance MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Finance (MSc) 2027 entry"
+        ],
+        "academic": [
+          "A 2.1 Honours degree from a recognised UK university in Economics or Finance with a significant Economics component; or a 2.1 joint Honours in Economics and another subject that includes substantial training in microeconomics, macroeconometrics and econometrics. We will also consider applications from students without any training in Economics but who have a degree in a highly quantitative subject such as Mathematics, Physics and Statistics."
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "entry": [
+          "2027 entry"
+        ],
+        "tuition": [
+          "UK : £15,900",
+          "Rest of the world : £32,700"
+        ],
+        "materials": [
+          "CV that includes a history of your education and employment to date",
+          "a detailed personal statement which includes an explanation of why you want to study the programme, why you want to enrol at St Andrews, and future career plans",
+          "an original signed academic reference",
+          "academic transcripts and degree certificates"
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"5-d\"]"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/philosophy/philosophy-mlitt/",
+      "retrieved_at": "2026-12-26T02:49:14+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Philosophy MLitt - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/philosophy/philosophy-mlitt/",
+      "source_id": "src_27_uk_standrews_philosophy",
+      "raw_file": "27fall/src_27_uk_standrews_philosophy.html.gz",
+      "content_hash": "sha256:e336fe0add812e4ab0617fb11ef0e091ed8c9da90939207027a915526169bff4",
+      "anchor": "",
+      "locator": "Philosophy MLitt - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Philosophy (MLitt) 2027 entry"
+        ],
+        "academic": [
+          "A 2.1 Honours degree in or including philosophy. If you do not have an undergraduate degree in philosophy, you may be interested in the Conversion in Philosophy ."
+        ],
+        "application_deadline": [
+          "Application deadline Thursday 5 August 2027"
+        ],
+        "entry": [
+          "2027 entry"
+        ],
+        "tuition": [
+          "UK : £12,880",
+          "Rest of the world : £27,750"
+        ],
+        "materials": [
+          "CV",
+          "Personal statement of 500 words",
+          "sample of academic written work (2,000 words maximum)",
+          "one original signed academic reference",
+          "academic transcripts and degree certificates"
+        ],
+        "language": [
+          "Select an approved English language test to see required scores for this course:"
+        ]
+      },
+      "class": "concrete_program",
+      "profile_locator": "[data-profile=\"3-d\"]"
+    },
+    {
+      "url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=3-d",
+      "retrieved_at": "2026-12-26T02:50:33+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "English language profiles - Subjects - University of St Andrews",
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=3-d",
+      "source_id": "src_27_uk_sta_lang3",
+      "raw_file": "27fall/src_27_uk_sta_lang3.html.gz",
+      "content_hash": "sha256:72c03978eaedd0c5ea273b2fe85355e9f670181b5cda1e604741a78e9c4120f1",
+      "anchor": "",
+      "locator": "English language profiles - Subjects - University of St Andrews",
+      "markers": {
+        "language": [
+          "Name Overall Reading Writing Listening Speaking",
+          "IELTS Academic (including IELTS One Skill retake) 7.0 6.5 6.5 6.5 6.5"
+        ]
+      },
+      "class": "official_admission"
+    },
+    {
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/computer-science/data-science/",
+      "url": "https://www.st-andrews.ac.uk/subjects/computer-science/data-science/",
+      "retrieved_at": "2026-12-26T05:21:48+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "source_id": "src_ukmore_st_andrews_moreds",
+      "content_hash": "sha256:8ab2b6a39c0a04ad6351df286eaf4fd0161a6b3d4d9dc9bbe2adf37c6708041f",
+      "markers": {
+        "course": [
+          "Data Science - online - Subjects - University of St Andrews"
+        ],
+        "academic": [
+          "For entry onto the MSc: A 2.1 undergraduate Honours degree in any subject from the UK or the equivalent international qualification.",
+          "We will also consider applicants who do not have an undergraduate degree. In these circumstances we expect candidates to have at least five years of relevant professional learning. The Admissions team will holistically assess your application and determine the best route of entry for you. In some cases, this may be onto the PGCert in the first instance, from which students who attain a certain level in their modules will have the opportunity to progress to a full Masters degree."
+        ],
+        "entry": [
+          "MSc (January 2027 entry) Deadline Friday 8 January 2027"
+        ],
+        "deadline": [
+          "MSc (September 2027 entry) Deadline Wednesday 1 September 2027",
+          "MSc (October 2027 entry) Deadline Monday 27 September 2027"
+        ],
+        "materials": [
+          "A CV or résumé. This should include your personal details with a history of your education and employment to date.",
+          "A personal statement explaining:",
+          "why you have applied for this course",
+          "how it relates to your personal or professional ambitions",
+          "how your academic and professional background show you have the skills needed to work effectively at postgraduate level.",
+          "One original signed academic reference. An employment reference is acceptable for applicants unable to provide an academic reference.",
+          "academic transcripts and degree certificates that confirm your current or final marks. If your transcripts are not in English, please provide certified translations. Do not send original documents as they cannot be returned."
+        ]
+      },
+      "verification_status": "needs_review",
+      "title": "Data Science - online - Subjects - University of St Andrews",
+      "file": "27fall/src_ukmore_st_andrews_moreds.html.gz",
+      "project_id": "u_university_of_st_andrews_main_data_science"
+    },
+    {
+      "requested_url": "https://www.st-andrews.ac.uk/chemistry/prospective/pgr/msc-res/",
+      "url": "https://www.st-andrews.ac.uk/chemistry/prospective/pgr/msc-res/",
+      "retrieved_at": "2026-12-26T06:04:29+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "source_id": "src_ukmap_st_andrews_w0",
+      "content_hash": "sha256:576cd8f3316d8dde4505004cb5a8fda8d573a8ea575f65d72974474cffec9ab6",
+      "title": "MSc (Res) - School of Chemistry - University of St Andrews",
+      "markers": {
+        "course": [
+          "MSc (Res) - School of Chemistry - University of St Andrews"
+        ],
+        "academic": [
+          "The course is designed for students and professionals who have a degree in Chemistry or a similar subject. This research-based degree will increase your proficiency in a range of advanced chemistry concepts and analytical techniques, by working in a world-leading research environment with potential to be involved with industrially relevant projects."
+        ],
+        "degree": [
+          "MSc (Res) in Chemistry"
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukmap_st_andrews_w0.html.gz",
+      "project_id": "u_university_of_st_andrews_main_chemistry"
+    },
+    {
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/psychology/psychology-conversion-msc/",
+      "url": "https://www.st-andrews.ac.uk/subjects/psychology/psychology-conversion-msc/",
+      "retrieved_at": "2026-12-26T06:04:34+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "source_id": "src_ukmap_st_andrews_w12",
+      "content_hash": "sha256:2d980c7f78e718998a8c050a41214b0d5a3f97b4aa0b3d4ef7e0b2882749b7f3",
+      "title": "Psychology (Conversion) MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Psychology (Conversion) MSc - Subjects - University of St Andrews"
+        ],
+        "academic": [
+          "A 2.1 Honours undergraduate degree in a subject other than psychology. If you already possess an undergraduate degree in Psychology, there is a range of other psychology postgraduate programmes .",
+          "Some knowledge of very basic mathematics is required for understanding the statistical techniques introduced in the programme. In most cases, secondary school algebra is sufficient."
+        ],
+        "deadline": [
+          "Psychology Conversion (MSc) 2027 entry",
+          "Application deadline Friday 12 February 2027"
+        ],
+        "materials": [
+          "CV or résumé",
+          "personal statement (500 words)",
+          "sample of academic written work (2,000 words)",
+          "one original signed academic reference",
+          "academic transcripts and degree certificates"
+        ],
+        "fees": [
+          "UK : £12,880",
+          "Rest of the world : £32,700",
+          "Before we can begin processing your application, a payment of an application fee of £50 is required. In some instances, you may be eligible for an application fee waiver. Details of this, along with information on our tuition fees, can be found on the postgraduate fees and funding page."
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukmap_st_andrews_w12.html.gz",
+      "project_id": "u_university_of_st_andrews_main_psychology"
+    },
+    {
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=4-d",
+      "url": "https://www.st-andrews.ac.uk/subjects/entry/english-language/?profile=4-d",
+      "retrieved_at": "2026-12-26T08:02:51+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "source_id": "src_ukremap_std4",
+      "content_hash": "sha256:ff904ad013f93da6b68987c4735ea84da6839b7b1aa4fafbc6f9dcd2f90deb27",
+      "title": "English language profiles - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "English language profiles - Subjects - University of St Andrews"
+        ],
+        "language": [
+          "English language profile 4-d",
+          "Name Overall Reading Writing Listening Speaking",
+          "IELTS Academic (including IELTS One Skill retake) 7.0 6.0 7.0 6.0 6.0"
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_std4.html.gz"
+    },
+    {
+      "requested_url": "https://archive.st-andrews.ac.uk/courses/2025-2026/pg/management-mlitt/",
+      "url": "https://archive.st-andrews.ac.uk/courses/2025-2026/pg/management-mlitt/",
+      "retrieved_at": "2026-12-26T11:00:38+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "source_id": "src_ukremap_sta25m",
+      "content_hash": "sha256:36ae20a6511c1b0f58a6458ac7e1ea8bd97a17e02b308d3ab154b538a927699b",
+      "title": "Management MLitt - Courses archive - University of St Andrews",
+      "markers": {
+        "course": [
+          "Management MLitt - Courses archive - University of St Andrews"
+        ],
+        "programme": [
+          "Management (MLitt) 2025 entry"
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_sta25m.html.gz",
+      "project_id": "u_university_of_st_andrews_main_management"
+    },
+    {
+      "requested_url": "https://archive.st-andrews.ac.uk/courses/2023-2024/pg/management-mlitt/",
+      "url": "https://archive.st-andrews.ac.uk/courses/2023-2024/pg/management-mlitt/",
+      "retrieved_at": "2026-12-26T13:28:10+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "source_id": "src_ukremap_sta23m",
+      "content_hash": "sha256:4f7d97e10b97b20285a04355394d397eec638a60761e527e1aa6ecefc4eca6b5",
+      "title": "Management MLitt - Courses archive - University of St Andrews",
+      "markers": {
+        "course": [
+          "Management MLitt - Courses archive - University of St Andrews"
+        ],
+        "programme": [
+          "Management (MLitt) 2023 entry",
+          "The Masters in Management is a one-year taught programme run by the School of Management."
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_sta23m.html.gz",
+      "project_id": "u_university_of_st_andrews_main_management"
+    },
+    {
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/management/management-mlitt/",
+      "url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/",
+      "retrieved_at": "2026-12-26T04:59:44+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "http_status": 200,
+      "source_id": "src_ukremap_st27m",
+      "content_hash": "sha256:5dc87bb8a669a24ad882c119a90f2c41f981bfa573f9c2adda1fb975c76625b9",
+      "title": "Management MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Management MSc - Subjects - University of St Andrews"
+        ],
+        "programme": [
+          "Management (MSc) 2027 entry"
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_st27m.html.gz",
+      "project_id": "u_university_of_st_andrews_main_management"
+    },
+    {
+      "requested_url": "https://archive.st-andrews.ac.uk/courses/2025-2026/pg/marketing-mlitt/",
+      "url": "https://archive.st-andrews.ac.uk/courses/2025-2026/pg/marketing-mlitt/",
+      "retrieved_at": "2026-12-26T11:00:40+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "source_id": "src_ukremap_sta25k",
+      "content_hash": "sha256:47a37d555a45027f9bb2d7de9dca72c7f10e298cdf0bd317fd81ec95ceb16005",
+      "title": "Marketing MLitt - Courses archive - University of St Andrews",
+      "markers": {
+        "course": [
+          "Marketing MLitt - Courses archive - University of St Andrews"
+        ],
+        "programme": [
+          "Marketing (MLitt) 2025 entry"
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_sta25k.html.gz",
+      "project_id": "u_university_of_st_andrews_main_marketing"
+    },
+    {
+      "requested_url": "https://archive.st-andrews.ac.uk/courses/2023-2024/pg/marketing-mlitt/",
+      "url": "https://archive.st-andrews.ac.uk/courses/2023-2024/pg/marketing-mlitt/",
+      "retrieved_at": "2026-12-26T13:28:12+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "source_id": "src_ukremap_sta23k",
+      "content_hash": "sha256:9bab0cb5ea0a17d54fc6c67ef114575baf64f54a159752149f9ca3c87560e799",
+      "title": "Marketing MLitt - Courses archive - University of St Andrews",
+      "markers": {
+        "course": [
+          "Marketing MLitt - Courses archive - University of St Andrews"
+        ],
+        "programme": [
+          "Marketing (MLitt) 2023 entry",
+          "The Masters in Marketing is a one-year taught programme run by the School of Management."
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_sta23k.html.gz",
+      "project_id": "u_university_of_st_andrews_main_marketing"
+    },
+    {
+      "requested_url": "https://www.st-andrews.ac.uk/subjects/management/marketing-mlitt/",
+      "url": "https://www.st-andrews.ac.uk/subjects/management/marketing-msc/",
+      "retrieved_at": "2026-12-26T04:59:49+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "http_status": 200,
+      "source_id": "src_ukremap_st27k",
+      "content_hash": "sha256:f8ea28ce6331a529b27d5d569f7708946f2b4781cecfc105610804d756484f09",
+      "title": "Marketing MSc - Subjects - University of St Andrews",
+      "markers": {
+        "course": [
+          "Marketing MSc - Subjects - University of St Andrews"
+        ],
+        "programme": [
+          "Marketing (MSc) 2027 entry"
+        ]
+      },
+      "verification_status": "needs_review",
+      "file": "27fall/src_ukremap_st27k.html.gz",
+      "project_id": "u_university_of_st_andrews_main_marketing"
+    }
+  ]
+}

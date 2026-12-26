@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/lmec/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,47 +16,93 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-02-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "欧盟、欧盟同等待遇及非欧盟申请者",
+            "round": "第一轮，意大利时间 13:00",
+            "source_id": "src_27_south_ctubcallit",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-17",
+            "date_end": "2027-04-23",
+            "applicant_group": "欧盟、欧盟同等待遇及非欧盟申请者",
+            "round": "第二轮，意大利时间 13:00",
+            "source_id": "src_27_south_ctubcallit",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-05-11",
+            "date_end": "2027-06-17",
+            "applicant_group": "仅欧盟及欧盟同等待遇申请者",
+            "round": "第三轮，意大利时间 13:00",
+            "source_id": "src_27_south_ctubcallit",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "5.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_south_ctubcallit",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7940dc7da930",
+            "source_id": "src_27_south_ctubcallit",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7940dc7da930",
+            "source_id": "src_27_south_ctubcallit",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "须具备经济、商管、政治与国际关系、统计、工业工程、物理、计算机或数学类本科学历，或认可的境外同等学历。评估经济理论和定量基础，学业表现占 70 分、履历占 30 分，总分至少 60/100。",
+            "source_id": "src_27_south_ctubcallit",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ctubcallit",
+          "verification_status": "needs_review",
+          "notes": "经济系官网将该两年制硕士称为 Economics，现名 Economics and Econometrics（6757）。在读生须在 2027-12-31 前毕业。语言证书或校内等级考试距当轮截止不超过三年，亦可凭全英语学位或母语声明表 G 证明。个人准备度评估未通过者不得再投；仅缺资格者补齐后能否重投，简章第 2 与 4.4.b 节表述有别，须确认。境外非欧盟申请人另须在 Universitaly 预注册并申请签证。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ctubentry",
+        "verification_status": "needs_review",
+        "materials": [
+          "有效身份证件正反面，外国证件无英语译文时交护照",
+          "学历与成绩单，境外学历附意语或英语译文及可提供的文凭补充文件，在读生交已有成绩",
+          "英语水平证明或符合要求的替代凭据",
+          "1 至 2 封高校教师或研究员推荐信，附学术主页，推荐人通过机构邮箱收到链接后须在当轮截止前上传",
+          "在 Studenti Online 申报加权成绩、毕业成绩（如有）、技能及经历，GRE 和 GMAT 如有可填"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ctubcallit"
       }
     ],
     "status": "active",
@@ -637,7 +683,7 @@
     "name": "MSc Nursing",
     "degree": "MSc",
     "department": "Department of Biomedical and Neuromotor Sciences",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/magistrale/ScienzeInfermieristicheOstetriche/iscriversi-al-corso",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +696,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_61a0bd162e71"
           }
         ],
         "requirements": {
@@ -676,16 +723,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "护理或儿科护理执业资格对应学位，或其他符合条件的执业学历。境外学历由委员会审核，须有至少 12 年中小学教育背景并在预申请时附所修课程大纲。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_mbo_scienzeinfermieristicheostetriche",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "护理与助产学硕士护理方向须通过选拔，意语可通过校方考试、有效语言证明或意语高中学历证明。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_mbo_scienzeinfermieristicheostetriche",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +874,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/magistrale/ScienzeFilosofiche/iscriversi-al-corso",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,10 +887,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_6010a5dbe3a9"
           }
         ],
         "requirements": {
@@ -865,16 +914,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "哲学本科 L-5，或其他本科且有至少 42 个大学学分分布于至少三个指定学科代码。境外学历由委员会按既往课程评估。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_mbo_scienzefilosofiche",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "哲学硕士意语方向：非欧盟申请者须证明意语能力。国际方向 Philosophy and Cognitive Sciences 的程序另核。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_mbo_scienzefilosofiche",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +939,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/HistoryOrientalStudies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -902,10 +952,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_e8ace313d35c"
           }
         ],
         "requirements": {
@@ -928,16 +979,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "境外学历由委员会按既往学业审核，可能面试。意大利学历须为历史、文学、哲学本科，或其他本科并取得指定领域至少 30 CFU；学业水平核验以毕业成绩至少 90/110，或仅待毕业答辩时加权平均至少 24.55/30 为准。",
+            "source_id": "src_27_south_ppbhit",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ppbhit",
+          "verification_status": "needs_review",
+          "notes": "历史与东方学硕士（LM-84）的历史学方向 Scienze storiche。非欧盟申请者须通过校方意语测试，或提交有效意语证书或意语高中学历。按专业页常规入学条件记录，2027/28 以新简章为准，未沿用 2026/27 日期。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_ppbh",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1067,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/Archaeology/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,10 +1080,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_9dd83142674a"
           }
         ],
         "requirements": {
@@ -1054,16 +1107,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_evboa",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "官方学程：Archaeology。仅列校级境外学历准入条件。专业课程学分、考试及 2027/28 日程须另查当届招生简章。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_en_archaeology",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1132,7 @@
     "name": "MA Classics",
     "degree": "MA",
     "department": "Department of Classics",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/magistrale/FilologiaClassica/iscriversi-al-corso",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1091,10 +1145,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_f1bc290ed292"
           }
         ],
         "requirements": {
@@ -1117,16 +1172,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "意大利学历须符合指定本科类别，相关课程至少 54 CFU；其中希腊语文学、拉丁语文学各 6 CFU，另须希腊或拉丁语文学 6 CFU、希腊史或罗马史 6 CFU。境外学历由委员会按既往课程评估。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_mbo_filologiaclassica",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "古典语言文学与传统硕士。意语可通过校方考试、有效语言证明或意语高中学历证明。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_mbo_filologiaclassica",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1260,7 @@
     "name": "MA Translation",
     "degree": "MA",
     "department": "Department of Interpreting and Translation",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/SpecializedTranslation/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1217,17 +1273,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_65c0bd699359"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              }
+            ],
+            "source_id": "src_27_south_bo_en_specializedtranslation",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,16 +1305,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "现代语言与文化、语言中介、计算机科学相关本科或等效学历。境外学历须经入学考试委员会审核合格，方可参加入学考试。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_bo_en_specializedtranslation",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "专业翻译硕士要求英语 C1。意语要求 B2，尚未达到的国际生须将相应语言学习活动纳入培养计划。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_en_specializedtranslation",
         "verification_status": "needs_review"
       }
     ],
@@ -1393,7 +1456,7 @@
     "name": "MSc International Relations",
     "degree": "MSc",
     "department": "Department of Political and Social Sciences",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/InternationalRelations/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1406,17 +1469,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_40a5a19d3f12"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_bo_en_internationalrelations",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,16 +1501,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "国际关系、政治学、经济学、社会学等指定专业本科。委员会先评估境外学位是否对应；如不对应，则核验是否具备招生简章指定领域相当于 32 个大学学分的课程。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_bo_en_internationalrelations",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "国际关系硕士要求英语 B2，学科代码及选拔方式须另核。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_en_internationalrelations",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +1652,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/magistrale/Chimica/iscriversi-al-corso",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1595,10 +1665,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_fc4e3506a984"
           }
         ],
         "requirements": {
@@ -1621,16 +1692,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "化学、药学等指定学位或同等学历；其他专业须修满指定领域至少 30 CFU，按列出的学科组每组至少 6 CFU。境外学历由委员会评估课程，并须参加意大利语口试或笔试。",
+            "source_id": "src_27_south_ms_bo_chimica_pdf",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_bo_chimica_pdf",
+          "verification_status": "needs_review",
+          "notes": "依据自 2026/27 入学起适用的教学规章，2027/28 具体执行办法待核。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_chimica",
         "verification_status": "needs_review"
       }
     ],
@@ -1645,7 +1717,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1658,17 +1730,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_34d9fa452e23"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_bo_en_physics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,16 +1762,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "物理本科或认可的等效学历。境外学历按课程审核，须有经典及现代物理、数学分析、代数与几何、计算和编程基础。其他学位须经委员会评估指定学科至少 90 CFU。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_bo_en_physics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "物理硕士要求英语 B2，单独的英语授课证明（MOI）不能替代语言要求；母语者及有效的课程英语考试等按专业页核验。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_en_physics",
         "verification_status": "needs_review"
       }
     ],
@@ -1708,7 +1787,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/Mathematics/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,21 +1796,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-02-01",
+            "date_end": "2027-04-04",
+            "applicant_group": "常规申请人",
+            "round": "第一轮",
+            "source_id": "src_27_south_bo_en_mathematics",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-05",
+            "date_end": "2027-06-13",
+            "applicant_group": "常规申请人",
+            "round": "第二轮",
+            "source_id": "src_27_south_bo_en_mathematics",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-06-14",
+            "date_end": "2027-09-02",
+            "applicant_group": "仅欧盟申请人",
+            "round": "第三轮",
+            "source_id": "src_27_south_bo_en_mathematics",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_bo_en_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,16 +1854,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "数学、物理本科或认可的同等学历。其他背景须有至少 12 学分指定物理、信息学等课程（物理至少 6 学分）和 48 学分指定数学课程，另需通过能力评估。",
+            "source_id": "src_27_south_bo_en_mathematics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_bo_en_mathematics",
+          "verification_status": "needs_review",
+          "notes": "2027 日期取自主文 Interview schedule 中的申请时段，页面附件仍为旧学年；非欧盟路径还须满足意语要求，请依新简章核对语言及数学课程代码。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_en_mathematics",
         "verification_status": "needs_review"
       }
     ],
@@ -1771,7 +1879,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Statistical Sciences",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/2cycle/StatisticalSciences/how-to-enrol",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1784,17 +1892,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_212875221647"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_ms_map_boenv_pdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,17 +1924,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "统计学或同等学历；其他专业须按规定学科范围取得概率与统计至少 15 CFU、数学至少 10 CFU，并通过个人学术准备度评估。",
+            "source_id": "src_27_south_ms_map_boenv_pdf",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_map_boenv_pdf",
+          "verification_status": "needs_review",
+          "notes": "依据当前挂载的课程教学规章，2027/28 批次和具体申请条件仍须复核。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_map_boenv",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "本科课程及成绩清单"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ms_map_boenv_pdf"
       }
     ],
     "status": "active",
@@ -1834,7 +1955,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.unibo.it/en",
+    "official_url": "https://corsi.unibo.it/magistrale/informatica/iscriversi-al-corso",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1847,17 +1968,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_7940dc7da930",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_6f280a20da2a"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7940dc7da930",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B1"
+              }
+            ],
+            "source_id": "src_27_south_bo_cs",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1873,16 +2000,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7940dc7da930",
+            "status": "required",
+            "description": "计算机科学本科或认可的境外同等学历，并须通过学业能力核验。跨专业申请须符合信息学、数学和物理类先修学分要求。 校级境外学历准入：须持可在原教育体系升读下一阶段的合格大学或高等教育学历。委员会逐人核查已通过课程，必要时核对教学大纲，正式学历认定在注册时完成。",
+            "source_id": "src_27_south_bo_cs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7940dc7da930",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_evboa",
+          "verification_status": "needs_review",
+          "notes": "计算机科学硕士另要求非欧盟申请人证明意语能力。校方总述与分项对跨专业学分分配表述不一，须由专业确认。按官网常设准入条款记录；2027/28 具体办法及日程以新简章为准。"
         },
         "fees": [],
-        "source_id": "src_7940dc7da930",
+        "source_id": "src_27_south_bo_cs",
         "verification_status": "needs_review"
       }
     ],

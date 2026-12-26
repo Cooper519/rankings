@@ -5,9 +5,9 @@
     "campus_id": "main",
     "normalized_program_code": "futures_studies",
     "name": "MDP in Futures Studies",
-    "degree": "MSc",
+    "degree": "MSocSc",
     "department": "Turku School of Economics",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-futures-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,51 +16,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。可接受商科、社科、教育、理工等方向；应用科学大学学历另限商科、文化艺术、自然资源及工程等指定领域。",
+            "status": "required",
+            "source_id": "src_27_n19_ut0",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut0",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut0",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut0",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Futures Studies",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_global_innovation",
@@ -70,7 +124,7 @@
     "name": "MDP in Global Innovation Management",
     "degree": "MSc",
     "department": "Turku School of Economics",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-global-innovation-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,51 +133,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。工商管理、工程、生化、食品化学、分子生物技术、体外诊断等方向；另有应用科学大学商科及工程路径。已持芬兰经济与工商管理理学硕士者不可申请。",
+            "status": "required",
+            "source_id": "src_27_n19_ut1",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut1",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut1",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut1",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Global Innovation Management",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_education_learning",
@@ -131,9 +239,9 @@
     "campus_id": "main",
     "normalized_program_code": "education_learning",
     "name": "MDP in Education and Learning",
-    "degree": "MEd",
+    "degree": "MA",
     "department": "Faculty of Education",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-education-and-learning",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,51 +250,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。",
+            "status": "required",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut2",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut2",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut2",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Education and Learning",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_biomedical_imaging",
@@ -196,7 +358,7 @@
     "name": "MDP in Biomedical Imaging",
     "degree": "MSc",
     "department": "Faculty of Medicine",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-biomedical-sciences-biomedical-imaging",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +367,92 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请，芬兰当地时间 15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_19_utuindex",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "国际硕士申请，芬兰当地时间 15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "国际硕士附件，芬兰当地时间 15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_27_n19_utapply",
+          "verification_status": "needs_review",
+          "notes": "2027 国际招生总目录点名本项目并直链；专业介绍页仍列上届日期，仅采用当季目录、硕士申请指南和语言规则。专业附加背景与材料以 Studyinfo 为准，英语亦可凭学校认可的教育经历证明。",
+          "academic": {
+            "status": "required",
+            "description": "通用资格：须具备相关领域本科或同等学位，至少 180 ECTS 或三年全日制学习，且有资格在学位颁发国申请硕士。在读申请人可有条件录取。",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_19_ut3",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "成绩单（在读者提交最新版本）",
+          "英语能力证明",
+          "护照或身份证；如持有芬兰居留证，附其正反面扫描件或照片"
+        ],
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 国际招生总目录点名本项目并直链；专业介绍页仍列上届日期，仅采用当季目录、硕士申请指南和语言规则。专业附加背景与材料以 Studyinfo 为准，英语亦可凭学校认可的教育经历证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_drug_discovery",
@@ -259,7 +462,7 @@
     "name": "MDP in Drug Discovery and Development",
     "degree": "MSc",
     "department": "Faculty of Medicine",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-biomedical-sciences-drug-discovery-and-development",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,51 +471,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。",
+            "status": "required",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut4",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut4",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut4",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Drug Discovery and Development",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_human_neuroscience",
@@ -322,7 +579,7 @@
     "name": "MDP in Human Neuroscience",
     "degree": "MSc",
     "department": "Faculty of Medicine",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-human-neuroscience",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +588,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。",
+            "status": "required",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut5",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut5",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut5",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Human Neuroscience",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_public_mental_health",
@@ -385,7 +696,7 @@
     "name": "MDP in Public Mental Health",
     "degree": "MSc",
     "department": "Faculty of Medicine",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-public-mental-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,51 +705,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。",
+            "status": "required",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut6",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut6",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut6",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Public Mental Health",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_ict",
@@ -448,7 +813,7 @@
     "name": "MDP in Information and Communication Technology",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-information-and-communication-technology-data-analytics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +822,96 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "国际硕士附件",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_19_uttrackanalytics",
+          "verification_status": "needs_review",
+          "notes": "本项目下 5 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少 180 ECTS 或三年全日制的相关本科或同等学位。数据分析方向：计算机或信息技术背景，统计、数学、物理等相关专业须有编程能力；机器人与自主系统方向需机器人、计算机、IT、机电或具嵌入式与编程能力的相关背景；密码学方向要求扎实数学基础；软件工程及网络安全方向分别看软件工程基础和网络、编程及数学能力。",
+            "source_id": "src_n27_19_uttrackanalytics",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_19_uttrackanalytics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_19_uttrackanalytics",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "本项目下 5 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_materials_engineering",
@@ -511,7 +921,7 @@
     "name": "MDP in Materials Engineering",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-materials-engineering-modern-industrial-materials",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +930,96 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "国际硕士附件",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_19_uttrackmaterials",
+          "verification_status": "needs_review",
+          "notes": "本项目下 3 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少 180 ECTS 或三年全日制的相关本科或同等学位。现代工业材料方向接受材料、化工、环境或过程工程以及物理、化学；能源技术材料方向另接受能源工程；健康技术材料方向接受材料、化工、物理、化学、生化、生物医学、医学或生物技术。",
+            "source_id": "src_n27_19_uttrackmaterials",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_19_uttrackmaterials",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_19_uttrackmaterials",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "本项目下 3 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_mechanical_engineering",
@@ -574,7 +1029,7 @@
     "name": "MDP in Mechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-mechanical-engineering-advanced-manufacturing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,51 +1038,96 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "国际硕士附件",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_19_uttrackmanufacturing",
+          "verification_status": "needs_review",
+          "notes": "本项目下 3 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少 180 ECTS 或三年全日制的相关本科或同等学位。先进制造方向接受机械、系统、工业、生产、材料、冶金工程或制造等；计算工程与设计方向接受机械、材料、系统、工业、土木工程或工业设计；智能系统方向接受机械、系统、工业、自动化、机电或机器人相关背景。",
+            "source_id": "src_n27_19_uttrackmanufacturing",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_19_uttrackmanufacturing",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_19_uttrackmanufacturing",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "本项目下 3 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_food_development",
@@ -637,7 +1137,7 @@
     "name": "MDP in Food Development",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-food-development",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +1146,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。食品科学及工程、生物化学、生物技术、农业或生物科学等方向，须具备移液和仪器操作等实验经验。",
+            "status": "required",
+            "source_id": "src_27_n19_ut10",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut10",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut10",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut10",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Food Development",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_health_technology",
@@ -700,7 +1254,7 @@
     "name": "MDP in Health Technology",
     "degree": "MSc",
     "department": "Faculty of Technology",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-health-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,51 +1263,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。计算机科学、计算机工程、生物医学工程、信息技术或具备等价知识的其他领域。",
+            "status": "required",
+            "source_id": "src_27_n19_ut11",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut11",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut11",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut11",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Health Technology",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_exact_sciences",
@@ -763,7 +1371,7 @@
     "name": "MDP in Exact Sciences",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-exact-sciences-mathematics-and-statistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,51 +1380,96 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "国际硕士附件",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_19_uttrackstatistics",
+          "verification_status": "needs_review",
+          "notes": "本项目下 6 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少 180 ECTS 或三年全日制的相关本科或同等学位。数学统计方向需数学、应用数学或统计背景。天文和空间物理、材料物理、理论物理及可持续材料化学各方向需本领域或相近背景；药物开发化学接受化学、生化或生物技术，另需实验基础。",
+            "source_id": "src_n27_19_uttrackstatistics",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_19_uttrackstatistics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_19_uttrackstatistics",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "本项目下 6 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_biosciences",
@@ -826,7 +1479,7 @@
     "name": "MDP in Biosciences",
     "degree": "MSc",
     "department": "Faculty of Science",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-biosciences-evolutionary-biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,51 +1488,96 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "round": "国际硕士附件",
+            "applicant_group": "all",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_19_maut0",
+          "verification_status": "needs_review",
+          "notes": "本项目下 2 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+          "academic": {
+            "status": "required",
+            "description": "须有至少 180 ECTS 或三年全日制的相关本科或同等学位。进化生物学方向须有生态、进化生物学、遗传或生理学背景；分子系统生物学方向须有分子生物科学背景。两方向都要求有生物数据数值分析基础，如生物信息或统计分析。",
+            "source_id": "src_n27_19_maut0",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "12000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_19_maut0",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_19_maut0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "本项目下 2 个方向只可选一个申请。截止时间均为芬兰当地时间 15:00。英语可按学校认可的考试或其他路径证明。",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_east_asian_studies",
@@ -887,9 +1585,9 @@
     "campus_id": "main",
     "normalized_program_code": "east_asian_studies",
     "name": "MDP in East Asian Studies",
-    "degree": "MA",
+    "degree": "MSocSc",
     "department": "Faculty of Humanities",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-east-asian-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,51 +1596,105 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。",
+            "status": "required",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut14",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut14",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut14",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "East Asian Studies",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_university_of_turku_main_european_languages",
@@ -952,7 +1704,7 @@
     "name": "MDP in European Languages, Cultures and Societies",
     "degree": "MA",
     "department": "Faculty of Humanities",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-european-languages-cultures-and-societies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,51 +1713,70 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "round": "图尔库大学申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_19_ut15",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "round": "图尔库大学申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_19_ut15",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_19_ut15",
+          "verification_status": "needs_review",
+          "notes": "申请及附件截止分别为 1 月 21 日和 28 日的 23:59（GMT+2）。EC2U 学生费不作学费。英语 B2.2，并要求法语或德语 B2.2。",
+          "academic": {
+            "status": "required",
+            "description": "相关领域至少 180 ECTS 或三年全日制第一周期学历。可接受语言学、应用语言、欧洲语言或外语、现代语文学、翻译、文化、历史、国际关系等人文学科与社会科学。",
+            "source_id": "src_n27_19_ut15",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_0ce9f7158e99",
+            "source_id": "src_n27_19_ut15",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_19_ut15",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科学位证书",
+          "成绩单",
+          "所需语言能力证明",
+          "个人简历",
+          "以法语、德语或英语撰写的动机信"
+        ],
+        "material_source_id": "src_n27_19_ut15",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "申请及附件截止分别为 1 月 21 日和 28 日的 23:59（GMT+2）。EC2U 学生费不作学费。英语 B2.2，并要求法语或德语 B2.2。"
   },
   {
     "project_id": "u_university_of_turku_main_inequalities_welfare",
@@ -1015,7 +1786,7 @@
     "name": "MDP in Inequalities, Interventions and New Welfare State",
     "degree": "MSocSc",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://www.utu.fi/en",
+    "official_url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-inequalities-interventions-and-new-welfare-state",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,50 +1795,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-21",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "联合申请，截止日芬兰时间 15:00（UTC+2）",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_n19_utlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级要求：受认可的相关领域本科学历，至少 180 ECTS 或三年全日制学习，在学位授予国具备硕士入学资格。",
+            "status": "required",
+            "source_id": "src_27_n19_utapply",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0ce9f7158e99",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_0ce9f7158e99",
+          "notes": "通用材料和资格为校级最低要求，项目额外条件与材料见 Studyinfo。非欧盟/欧洲经济区申请费 100 欧元（豁免另计）。",
+          "source_id": "src_27_n19_ut16",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_0ce9f7158e99",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "10000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_n19_ut16",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n19_ut16",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n19_utapply",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者先提交最新成绩单）",
+          "完整成绩单",
+          "英语能力证明",
+          "护照或身份证",
+          "非英、芬、瑞典语文件须附官方译本"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Inequalities, Interventions and New Welfare State",
+    "teaching_language": [
+      "English"
+    ]
   }
 ]

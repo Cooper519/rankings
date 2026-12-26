@@ -133,7 +133,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/industrial-engineering-barcelona-etseib",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,17 +146,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_d110fe4949fb"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_1cb50491f543",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_ctupentry",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +178,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "机械工程等指定本科无需补修；生物医学工程等背景须在第一学年通过指定补修课。按先修能力匹配度 50%、学业成绩 40%、职业经验 10% 评定。",
+            "source_id": "src_27_south_ctupreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ctupreq",
+          "verification_status": "needs_review",
+          "notes": "巴塞罗那 ETSEIB 工业工程硕士（120 ECTS）的 Mechanical Engineering 正式方向，通过主学位申请。仅列境外学历材料。英语证书可在预报名时注明预计取得时间，注册前补交。校级项目页列外国学生西语 B2.2；学院材料表列 B1 建议，补修页另列非西语学生 B2，须向学院确认。2027/28 日程待核。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ctupentry",
+        "verification_status": "needs_review",
+        "materials": [
+          "境外学历申请人：护照或认可身份证件",
+          "简历",
+          "英语 B2 证明",
+          "签章成绩单，列明课程、成绩、学分或学时及评分制度",
+          "学位证书，最迟注册前补交",
+          "学历未经西班牙同等认定者另交学制至少三年及升读资格证明",
+          "西班牙制平均分换算证明",
+          "欧洲高等教育区外文件按要求认证并按适用情况附加证明书"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ctupdocs"
       }
     ],
     "status": "active",
@@ -196,7 +215,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "School of Civil Engineering",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/civil-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,10 +228,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_5825ecaffd02"
           }
         ],
         "requirements": {
@@ -235,16 +255,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "认可的公共工程技术工程师执业本科学历，或满足西班牙法令规定能力要求的学历等；另有连读及其他资格路径。",
+            "source_id": "src_27_south_pc_civil_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pc_civil_engineering",
+          "verification_status": "needs_review",
+          "notes": "项目常设条件；2027 秋季日期与费用尚待核对。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
+        "source_id": "src_27_south_pc_civil_engineering",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +280,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "School of Chemical Engineering",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/chemical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,17 +293,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_6ec9661a56f5"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_1cb50491f543",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pc_chemical_engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,16 +325,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "化工本科，或化学、生物技术、环境科学本科（需补修）；入学注册时提交英语 B2 证明。",
+            "source_id": "src_27_south_pc_chemical_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pc_chemical_engineering",
+          "verification_status": "needs_review",
+          "notes": "项目常设条件；2027 秋季日期与费用尚待核对。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
+        "source_id": "src_27_south_pc_chemical_engineering",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +350,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/biomedical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,10 +363,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_f50b8c293a95"
           }
         ],
         "requirements": {
@@ -361,16 +390,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "须有可升读硕士的大学学历；非欧洲高等教育区学历须符合等效性要求。专业优先考虑生物医学工程、物理及其他工程相关背景。",
+            "source_id": "src_27_south_fcatb",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pc_gen",
+          "verification_status": "needs_review",
+          "notes": "该联合硕士由巴塞罗那大学（UB）牵头，须通过 UB 申请。加泰罗尼亚官方目录把英语 CEFR B1 列为建议水平，不作硬性分数线。2027/28 专业时间待核。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
+        "source_id": "src_27_south_pc_biomedical_engineering",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +478,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "School of Architecture",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/architecture-barcelona-etsab",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,10 +491,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_da636ad31af3"
           }
         ],
         "requirements": {
@@ -487,16 +518,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "须拥有西班牙高校建筑学（Architecture Studies）学位，或符合 EDU/2075/2010 部令及 2010 年 7 月 28 日大学总秘书处决议规定的资格。",
+            "source_id": "src_27_south_map_upc_ar",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_map_upc_ar",
+          "verification_status": "needs_review",
+          "notes": "ETSAB 和 ETSAV 两个校区公布相同的学术准入要求；所列入口为 ETSAB，具体校区、名额与期限分别核实。官网未分年度列出该条件，2027/28 年度须复核。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
+        "source_id": "src_27_south_map_upc_ar",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +606,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Mathematics",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/advanced-mathematics-and-mathematical-engineering-mamme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,10 +619,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_f044d2d59e4c"
           }
         ],
         "requirements": {
@@ -613,17 +646,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "数学本科为主要生源，工程及应用科学背景也可申请，应届生可在最后一年申请。建议具备数学课程至少 60 ECTS，基础不足者可能须补修最多 30 ECTS。",
+            "source_id": "src_27_south_pmad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pmad",
+          "verification_status": "needs_review",
+          "notes": "数学与统计学院明确归为数学硕士，正式授位 Advanced Mathematics and Mathematical Engineering（MAMME），可修纯数学或应用数学。必要时要求面试和推荐信，注册时须有正式学位证明。未沿用网页所列 2026/27 第二学期日程。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pcmat",
+        "verification_status": "needs_review",
+        "materials": [
+          "学业成绩记录",
+          "简历",
+          "目的陈述"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pmad"
       }
     ],
     "status": "active",
@@ -763,7 +804,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "School of Aerospace Engineering",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/aerospace-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,10 +817,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_d610d525e578"
           }
         ],
         "requirements": {
@@ -802,16 +844,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "校级条件：西班牙或欧洲高教区可衔接硕士的正式大学学历；非欧洲高教区学历如未认证，校方须审核学历等效性及在授予国升读硕士资格。",
+            "source_id": "src_27_south_pc_gen",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pc_gen",
+          "verification_status": "needs_review",
+          "notes": "项目常设条件；2027 秋季日期与费用尚待核对。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
+        "source_id": "src_27_south_pc_aerospace_engineering",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +869,7 @@
     "name": "MSc Telecommunications",
     "degree": "MSc",
     "department": "School of Telecommunications",
-    "official_url": "https://www.upc.edu/en/",
+    "official_url": "https://www.upc.edu/en/masters/telecommunications-engineering-met",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,17 +882,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_1cb50491f543",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_82acae5380d2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_1cb50491f543",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "5.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "87"
+              },
+              {
+                "name": "TOEIC",
+                "min_score": "750"
+              }
+            ],
+            "source_id": "src_27_south_pc_telecommunications_engineering_met",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,16 +926,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_1cb50491f543",
+            "status": "required",
+            "description": "电信、视听、电子、网络、电气等相关工程本科；工程物理背景需补 60 ECTS，其他技术学位按评估结果补课。",
+            "source_id": "src_27_south_pc_telecommunications_engineering_met",
             "verification_status": "needs_review"
           },
-          "source_id": "src_1cb50491f543",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pc_telecommunications_engineering_met",
+          "verification_status": "needs_review",
+          "notes": "项目常设条件；2027 秋季日期与费用尚待核对。英语母语或符合要求的至少一学期英语学习经历也可作证明。"
         },
         "fees": [],
-        "source_id": "src_1cb50491f543",
+        "source_id": "src_27_south_pc_telecommunications_engineering_met",
         "verification_status": "needs_review"
       }
     ],

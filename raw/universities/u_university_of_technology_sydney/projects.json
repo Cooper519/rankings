@@ -7,7 +7,7 @@
     "name": "Master of Professional Accounting",
     "degree": "MPA",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-professional-accounting",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,8 +29,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_accounting",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +59,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "非会计专业本科及以上，超过 75% 的科目达到及格水平，不计酌情及格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_accounting"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_accounting",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "42480.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_accounting",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_accounting",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +103,7 @@
     "name": "Master of Business Administration",
     "degree": "MBA",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +125,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_business",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +155,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科通道之一为 GPA 至少 5.25/7 且超过 90% 科目及格；超过 75% 科目及格者可凭 4 年相关工作经历或 GMAT 至少 550 分申请，旧制另有单项要求。研究生证书及以上另列通道。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_business"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_business",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "39815.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_business",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_business",
+        "verification_status": "needs_review",
+        "materials": [
+          "需证明工作经历或修读能力者：简历",
+          "对应通道：任职证明或校方接受的替代声明"
+        ],
+        "material_source_id": "src_27_oc_uts_business",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +198,7 @@
     "name": "Master of Business",
     "degree": "MBus",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-business-research",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +220,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "94"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Pearson PTE",
+                "min_score": "65"
+              },
+              {
+                "name": "Cambridge C1A/C2P",
+                "min_score": "185"
+              }
+            ],
+            "source_id": "src_27_oc4_uts_business",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +258,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "研究型路径：认可本科或同等学历且均分至少 70%，或更高学历；也可提交能证明研究潜力的其他资格。申请前须向商学院提交研究意向。",
+            "source_id": "src_27_oc4_uts_business",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_uts_business",
+          "verification_status": "needs_review",
+          "notes": "仅限研究型商学硕士，需核对 2027 学年适用性。 雅思学术类：写作至少 6.5。 托福 120 分制写作至少 24，6 分制写作至少 5。 PTE 写作至少 58，剑桥 C1A/C2P 写作至少 176。校方通常全年接受已落实资金或自费的研究学位申请；因系统切换，2026 年 11 月 2 日上午 9 点（AEDT）起暂停提交，预计 2027 年 1 月中下旬恢复。奖学金截止不是入学申请截止。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc4_uts_business",
+        "verification_status": "needs_review",
+        "materials": [
+          "向商学院预交研究意向申请"
+        ],
+        "material_source_id": "src_27_oc4_uts_business",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +288,7 @@
     "name": "Master of Finance",
     "degree": "MFin",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,8 +310,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_finance",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +340,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科及以上，超过 75% 的科目达到及格水平，不计酌情及格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_finance"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_finance",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "43080.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_finance",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +384,7 @@
     "name": "Master of Human Resource Management",
     "degree": "MHRM",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-human-resource-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +406,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_human_resource",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +436,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科及以上，超过 75% 的科目达到及格水平，不计酌情及格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_human_resource"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_human_resource",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "40660.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_human_resource",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_human_resource",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +543,7 @@
     "name": "Master of Management",
     "degree": "MMgmt",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,8 +565,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +595,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科及以上，超过 75% 的科目达到及格水平，不计酌情及格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_management"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_management",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "40660.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_management",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +639,7 @@
     "name": "Master of Marketing",
     "degree": "MMkt",
     "department": "UTS Business School",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +661,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_marketing",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +691,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科及以上，超过 75% 的科目达到及格水平，不计酌情及格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_marketing"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_marketing",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "42480.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_marketing",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_marketing",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +798,7 @@
     "name": "Master of Laws",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-laws",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +820,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "94"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_oc_uts_llm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +850,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "途径包括通过中国法律职业资格考试并具有 1 年等效全职相关法律经历，或法学硕士、JD、法学学士 GPA 5/7 等。海外同等学历及例外须核对原文。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_llm"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_llm",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "42410.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_llm",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_llm",
+        "verification_status": "needs_review",
+        "materials": [
+          "需证明工作经历或修读能力者：简历",
+          "对应通道：任职证明或校方接受的替代声明"
+        ],
+        "material_source_id": "src_27_oc_uts_llm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +893,7 @@
     "name": "Master of Legal Studies",
     "degree": "MLS",
     "department": "Faculty of Law",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-legal-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +915,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_legal_studies",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +945,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "限非法学或不能作为法律执业资格的学历。可凭博士，或本科、荣誉本科、硕士 GPA 3.8/7，或研究生证书、文凭 GPA 5/7 等申请。较低 GPA 通道另须工作经历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_legal_studies"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_legal_studies",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "45880.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_legal_studies",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_legal_studies",
+        "verification_status": "needs_review",
+        "materials": [
+          "需证明工作经历或修读能力者：简历",
+          "对应通道：任职证明或校方接受的替代声明"
+        ],
+        "material_source_id": "src_27_oc_uts_legal_studies",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1051,7 @@
     "name": "Master of Teaching",
     "degree": "MT",
     "department": "Faculty of Arts and Social Sciences",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-teaching-in-primary-education",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -785,8 +1073,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.5"
+              }
+            ],
+            "source_id": "src_27_oc2_uts_master_of_teaching_in_primary_education",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +1095,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "小学方向：本科或更高学位，含至少一年全日制等量的小学课程相关学习，通常为 8 门。海外学历可能另有要求。",
+            "source_id": "src_27_oc2_uts_master_of_teaching_in_primary_education",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_uts_master_of_teaching_in_primary_education",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 仅限 Primary Education 方向。 雅思学术类：听说各 8、读写各 7。 材料为校级通用清单，项目和申请通道可能另有要求。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc2_uts_master_of_teaching_in_primary_education",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1190,7 @@
     "name": "Master of International Relations",
     "degree": "MIR",
     "department": "Faculty of Arts and Social Sciences",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://studyonline.uts.edu.au/online-courses/master-international-relations",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -899,20 +1200,37 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_078a84a52845",
+            "timeline_id": "application_deadline_sp5",
+            "applicant_group": "eligible_online_applicants",
+            "round": "UTS Online SP5，国际生资格须先确认，中午 12:00 AEDT",
+            "source_id": "src_27_oc12_uts_how",
+            "verification_status": "needs_review"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-10-18",
+            "date_end": null,
+            "timeline_id": "application_deadline_sp6",
+            "applicant_group": "eligible_online_applicants",
+            "round": "UTS Online SP6，国际生资格须先确认，中午 12:00 AEDT",
+            "source_id": "src_27_oc12_uts_how",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc12_uts_mir",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,17 +1246,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "仅限 UTS Online，国际生资格待核。满足以下任一条件：任意专业荣誉学士、研究生文凭、研究生证书、硕士或博士；管理与商科、社会与文化或创意艺术本科；任意专业本科加至少 2 年全职或等量兼职相关工作经验（OSCA 01 管理人员或 02 专业人员）。接受澳洲或境外同等学历。",
+            "source_id": "src_27_oc12_uts_mir",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc12_uts_mir",
+          "verification_status": "needs_review",
+          "notes": "仅限 UTS Online，国际生资格待核。持境外学历的本地申请人及符合资格的国际申请人可按下列雅思要求申请；其他英语证明方式按校方英语规定。2027 年申请截止按 UTS Online 时区原文中午 12:00 AEDT，另有 SP1 至 SP4，分别于 1 月 11 日、3 月 8 日、5 月 3 日、6 月 28 日截止。 雅思学术类：写作至少 6.0。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc12_uts_mir",
+        "verification_status": "needs_review",
+        "materials": [
+          "凭专业工作经验申请者须交简历。",
+          "凭工作经验申请者还须任选其一：雇主出具的服务证明、雇主签署的 UTS 服务证明表、确认工作经验的法定声明（仅澳洲居民）、会计师或律师用公司信纸出具的正式信函（说明工作经历或业务关系、经营时长及性质）、原文及英文企业登记证。"
+        ],
+        "material_source_id": "src_27_oc12_uts_mir",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1403,7 @@
     "name": "Master of Nursing",
     "degree": "MN",
     "department": "Faculty of Health",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-nursing-research",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1100,8 +1425,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "94"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Pearson PTE",
+                "min_score": "65"
+              },
+              {
+                "name": "Cambridge C1A/C2P",
+                "min_score": "185"
+              }
+            ],
+            "source_id": "src_27_oc4_uts_nursing",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1463,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "研究型路径：认可本科、同等或更高学历，或其他能证明研究能力的资历。须有注册护士执业许可，并在申请时获得合适导师同意。",
+            "source_id": "src_27_oc4_uts_nursing",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_uts_nursing",
+          "verification_status": "needs_review",
+          "notes": "仅限研究型护理硕士，需核对 2027 学年适用性。 雅思学术类：写作至少 7.0。 托福 120 分制写作至少 27，6 分制写作至少 5.5。 PTE 写作至少 65，剑桥 C1A/C2P 写作至少 185。校方通常全年接受已落实资金或自费的研究学位申请；因系统切换，2026 年 11 月 2 日上午 9 点（AEDT）起暂停提交，预计 2027 年 1 月中下旬恢复。奖学金截止不是入学申请截止。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc4_uts_nursing",
+        "verification_status": "needs_review",
+        "materials": [
+          "研究计划及导师同意"
+        ],
+        "material_source_id": "src_27_oc4_uts_nursing",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1493,7 @@
     "name": "Master of Public Health",
     "degree": "MPH",
     "department": "Faculty of Health",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://studyonline.uts.edu.au/online-courses/master-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1151,20 +1503,49 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_078a84a52845",
+            "timeline_id": "application_deadline_sp5",
+            "applicant_group": "domestic",
+            "round": "UTS Online SP5，仅澳洲公民或永久居民，中午 12:00 AEDT",
+            "source_id": "src_27_oc12_uts_how",
+            "verification_status": "needs_review"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-10-18",
+            "date_end": null,
+            "timeline_id": "application_deadline_sp6",
+            "applicant_group": "domestic",
+            "round": "UTS Online SP6，仅澳洲公民或永久居民，中午 12:00 AEDT",
+            "source_id": "src_27_oc12_uts_how",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "79"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "58"
+              },
+              {
+                "name": "C1A/C2P",
+                "min_score": "176"
+              }
+            ],
+            "source_id": "src_27_oc12_uts_mph",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,16 +1561,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "仅限 UTS Online，现仅接受澳大利亚公民或永久居民，不接受国际生。须完成澳大利亚本科或更高学历，或境外同等学历。",
+            "source_id": "src_27_oc12_uts_mph",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc12_uts_mph",
+          "verification_status": "needs_review",
+          "notes": "仅限 UTS Online，现仅接受澳大利亚公民或永久居民，不接受国际生。所列英语分数适用于持境外学历的本地申请人。托福网考 79–93、写作 21，或纸考 550–583、TWE 4.5；PTE 58–64、写作 50；C1A/C2P 176–184、写作 169；或 AE5 通过。2027 年申请截止按 UTS Online 时区原文中午 12:00 AEDT，另有 SP1 至 SP4，分别于 1 月 11 日、3 月 8 日、5 月 3 日、6 月 28 日截止。 雅思学术类：写作至少 6.0。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
+        "source_id": "src_27_oc12_uts_mph",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1586,7 @@
     "name": "Master of Health Services Management",
     "degree": "MHSM",
     "department": "Faculty of Health",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://studyonline.uts.edu.au/online-courses/master-health-services-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1214,20 +1596,37 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_078a84a52845",
+            "timeline_id": "application_deadline_sp5",
+            "applicant_group": "domestic",
+            "round": "UTS Online SP5，仅澳洲公民或永久居民，中午 12:00 AEDT",
+            "source_id": "src_27_oc12_uts_how",
+            "verification_status": "needs_review"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-10-18",
+            "date_end": null,
+            "timeline_id": "application_deadline_sp6",
+            "applicant_group": "domestic",
+            "round": "UTS Online SP6，仅澳洲公民或永久居民，中午 12:00 AEDT",
+            "source_id": "src_27_oc12_uts_how",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc12_uts_mhsm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1642,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "仅限 UTS Online，现仅接受澳大利亚公民或永久居民，不接受国际生。须获健康领域本科或更高学历，或持本科及以上学历并有至少一年全职（1800 小时以上）或等量兼职的健康与社会照护行业相关专业经验；不计入学业或专业资格要求的实习。接受澳洲或境外同等学历。",
+            "source_id": "src_27_oc12_uts_mhsm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc12_uts_mhsm",
+          "verification_status": "needs_review",
+          "notes": "仅限 UTS Online，现仅接受澳大利亚公民或永久居民，不接受国际生。持境外学历的本地申请人可按下列雅思要求申请；其他英语证明方式按校方英语规定。2027 年申请截止按 UTS Online 时区原文中午 12:00 AEDT，另有 SP1 至 SP4，分别于 1 月 11 日、3 月 8 日、5 月 3 日、6 月 28 日截止。 雅思学术类：写作至少 6.0。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc12_uts_mhsm",
+        "verification_status": "needs_review",
+        "materials": [
+          "凭专业工作经验申请者须交简历。",
+          "凭工作经验申请者还须任选其一：雇主出具的服务证明、雇主签署的 UTS 服务证明表、确认工作经验的法定声明（仅澳洲居民）。"
+        ],
+        "material_source_id": "src_27_oc12_uts_mhsm",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1673,7 @@
     "name": "Master of Midwifery",
     "degree": "MMid",
     "department": "Faculty of Health",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-midwifery-research",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1289,8 +1695,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "94"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4.5"
+              },
+              {
+                "name": "Pearson PTE",
+                "min_score": "65"
+              },
+              {
+                "name": "Cambridge C1A/C2P",
+                "min_score": "185"
+              }
+            ],
+            "source_id": "src_27_oc6_uts_mid",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,17 +1733,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "限研究型：认可本科、同等或以上学历，或能证明研究潜力的其他资历。须有注册助产士执业许可，申请时须获导师同意。",
+            "source_id": "src_27_oc6_uts_mid",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc6_uts_mid",
+          "verification_status": "needs_review",
+          "notes": "现行研究型路径。托福 120 分制写作至少 27，6 分制写作至少 5.5；2027 年适用性须核实。 雅思学术类：写作至少 7.0。 PTE 写作至少 65，剑桥 C1A/C2P 写作至少 185。校方通常全年接受已落实资金或自费的研究学位申请；因系统切换，2026 年 11 月 2 日上午 9 点（AEDT）起暂停提交，预计 2027 年 1 月中下旬恢复。奖学金截止不是入学申请截止。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc6_uts_mid",
+        "verification_status": "needs_review",
+        "materials": [
+          "研究计划和导师同意"
+        ],
+        "material_source_id": "src_27_oc6_uts_mid",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1763,7 @@
     "name": "Master of Clinical Psychology",
     "degree": "MClinPsych",
     "department": "Faculty of Health",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-clinical-psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1352,8 +1785,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "91"
+              }
+            ],
+            "source_id": "src_27_oc_uts_clinical_psych",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,17 +1811,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "近 10 年内完成 APAC 一级、二级心理学课程，至少 H2A 或同等水平，GPA 5.8/7 及 6 个月心理健康相关专业工作经历；须符合临时注册资格、通过面试，海外学历需 APS 评估。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_clinical_psych"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_clinical_psych",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思听说读至少 7，写作至少 6.5。 托福听力与阅读至少 22，口语 24，写作 23。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "43900.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_clinical_psych",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_clinical_psych",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历，列明至少 6 个月心理健康专业工作经历",
+          "全部正式成绩单",
+          "心理学推荐系统：一份学术推荐及一份职业推荐"
+        ],
+        "material_source_id": "src_27_oc_uts_clinical_psych",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1393,7 +1855,7 @@
     "name": "Master of Physiotherapy",
     "degree": "MPhysio",
     "department": "Faculty of Health",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-physiotherapy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1415,8 +1877,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "91"
+              }
+            ],
+            "source_id": "src_27_oc_uts_physiotherapy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,17 +1903,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科及以上、GPA 5.15/7，近 10 年完成解剖、生理、运动生理、神经科学、心理及研究方法等先修课，须面试；海外物理治疗毕业生须说明重读动机。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_physiotherapy"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_physiotherapy",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思听说读至少 7，写作至少 6.5。 托福听力与阅读至少 22，口语 24，写作 23。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "53510.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_physiotherapy",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_physiotherapy",
+        "verification_status": "needs_review",
+        "materials": [
+          "先修课评估表",
+          "已获境外同专业学位者：重读动机个人陈述"
+        ],
+        "material_source_id": "src_27_oc_uts_physiotherapy",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1456,7 +1946,7 @@
     "name": "Master of Pharmacy",
     "degree": "MPharm",
     "department": "Faculty of Science",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-pharmacy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1478,8 +1968,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "91"
+              }
+            ],
+            "source_id": "src_27_oc_uts_pharmacy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +1994,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "常规通道要求本科及以上、GPA 4/7，近 10 年修完规定的药理、化学、生化、生理及数学或统计课程，并接受面试；海外药学毕业生须说明重读动机。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_pharmacy"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_pharmacy",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思听说读至少 7，写作至少 6.5。 托福听力与阅读至少 22，口语 24，写作 23。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "39815.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_pharmacy",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_pharmacy",
+        "verification_status": "needs_review",
+        "materials": [
+          "先修课评估表",
+          "已获境外同专业学位者：重读动机个人陈述"
+        ],
+        "material_source_id": "src_27_oc_uts_pharmacy",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2037,7 @@
     "name": "Master of Information Technology",
     "degree": "MIT",
     "department": "Faculty of Engineering and Information Technology",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-information-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1529,20 +2047,64 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_078a84a52845",
+            "timeline_id": "application_deadline_offshore",
+            "applicant_group": "international",
+            "round": "7 月入学（Spring），身在澳洲境外的国际生",
+            "source_id": "src_27_oc17_uts_calendar",
+            "verification_status": "needs_review"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "timeline_id": "application_deadline_onshore",
+            "applicant_group": "international",
+            "round": "7 月入学（Spring），身在澳洲境内的国际生",
+            "source_id": "src_27_oc17_uts_calendar",
+            "verification_status": "needs_review"
+          },
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-27",
+            "date_end": null,
+            "timeline_id": "application_deadline_domestic",
+            "applicant_group": "domestic",
+            "round": "7 月入学（Spring），本地生",
+            "source_id": "src_27_oc17_uts_calendar",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              },
+              {
+                "name": "Pearson PTE",
+                "min_score": "58"
+              },
+              {
+                "name": "Cambridge C1A / C2P",
+                "min_score": "176"
+              }
+            ],
+            "source_id": "src_27_oc4_u_university_of_technology_sydney_main_information_technology",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1558,17 +2120,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "满足任一路径：① 澳洲硕士或博士或境外同等学历；② 澳洲本科、研究生证书、研究生文凭或境外同等学历，至少 75% 科目及格（不计宽免及格）；③ 任意专业的上述本科、研究生证书或文凭等学历，加至少两年全职或等量兼职的中学后相关专业工作经验。",
+            "source_id": "src_27_oc4_u_university_of_technology_sydney_main_information_technology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_u_university_of_technology_sydney_main_information_technology",
+          "verification_status": "needs_review",
+          "notes": "现行课程要求，具体 2027 适用性待核。 雅思学术类：写作至少 6.0。 托福 120 分制写作至少 21，6 分制写作至少 4.5；PTE 写作至少 50，剑桥 C1A／C2P 写作至少 169；亦可凭 UTS College AE5 及格。2027 年 7 月开学：国际生按申请时所在地分境内外，本地生另列。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc4_u_university_of_technology_sydney_main_information_technology",
+        "verification_status": "needs_review",
+        "materials": [
+          "凭工作经验申请者须交简历。",
+          "另交工作证明：雇主出具的服务证明、雇主签署的 UTS 服务证明表、工作经历法定声明（仅限澳洲居民）、会计师或律师以公司信笺出具的正式信函（说明申请人经历或业务关系、经营时长及业务性质）或企业登记证原文与英文版，任选其一。"
+        ],
+        "material_source_id": "src_27_oc4_u_university_of_technology_sydney_main_information_technology",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2214,7 @@
     "name": "Master of Cyber Security",
     "degree": "MCybSec",
     "department": "Faculty of Engineering and Information Technology",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-cybersecurity",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1667,8 +2236,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc2_uts_master_of_cybersecurity",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2258,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
+            "status": "required",
+            "description": "例如澳大利亚或同等境外信息技术、电气与电子工程技术硕士或博士；本科、研究生证书或文凭路径另有通过科目比例要求。",
+            "source_id": "src_27_oc2_uts_master_of_cybersecurity",
             "verification_status": "needs_review"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_uts_master_of_cybersecurity",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 雅思学术类：写作至少 6.0。 材料为校级通用清单，项目和申请通道可能另有要求。"
         },
         "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc2_uts_master_of_cybersecurity",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +2290,7 @@
     "name": "Master of Artificial Intelligence",
     "degree": "MAI",
     "department": "Faculty of Engineering and Information Technology",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-artificial-intelligence",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1730,8 +2312,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_artificial_intelligence",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,17 +2342,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "信息技术、电气电子工程技术或数学科学方向硕博；或相关本科、研究生证书或文凭且至少 75% 科目及格（不计酌情及格）。另有相关工作经历通道。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_artificial_intelligence"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_artificial_intelligence",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "40660.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_artificial_intelligence",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_artificial_intelligence",
+        "verification_status": "needs_review",
+        "materials": [
+          "需证明工作经历或修读能力者：简历",
+          "对应通道：任职证明或校方接受的替代声明"
+        ],
+        "material_source_id": "src_27_oc_uts_artificial_intelligence",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1771,7 +2385,7 @@
     "name": "Master of Engineering",
     "degree": "MEng",
     "department": "Faculty of Engineering and Information Technology",
-    "official_url": "https://www.uts.edu.au/",
+    "official_url": "https://www.uts.edu.au/courses/master-of-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1793,8 +2407,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_078a84a52845",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (0–120)",
+                "min_score": "79"
+              },
+              {
+                "name": "TOEFL iBT (1–6)",
+                "min_score": "4"
+              }
+            ],
+            "source_id": "src_27_oc_uts_engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,17 +2437,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_078a84a52845",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "与拟读方向相关的工程或计算机科学硕博；或相关本科、研究生文凭或证书，至少 75% 科目及格，不计酌情及格。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_uts_engineering"
           },
-          "source_id": "src_078a84a52845",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_uts_engineering",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思单项：writing 6.0。 托福 0–120 单项：writing 21。 托福 1–6 单项：writing 4.5。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_078a84a52845",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_domestic",
+            "amount": "38320.00",
+            "condition": "2027 年本地学生首年预估学费，不适用于国际生或政府补助学额。",
+            "period": "first_year",
+            "currency": "AUD",
+            "applicant_group": "domestic",
+            "source_id": "src_27_oc_uts_engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_uts_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生常用材料：认证成绩单",
+          "认证的英语成绩副本（如以考试证明）",
+          "个人陈述（按项目要求）"
+        ],
+        "material_source_id": "src_27_oc_uts_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

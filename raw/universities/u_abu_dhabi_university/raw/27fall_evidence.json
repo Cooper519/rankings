@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_abu_dhabi_university",
+  "captured_at": "2026-12-26T06:20:36+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_abu_dhabi_university_main_business"
+  ],
+  "issues": [
+    {
+      "project_id": "u_abu_dhabi_university_main_business",
+      "description": "官网申请流程列申请费 420 迪拉姆，费用表列未税 400 迪拉姆，须以支付页面为准。"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.adu.ac.ae/admissions",
+      "requested_url": "https://www.adu.ac.ae/admissions",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-26T02:39:07+00:00",
+      "content_hash": "sha256:95ab974fb745a7e6c639bc7648c79c2e1e04b98d4c5157bbaabd66fc848858fb",
+      "source_id": "src_supp27_4",
+      "title": "Admissions | Apply to Abu Dhabi University",
+      "raw_file": "27fall/src_supp27_4.html.gz",
+      "markers": {
+        "admission_guide": [
+          "Review entry requirements, English language standards, and document checklists",
+          "Complete the online application form and upload all required supporting documents",
+          "qualifications from outside the UAE may need to meet additional requirements",
+          "certificate attestation and UAE Ministry of Education equivalency"
+        ]
+      },
+      "locator": "Admissions | Apply to Abu Dhabi University",
+      "class": "official_admission"
+    },
+    {
+      "retrieved_at": "2026-12-26T06:20:36+00:00",
+      "url": "https://www.adu.ac.ae/academics/program-finder/programdetail/master-of-business-administration-mba",
+      "requested_url": "https://www.adu.ac.ae/academics/program-finder/programdetail/master-of-business-administration-mba",
+      "source_id": "src_27_gulf_d5",
+      "title": "Master of Business Administration (MBA)",
+      "content_hash": "sha256:a37b394ed95ac196135e2da805b6d489fa6e586451abaa2cae9467c2de9f9cf3",
+      "http_status": 200,
+      "content_type": "text/html",
+      "raw_file": "27fall/src_27_gulf_d5.html.gz",
+      "locator": "官方学位及招生页：项目名称、学位路径或申请条件",
+      "markers": {
+        "program": [
+          "Master of Business Administration (MBA)"
+        ],
+        "admission": [
+          "how to apply admission requirements general requirements international students 1 hold an undergraduate degree. regular master’s admission normally requires a minimum cgpa of 3.0/4.0, or equivalent. 2 applicants with a minimum cgpa of 2.5/4.0 may receive conditional admission. 3 demonstrate at least three years of relevant work experience at the time of application. 4 meet english proficiency through ielts academic 6.0, toefl ibt 79, itp 550, or equivalent, taken within the previous two years. 5 conditional english admission may apply with ielts 5.5, toefl ibt 71, itp 530, or equivalent. 6 applicants with undergraduate degrees outside business must complete four mba pre-core courses: * mgt 482-pc – introduction to digital business management * acc 482-pc – introduction to accounting and finance * eco 482-pc – introduction to economics * bus 482-pc – quantitative methods in business 7 pre-core courses may be waived when an equivalent undergraduate course was completed with a grade of c or above. 8 applicants meeting the minimum requirements are invited for an interview based on academic background, professional experience, and program fit. 9 students conditionally admitted based on cgpa or english proficiency must participate in the college of business postgraduate mentorship program. 1 meet all general requirements listed for the program. 2 submit an attested bachelor’s degree, transcripts, and certificates from the country of issuance. 3 submit a passport copy valid for at least six months. 4 submit a police clearance certificate. 5 submit a uae ministry of education equivalency letter for qualifications obtained outside the uae."
+        ],
+        "fees": [
+          "pay aed 420 non-refundable application fee. 4 receive decision receive an admission decision once your application has been reviewed tuition & costs fees & financial aid tuition & costs (costs for the program with total estimated cost) abu dhabi tuition fee per credit hour – program requirements aed 2,940 admission application fee (non-refundable) aed 400 registration fee (non-refundable; paid once upon admission) aed 2,850"
+        ]
+      },
+      "anchor": "",
+      "text_snippet": "Master of Business Administration (MBA) · how to apply admission requirements general requirements international students 1 hold an undergraduate degree. regular master’s admission norm · pay aed 420 non-refundable application fee. 4 receive decision receive an admission decision once your application has been reviewed tuition & ",
+      "class": "concrete_program"
+    }
+  ]
+}

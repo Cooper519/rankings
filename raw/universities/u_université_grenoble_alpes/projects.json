@@ -8,7 +8,7 @@
     "degree": "MastersDegreein",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://www.univ-grenoble-alpes.fr/masters/masters-internationaux/inter-university-master-s-degree-in-health-data-science/inter-university-master-s-degree-in-health-data-science-medhas--1418371.kjsp",
+    "official_url": "https://licences-masters-sante.univ-grenoble-alpes.fr/masters/masters-internationaux/inter-university-master-s-degree-in-health-data-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -18,26 +18,47 @@
         "timelines": [],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2（符合豁免条件者可不交证书）"
+              }
+            ],
+            "source_id": "src_ebnl_hmed",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null
+            "min_score": null,
+            "source_id": "src_bnlm_gr13",
+            "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null
+            "min_score": null,
+            "source_id": "src_bnlm_gr13",
+            "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "联合健康数据科学硕士：面向生信、数学、统计、物理、生物医学工程、计算机或相关工程背景。其他本科可凭相应方向硕博学位或编程能力申请，后者应相当于通用结构化编程 100 学时或数据科学编程 50 学时。",
+            "source_id": "src_ebnl_hmed",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_42ea75717967",
+          "notes": "官网专业：Inter-university Master’s Degree in Health Data Science (MEDHAS)。格勒诺布尔校方链接至 URV 联合项目招生页。英语国家或英语授课准入学历可豁免语言证书，委员会可安排面试或水平测试。2027 秋先修另核。",
+          "source_id": "src_ebnl_hmed",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_bnlm_gr13",
+        "materials": [
+          "校级通用硕士申请材料",
+          "英语 B2 或同等证明（豁免除外）",
+          "收录论文、研究参与、持续培训和工作经历证明"
+        ],
+        "material_source_id": "src_ebnl_hmed",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

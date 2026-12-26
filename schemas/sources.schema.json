@@ -30,7 +30,15 @@
         "verification_status": { "$ref": "#/$defs/verification_status" },
         "title": { "type": "string" },
         "content_hash": { "type": "string" },
-        "evidence_text": { "type": "string" }
+        "evidence_text": { "type": "string" },
+        "admission_guide": {
+          "type": "object", "additionalProperties": false,
+          "required": ["cycle_id", "summary"],
+          "properties": {
+            "cycle_id": { "$ref": "#/$defs/id" },
+            "summary": { "type": "string", "minLength": 1 }
+          }
+        }
       }
     }
   }

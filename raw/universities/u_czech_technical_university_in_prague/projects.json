@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Information Technology",
-    "official_url": "https://www.cvut.cz/en/",
+    "official_url": "https://fit.cvut.cz/uchazeci/podminky-pririz/nie-admissions-conditions-2027.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,22 +16,28 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_401956200d84",
+            "timeline_id": "tl_27_czfitpdf_cs",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "英语授课信息学硕士申请人（计算机科学方向）",
+            "round": "2027/28：申请、缴费和上传护照",
+            "source_id": "src_27_map_czfitpdf",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_czfitpdf",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_401956200d84",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,17 +52,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_401956200d84",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_czfitpdf",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "需本科或硕士学历；捷克、斯洛伐克以外的学位须经认证或校方审核。入学信息学测试至少 60 分可进入英语面试；本院 2026/27 学年已完成或将完成信息学本科者免测试与面试。"
           },
-          "source_id": "src_401956200d84",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_czfitpdf",
+          "verification_status": "needs_review",
+          "notes": "2027/28 英语授课两年制 Informatics 硕士（Ing.）下的 Computer Science 方向，申请时选方向。申请费 1050 捷克克朗；英语母语者免证。"
         },
-        "fees": [],
-        "source_id": "src_401956200d84",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_czfitpdf_64000",
+            "type": "tuition",
+            "amount": "64000",
+            "currency": "CZK",
+            "period": "semester",
+            "applicant_group": "英语授课信息学硕士",
+            "condition": "第一学期，注册前支付",
+            "source_id": "src_27_map_czfitpdf",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_map_czfitpdf",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请时上传护照照片及身份信息页",
+          "突出信息技术技能和经验的简历（2027 年 4 月 7 日前）",
+          "本人签署的学习合同",
+          "本科或硕士学历及适用的认证证明",
+          "英语能力证书（母语者除外）；录取材料最晚 2027 年 9 月 13 日交齐"
+        ],
+        "material_source_id": "src_27_map_czfitpdf",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +224,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Faculty of Civil Engineering",
-    "official_url": "https://www.cvut.cz/en/",
+    "official_url": "https://portal.fsv.cvut.cz/en/legislat/fsv_pd_2026_10_v01_e.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -206,13 +234,14 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "map27_0",
+            "date_type": "exact",
+            "date": "2027-03-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_401956200d84",
-            "verification_status": "needs_review"
+            "round": "土木工程学院英语授课硕士",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_m_cvcf"
           }
         ],
         "requirements": {
@@ -235,16 +264,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_401956200d84",
+            "status": "required",
+            "description": "英语授课的土木工程硕士续读项目：土木工程、以技术课为主的建筑学或施工工程学士；须满足入学考试最低分或获认可，并按院长指引证明英语能力。",
+            "source_id": "src_map27_m_cvcf",
             "verification_status": "needs_review"
           },
-          "source_id": "src_401956200d84",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_m_cvcf",
+          "verification_status": "needs_review",
+          "notes": "限土木工程学院相应英语授课路径。"
         },
         "fees": [],
-        "source_id": "src_401956200d84",
+        "source_id": "src_map27_m_cvcf",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +352,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Faculty of Biomedical Engineering",
-    "official_url": "https://www.cvut.cz/en/",
+    "official_url": "https://www.fbmi.cvut.cz/student/studium-informace?section=bme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -343,10 +373,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_czbmeinfo",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_401956200d84",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "捷克语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -361,16 +396,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_401956200d84",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_czbmec",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "只接受已完成本科且由此取得捷克第 96/2004 号法律规定的生物医学技术员执业资格者。"
           },
-          "source_id": "src_401956200d84",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_czbmec",
+          "verification_status": "needs_review",
+          "notes": "Biomedicínské inženýrství 两年制衔接硕士（Ing.），仅对应捷克语路径；外国申请人（斯洛伐克公民除外）须证明捷克语至少 B2。"
         },
         "fees": [],
-        "source_id": "src_401956200d84",
+        "source_id": "src_27_map_czbmec",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +484,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "Faculty of Architecture",
-    "official_url": "https://www.cvut.cz/en/",
+    "official_url": "https://www.fa.cvut.cz/en/applicants/master-s-degrees/architecture-and-urbanism-master-degree",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +493,65 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_all",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_401956200d84",
+            "applicant_group": "all",
+            "round": "英语建筑与城市规划硕士 · 网申",
+            "source_id": "src_rcz_archpdf",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_all",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "英语建筑与城市规划硕士 · 网申",
+            "source_id": "src_rcz_archpdf",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "portfolio",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-02-15",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "英语建筑与城市规划硕士 · 作品集上传",
+            "source_id": "src_rcz_archpdf",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_401956200d84",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL PBT",
+                "min_score": "550"
+              },
+              {
+                "name": "TOEFL CBT",
+                "min_score": "213"
+              },
+              {
+                "name": "Cambridge English",
+                "min_score": "C1 Advanced"
+              }
+            ],
+            "source_id": "src_rcz_archpdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +567,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_401956200d84",
+            "status": "required",
+            "description": "须持同专业或相关专业学士学位，参加作品集评审和口试，至少取得 70 分，再按总分和名额录取。",
+            "source_id": "src_rcz_archpdf",
             "verification_status": "needs_review"
           },
-          "source_id": "src_401956200d84",
-          "verification_status": "needs_review"
+          "source_id": "src_rcz_archpdf",
+          "verification_status": "needs_review",
+          "notes": "按建筑学院建筑学专业的 Architecture and Urbanism（N0731A010010）两年制英语硕士申请，非景观建筑或综合城市发展；MArch 为原记录标签。邮箱须验证，网申须最终提交，每份申请费 1,050 捷克克朗。英语证书须在五年内，可用全英语授课本科或硕士毕业证明替代。学历与英语证明的认证副本须在注册日前至少三天送达。"
         },
         "fees": [],
-        "source_id": "src_401956200d84",
-        "verification_status": "needs_review"
+        "source_id": "src_rcz_archg",
+        "verification_status": "needs_review",
+        "materials": [
+          "单份 PDF 作品集：最大 A3、最多 30 页、50 MB，不含简历、动机信及声明的页数",
+          "结构化简历（含所有高等教育经历）",
+          "动机信",
+          "作品署名及团队贡献声明",
+          "学士学位证明",
+          "英语能力证明"
+        ],
+        "material_source_id": "src_rcz_archpdf",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -710,20 +801,37 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "admission27_1",
+            "date_type": "exact",
+            "date": "2027-06-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_401956200d84",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "学院公布的硕士续读招生",
+            "verification_status": "needs_review",
+            "source_id": "src_gap27_w30_3"
+          },
+          {
+            "event": "admission_test",
+            "timeline_id": "admission27_2",
+            "date_type": "exact",
+            "date": "2027-07-08",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "线上入学考试，按适用路径参加",
+            "verification_status": "needs_review",
+            "source_id": "src_gap27_w30_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_401956200d84",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "5.5"
+              }
+            ],
+            "source_id": "src_gap27_w30_3",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,13 +847,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_401956200d84",
+            "status": "required",
+            "description": "核科学与物理工程学院核工程硕士续读项目：须满足英语 B2 及专业入学考试规定，符合条件的本科毕业生可向院长申请免试。",
+            "source_id": "src_gap27_w30_3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_401956200d84",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w30_3",
+          "verification_status": "needs_review",
+          "notes": "限英语授课的电离辐射应用物理方向。"
         },
         "fees": [],
         "source_id": "src_401956200d84",

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,14 +29,27 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6a34fb094b1",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "8.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_27_us_br4",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6a34fb094b1",
+            "source_id": "src_27_us_br4",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -51,12 +64,22 @@
             "source_id": "src_e6a34fb094b1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_br4",
+          "verification_status": "needs_review",
+          "notes": "非英语母语国际申请人按项目页核对英语授课学位及指定地区豁免。GRE 专项考试不要求。鼓励提交 GRE 普通考试；新制 TOEFL 强烈建议 5.5 及以上。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_br4",
+        "verification_status": "needs_review",
+        "materials": [
+          "各院校成绩单（申请可用非正式版，入学前补正式版）",
+          "境外学位认证评估（非美国院校学位，入学前）",
+          "三封推荐信（本校第五年硕士两封）",
+          "简历",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_us_br4",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +93,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://graduateprograms.brown.edu/graduate-program/electrical-and-computer-engineering-scm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,14 +115,27 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6a34fb094b1",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_rusa_ap20",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6a34fb094b1",
+            "source_id": "src_27_rusa_ap20",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -114,12 +150,24 @@
             "source_id": "src_e6a34fb094b1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_ap20",
+          "verification_status": "needs_review",
+          "notes": "官网项目名称为 Master of Science in Electrical and Computer Engineering。常规秋季优先 2 月 1 日、最终 4 月 1 日，未标申请年份。 GRE General 建议提交，Subject 不要求。非英语母语国际生提交英语成绩；全英语教学学位或校方指定国家大学学位可免。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_ap20",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单（入学前交正式件）",
+          "三封推荐信（五年制衔接生两封）",
+          "1000–1500 词个人陈述",
+          "简历",
+          "英语成绩（适用时）",
+          "美国以外取得学位者入学前完成指定学历评估",
+          "视频文书"
+        ],
+        "material_source_id": "src_27_rusa_ap20",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +181,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://graduateprograms.brown.edu/graduate-program/mechanical-engineering-and-applied-mechanics-scm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,14 +203,27 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6a34fb094b1",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_27_rusa_p20me",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6a34fb094b1",
+            "source_id": "src_27_rusa_p20me",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -177,12 +238,23 @@
             "source_id": "src_e6a34fb094b1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p20me",
+          "verification_status": "needs_review",
+          "notes": "官网项目名称为 Master of Science in Mechanical Engineering and Applied Mechanics。常规秋季优先 2 月 1 日、最终 4 月 1 日，未标申请年份。 GRE General 建议提交，Subject 不要求。非英语母语国际生提交英语成绩；全英语教学学位或校方指定国家大学学位可免。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p20me",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单（入学前交正式件）",
+          "三封推荐信（五年制衔接生两封）",
+          "1000–1500 词个人陈述",
+          "简历",
+          "英语成绩（适用时）",
+          "美国以外取得学位者入学前完成指定学历评估"
+        ],
+        "material_source_id": "src_27_rusa_p20me",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +331,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "School of Engineering",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://graduateprograms.brown.edu/graduate-program/materials-science-and-engineering-scm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,14 +353,27 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6a34fb094b1",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_us_c45x20",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e6a34fb094b1",
+            "source_id": "src_27_us_c45x20",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -303,12 +388,23 @@
             "source_id": "src_e6a34fb094b1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_c45x20",
+          "verification_status": "needs_review",
+          "notes": "非英语母语国际申请人按项目页核对英语授课学位及指定地区豁免。GRE 专项考试不要求。依据 Materials Science and Engineering ScM，推荐提交 GRE 普通考试。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_c45x20",
+        "verification_status": "needs_review",
+        "materials": [
+          "各院校成绩单（申请可用非正式版，入学前补正式版）",
+          "境外学位认证评估（非美国院校学位，入学前）",
+          "三封推荐信（本校第五年硕士两封）",
+          "简历",
+          "英语成绩（适用时）",
+          "个人陈述（1,000 至 1,500 词）"
+        ],
+        "material_source_id": "src_27_us_c45x20",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +418,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://graduateprograms.brown.edu/graduate-program/physics-scm",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,14 +440,27 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e6a34fb094b1",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_us_br10",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_e6a34fb094b1",
+            "source_id": "src_27_us_br10",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -361,17 +470,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e6a34fb094b1",
+            "status": "required",
+            "description": "期望本科具备扎实的物理或相近学科基础。",
+            "source_id": "src_27_us_br10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_br10",
+          "verification_status": "needs_review",
+          "notes": "非英语母语国际申请人按项目页核对英语授课学位及指定地区豁免。GRE 专项考试不要求。 官网未明确标注适用 2027 秋季，需复核。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_br10",
+        "verification_status": "needs_review",
+        "materials": [
+          "各院校成绩单（申请可用非正式版，入学前补正式版）",
+          "境外学位认证评估（非美国院校学位，入学前）",
+          "三封推荐信",
+          "简历",
+          "英语成绩（适用时）",
+          "个人陈述（1,000 至 1,500 词）"
+        ],
+        "material_source_id": "src_27_us_br10",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +505,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://bulletin.brown.edu/graduate/concentrations/chem/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -429,11 +549,12 @@
             "source_id": "src_e6a34fb094b1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_fau_bchem",
+          "verification_status": "needs_review",
+          "notes": "2026/27 校方公报列明化学系授予 Sc.M.、A.M. 与博士。此处只对应 Sc.M.，未确认独立硕士招生。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
+        "source_id": "src_map27_fau_bchem",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +758,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.brown.edu/",
+    "official_url": "https://bulletin.brown.edu/graduate/concentrations/econ/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -681,11 +802,12 @@
             "source_id": "src_e6a34fb094b1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e6a34fb094b1",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_fau_becon",
+          "verification_status": "needs_review",
+          "notes": "2026/27 学位公报列明经济学博士在读或退出时可获 A.M.。须通过微观、宏观及计量经济学的八门课，这是授位要求，不是硕士申请条件。"
         },
         "fees": [],
-        "source_id": "src_e6a34fb094b1",
+        "source_id": "src_map27_fau_becon",
         "verification_status": "needs_review"
       }
     ],

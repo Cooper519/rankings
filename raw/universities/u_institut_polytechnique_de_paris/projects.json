@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Computer Science Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip_computer_science_program",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +85,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：计算机科学理学本科。",
+            "source_id": "src_bnl2_ip_computer_science_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_computer_science_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_computer_science_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述（须说明科研兴趣与动机）"
+        ],
+        "material_source_id": "src_bnl2_ip_computer_science_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +118,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Computer Science Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/masters-data-and-artificial-intelligence",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,13 +127,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
             "verification_status": "needs_review"
           }
         ],
@@ -93,33 +175,42 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ai",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ai",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ai",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "Master's in Data and Artificial Intelligence (DataAI)：M1 要求计算机科学本科，要求英语。",
+            "source_id": "src_bnlm_mapip_ai",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapip_ai",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's in Data and Artificial Intelligence (DataAI)。仅限 IP Paris 平台第一、二轮。Mon Master 另查；第三轮仅部分专业开放，不作为无条件截止。专业先修条件未单独标年。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapip_ai",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线提交推荐",
+          "简历",
+          "目的陈述（研究兴趣及动机）"
+        ],
+        "material_source_id": "src_bnlm_mapip_ai",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +224,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Computer Science Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/applied-mathematics-and-statistics-program/masters-data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,13 +233,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
             "verification_status": "needs_review"
           }
         ],
@@ -156,33 +281,42 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ds",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ds",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ds",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "Master's in Data Science：M1 要求数学、数学科学或相关本科；列明英语、法语要求。",
+            "source_id": "src_bnlm_mapip_ds",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapip_ds",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master's in Data Science。仅限 IP Paris 平台第一、二轮。Mon Master 另查；第三轮仅部分专业开放，不作为无条件截止。专业先修条件未单独标年。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapip_ds",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnlm_mapip_ds",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +330,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Applied Mathematics Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/mathematics-and-applications-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +339,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip_mathematics_and_applications_program",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +408,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：数学与应用方向：数学、数学科学本科或同等资格，另有法语要求。",
+            "source_id": "src_bnl2_ip_mathematics_and_applications_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_mathematics_and_applications_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_mathematics_and_applications_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip_mathematics_and_applications_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +441,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +450,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip_physics_program",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +519,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：物理理学本科，基础物理和数学成绩优异。",
+            "source_id": "src_bnl2_ip_physics_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_physics_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_physics_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip_physics_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +552,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/chemistry-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +561,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              }
+            ],
+            "source_id": "src_bnl2_ip_chemistry_program",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +630,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：具备 M1 课程先修知识的化学理学本科。",
+            "source_id": "src_bnl2_ip_chemistry_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_chemistry_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_chemistry_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip_chemistry_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +663,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Electrical Engineering Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/electrical-engineering-program-e3a",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +672,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEIC",
+                "min_score": "785"
+              },
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +749,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：电气工程或相关本科。EOE-MIE 要求扎实的应用数学及电子与光学知识；TNM-Datapac 要求扎实的应用数学和计算机基础。法语授课项目另需法语 B2。",
+            "source_id": "src_bnl2_ip1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip1",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip1",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +782,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Mechanical Engineering Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/mechanics-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +791,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip_mechanics_program",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +860,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：仅 Mechanics 项目：力学、应用于力学或物理的数学、物理与力学本科或同等学历。法语通常 A1，流体力学方向英语学生可不具备法语基础。",
+            "source_id": "src_bnl2_ip_mechanics_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_mechanics_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_mechanics_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip_mechanics_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +893,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Civil Engineering Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/civil-engineering-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +902,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "法语 CEFR",
+                "min_score": "拉丁语系学生 B1，其他国家学生 B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip_civil_engineering_program",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +971,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：物理、力学、数学、工程科学等理科本科，或土木工程本科、CPES。",
+            "source_id": "src_bnl2_ip_civil_engineering_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_civil_engineering_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_civil_engineering_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "高中至今的文凭及成绩单",
+          "排名证明（如有）",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述",
+          "身份证明复印件"
+        ],
+        "material_source_id": "src_bnl2_ip_civil_engineering_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +1069,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Biomedical Engineering Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/health-engineering-program/masters-biomedical-engineering-bme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +1078,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2 或同等水平"
+              }
+            ],
+            "source_id": "src_bnl2_ip_bme",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +1147,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：工程、物理或应用数学本科。",
+            "source_id": "src_bnl2_ip_bme",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_bme",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_bme",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip_bme",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1180,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Materials Science Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-2-materials-science-and-nano-objects-nanomat",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +1189,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
             "verification_status": "needs_review"
           }
         ],
@@ -723,33 +1237,42 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ms",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ms",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_bnlm_mapip_ms",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "Master Year 2 in Materials Science and Nano-Objects - Nanomat：仅 M2 方向：以最高荣誉完成硕士第一年或同等学位，个人研究计划须符合项目目标，要求英语。",
+            "source_id": "src_bnlm_mapip_ms",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapip_ms",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Year 2 in Materials Science and Nano-Objects - Nanomat。仅限 IP Paris 平台第一、二轮。Mon Master 另查；第三轮仅部分专业开放，不作为无条件截止。专业先修条件未单独标年。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapip_ms",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnlm_mapip_ms",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1286,7 @@
     "name": "MSc Optics",
     "degree": "MSc",
     "department": "Optics Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-1-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,47 +1295,95 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 自有平台第 1 轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 自有平台第 1 轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 自有平台第 2 轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 自有平台第 2 轮（不含 Mon Master）",
+            "source_id": "src_bnlm_ip3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_54880d3b42e4",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_bnl2_ip_physics_program",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_c12_ciph",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_54880d3b42e4",
+            "source_id": "src_c12_ciph",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "M1 物理学 LOM 主修：须取得符合所选主修先修要求的物理学理学学士，物理和数学基础成绩优秀。",
+            "source_id": "src_c12_ciph",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_c12_ciph",
+          "verification_status": "needs_review",
+          "notes": "IP Paris 物理学硕士 M1 正式主修方向 LOM（Laser, Optics, Light-Matter Interactions），须按物理学硕士申请并完成 M2 方可获学位。按国籍、居住国及项目确定申请平台。第三轮并非所有项目开放，未计入；Mon Master 另查。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_c12_ciph",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlm_ip3",
+        "materials": [
+          "学历证明及成绩单",
+          "两封学术推荐信（推荐人在线直接提交）",
+          "简历",
+          "动机或目的陈述"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1397,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Biology Department",
-    "official_url": "https://www.ip-paris.fr/en",
+    "official_url": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/biology-and-health-program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,13 +1406,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_ip_paris_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_54880d3b42e4",
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-14",
+            "date_end": null,
+            "applicant_group": "ip_paris_1",
+            "round": "IP Paris 平台第一轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_ip_paris_2",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-15",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_ip_paris_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "ip_paris_2",
+            "round": "IP Paris 平台第二轮（不含 Mon Master）",
+            "source_id": "src_bnl2_ip3",
             "verification_status": "needs_review"
           }
         ],
@@ -865,17 +1470,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_54880d3b42e4",
+            "status": "required",
+            "description": "IP Paris 国家硕士 M1：仅生物与健康方向：分子或细胞生物本科或同等学历；物理、化学、数学、计算机本科须对生命科学有浓厚兴趣且具备生物基础。要求英语。",
+            "source_id": "src_bnl2_ip_biology_and_health_program",
             "verification_status": "needs_review"
           },
-          "source_id": "src_54880d3b42e4",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl2_ip_biology_and_health_program",
+          "verification_status": "needs_review",
+          "notes": "仅限通过 IP Paris 申请平台的国家硕士申请人；Mon Master 另查。第三轮 2027-04-01 至 05-31 仅部分项目开放，未计入截止。专业先修条件未标年份，须复核。"
         },
         "fees": [],
-        "source_id": "src_54880d3b42e4",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl2_ip_biology_and_health_program",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "两名学术推荐人在线直接提交推荐",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_bnl2_ip_biology_and_health_program",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

@@ -105,39 +105,11 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "month",
-            "date": "2026-09",
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_78856e1ccd0b",
-            "verification_status": "extracted",
-            "timeline_id": "application_deadline_month_2026_09"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "range",
-            "date": "2026-02-13",
-            "date_end": "2026-09-01",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_78856e1ccd0b",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_range_2026_02_13"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [
-              {
-                "name": "IELTS",
-                "min_score": "6.5"
-              }
-            ]
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -153,14 +125,14 @@
           },
           "notes": "",
           "source_id": "src_78856e1ccd0b",
-          "verification_status": "extracted"
+          "verification_status": "needs_review"
         },
         "fees": []
       }
     ],
     "status": "active",
     "verification_status": "extracted",
-    "notes": "from official page; deadline:month:2026-09; lang:IELTS 6.5"
+    "notes": "原提取信息与本申请周期或项目不符，待复查。"
   },
   {
     "project_id": "u_oxford_brookes_university_main_postgraduate_applications",
@@ -245,57 +217,12 @@
           "source_id": "src_4f122d421068",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_9535_gbp",
-            "type": "tuition",
-            "amount": "9535",
-            "currency": "GBP",
-            "period": "unknown",
-            "applicant_group": "international",
-            "condition": "ford Brookes will be increasing undergraduate tuition fees for UK students from £9,535 to £9,790 for the 2026/27 academic year. See more details Whether you’re a curr",
-            "source_id": "src_4f122d421068",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_9790_gbp",
-            "type": "tuition",
-            "amount": "9790",
-            "currency": "GBP",
-            "period": "unknown",
-            "applicant_group": "international",
-            "condition": "es will be increasing undergraduate tuition fees for UK students from £9,535 to £9,790 for the 2026/27 academic year. See more details Whether you’re a current studen",
-            "source_id": "src_4f122d421068",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_5338_gbp",
-            "type": "tuition",
-            "amount": "5338",
-            "currency": "GBP",
-            "period": "unknown",
-            "applicant_group": "non_eu",
-            "condition": "receipt of a UK Government Postgraduate loan.Our postgraduate research fees are £5,338 a year for full-time study in 2026/27. For international students, they are bet",
-            "source_id": "src_4f122d421068",
-            "verification_status": "extracted"
-          },
-          {
-            "fee_id": "tuition_18300_gbp",
-            "type": "tuition",
-            "amount": "18300",
-            "currency": "GBP",
-            "period": "unknown",
-            "applicant_group": "non_eu",
-            "condition": "ar for full-time study in 2026/27. For international students, they are between £18,300 and £20,100 depending on the programme of study..To confirm the exact fees for",
-            "source_id": "src_4f122d421068",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": []
       }
     ],
     "status": "active",
     "verification_status": "extracted",
-    "notes": "from official page; fee:GBP9535/unknown(international)"
+    "notes": "原提取信息与本申请周期或项目不符，待复查。"
   },
   {
     "project_id": "u_oxford_brookes_university_main_funding",

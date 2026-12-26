@@ -70,7 +70,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://www.engg.nagoya-u.ac.jp/app/api/prospective/public/download/161",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +83,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_ee_27fall_unknown"
           }
         ],
         "requirements": {
@@ -109,13 +110,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
+          "verification_status": "needs_review",
+          "notes": "以上为《名古屋大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -133,7 +135,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://www.engg.nagoya-u.ac.jp/app/api/prospective/public/download/161",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,10 +148,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_mech_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -172,13 +175,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
+          "verification_status": "needs_review",
+          "notes": "以上为《名古屋大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -205,28 +209,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_civil_eng_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 土木与环境工程 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_civil_eng_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 土木与环境工程 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_civil_eng_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 土木与环境工程 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -235,17 +279,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。",
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mciv",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 土木与环境工程 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_civil_eng_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 土木与环境工程 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_civil_eng_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 土木与环境工程 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mciv",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mciv",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "GRE 成绩（选交）"
+        ],
+        "material_source_id": "src_27_nagoya_mciv",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -259,7 +341,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://www.engg.nagoya-u.ac.jp/app/api/prospective/public/download/161",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,10 +354,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_chemical_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -298,13 +381,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
+          "verification_status": "needs_review",
+          "notes": "以上为《名古屋大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -322,7 +406,7 @@
     "name": "MSc Materials Science",
     "degree": "MSc",
     "department": "Graduate School of Engineering",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://www.engg.nagoya-u.ac.jp/app/api/prospective/public/download/161",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,10 +419,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_materials_eng_27fall_unknown"
           }
         ],
         "requirements": {
@@ -361,13 +446,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
+          "verification_status": "needs_review",
+          "notes": "以上为《名古屋大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -394,28 +480,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_physics_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 物理与数学·理学研究科 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_physics_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 物理与数学·理学研究科 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_physics_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 物理与数学·理学研究科 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -424,17 +550,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。",
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mphsci",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 物理与数学·理学研究科 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。选交的 GRE 指物理专项。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_physics_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 物理与数学·理学研究科 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_physics_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 物理与数学·理学研究科 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mphsci",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mphsci",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "GRE 物理专项成绩（选交）",
+          "与拟申请导师往来的电子邮件"
+        ],
+        "material_source_id": "src_27_nagoya_mphsci",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -457,22 +622,62 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_chemistry_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 化学·理学研究科 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_chemistry_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 化学·理学研究科 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_chemistry_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 化学·理学研究科 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -487,17 +692,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。",
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mchsci",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 化学·理学研究科 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_chemistry_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 化学·理学研究科 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_chemistry_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 化学·理学研究科 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mchsci",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mchsci",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "与拟申请导师往来的电子邮件"
+        ],
+        "material_source_id": "src_27_nagoya_mchsci",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -520,22 +763,62 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_biology_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 生物与生物农业科学·理学研究科 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_biology_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 生物与生物农业科学·理学研究科 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_biology_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 生物与生物农业科学·理学研究科 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -550,17 +833,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。须获得导师同意后方可提交。",
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mbiosci",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 生物与生物农业科学·理学研究科 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_biology_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 生物与生物农业科学·理学研究科 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_biology_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 生物与生物农业科学·理学研究科 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mbiosci",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mbiosci",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要（选交）",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "与拟申请导师往来的电子邮件"
+        ],
+        "material_source_id": "src_27_nagoya_mbiosci",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -583,28 +904,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_mathematics_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 物理与数学·数学研究科 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_mathematics_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 物理与数学·数学研究科 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_mathematics_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 物理与数学·数学研究科 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -613,17 +974,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。",
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mphmat",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 物理与数学·数学研究科 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。选交的 GRE 指物理专项。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_mathematics_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 物理与数学·数学研究科 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_mathematics_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 物理与数学·数学研究科 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mphmat",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mphmat",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "GRE 物理专项成绩（选交）"
+        ],
+        "material_source_id": "src_27_nagoya_mphmat",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -637,7 +1036,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Graduate School of Medicine",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://www.med.nagoya-u.ac.jp/medical_J/graduate/master/outline/ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +1049,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_medicine_27fall_unknown"
           }
         ],
         "requirements": {
@@ -676,13 +1076,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "医科学课程面向医学部以外的本科背景，通常为四年制本科毕业生；通过申请材料和口试评价基础学力与语言能力。",
+            "source_id": "src_direct27_nagoya_university_wdjna3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_nagoya_university_wdjna3",
+          "verification_status": "needs_review",
+          "notes": "仅对应医科学研究方向，授予修士（医科学），非公共卫生或医学教育方向。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -700,7 +1101,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Graduate School of Pharmaceutical Sciences",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://www.ps.nagoya-u.ac.jp/graduate_course/education/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +1114,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_pharmacy_27fall_unknown"
           }
         ],
         "requirements": {
@@ -739,13 +1141,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "笔试与口试考查有机化学或生命科学基础，以及科技英语阅读能力。",
+            "source_id": "src_direct27_nagoya_university_wdpna3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_nagoya_university_wdpna3",
+          "verification_status": "needs_review",
+          "notes": "仅对应博士前期的研究型修士（創薬科学），非药剂师执业课程。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -763,7 +1166,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Graduate School of Law",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://en.nagoya-u.ac.jp/academics/graduate/law/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,10 +1179,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_law_27fall_unknown"
           }
         ],
         "requirements": {
@@ -802,13 +1206,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
+            "status": "required",
+            "description": "硕士入学资格可满足以下任一途径：日本大学毕业、在日本境外完成 16 年正规学校教育，或在符合校方认可条件的境外院校完成学制至少 3 年的课程并取得学士同等学位。年满 22 岁且经个别审查认定达到大学毕业同等或以上学力者也可取得资格。",
+            "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
             "verification_status": "needs_review"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_evidence27_nagoya_university_ddwenareg0_76_126",
+          "verification_status": "needs_review",
+          "notes": "以上为《名古屋大学大学院通则》第 11 条所列的部分资格途径。2027 年秋季是否招生及研究科细则待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -835,28 +1240,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_economics_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 经济与工商管理 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_economics_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 经济与工商管理 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_economics_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 经济与工商管理 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -865,17 +1310,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。另须获经济学、工商管理或同等学士学位。",
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mecon",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 经济与工商管理 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅一轮。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_economics_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 经济与工商管理 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_economics_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 经济与工商管理 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mecon",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mecon",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划及申请动机陈述",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "GRE 成绩（选交）"
+        ],
+        "material_source_id": "src_27_nagoya_mecon",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -952,7 +1435,7 @@
     "name": "MA Letters",
     "degree": "MA",
     "department": "Graduate School of Letters",
-    "official_url": "https://en.nagoya-u.ac.jp/",
+    "official_url": "https://jalii.law.nagoya-u.ac.jp/stuwork/nurule416_104-420_109-a.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,10 +1448,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_nagoya_university_main_letters_27fall_unknown"
           }
         ],
         "requirements": {
@@ -997,7 +1481,8 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "2008 年版学位规程原文及对照表列出文学研究科文学硕士（MA）。该研究科于 2017 年 4 月并入人文学研究科。历史资料仅用于确认原学位，2027 年秋季招生待核。"
         },
         "fees": [],
         "source_id": "src_337f1a4d07da",
@@ -1024,28 +1509,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_bioagricultural_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 生物与生物农业科学·生命农学研究科 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_bioagricultural_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 生物与生物农业科学·生命农学研究科 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_bioagricultural_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 生物与生物农业科学·生命农学研究科 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -1054,17 +1579,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。须获得导师同意后方可提交。",
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mbioagr",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 生物与生物农业科学·生命农学研究科 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_bioagricultural_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 生物与生物农业科学·生命农学研究科 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_bioagricultural_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 生物与生物农业科学·生命农学研究科 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mbioagr",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mbioagr",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要（选交）",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "GRE 成绩（选交）",
+          "与拟申请导师往来的电子邮件"
+        ],
+        "material_source_id": "src_27_nagoya_mbioagr",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1087,28 +1651,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_nagoya_university_main_environmental_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 地球与环境科学 · 普通申请首轮，日本时间 09:00",
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_environmental_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-13",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 地球与环境科学 · 普通申请首轮，日本时间正午 12:00",
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_nagoya_university_main_environmental_27fall_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-22",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "10 月入学 G30 英语硕士 · 地球与环境科学 · 普通申请首轮，提交原件或认证件",
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80（原制）或 4.0（新制）"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "110"
+              },
+              {
+                "name": "CEFR",
+                "min_score": "C1（须载于正式成绩单）"
+              }
+            ],
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -1117,17 +1721,56 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_337f1a4d07da",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "须在 2027-09-30 前满足资格路径之一，例如在日本境外完成 16 年学制，或完成至少三年制大学课程并获相当于学士的学位。提交申请前须联系拟申请导师，咨询研究课题。",
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
           },
-          "source_id": "src_337f1a4d07da",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nagoya_mees",
+          "verification_status": "extracted",
+          "notes": "10 月入学 G30 英语硕士 · 地球与环境科学 · 普通申请首轮。英语考试成绩须来自 2025 年 1 月及以后的考试。大学主要授课语言为英语者可提交官方证明代替语言成绩。申请费 20,000 日元。仅有空位且开放的项目才接受后续轮申请。"
         },
-        "fees": [],
-        "source_id": "src_337f1a4d07da",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_nagoya_university_main_environmental_27fall_tuition",
+            "type": "tuition",
+            "amount": "535800",
+            "currency": "JPY",
+            "period": "per_year",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 地球与环境科学 · 普通申请首轮；全年学费，标准可能调整。",
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "u_nagoya_university_main_environmental_27fall_registration",
+            "type": "registration",
+            "amount": "282000",
+            "currency": "JPY",
+            "period": "once",
+            "applicant_group": "all",
+            "condition": "10 月入学 G30 英语硕士 · 地球与环境科学 · 普通申请首轮；获使馆推荐或大学推荐的 MEXT 奖学金录取者免交。",
+            "source_id": "src_27_nagoya_mees",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_nagoya_mees",
+        "verification_status": "extracted",
+        "materials": [
+          "网上申请表及证件照",
+          "学士学位证或预计毕业证明",
+          "正式成绩单及评分标准",
+          "英语成绩或授课语言证明",
+          "研究计划",
+          "推荐人直接提交的推荐信",
+          "本科毕业研究概要",
+          "国籍与居留身份证明；居日外国人附在留卡正反面",
+          "按情况附在读证明、MEXT 奖学金证明或日本国内银行转账凭据",
+          "GRE 成绩（选交）",
+          "与拟申请导师往来的电子邮件"
+        ],
+        "material_source_id": "src_27_nagoya_mees",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",

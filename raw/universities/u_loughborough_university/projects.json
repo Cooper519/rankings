@@ -70,7 +70,7 @@
     "name": "MSc Automotive Engineering",
     "degree": "MSc",
     "department": "School of Aeronautical, Automotive, Chemical and Materials Engineering",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/automotive-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,51 +79,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "工程或物理科学 2:1 荣誉学位或同等学历，须学过数学、动力学、结构、流体和热力学；2:2 加汽车行业相关经验可酌情考虑。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc1",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc1",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "32750",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc1",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc1",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc1",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Automotive Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_chemical_eng",
@@ -196,7 +252,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "School of Architecture, Building and Civil Engineering",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/civil-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +261,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "土木工程紧密相关专业 2:1 荣誉学位或同等学历；职业机构会员资格可酌情替代学位。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc3",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc3",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "27000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc3",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13250",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc3",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc3",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Civil Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_comp_sci",
@@ -259,7 +371,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/computer-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,51 +380,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "任意专业 2:2 荣誉学位。近期已取得计算机相关学位者，校方建议改申高级计算机科学或其他专门方向。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc4",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc4",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "31750",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc4",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc4",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc4",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_data_science",
@@ -322,7 +490,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/data-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,61 +499,117 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "除计算机科学以外专业的 2:2 荣誉学位或同等学历。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc5",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc5",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "31750",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc5",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc5",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc5",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Data Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_ee",
     "university_id": "u_loughborough_university",
     "campus_id": "main",
     "normalized_program_code": "ee",
-    "name": "MSc Electronic and Electrical Engineering",
+    "name": "MSc Electrical and Electronic Engineering",
     "degree": "MSc",
     "department": "School of Electronic, Electrical and Systems Engineering",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/electrical-electronic-engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,51 +618,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "通常要求 2:2 或以上荣誉本科，工程或物理科学优先。相关工作经验丰富者可酌情考虑。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc6",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc6",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "31750",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc6",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc6",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc6",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Electronic and Electrical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_env_eng",
@@ -574,7 +854,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "School of Mechanical, Electrical and Manufacturing Engineering",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://lucas.lboro.ac.uk/pub-apx/f?p=303:107::APEX_CLONE_SESSION::RP,107:PROG_CODE,PROG_YEAR,SPEC_YEAR:WSPT08,24,24",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,10 +867,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -618,11 +899,12 @@
             "source_id": "src_e4397deb292e",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e4397deb292e",
-          "verification_status": "needs_review"
+          "source_id": "src_catalog27_fr_lboro_me24",
+          "verification_status": "needs_review",
+          "notes": "校方 2024/25 独立课程规格书列有拉夫堡校区机械工程理学硕士全日制 WSPT08 及非全日制 WSPT58。所列入口为全日制历史规格书，仅作学位识别，未核实 2027 秋季开设、要求或投递日。"
         },
         "fees": [],
-        "source_id": "src_e4397deb292e",
+        "source_id": "src_catalog27_fr_lboro_me24",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +1108,7 @@
     "name": "MSc Business Analytics",
     "degree": "MSc",
     "department": "School of Business and Economics",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,22 +1117,43 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际，须附齐相关材料）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted",
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "总分至少 6.5，单项均至少 6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分至少 4.5，写作及听力至少 4.5，口语及阅读至少 4.0；此前总分至少 88，单项至少 21"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -865,21 +1168,55 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "source_id": "src_catalog27_fr_lboro_bsweb",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "英国二等二级荣誉学位（2:2，55%）或认可的同等学历。欢迎工程、数学、物理、心理学、经济学、商业及管理等有定量训练的背景；其他专业须展示较强的定量能力，可个案评估。无本科学位者，校方会考虑其工作经验。"
           },
-          "source_id": "src_e4397deb292e",
-          "verification_status": "needs_review"
+          "source_id": "src_catalog27_fr_lboro_bsweb",
+          "verification_status": "extracted",
+          "notes": "2027/28 项目名称为 Business Analytics with Artificial Intelligence MSc，代码 BSPT37，拉夫堡主校区九月全日制。校方可能要求 GRE 或 GMAT 成绩以核验数学能力，未列固定分数。国际申请须附齐材料（含适用的 ATAS），名额可能提前满额。"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "source_id": "src_catalog27_fr_lboro_bsweb",
+            "verification_status": "extracted",
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "27000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年全日制，国际学费身份。"
+          },
+          {
+            "source_id": "src_catalog27_fr_lboro_bsweb",
+            "verification_status": "extracted",
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13250",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年全日制，英国本土学费身份。"
+          }
+        ],
+        "source_id": "src_catalog27_fr_lboro_bsweb",
+        "verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "推荐信（多数硕士课程要求一封学术推荐信）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业者）"
+        ],
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_finance",
@@ -889,7 +1226,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "School of Business and Economics",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/finance/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,51 +1235,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "2:2 荣誉学位且均分至少 55% 或同等学历；不要求金融背景。无定量课程基础者须做课前阅读。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc14",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc14",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "27000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc14",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "14000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc14",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc14",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Finance",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_management",
@@ -952,7 +1345,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "School of Business and Economics",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,51 +1354,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "2:2 荣誉本科，均分 55% 或同等学历。通常面向非商科背景，也考虑商科申请者。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc15",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc15",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "27000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc15",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13250",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc15",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc15",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Management",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_marketing",
@@ -1015,7 +1464,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "School of Business and Economics",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/marketing/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,61 +1473,117 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "2:2 荣誉本科，均分 55% 或同等学历。通常面向非商科背景，也考虑商科申请者。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc16",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc16",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "27000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc16",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13250",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc16",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc16",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Marketing",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_mba",
     "university_id": "u_loughborough_university",
     "campus_id": "main",
     "normalized_program_code": "mba",
-    "name": "MBA",
+    "name": "The Loughborough Full-Time MBA",
     "degree": "MBA",
     "department": "School of Business and Economics",
-    "official_url": "https://www.lboro.ac.uk/",
+    "official_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/full-time-mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,51 +1592,107 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_international",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-23",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-13",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n23_lbex1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5，写作、听力 ≥4.5，口语、阅读 ≥4；此前总分 ≥88，单项 ≥21"
+              }
+            ],
+            "source_id": "src_27_n23_lbex3",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "至少三年管理或专业经验；另须有 2:2 荣誉学位或同等学历、认可的特许机构会员资格或管理研究文凭之一。",
+            "status": "required",
+            "source_id": "src_27_n23_lbc17",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e4397deb292e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_e4397deb292e",
+          "notes": "拉夫堡主校区。国际申请截止前须交齐材料（含适用的 ATAS），热门专业可能提前满额。",
+          "source_id": "src_27_n23_lbc17",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_e4397deb292e",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "34000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n23_lbc17",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "34000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n23_lbc17",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n23_lbc17",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n23_lbex0",
+        "material_verification_status": "extracted",
+        "materials": [
+          "个人陈述（约 500 词）",
+          "学术推荐信（多数项目一封，按项目要求）",
+          "成绩单",
+          "英语能力证明（如适用）",
+          "学位证书（已毕业）",
+          "ATAS 证明（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "MBA",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_loughborough_university_main_psychology",

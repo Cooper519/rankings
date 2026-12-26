@@ -7,7 +7,7 @@
     "name": "MSc Accounting and Finance",
     "degree": "MSc",
     "department": "Surrey Business School",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/accounting-and-finance-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,61 +16,127 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc0",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc0",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥20、听力 ≥19、口语 ≥22、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "会计、银行、工商管理、经济、金融、管理或数学方向英国 2:2 荣誉学位或同等学历。",
+            "status": "required",
+            "source_id": "src_27_n22_syc0",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc0",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "25800",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc0",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "15600",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc0",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc0",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Accounting and Finance",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_business",
     "university_id": "u_university_of_surrey",
     "campus_id": "main",
     "normalized_program_code": "business",
-    "name": "MBA Business Administration",
+    "name": "Master of Business Administration MBA",
     "degree": "MBA",
     "department": "Surrey Business School",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/master-business-administration-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,51 +145,118 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc1",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc1",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥20、听力 ≥19、口语 ≥22、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "英国 2:2 荣誉学位或同等学历；申请时至少三年毕业后管理经验，可涉及人员、项目、产品或流程。特殊情况下工作经验可弥补学历不足。",
+            "status": "required",
+            "source_id": "src_27_n22_syc1",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc1",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "29000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc1",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "27500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc1",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc1",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syc1",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "500 词个人陈述",
+          "2–3 页简历",
+          "两封推荐信（一封来自现任或最近雇主）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Business Administration",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_finance",
@@ -193,10 +326,10 @@
     "university_id": "u_university_of_surrey",
     "campus_id": "main",
     "normalized_program_code": "management",
-    "name": "MSc Management",
+    "name": "Master in Management (MiM) MSc",
     "degree": "MSc",
     "department": "Surrey Business School",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/master-management-mim-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +338,118 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc3",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc3",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥20、听力 ≥19、口语 ≥22、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "英国 2:2 荣誉学位或同等学历，相关工作经验可酌情考虑。",
+            "status": "required",
+            "source_id": "src_27_n22_syc3",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc3",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "26900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc3",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "16400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc3",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc3",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syc3",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式",
+          "简历（如凭工作经验申请，须详细说明职责）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Management",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_marketing",
@@ -319,10 +519,10 @@
     "university_id": "u_university_of_surrey",
     "campus_id": "main",
     "normalized_program_code": "international_bus",
-    "name": "MSc International Business",
+    "name": "International Business Management MSc",
     "degree": "MSc",
     "department": "Surrey Business School",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/international-business-management-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +531,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc5",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc5",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥20、听力 ≥19、口语 ≥22、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "英国 2:2 荣誉学位或同等学历，相关工作经验可酌情考虑。",
+            "status": "required",
+            "source_id": "src_27_n22_syc5",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc5",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "21500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc5",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "15600",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc5",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc5",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "International Business",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_computer_science",
@@ -448,7 +714,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/data-science-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +723,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc7",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc7",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "计算机、电气、电子工程、数学、物理等专业英国 2:2 荣誉学位或同等学历；具备编程及数学基础的相关专业或数据分析、数据科学、信息学相关方向亦可。",
+            "status": "required",
+            "source_id": "src_27_n22_syc7",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc7",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "26900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc7",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc7",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc7",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Data Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_cyber_security",
@@ -511,7 +843,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/cyber-security-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +852,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc8",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc8",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "计算机、电气、电子工程、数学、物理等专业英国 2:2 荣誉学位或同等学历；具备编程及数学基础的相关专业或数据分析、数据科学、信息学相关方向亦可。",
+            "status": "required",
+            "source_id": "src_27_n22_syc8",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc8",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "26900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc8",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc8",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc8",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Cyber Security",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_ai",
@@ -574,7 +972,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,51 +981,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc9",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc9",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "通信、计算机、电子、信息技术、信息系统工程、数学、物理或电信工程等方向英国 2:2 荣誉学位或同等学历。",
+            "status": "required",
+            "source_id": "src_27_n22_syc9",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc9",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "29100",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc9",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc9",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc9",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Artificial Intelligence",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_ee",
@@ -637,7 +1101,7 @@
     "name": "MSc Electronic Engineering",
     "degree": "MSc",
     "department": "Department of Electrical and Electronic Engineering",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/electronic-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +1110,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc10",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc10",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "计算机、电气、电子、数学、物理或电信工程等相关方向英国 2:2 荣誉学位或同等学历。",
+            "status": "required",
+            "source_id": "src_27_n22_syc10",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc10",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "26900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc10",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc10",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc10",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Electronic Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_mech_eng",
@@ -763,7 +1293,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil and Environmental Engineering",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/civil-engineering-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,51 +1302,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc12",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc12",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "土木、机械、建筑、土地测量或其他相关方向英国 2:2 荣誉学位或同等学历，结合课程和专业经验评估。",
+            "status": "required",
+            "source_id": "src_27_n22_syc12",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc12",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "26900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc12",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "13400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc12",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc12",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Civil Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_biomedical_eng",
@@ -952,7 +1548,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/physics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,51 +1557,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc15",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc15",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "化学、电子工程、核工程或物理方向英国 2:2 荣誉学位或同等学历。",
+            "status": "required",
+            "source_id": "src_27_n22_syc15",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc15",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "26900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc15",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "12400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc15",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc15",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Physics",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_mathematics",
@@ -1015,7 +1677,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/mathematics-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1686,117 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc16",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc16",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6，其他单项 ≥5.5）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥18、听力 ≥17、口语 ≥20、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "相关方向英国 2:1 荣誉学位或同等学历；相关工作经验可酌情考虑。",
+            "status": "required",
+            "source_id": "src_27_n22_syc16",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc16",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "22200",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc16",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "12400",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc16",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc16",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Mathematics",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_law",
@@ -1204,7 +1932,7 @@
     "name": "MA English Literature",
     "degree": "MA",
     "department": "School of Literature and Languages",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/english-literature-ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,51 +1941,113 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc19",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc19",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥7，其他单项 ≥6）"
+              }
+            ],
+            "source_id": "src_27_n22_syc19",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "英国文学、历史或哲学方向英国 2:2 荣誉学位；其他方向个案审查，可能要求写作样本或面试。",
+            "status": "required",
+            "source_id": "src_27_n22_syc19",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc19",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "22700",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc19",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "11000",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc19",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc19",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syg11",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "English Literature",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_translation",
@@ -1330,7 +2120,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/psychology-conversion-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +2129,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
+            "applicant_group": "UK",
+            "round": "9 月全日制，可能提前关闭",
+            "source_id": "src_ukmore_surrey_psych",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "Overseas",
+            "round": "9 月全日制，可能提前关闭",
+            "source_id": "src_ukmore_surrey_psych",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_ukmore_surrey_psych",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,16 +2176,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
+            "status": "required",
+            "description": "A minimum of a 2:1 UK honours degree, or recognised international equivalent, in social, medical or life sciences. Applications with other degree subjects, or those without relevant GCSEs, will be considered by the Faculty on an individual basis. GCSE mathematics and English (language/literature) C are also required, given that the programme includes quantitative research methods and statistics as well as extended academic writing. We may be able to take relevant work experience into consideration if you don't meet the typical requirements. If you have at least one year of relevant experience in a full-time graduate-level role (or a minimum of two years’ experience in a relevant graduate-level part-time role) please provide full details of your role and responsibilities in your personal statement and CV when you submit your application.",
+            "source_id": "src_ukmore_surrey_psych",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efb692218888",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_surrey_psych",
+          "verification_status": "needs_review",
+          "notes": "仅适用 Psychology (Conversion) 心理学转换课程。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS Academic: 7.0 overall with 6.5 in each component."
         },
         "fees": [],
-        "source_id": "src_efb692218888",
+        "source_id": "src_ukmore_surrey_psych",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +2390,7 @@
     "name": "MMus Music",
     "degree": "MMus",
     "department": "Department of Music",
-    "official_url": "https://www.surrey.ac.uk/",
+    "official_url": "https://www.surrey.ac.uk/postgraduate/music-mmus",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,51 +2399,118 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学",
+            "source_id": "src_27_n22_syg11",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_international",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-23",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "9 月入学（国际）",
+            "source_id": "src_27_n22_syc25",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_domestic",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-31",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "9 月入学（英国本土）",
+            "source_id": "src_27_n22_syc25",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制总分 ≥4.5、单项 ≥4；旧制总分 ≥88，阅读 ≥20、听力 ≥19、口语 ≥22、写作 ≥19"
+              }
+            ],
+            "source_id": "src_27_n22_syg9",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "相关专业 2:1 本科；2:2 可由导师个案审查，实践经验也纳入考虑。",
+            "status": "required",
+            "source_id": "src_27_n22_syc25",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efb692218888",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_efb692218888",
+          "notes": "仅列 9 月入学的 12 个月全日制路线，不含实习、非全日制或 2 月入学。名额满时可提前关闭。",
+          "source_id": "src_27_n22_syc25",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_efb692218888",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "23600",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，海外学费身份。",
+            "source_id": "src_27_n22_syc25",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_domestic",
+            "type": "tuition",
+            "amount": "11800",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 学年 9 月入学，全日制标准路线，英国本土学费身份。",
+            "source_id": "src_27_n22_syc25",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_n22_syc25",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_n22_syc25",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证或成绩单签章扫描件",
+          "英语能力证明（如适用）",
+          "护照副本（需签证者）",
+          "个人陈述",
+          "两位推荐人的联系方式",
+          "作品集（含独立撰写、规范引用且至少 2,000 词的音乐主题写作样本；按方向另附演奏视频或原创曲谱及音频）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Music",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_university_of_surrey_main_sound_recording",

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/informatik-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs0",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -46,21 +46,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs0",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "计算机科学硕士要求相应专业或密切相关的本科学历。本项目无名额限制，但仍须按院系录取章程审查专业资格。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs0",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
+        "source_id": "src_27_bs0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_ee",
@@ -70,7 +74,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical Engineering and Information Technology",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/elektrotechnik-und-informationstechnik-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +95,31 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_fbbere",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              },
+              {
+                "name": "TestDaF（四项各）",
+                "min_score": "4"
+              },
+              {
+                "name": "telc Deutsch Hochschule",
+                "min_score": "C1"
+              },
+              {
+                "name": "IELTS（仅英语方向）",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（仅英语方向）",
+                "min_score": "88"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +134,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_fbbere",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持电气工程、电气与信息工程或获选拔委员会认可的相符专业本科或同等学历。通常要求数学与物理基础至少 15 学分，电气与信息工程基础及核心课至少 45 学分，两类合计至少 60 学分。电子、电力、信息和控制工程基础各科如不足 5 学分，学校可要求在两个专业学期内补齐。180／210 学分制本科在读申请者须分别已修满 150／180 学分，冬季入学须预计于该学期 3 月 31 日前取得学位。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_fbbere",
+          "verification_status": "needs_review",
+          "notes": "德语与英语方向按各自要求提交语言证明，无需同时提交。德语方向持德国高校入学资格、德国高校本科或德语区同等学历者可免德语证明。微电子工程为英语方向；无英语授课升学资格或同等英语学历者，须提交申请前 3 年内的 IELTS 6.5、TOEFL iBT 88、校语言中心两项 B2 且两项 C1 或经认可的同等证明之一。已完成至少两年制全英语授课学位课程者可申请免试。国际申请人走德语授课、无名额限制路径时，申请时可先交至少 B2 级德语课在读证明，注册时须交正式证书。外国学历评估费一般为 75 欧元，多项目仅付一次，每份申请附凭证；适用豁免以在线清单为准。官网德文名 Elektrotechnik und Informationstechnik。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mbs1",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际申请人简历",
+          "所选授课方向的德语或英语证明（适用时）",
+          "大学各科成绩单及译本",
+          "适用时提供入学考试成绩及译本、德国高校在读证明",
+          "外国学历评估费付款凭证（豁免者除外）",
+          "学位证书；未毕业者交已修成绩、已修和总学分、平均分证明",
+          "不能充分证明课程背景时，另附模块手册摘录等证明",
+          "非德语或英语原件须附经认证的德语或英语译本"
+        ],
+        "material_source_id": "src_27_map_evbsg",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +171,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/maschinenbau-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -154,10 +192,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs2",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -172,21 +210,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs2",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "机械工程硕士要求相应专业或密切相关的本科学历。本项目无名额限制，但仍须按院系录取章程审查专业资格。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs2",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
+        "source_id": "src_27_bs2",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_civil_eng",
@@ -196,7 +238,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Institute of Structural Engineering",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/bauingenieurwesen-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -217,10 +259,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs3",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -235,21 +277,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs3",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "土木工程硕士要求相应专业或密切相关的本科学历。本项目无名额限制，但仍须按院系录取章程审查专业资格。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs3",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
+        "source_id": "src_27_bs3",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_chemical_eng",
@@ -259,7 +305,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Institute of Chemical Technology",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/bio-und-chemieingenieurwesen-master",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -280,10 +326,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_evbsg",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              },
+              {
+                "name": "TestDaF（四项各）",
+                "min_score": "4"
+              },
+              {
+                "name": "telc Deutsch Hochschule",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -298,17 +357,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_fbbce",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持生物与化学工程或密切相关专业本科或同等学历。必修背景：数学 12 学分，控制工程、热力学、热过程或流体过程工程各 4 学分。另须至少满足以下两组：装置工程 4 学分、机械过程工程 4 学分、生物或化学过程工程／反应工程／工业化学 4 学分、数值方法或编程 2 学分。须完成至少 10 周实习；申请时缺证明者可获有条件录取，须在登记硕士论文前补足并获认定。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_fbbce",
+          "verification_status": "needs_review",
+          "notes": "180／210 学分制本科在读申请者须分别已修满 142／166 学分，冬季入学须预计于该学期 3 月 31 日前取得学位。如缺部分先修课程，申请时须附学校出具的预计补齐证明，获准后须在入学当年 9 月 30 日前提交符合要求的证据。无德国高校入学资格且非德国高校本科毕业者须证明德语能力。国际申请人走德语授课、无名额限制路径时，申请时可先交至少 B2 级德语课在读证明，注册时须交正式证书。外国学历评估费一般为 75 欧元，多项目仅付一次，每份申请附凭证；适用豁免以在线清单为准。官网为 Bio- und Chemieingenieurwesen 联合专业，对应课程可聚焦化学过程，并非另授单独的化学工程学位。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_rbs4",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际申请人简历",
+          "德语证明",
+          "大学各科成绩单及译本",
+          "适用时提供入学考试成绩及译本、德国高校在读证明",
+          "外国学历评估费付款凭证（豁免者除外）",
+          "本科毕业证；未毕业者交已修成绩、已修和总学分、平均分证明",
+          "课程背景和学分证明（如模块手册摘录）；缺课者另附预计补齐证明",
+          "实习证明（可按章程后补）",
+          "证书与证明须提交认证副本，非德语或英语原件须附经认证的德语或英语译本"
+        ],
+        "material_source_id": "src_27_map_evbsg",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +458,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/physik-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -406,10 +479,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs6",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -424,21 +497,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs6",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "物理学硕士要求相应专业或密切相关的本科学历。本项目无名额限制，但仍须按院系录取章程审查专业资格。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs6",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
+        "source_id": "src_27_bs6",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_mathematics",
@@ -448,7 +525,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Institute of Mathematics",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/mathematik-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -469,10 +546,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs7",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -487,21 +564,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "数学硕士要求相应专业或密切相关的本科学历。本项目无名额限制，但仍须按院系录取章程审查专业资格。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs7",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
+        "source_id": "src_27_bs7",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_architecture",
@@ -511,7 +592,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "Faculty of Architecture and Civil Engineering",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/architektur-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -532,10 +613,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs8",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -550,21 +631,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs8",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "建筑学硕士要求相应专业或密切相关的本科学历。建筑学名额有限，申请须交本科作品集。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs8",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
-        "verification_status": "needs_review"
+        "source_id": "src_27_bs8",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科作品集"
+        ],
+        "material_source_id": "src_27_bs8",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_environmental_eng",
@@ -574,7 +664,7 @@
     "name": "MSc Environmental Engineering",
     "degree": "MSc",
     "department": "Institute of Geosciences and Geography",
-    "official_url": "https://www.tu-braunschweig.de/en/",
+    "official_url": "https://www.tu-braunschweig.de/studienangebot/umweltingenieurwesen-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -595,10 +685,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs9",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -613,21 +703,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_409a862582f0",
-            "verification_status": "needs_review"
+            "source_id": "src_27_bs9",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "环境工程硕士要求相应专业或密切相关的本科学历。本项目无名额限制，但仍须按院系录取章程审查专业资格。"
           },
-          "source_id": "src_409a862582f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_bs9",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_409a862582f0",
+        "source_id": "src_27_bs9",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German"
+    ]
   },
   {
     "project_id": "u_tu_braunschweig_main_energy",

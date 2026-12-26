@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.uhasselt.be/en",
+    "official_url": "https://www.uhasselt.be/nl/studeren/opleidingen/bachelor-en-master-in-de-informatica",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -20,42 +20,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_7b3684557fd5",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_maphas2_26",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_26",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_26",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_26",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7b3684557fd5",
+            "status": "required",
+            "description": "学术型计算机本科可直入；应用计算机本科可通过桥梁课程衔接。",
+            "source_id": "src_bnlm_maphas2_26",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7b3684557fd5",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_maphas2_26",
+          "verification_status": "needs_review",
+          "notes": "官网专业：master in de informatica。校方未单独标明先修适用学年，2027 年秋季须复核。"
         },
         "fees": [],
-        "source_id": "src_7b3684557fd5",
+        "source_id": "src_bnlm_maphas2_26",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +72,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.uhasselt.be/en",
+    "official_url": "https://www.uhasselt.be/Master-of-Statistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,47 +81,129 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_campus_non_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7b3684557fd5",
+            "applicant_group": "campus_non_eea",
+            "round": "到校授课 · 非 EEA 且不居住于 EEA",
+            "source_id": "src_p11_p11uh",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_campus_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "date_end": null,
+            "applicant_group": "campus_eea",
+            "round": "到校授课 · EEA 或已居住于 EEA（比利时公民除外）",
+            "source_id": "src_p11_p11uh",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_campus_belgian",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-15",
+            "date_end": null,
+            "applicant_group": "campus_belgian",
+            "round": "到校授课 · 须申请的比利时公民",
+            "source_id": "src_p11_p11uh",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_distance_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "applicant_group": "distance_non_eea",
+            "round": "远程授课 · 非 EEA 且不居住于 EEA",
+            "source_id": "src_p11_p11uh",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_distance_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-01",
+            "date_end": null,
+            "applicant_group": "distance_eea",
+            "round": "远程授课 · EEA 或已居住于 EEA（比利时公民除外）",
+            "source_id": "src_p11_p11uh",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_distance_belgian",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-15",
+            "date_end": null,
+            "applicant_group": "distance_belgian",
+            "round": "远程授课 · 须申请的比利时公民",
+            "source_id": "src_p11_p11uh",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7b3684557fd5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（两年内，英语授课学历等可申请豁免）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "旧版 89，新版 4.5"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_lwr_hds",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_p11_p11uh",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_lwr_hds",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7b3684557fd5",
+            "status": "required",
+            "description": "国际学历：数学、统计、物理、计算机、化学、生物、生命科学及官网列出的其他学科的学术型学士或硕士可申请。其他专业须修过至少一门统计入门课（建议两门）并具备足够数学或定量基础；鼓励 GRE，无最低分。",
+            "source_id": "src_lwr_hds",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7b3684557fd5",
-          "verification_status": "needs_review"
+          "source_id": "src_lwr_hds",
+          "verification_status": "needs_review",
+          "notes": "官方项目：理学院 Master of Statistics and Data Science 下的 Data Science 专业方向（MSc，120 学分）；由 tUL 管理，UHasselt 负责组织及签发。申请须完成门户提交和学位、成绩验证两步。日期按学校 2027/28 常规申请表；持可直接录取的比利时学历者免申请。远程班部分考试及论文答辩须赴比利时。国际学历强烈建议提交 GRE，无硬性分数要求。"
         },
         "fees": [],
-        "source_id": "src_7b3684557fd5",
-        "verification_status": "needs_review"
+        "source_id": "src_lwr_hds",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11uh",
+        "materials": [
+          "有效身份证或护照",
+          "简历",
+          "动机信",
+          "全部高等教育学位证、成绩单及验证；非英、法、荷、德语另交经核验的官方翻译",
+          "英语能力证明（豁免除外）",
+          "已修定量、数学和统计课程的英文说明（含目标、内容、学习量及教材，不以成绩单替代）",
+          "申请免修者附指定表格",
+          "中国公民按要求完成 APS 认证"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +658,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Business Economics",
-    "official_url": "https://www.uhasselt.be/en",
+    "official_url": "https://www.uhasselt.be/nl/studeren/opleidingen/bachelor-en-master-in-de-toegepaste-economische-wetenschappen",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,42 +671,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_7b3684557fd5",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_maphas2_32",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_32",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_32",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_32",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7b3684557fd5",
+            "status": "required",
+            "description": "仅应用经济学衔接路径：企业管理各方向专业型本科可通过桥梁课程入读。无直入资格的学术型学士或硕士走预科路径，可按所学申请课程豁免。",
+            "source_id": "src_bnlm_maphas2_32",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7b3684557fd5",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_maphas2_32",
+          "verification_status": "needs_review",
+          "notes": "官网专业：master in de toegepaste economische wetenschappen。校方未单独标明先修适用学年，2027 年秋季须复核。"
         },
         "fees": [],
-        "source_id": "src_7b3684557fd5",
+        "source_id": "src_bnlm_maphas2_32",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +786,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.uhasselt.be/en",
+    "official_url": "https://www.uhasselt.be/nl/studeren/opleidingen/bachelor-en-master-in-de-rechten",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,42 +799,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_7b3684557fd5",
-            "verification_status": "needs_review"
+            "source_id": "src_lwr_hld",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_lwr_hld",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_lwr_hld",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_lwr_hld",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7b3684557fd5",
+            "status": "required",
+            "description": "弗拉芒法学本科可直接入学，另设 UHasselt 衔接课程和缩短本科路径。",
+            "source_id": "src_lwr_hld",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7b3684557fd5",
-          "verification_status": "needs_review"
+          "source_id": "src_lwr_hld",
+          "verification_status": "needs_review",
+          "notes": "官方项目：荷兰语 Master in de rechten（LL.M，120 学分），学位类型按校方学程登记确认。招生条件未单独标年，须复核 2027 秋是否开设及最终要求。"
         },
         "fees": [],
-        "source_id": "src_7b3684557fd5",
+        "source_id": "src_lwr_hld",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +914,7 @@
     "name": "MSc Rehabilitation Sciences",
     "degree": "MSc",
     "department": "Faculty of Rehabilitation Sciences",
-    "official_url": "https://www.uhasselt.be/en",
+    "official_url": "https://www.uhasselt.be/nl/studeren/opleidingen/bachelor-en-master-in-de-revalidatiewetenschappen-en-de-kinesitherapie",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,42 +927,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_7b3684557fd5",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_maphas2_30",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_30",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_30",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7b3684557fd5",
+            "source_id": "src_bnlm_maphas2_30",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7b3684557fd5",
+            "status": "required",
+            "description": "康复科学与物理治疗学术型本科可直接进入硕士。",
+            "source_id": "src_bnlm_maphas2_30",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7b3684557fd5",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_maphas2_30",
+          "verification_status": "needs_review",
+          "notes": "官网专业：master in de revalidatiewetenschappen en de kinesitherapie。校方未单独标明先修适用学年，2027 年秋季须复核。"
         },
         "fees": [],
-        "source_id": "src_7b3684557fd5",
+        "source_id": "src_bnlm_maphas2_30",
         "verification_status": "needs_review"
       }
     ],

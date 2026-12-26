@@ -632,14 +632,26 @@
     "degree": "MSc",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://www.unisr.it/en/offerta-formativa/medicina-chirurgia/corso-di-laurea-magistrale-biotechnology-medical-biology",
+    "official_url": "https://www.unisr.it/en/servizi/ammissioni/biotechnology-medical-biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [],
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "tba",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "未分组",
+            "round": "2027/28 公告待发布",
+            "source_id": "src_27_south_sr13_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          }
+        ],
         "requirements": {
           "language": {
             "status": "unknown",
@@ -657,11 +669,13 @@
             "status": "unknown",
             "description": null
           },
-          "notes": "",
-          "source_id": "src_ccdbda889c77",
+          "notes": "官网明确标示 2027/28 招生简章待发布。",
+          "source_id": "src_27_south_sr13_ad",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_27_south_sr13_ad",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -677,18 +691,48 @@
     "degree": "MSc",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://www.unisr.it/en/offerta-formativa/medicina-chirurgia/corso-laurea-magistrale-health-informatics",
+    "official_url": "https://www.unisr.it/en/servizi/ammissioni/health-informatics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [],
+        "timelines": [
+          {
+            "event": "exam_registration_deadline",
+            "date_type": "exact",
+            "date": "2027-04-28",
+            "date_end": null,
+            "applicant_group": "全体考生",
+            "round": "考试报名，意大利时间 12:00",
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "admission_test",
+            "date_type": "exact",
+            "date": "2027-05-05",
+            "date_end": null,
+            "applicant_group": "全体考生",
+            "round": "在线考试",
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          }
+        ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "英语 CEFR（注册入学时）",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -699,14 +743,27 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "须已毕业或预计在 2026/27 学年秋季毕业场次前毕业。审核学业记录，所有人均须参加本校考试。境外在读或非意大利学位须先完成材料评估才能报考。",
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_ccdbda889c77",
+          "notes": "仅列非意大利学位申请材料；考试报名费 150 欧元，不是入学注册费。",
+          "source_id": "src_27_south_sr14_ad",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "source_id": "src_27_south_sr14_ad",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证件或护照",
+          "列出成绩与学分的课程证明（非意大利学位）",
+          "各科详细大纲（非意大利学位）",
+          "指定 Excel 文件",
+          "动机信"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_sr14_ad"
       }
     ],
     "status": "active",
@@ -853,7 +910,7 @@
     "university_id": "u_università_vita_salute_san_raffaele",
     "campus_id": "main",
     "normalized_program_code": "corso_laurea_magistrale_health_informatics_catalog_listing",
-    "name": "Corso Laurea Magistrale Health Informatics (catalog listing)",
+    "name": "MSc Health Informatics",
     "degree": "LaureaMagistrale",
     "subject": null,
     "study_mode": null,
@@ -864,11 +921,41 @@
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [],
+        "timelines": [
+          {
+            "event": "exam_registration_deadline",
+            "date_type": "exact",
+            "date": "2027-04-28",
+            "date_end": null,
+            "applicant_group": "全体考生",
+            "round": "考试报名，意大利时间 12:00",
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "admission_test",
+            "date_type": "exact",
+            "date": "2027-05-05",
+            "date_end": null,
+            "applicant_group": "全体考生",
+            "round": "在线考试",
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          }
+        ],
         "requirements": {
           "language": {
-            "status": "unknown",
-            "tests": []
+            "status": "required",
+            "tests": [
+              {
+                "name": "英语 CEFR（注册入学时）",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
@@ -879,14 +966,27 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "须已毕业或预计在 2026/27 学年秋季毕业场次前毕业。审核学业记录，所有人均须参加本校考试。境外在读或非意大利学位须先完成材料评估才能报考。",
+            "source_id": "src_27_south_sr14_ad",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_ccdbda889c77",
+          "notes": "仅列非意大利学位申请材料；考试报名费 150 欧元，不是入学注册费。",
+          "source_id": "src_27_south_sr14_ad",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "身份证件或护照",
+          "列出成绩与学分的课程证明（非意大利学位）",
+          "各科详细大纲（非意大利学位）",
+          "指定 Excel 文件",
+          "动机信"
+        ],
+        "material_source_id": "src_27_south_sr14_ad",
+        "material_verification_status": "needs_review",
+        "source_id": "src_27_south_sr17",
+        "verification_status": "needs_review"
       }
     ],
     "status": "active",

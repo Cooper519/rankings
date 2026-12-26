@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Computer Science",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/mcs/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_b30c5c05d127",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estcsen",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -46,16 +46,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estcsdeg",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "能使用至少一种编程语言，具备代数、分析、证明和构造反例的数学基础。项目还期望至少符合一项：扎实的本科低年级高等数学、业界开发经验、数据分析及机器学习经验、计算机科学研究与出版经历。"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_estcsen",
+          "verification_status": "needs_review",
+          "notes": "莫斯科计算机科学学院 Modern Computer Science（现代计算机科学）硕士，注册学科为应用数学与信息学。两年制全日制俄语授课；不套用往届或俄籍申请人考试日期，国际生须复核本届路径。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
+        "source_id": "src_27_map_estcsen",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +71,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Faculty of Computer Science",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/datasci/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -109,17 +110,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
+            "status": "required",
+            "description": "校级最低资格：持任一层次的高等教育学历并提供规定证明；外国学历须在俄罗斯获相应层次认可。",
+            "source_id": "src_map27_re_fhreg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_m_hs2124",
+          "verification_status": "needs_review",
+          "notes": "莫斯科校区硕士：数据科学（英语授课）。以正式项目名称及语言为准，不沿用往届日期。国际生申请公费和自费名额均有单独选拔，涉及申请档案评审和面试。具体材料和面试安排以 2027 年通知为准；仅公布月份不作为投递截止日。 校级硕士招生规则第 1.2、2.2、2.10 条：申请时提交身份及国籍证明。附件六第 8–10 条：涉外申请可用俄语或英语，按申请档案竞争选拔，学历原件另按规定提交。依据 2026 年 5 月修订的常设规则，须复核 2027 秋的项目条件和轮次。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hs2124",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生单独选拔所需的申请档案（portfolio），具体组成待当年简章确认"
+        ],
+        "material_source_id": "src_map27_re_rthes0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +140,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Mathematics",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/math/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -172,17 +179,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
+            "status": "required",
+            "description": "须在 8 月底前取得数学、理论物理、计算机科学或相关领域理学学士学位或同等资格；应对纯数学或数学物理有浓厚兴趣并有相关课外活动经历。",
+            "source_id": "src_map27_re_m_hs2121",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_m_hs2121",
+          "verification_status": "needs_review",
+          "notes": "莫斯科校区数学硕士，国际生无须入学考试，英语考试证明为选交。现行要求，申请前须复核 2027 秋适用范围。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hs2121",
+        "verification_status": "needs_review",
+        "material_source_id": "src_map27_re_m_hs2121",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "申请表",
+          "简历",
+          "动机信（1–2 页）",
+          "学位证和成绩单扫描件",
+          "两封推荐信（至少一位推荐人熟悉申请人的学术表现）",
+          "英语考试成绩扫描件（选交）"
+        ]
       }
     ],
     "status": "active",
@@ -196,7 +214,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Faculty of Computer Science",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/ma/mlds/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -217,10 +235,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_b30c5c05d127",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estaideg",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -235,16 +253,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estaideg",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "接受任意专业的学士或专家学位。须有理工科本科水平高等数学和 Python 基础，能够编写、理解使用条件、循环和过程等基本结构的代码。"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_estaideg",
+          "verification_status": "needs_review",
+          "notes": "仅限莫斯科计算机科学学院两年制全日制纯线上人工智能硕士，俄语为主、部分英语授课，不适用俄政府和 HSE 奖学金及学费减免。学校预计 2027 年 1 月公布当年评审标准，6 月公布主轮申请信息。国际生另有申请路径；公布月份不是截止日。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
+        "source_id": "src_27_map_estaideg",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +593,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Faculty of Management",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/mdt/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,17 +632,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
+            "status": "required",
+            "description": "校级最低资格：持任一层次的高等教育学历并提供规定证明；外国学历须在俄罗斯获相应层次认可。",
+            "source_id": "src_map27_re_fhreg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_m_hs2202",
+          "verification_status": "needs_review",
+          "notes": "莫斯科校区硕士：市场营销：数字技术与营销传播。以正式项目名称及语言为准，不沿用往届日期。 校级硕士招生规则第 1.2、2.2、2.10 条：申请时提交身份及国籍证明。附件六第 8–10 条：涉外申请可用俄语或英语，按申请档案竞争选拔，学历原件另按规定提交。依据 2026 年 5 月修订的常设规则，须复核 2027 秋的项目条件和轮次。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hs2202",
+        "verification_status": "needs_review",
+        "material_source_id": "src_map27_re_fhin",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "涉外申请表（俄语或英语）",
+          "外国申请人选拔档案（portfolio），组成按项目规定",
+          "外语学历文件附经认证的俄语译文",
+          "学历原件及附件按规定办理合法化手续，法律或国际条约规定豁免的除外；原件提交时间另核"
+        ]
       }
     ],
     "status": "active",
@@ -637,7 +665,7 @@
     "name": "MA Political Science",
     "degree": "MA",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/ps/admission/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -658,10 +686,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_b30c5c05d127",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estpsadm",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -676,16 +704,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estpsdeg",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "不限制毕业院校与前置专业，接受专家、学士或硕士学位。按申请档案择优录取。"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_estpsadm",
+          "verification_status": "needs_review",
+          "notes": "仅对应莫斯科社会科学学院政治学（41.04.04）的应用政治学硕士 Applied Politics，俄语授课、部分课程用英语；不适用于该学科其他项目。2027 年秋季须复核。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
+        "source_id": "src_27_map_estpsadm",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +792,7 @@
     "name": "MA International Relations",
     "degree": "MA",
     "department": "Faculty of World Economy and International Affairs",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/irmaster/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -802,17 +831,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
+            "status": "required",
+            "description": "校级最低资格：持任一层次的高等教育学历并提供规定证明；外国学历须在俄罗斯获相应层次认可。",
+            "source_id": "src_map27_re_fhreg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_m_hs2263",
+          "verification_status": "needs_review",
+          "notes": "莫斯科校区硕士：国际关系：欧洲与亚洲研究。以正式项目名称及语言为准，不沿用往届日期。 校级硕士招生规则第 1.2、2.2、2.10 条：申请时提交身份及国籍证明。附件六第 8–10 条：涉外申请可用俄语或英语，按申请档案竞争选拔，学历原件另按规定提交。依据 2026 年 5 月修订的常设规则，须复核 2027 秋的项目条件和轮次。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hs2263",
+        "verification_status": "needs_review",
+        "material_source_id": "src_map27_re_fhin",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "涉外申请表（俄语或英语）",
+          "外国申请人选拔档案（portfolio），组成按项目规定",
+          "外语学历文件附经认证的俄语译文",
+          "学历原件及附件按规定办理合法化手续，法律或国际条约规定豁免的除外；原件提交时间另核"
+        ]
       }
     ],
     "status": "active",
@@ -826,7 +864,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "School of Philosophy and Cultural Studies",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/philosophical/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -865,17 +903,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
+            "status": "required",
+            "description": "校级最低资格：持任一层次的高等教育学历并提供规定证明；外国学历须在俄罗斯获相应层次认可。",
+            "source_id": "src_map27_re_fhreg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_m_hs2304",
+          "verification_status": "needs_review",
+          "notes": "莫斯科校区硕士：哲学研究。以正式项目名称及语言为准，不沿用往届日期。 校级硕士招生规则第 1.2、2.2、2.10 条：申请时提交身份及国籍证明。附件六第 8–10 条：涉外申请可用俄语或英语，按申请档案竞争选拔，学历原件另按规定提交。依据 2026 年 5 月修订的常设规则，须复核 2027 秋的项目条件和轮次。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hs2304",
+        "verification_status": "needs_review",
+        "material_source_id": "src_map27_re_fhin",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "涉外申请表（俄语或英语）",
+          "外国申请人选拔档案（portfolio），组成按项目规定",
+          "外语学历文件附经认证的俄语译文",
+          "学历原件及附件按规定办理合法化手续，法律或国际条约规定豁免的除外；原件提交时间另核"
+        ]
       }
     ],
     "status": "active",
@@ -889,7 +936,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "School of Historical Sciences",
-    "official_url": "https://www.hse.ru/en/",
+    "official_url": "https://www.hse.ru/en/ma/socialhist/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -928,17 +975,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_b30c5c05d127",
+            "status": "required",
+            "description": "校级最低资格：持任一层次的高等教育学历并提供规定证明；外国学历须在俄罗斯获相应层次认可。",
+            "source_id": "src_map27_re_fhreg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_b30c5c05d127",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_m_hs2301",
+          "verification_status": "needs_review",
+          "notes": "莫斯科校区硕士：历史研究。以正式项目名称及语言为准，不沿用往届日期。 校级硕士招生规则第 1.2、2.2、2.10 条：申请时提交身份及国籍证明。附件六第 8–10 条：涉外申请可用俄语或英语，按申请档案竞争选拔，学历原件另按规定提交。依据 2026 年 5 月修订的常设规则，须复核 2027 秋的项目条件和轮次。"
         },
         "fees": [],
-        "source_id": "src_b30c5c05d127",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hs2301",
+        "verification_status": "needs_review",
+        "material_source_id": "src_map27_re_fhin",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "涉外申请表（俄语或英语）",
+          "外国申请人选拔档案（portfolio），组成按项目规定",
+          "外语学历文件附经认证的俄语译文",
+          "学历原件及附件按规定办理合法化手续，法律或国际条约规定豁免的除外；原件提交时间另核"
+        ]
       }
     ],
     "status": "active",

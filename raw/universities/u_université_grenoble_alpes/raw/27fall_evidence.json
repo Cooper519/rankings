@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_université_grenoble_alpes",
+  "captured_at": "2026-12-26T07:59:36+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_université_grenoble_alpes_main_inter_university_master_s_degree_in_health_data_science_medhas"
+  ],
+  "issues": [
+    "仅确认目录及专业页的条目不代表录取要求已公布；方向与学年按项目备注复核。"
+  ],
+  "pages": [
+    {
+      "url": "https://licences-masters-sante.univ-grenoble-alpes.fr/masters/masters-internationaux/inter-university-master-s-degree-in-health-data-science/",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "status": "captured",
+      "content_hash": "sha256:a19a058e7965edfa84adc18efc7802e63e39d5b236f62b78a3becd87fd106882",
+      "requested_url": "https://licences-masters-sante.univ-grenoble-alpes.fr/masters/masters-internationaux/inter-university-master-s-degree-in-health-data-science/",
+      "retrieved_at": "2026-12-26T02:38:35+00:00",
+      "depth": 1,
+      "file": "27fall/src_bnlm_gr13.html.gz",
+      "title": "Inter-university Master's Degree in Health Data Science (MEDHAS) - Licences Masters du secteur santé - Université Grenoble Alpes",
+      "source_id": "src_bnlm_gr13",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "evidence_text": "Inter-university Master's Degree in Health Data Science (MEDHAS) - Licences Masters du secteur santé - Université Grenoble Alpes",
+      "markers": {
+        "program": [
+          "Inter-university Master's Degree in Health Data Science (MEDHAS) - Licences Masters du secteur santé - Université Grenoble Alpes"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位"
+    },
+    {
+      "request_url": "https://www.urv.cat/en/studies/master/courses/health-data-science/admission/",
+      "retrieved_at": "2026-12-26T07:59:36+00:00",
+      "url": "https://www.urv.cat/en/studies/master/courses/health-data-science/admission/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Admission | Inter-university Master's Degree in Health Data Science | Universitat Rovira i Virgili",
+      "source_id": "src_ebnl_hmed",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "content_hash": "sha256:53cb914fc372529618357357c4629a2ef9828029985e7d144da6e6728acd9c30",
+      "evidence_text": "Inter-university Master's Degree in Health Data Science … graduates in bioinformatics, mathematics, statistics, physics, biomedical engineering, computer engineering … master's or doctoral degree … 100 hours of training in general-purpose structured programming languages … 50 hours of training in programming languages for use in data science … at least a B2 level in English … with an English-speaking access qualification do not need to certify a B2 level … indexed publications … participation in research projects … life-long training … work experience",
+      "markers": {
+        "academic": [
+          "Inter-university Master's Degree in Health Data Science",
+          "graduates in bioinformatics, mathematics, statistics, physics, biomedical engineering, computer engineering",
+          "master's or doctoral degree",
+          "100 hours of training in general-purpose structured programming languages",
+          "50 hours of training in programming languages for use in data science",
+          "at least a B2 level in English",
+          "with an English-speaking access qualification do not need to certify a B2 level",
+          "indexed publications",
+          "participation in research projects",
+          "life-long training",
+          "work experience"
+        ]
+      },
+      "locator": "招生栏目原文，按 markers 定位",
+      "file": "27fall/src_ebnl_hmed.html.gz"
+    }
+  ]
+}

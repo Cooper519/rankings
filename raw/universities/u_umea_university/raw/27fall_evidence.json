@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_umea_university",
+  "captured_at": "2026-12-26T04:59:15+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_umea_university_main_master_s_programme_in_interaction_design_120_credits",
+    "u_umea_university_main_master_s_programme_in_transportation_design",
+    "u_umea_university_main_masterprogrammet_i_avancerad_produktdesign"
+  ],
+  "issues": [
+    {
+      "project_id": "u_umea_university_main_master_s_programme_in_interaction_design_120_credits",
+      "field": "fees.tuition",
+      "status": "needs_review",
+      "previous_source_id": "src_62482945a1e3",
+      "reason": "费用摘录明确区分首期与总额；现行缓存未列 2027 秋最新金额。"
+    }
+  ],
+  "pages": [
+    {
+      "source_id": "src_27_n17_selang",
+      "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "requested_url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "English language requirements",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:14:50+00:00",
+      "content_hash": "sha256:9b4670f75939c6d0087a6caabbc6d892ab4d98ee5998acaf55b55fc7c8bd581d",
+      "raw_file": "27fall/src_27_n17_selang.html.gz",
+      "anchor": "",
+      "locator": "English 6 / English Level 2",
+      "markers": {
+        "language.ielts": [
+          "For English 6/English Level 2*: an overall score of 6.5 and no section below 5.5"
+        ],
+        "language.toefl": [
+          "For English 6/English Level 2*: Total score of 4.5 (scale 1-6) with no section less than 4",
+          "For English 6/English Level 2*: Score of 20 (scale 0-30) in written test, total score of 90",
+          "For test results 21 January 2026 and later"
+        ]
+      },
+      "text_snippet": "For English 6/English Level 2*: an overall score of 6.5 and no section below 5.5 · For English 6/English Level 2*: Total score of 4.5 (scale 1-6) with no section less than 4"
+    },
+    {
+      "source_id": "src_27_n17_sedates",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates",
+      "requested_url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Autumn semester dates",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:20:15+00:00",
+      "content_hash": "sha256:63dd7dbaf96c0b99295c9fdeb3e55ea633621f33ff302f56732bc95ff9ab9b38",
+      "raw_file": "27fall/src_27_n17_sedates.html.gz",
+      "anchor": "First admissions round",
+      "locator": "Autumn semester dates",
+      "markers": {
+        "opening": [
+          "16 October 2026 Application round opens"
+        ],
+        "closing": [
+          "15 January 2027 Application deadline"
+        ]
+      },
+      "text_snippet": "16 October 2026 Application round opens · 15 January 2027 Application deadline"
+    },
+    {
+      "source_id": "src_27_n17_um4",
+      "url": "https://www.umu.se/en/education/programmes/masters-programme-in-interaction-design/",
+      "requested_url": "https://www.umu.se/en/education/programmes/masters-programme-in-interaction-design",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Master's Programme in Interaction Design",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T02:32:56+00:00",
+      "content_hash": "sha256:e4bb57710cf5d764c6b7a721f725b5f374a8922dd0ab7ffcbe92876ba4593b85",
+      "raw_file": "27fall/src_27_n17_um4.html.gz",
+      "anchor": "",
+      "locator": "Master's Programme in Interaction Design",
+      "markers": {
+        "degree": [
+          "MFA Interaction Design students",
+          "120 credits"
+        ],
+        "academic": [
+          "at least 180 ECTS",
+          "60 ECTS in the field of design + Portfolio",
+          "but is not a requirement."
+        ],
+        "language": [
+          "Swedish upper secondary course English B/6",
+          "our MFA programmes are taught completely in English"
+        ],
+        "materials": [
+          "Portfolio",
+          "an official document from your current university stating that you are likely to be awarded your bachelor's degree by the start of the programme"
+        ]
+      },
+      "text_snippet": "MFA Interaction Design students · at least 180 ECTS · Swedish upper secondary course English B/6 · Portfolio"
+    },
+    {
+      "source_id": "src_27_n17_um6",
+      "url": "https://www.umu.se/en/education/programmes/masters-programme-in-transportation-design/",
+      "requested_url": "https://www.umu.se/en/education/programmes/masters-programme-in-transportation-design",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Master's Programme in Transportation Design",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T02:33:01+00:00",
+      "content_hash": "sha256:5da3ce55f8d704c9855a4baa2bfe8a07a0f5e5abd12416fa88103ac49a44c3f5",
+      "raw_file": "27fall/src_27_n17_um6.html.gz",
+      "anchor": "",
+      "locator": "Master's Programme in Transportation Design",
+      "markers": {
+        "degree": [
+          "MFA Transportation Design students",
+          "120 credits"
+        ],
+        "academic": [
+          "at least 180 ECTS",
+          "60 ECTS in the field of design + Portfolio",
+          "but is not a requirement."
+        ],
+        "language": [
+          "Swedish upper secondary course English B/6",
+          "our MFA programmes are taught completely in English"
+        ],
+        "materials": [
+          "Portfolio",
+          "an official document from your current university stating that you are likely to be awarded your bachelor's degree by the start of the programme"
+        ]
+      },
+      "text_snippet": "MFA Transportation Design students · at least 180 ECTS · Swedish upper secondary course English B/6 · Portfolio"
+    },
+    {
+      "source_id": "src_n27_17_umn2",
+      "url": "https://www.umu.se/en/education/programmes/masters-programme-in-advanced-product-design/",
+      "requested_url": "https://www.umu.se/en/education/programmes/masters-programme-in-advanced-product-design/",
+      "http_status": 200,
+      "title": "Master's Programme in Advanced Product Design",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T04:59:15+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "content_hash": "sha256:44d3bf1ac88f921ab7cafe51b739eef8c093601d705bfc2e5bc5a69b6edcc7bd",
+      "raw_file": "27fall/src_n27_17_umn2.html.gz",
+      "anchor": "",
+      "locator": "Master's Programme in Advanced Product Design",
+      "markers": {
+        "academic": [
+          "at least 180 ECTS",
+          "60 ECTS in the field of design + Portfolio"
+        ],
+        "language": [
+          "Swedish upper secondary course English B/6"
+        ]
+      },
+      "text_snippet": "at least 180 ECTS · 60 ECTS in the field of design + Portfolio · Swedish upper secondary course English B/6"
+    }
+  ]
+}

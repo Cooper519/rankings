@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fic.um.edu.mo/programmes/msc_computer_science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,21 +89,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um8",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um8",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_ee",
@@ -70,7 +125,7 @@
     "name": "MSc Electrical and Computer Engineering",
     "degree": "MSc",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://feg.um.edu.mo/ece/msc-programme/msc-programme-ece/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +134,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,21 +207,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um6",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um6",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_mech_eng",
@@ -133,7 +243,7 @@
     "name": "MSc Electromechanical Engineering",
     "degree": "MSc",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://feg.um.edu.mo/eme/msc-eme/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +252,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,21 +325,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um7",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um7",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_mathematics",
@@ -196,7 +361,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fsc.um.edu.mo/mth/msc-in-mathematics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +370,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,21 +443,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um9",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um9",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_physics",
@@ -385,7 +605,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Faculty of Business Administration",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fba.um.edu.mo/pgraduate/mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +614,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_um_um3",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,21 +687,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um3",
+          "verification_status": "needs_review",
+          "notes": "注册前须有至少三年全职工作经验。MBA 雅思单项不低于 6.0，另有 CET6 等替代条件。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um3",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_finance",
@@ -448,7 +723,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Faculty of Business Administration",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://mscfin.fba.um.edu.mo/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +732,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,21 +805,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um5",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um5",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_accounting",
@@ -511,7 +841,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "Faculty of Business Administration",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fba.um.edu.mo/pgraduate/act/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +850,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,21 +923,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um4",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um4",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_management",
@@ -637,7 +1022,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fll.um.edu.mo/programme/master-and-postgraduate/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +1031,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "中国内地申请人",
+            "round": "第一期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第一期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第二期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第二期",
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              },
+              {
+                "name": "CET-6",
+                "min_score": "430"
+              }
+            ],
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,21 +1108,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "仅内地招生：须持学士学位或澳门大学认可的同等学历，个别方向另要求相关知识或专业经验。全校 C+ 最低平均成绩规定不适用于法学院，须符合学院的具体录取条件。",
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_mfr",
+          "verification_status": "needs_review",
+          "notes": "内地申请人法学硕士汇总，以 2027/28 章程法学院所列 12 项为限，含中、英、葡文方向及澳门法实务；法律与科技待审批，未列的法律翻译方向不适用。法学中文课程与澳门法实务的澳大法学院学士毕业生可免交英语能力证明。其他内地申请人按校方标准：本科或硕士非英语授课时，英语证明任选六级 430、托福纸考 550 或网考 80、雅思总分 6.0 且各项不低于 5.5、英语专业四级或八级。托福和雅思成绩两年内有效。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_mfr",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地身份证、户口簿复印件及两寸白底近照",
+          "学历证明、历年成绩单及所填资历证明",
+          "应届生交最新成绩单及在学证明（澳大应届生免交这两项）",
+          "两份学校指定推荐表，至少一份由大学教师填写",
+          "适用的英语能力或英语授课证明",
+          "英文授课课程须提供英文推荐表、学历证明和成绩单"
+        ],
+        "material_source_id": "src_27_um_evumcn28",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "对应专业及适用范围见申请要求说明。"
   },
   {
     "project_id": "u_university_of_macau_main_education",
@@ -700,7 +1144,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Faculty of Education",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://grs.um.edu.mo/wp-content/uploads/2019/06/MA_Lo_Eng_1920.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +1157,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
             "source_id": "src_134d369cc553",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "t27_1"
           }
         ],
         "requirements": {
@@ -745,15 +1190,17 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "澳门大学 2019/20 招生简章将课程与教学、教育行政、教育心理等方向列在教育学院的教育硕士（MEd）下。2024 年生效的授位规章仍列教育硕士，不表示各方向仍招收新生，也未证实与现行教育学哲学硕士等同。仅核实学位或分流记录，未确认 2027 年秋季招生要求或日期。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
+        "source_id": "src_27_um_xumgrad",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "澳门大学 2019/20 招生简章将课程与教学、教育行政、教育心理等方向列在教育学院的教育硕士（MEd）下。2024 年生效的授位规章仍列教育硕士，不表示各方向仍招收新生，也未证实与现行教育学哲学硕士等同。仅核实学位或分流记录，未确认 2027 年秋季招生要求或日期。"
   },
   {
     "project_id": "u_university_of_macau_main_english",
@@ -763,7 +1210,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fah.um.edu.mo/master-of-arts-in-english-studies/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +1219,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,21 +1292,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um0",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um0",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_chinese",
@@ -889,7 +1391,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fah.um.edu.mo/master-of-philosophy-in-history-for-in-take-in-academic-year-2023-2024/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1400,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "中国内地申请人",
+            "round": "第一期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第一期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第二期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第二期",
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              },
+              {
+                "name": "CET-6",
+                "min_score": "430"
+              }
+            ],
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,21 +1477,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "须具学士学位或澳大认可的同等学历，学士总平均成绩至少 C+（GPA 2.3/4.0、14/20 或 70/100）。应届生须毕业并达到学院要求方获正式录取。",
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_evumcn28",
+          "verification_status": "needs_review",
+          "notes": "原历史学文学硕士自 2023/24 学年起更名为哲学硕士（历史学，PMAHHIT），本条日期及要求适用于 2027/28 学年中国内地申请人。中英文授课。若所获学士或硕士学位非英语授课，英语证明任选：六级 430、托福纸考 550 或网考 80、雅思总分 6.0 且各项至少 5.5、英语专业四级或八级。托福、雅思成绩有效期两年。每人限交一份申请，最多填两个志愿，须在截止前缴报名费 250 澳门元或港元。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_umhistnew",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证与户口簿复印件、两寸白底彩色近照（JPG）",
+          "学历证书、成绩单及所填资历证明",
+          "本科应届生交至少前三学年成绩单和在学证明（澳大应届生免交这两项）",
+          "两份澳大指定推荐表，至少一份由大学教师填写",
+          "适用的英语成绩或英语授课证明（澳大学生及毕业生免交授课证明）",
+          "申请英语授课课程须交英文推荐表、学历证明及成绩单"
+        ],
+        "material_source_id": "src_27_um_evumcn28",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "原历史学文学硕士自 2023/24 学年起更名为哲学硕士（历史学，PMAHHIT），本条日期及要求适用于 2027/28 学年中国内地申请人。"
   },
   {
     "project_id": "u_university_of_macau_main_philosophy",
@@ -952,7 +1513,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://fah.um.edu.mo/master-of-arts-in-philosophy/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,21 +1522,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,21 +1595,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um1",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um1",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_psychology",
@@ -1141,7 +1757,7 @@
     "name": "MA Communication",
     "degree": "MA",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://comm.fss.um.edu.mo/masters-program/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1766,64 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第一批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "第二批",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,21 +1839,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "校级要求：认可本科或同等背景，平均 C+ 或以上（相当于 2.3/4、14/20 或 70/100）；另查项目专项要求。",
+            "source_id": "src_27_um_mul",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_um10",
+          "verification_status": "needs_review",
+          "notes": "校级雅思单项不低于 5.5，另可用 CET6 430、专四或专八等途径；项目如有更高要求以项目说明为准。非英语授课本硕学历须证明英语水平。材料清单仅列中国内地学生。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_um10",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地居民身份证复印件",
+          "户口簿复印件",
+          "证件照",
+          "毕业证、学位证和成绩单；应届生查在读证明等替代要求",
+          "英语能力证明",
+          "两份推荐表，至少一份由大学教师填写"
+        ],
+        "material_source_id": "src_27_um_muc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "2027 秋季申请，条件与轮次待核对。"
   },
   {
     "project_id": "u_university_of_macau_main_public_admin",
@@ -1204,7 +1875,7 @@
     "name": "MPA Public Administration",
     "degree": "MPA",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://www.um.edu.mo/",
+    "official_url": "https://gpa.fss.um.edu.mo/public-administration/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1884,68 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-08-03",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_134d369cc553",
+            "applicant_group": "中国内地申请人",
+            "round": "第一期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-12-03",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第一期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-12-04",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第二期",
+            "source_id": "src_27_um_evumcn28",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "t27_4",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-30",
+            "date_end": null,
+            "applicant_group": "中国内地申请人",
+            "round": "第二期",
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_134d369cc553",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "80"
+              },
+              {
+                "name": "CET-6",
+                "min_score": "430"
+              }
+            ],
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,20 +1961,32 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_134d369cc553",
+            "status": "required",
+            "description": "须具学士学位或澳大认可的同等学历，学士总平均成绩至少 C+（GPA 2.3/4.0、14/20 或 70/100）。应届生须毕业并达到学院要求方获正式录取。相关本科训练、工作经验或具备国际关系或公共行政知识者优先；可能安排面试。",
+            "source_id": "src_27_um_evumcn28",
             "verification_status": "needs_review"
           },
-          "source_id": "src_134d369cc553",
-          "verification_status": "needs_review"
+          "source_id": "src_27_um_evumcn28",
+          "verification_status": "needs_review",
+          "notes": "原公共行政硕士（MPA）自 2020/21 学年起更名为社会科学硕士（公共行政，MSSPAD），本条日期及要求适用于 2027/28 学年中国内地申请人。中英文授课。若所获学士或硕士学位非英语授课，英语证明任选：六级 430、托福纸考 550 或网考 80、雅思总分 6.0 且各项至少 5.5、英语专业四级或八级。托福、雅思成绩有效期两年。每人限交一份申请，最多填两个志愿，须在截止前缴报名费 250 澳门元或港元。"
         },
         "fees": [],
-        "source_id": "src_134d369cc553",
-        "verification_status": "needs_review"
+        "source_id": "src_27_um_rmul2",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证与户口簿复印件、两寸白底彩色近照（JPG）",
+          "学历证书、成绩单及所填资历证明",
+          "本科应届生交至少前三学年成绩单和在学证明（澳大应届生免交这两项）",
+          "两份澳大指定推荐表，至少一份由大学教师填写",
+          "适用的英语成绩或英语授课证明（澳大学生及毕业生免交授课证明）",
+          "申请英语授课课程须交英文推荐表、学历证明及成绩单"
+        ],
+        "material_source_id": "src_27_um_evumcn28",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "原公共行政硕士（MPA）自 2020/21 学年起更名为社会科学硕士（公共行政，MSSPAD），本条日期及要求适用于 2027/28 学年中国内地申请人。"
   }
 ]

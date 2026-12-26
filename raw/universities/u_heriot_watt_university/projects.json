@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Mathematical and Computer Sciences",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/online/study/postgraduate/computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -20,18 +20,24 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_remote27_hw_3",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0（单项 ≥5.5）"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,21 +52,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_remote27_hw_3",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "Typically, this requires a recognised first or second class honours degree (or international equivalent) in a STEM-related subject. You'll need to provide an academic transcript from your university (with an English translation where applicable) as part of your application. Successfully complete Programming and Program Design (F91PD) to qualify for progression."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_remote27_hw_3",
+          "verification_status": "needs_review",
+          "notes": "仅适用于线上自定进度的计算机科学硕士。不适用于线下面授或学生签证申请。常规申请需大学成绩单及适用时的英文翻译；另可通过 F91PD 课程升读。母语非英语或第一学位非英语授课者须提供英语能力证明。具体要求未分届，2027 秋季仍待复核。"
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_remote27_hw_3",
+        "verification_status": "needs_review",
+        "materials": [
+          "常规录取路径：大学成绩单，适用时附英文翻译"
+        ],
+        "material_source_id": "src_remote27_hw_3",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "study_mode": "online"
   },
   {
     "project_id": "u_heriot_watt_university_main_data_science",
@@ -70,7 +83,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "School of Mathematical and Computer Sciences",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +96,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -109,17 +123,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_d2391f9573084f",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "Admission requires a second class honours degree or non-UK equivalent that includes substantial components of computer science and programming. Applicants that do not meet the computer science or programming requirements for the one year programme may be eligible for entry onto the 2 year programme. Please note: entry onto the 2 year programme is only available for the September intake."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_d2391f9573084f",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_d2391f9573084f",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -133,7 +148,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "School of Mathematical and Computer Sciences",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/artificial-intelligence",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,10 +161,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -172,17 +188,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_4d5d6dbfca7efa",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of a 2:2 honours degree or non-UK equivalent with evidence of understanding subjects such as design, creative digital skills, or computing and programming skills. In addition, work or project experience in a related company role will be taken into consideration, please include your CV as part of your application."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_4d5d6dbfca7efa",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_4d5d6dbfca7efa",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -259,7 +276,7 @@
     "name": "MSc Robotics",
     "degree": "MSc",
     "department": "School of Engineering and Physical Sciences",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/robotics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,10 +289,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -298,17 +316,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_fb92b702c89f7a",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A first class or upper second honours degree in mathematics, physics, engineering, and computer science or other relevant disciplines with a numerate background and sufficient computer programming experience. Equivalent overseas qualifications will also be considered. We can consider a 2:2 in relevant subject areas in conjunction with 3 or more years of relevant work experience."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_fb92b702c89f7a",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_fb92b702c89f7a",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -637,7 +656,7 @@
     "name": "MSc Petroleum Engineering",
     "degree": "MSc",
     "department": "Institute of Petroleum Engineering",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/petroleum-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +669,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -676,17 +696,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_c647186aafefe2",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of a 2:2 honours degree, or its non-UK equivalent in an engineering subject or a physical or earth science discipline, including evidence of a good understanding of mathematics. Degrees in chemistry, maths, physics, geology or computing may also be considered with demonstrable maths ability. In addition, work or project experience in a related company role will be taken into consideration, please include your CV as part of your application."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_c647186aafefe2",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_c647186aafefe2",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -700,7 +721,7 @@
     "name": "MSc Renewable Energy Engineering",
     "degree": "MSc",
     "department": "School of Engineering and Physical Sciences",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/renewable-energy-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +734,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -739,17 +761,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_cbc357fefdb0a2",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:1 or non-UK equivalent in a related subject with a minimum of 3-4 maths modules at C grade or above. Suitable degrees can include Petroleum, Chemical, Mechanical, Electrical, Industrial, Civil & Structural, Industrial Engineering, pure sciences such as Physics or Chemistry, or Mathematics. Examples of degrees that would be considered on a case-by-case basis would be Geology, Environmental Science, Marine Science, Physical Geography or Biology. We will consider applicants with a 2:2 in a relevant subject area in conjunction with relevant work experience."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_cbc357fefdb0a2",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_cbc357fefdb0a2",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -826,7 +849,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "School of Mathematical and Computer Sciences",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,10 +862,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -865,17 +889,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_1cd3e6b7ca3e19",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "UK & EU: A minimum of a 2:2 honours degree or non-UK equivalent containing substantial maths and/or statistics content. OS: A minimum of a 2:1 honours degree or non-UK equivalent containing substantial maths and/or statistics content. Applicants must have covered subjects such as: Real Analysis, Multivariable Calculus, Ordinary Differential Equations, Probability and Statistics at 60% or above. Other degrees considered: Electrical / Chemical Engineering, Physics, Chemistry, Economics. Applicants that do not meet the entry criteria will be considered for the 2 year MSc Applied Mathematical Sciences programme."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_1cd3e6b7ca3e19",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_1cd3e6b7ca3e19",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -952,7 +977,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "Edinburgh Business School",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/online/study/postgraduate/mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,18 +990,24 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
           "language": {
+            "source_id": "src_remote27_hw_0",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0（单项 ≥5.5）"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -991,21 +1022,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_remote27_hw_0",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "If you have traditional qualifications, you may also be eligible to start through a standard or international entry route. Typically we require a recognised first or second class honours degree, or equivalent professional qualification. With performance-based admission, you only need to pay for and then pass your first course to join the full programme."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_remote27_hw_0",
+          "verification_status": "needs_review",
+          "notes": "仅适用于线上自定进度的普通 MBA，不含专项 MBA、迪拜或马来西亚校区。不适用于线下面授或学生签证申请。可随时报读，另可付费并通过首门课进入完整学位，无须常规申请。母语非英语或第一学位非英语授课者须提供英语能力证明。具体要求未分届，2027 秋季仍待复核。"
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
+        "source_id": "src_remote27_hw_0",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "study_mode": "online"
   },
   {
     "project_id": "u_heriot_watt_university_main_finance",
@@ -1015,7 +1048,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Edinburgh Business School",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1028,10 +1061,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1054,17 +1088,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_13460557d6fd79",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:2 or non-UK equivalent in a relevant subject such as Economics, Accountancy, Finance, Business Management, or an unrelated degree demonstrating numerical ability."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_13460557d6fd79",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_13460557d6fd79",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1141,7 +1176,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Edinburgh Business School",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1154,10 +1189,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1180,17 +1216,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_ab9d4734bea86b",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:2 or non-UK equivalent in any academic subject provided that it includes evidence of critical thinking."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_ab9d4734bea86b",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_ab9d4734bea86b",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1267,7 +1304,7 @@
     "name": "MSc International Business Management",
     "degree": "MSc",
     "department": "Edinburgh Business School",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/international-business-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1280,10 +1317,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1306,17 +1344,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_14bfc74ff66856",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:2 or non-UK equivalent in any academic subject provided that it includes evidence of essay writing and use of critical thinking."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_14bfc74ff66856",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_14bfc74ff66856",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1330,7 +1369,7 @@
     "name": "MSc Logistics and Supply Chain Management",
     "degree": "MSc",
     "department": "Edinburgh Business School",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/logistics-supply-chain-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1343,10 +1382,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1369,17 +1409,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_d3ec59701efdfd",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:2 or non-UK equivalent in a relevant subject. Whilst we can consider applicants from a wide range of academic backgrounds such as Logistics, Engineering, Business Admin/ Management, Journalism, we hope to see demonstrable evidence of numeracy. This can include algebra, statistics, calculus, Accountancy and Finance, or similar subjects that shows ability to manipulate numbers. Work or project experience in a logistics-related field will be of further advantage but is not essential."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_d3ec59701efdfd",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_d3ec59701efdfd",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1393,7 +1434,7 @@
     "name": "MSc Project Management",
     "degree": "MSc",
     "department": "Edinburgh Business School",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/project-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1406,10 +1447,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1432,17 +1474,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_5bc5ab151acc9d",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:2 or non-UK equivalent in any academic subject provided that it includes evidence of essay writing and use of critical thinking."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_5bc5ab151acc9d",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_5bc5ab151acc9d",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1519,7 +1562,7 @@
     "name": "MSc Construction Project Management",
     "degree": "MSc",
     "department": "School of Energy, Geoscience, Infrastructure and Society",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/construction-project-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1532,10 +1575,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1558,17 +1602,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_2883ebfbfe9093",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of a 2:2 honours degree, or its non-UK equivalent, in a relevant or non-relevant subject provided that it includes evidence of essay writing and a personal statement demonstrating an interest in the subject."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_2883ebfbfe9093",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_2883ebfbfe9093",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1645,7 +1690,7 @@
     "name": "MSc Real Estate",
     "degree": "MSc",
     "department": "School of Energy, Geoscience, Infrastructure and Society",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/real-estate",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1658,10 +1703,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1684,17 +1730,18 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_25b00d5a45558b",
+            "verification_status": "extracted",
+            "status": "required",
+            "description": "A minimum of honours degree at 2:2 or non-UK equivalent in any academic subject provided that it includes evidence of essay writing and a statement of purpose showing interest in Real Estate."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_25b00d5a45558b",
+          "verification_status": "extracted",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_25b00d5a45558b",
+        "verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1708,7 +1755,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "School of Energy, Geoscience, Infrastructure and Society",
-    "official_url": "https://www.hw.ac.uk/",
+    "official_url": "https://www.hw.ac.uk/study/postgraduate/master-of-architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1721,10 +1768,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "legacy_1"
           }
         ],
         "requirements": {
@@ -1747,17 +1795,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_beba7da38994",
-            "verification_status": "needs_review"
+            "source_id": "src_ukg3_u_heriot_watt_university_93e342199d8815",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "You should hold a minimum of a 2:2 honours degree and have an excellent portfolio. Relevant industry experience will also be considered. Student selection will be made through a multi-layered process and you may be invited to attend an interview either virtually or in person. This programme attracts students in possession of the ARB and/or RIBA Part 1 but it is not necessary to have this to apply for the programme."
           },
-          "source_id": "src_beba7da38994",
-          "verification_status": "needs_review"
+          "source_id": "src_ukg3_u_heriot_watt_university_93e342199d8815",
+          "verification_status": "needs_review",
+          "notes": "当前课程页未标明 2027 秋季入学要求，适用年度待核。"
         },
         "fees": [],
-        "source_id": "src_beba7da38994",
-        "verification_status": "needs_review"
+        "source_id": "src_ukg3_u_heriot_watt_university_93e342199d8815",
+        "verification_status": "needs_review",
+        "materials": [
+          "excellent portfolio"
+        ],
+        "material_source_id": "src_ukg3_u_heriot_watt_university_93e342199d8815",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

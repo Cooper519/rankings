@@ -7,7 +7,7 @@
     "name": "MSc Accounting, Finance and Business Consulting",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/accounting-finance-and-business-consulting",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第一轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第二轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，意语授课方向，仅限欧盟公民或在意大利居住的非欧盟公民",
+            "round": "第三轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "意大利语证明最迟补交",
+            "source_id": "src_27_south_pd_it_lang",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "意大利语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_it_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +85,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "不限额但设先修条件。境外学历通用要求：认可高校三年制本科或同等学历，符合本专业课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "仅列非意大利学历申请意大利语授课路径的校级时间、语言及材料规则。成绩单和学位须有英语或意语翻译；双语方向及额外要求另核。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_accounting_finance_and_business_consulting",
+        "verification_status": "needs_review",
+        "materials": [
+          "意大利语简历",
+          "意大利语动机信",
+          "成绩单",
+          "学位或临时证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "意大利语证明或豁免材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_ita_ad"
       }
     ],
     "status": "active",
@@ -70,7 +121,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "Department of Industrial Engineering",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/aerospace-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +130,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +199,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_aerospace_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_source_id": "src_27_south_pd_en",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +235,7 @@
     "name": "MSc Agricultural Science and Technology",
     "degree": "MSc",
     "department": "Department of Agronomy",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/corsi-di-laurea-magistrali/scienze-e-tecnologie-agrarie",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +244,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第一轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第二轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，意语授课方向，仅限欧盟公民或在意大利居住的非欧盟公民",
+            "round": "第三轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "意大利语证明最迟补交",
+            "source_id": "src_27_south_pd_it_lang",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "意大利语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_it_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +313,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "不限额但设先修条件。境外学历通用要求：认可高校三年制本科或同等学历，符合本专业课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "仅列非意大利学历申请意大利语授课路径的校级时间、语言及材料规则。成绩单和学位须有英语或意语翻译；双语方向及额外要求另核。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_lm_scienze_e_tecnologie_agrarie",
+        "verification_status": "needs_review",
+        "materials": [
+          "意大利语简历",
+          "意大利语动机信",
+          "成绩单",
+          "学位或临时证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "意大利语证明或豁免材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_ita_ad"
       }
     ],
     "status": "active",
@@ -196,7 +349,7 @@
     "name": "MSc Applied Child and Adolescent Psychology",
     "degree": "MSc",
     "department": "Department of Developmental Psychology",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/applied-child-and-adolescent-psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +358,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-07",
+            "date_end": "2027-03-07",
+            "applicant_group": "非意大利学历，非欧盟公民且住在意大利境外",
+            "round": "限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-15",
+            "date_end": "2027-04-07",
+            "applicant_group": "非意大利学历，欧盟及同等身份公民",
+            "round": "限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +416,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_applied_child_and_adolescent_psychology",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_source_id": "src_27_south_pd_en",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +452,7 @@
     "name": "MSc Applied Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/applied-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +461,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +530,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_applied_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_en"
       }
     ],
     "status": "active",
@@ -322,7 +566,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +575,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +644,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_computer_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_source_id": "src_27_south_pd_en",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +680,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +689,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +758,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_data_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_source_id": "src_27_south_pd_en",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +794,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Industrial Engineering",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/electrical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +803,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +872,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_electrical_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_en"
       }
     ],
     "status": "active",
@@ -511,7 +908,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Industrial Engineering",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/corsi-di-laurea-magistrali/ingegneria-meccanica",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +917,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第一轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第二轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，意语授课方向，仅限欧盟公民或在意大利居住的非欧盟公民",
+            "round": "第三轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "意大利语证明最迟补交",
+            "source_id": "src_27_south_pd_it_lang",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "意大利语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_it_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +986,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "不限额但设先修条件。境外学历通用要求：认可高校三年制本科或同等学历，符合本专业课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "仅列非意大利学历申请意大利语授课路径的校级时间、语言及材料规则。成绩单和学位须有英语或意语翻译；双语方向及额外要求另核。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_lm_ingegneria_meccanica",
+        "verification_status": "needs_review",
+        "materials": [
+          "意大利语简历",
+          "意大利语动机信",
+          "成绩单",
+          "学位或临时证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "意大利语证明或豁免材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_ita_ad"
       }
     ],
     "status": "active",
@@ -574,7 +1022,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil, Environmental and Architectural Engineering",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/corsi-di-laurea-magistrali/ingegneria-civile",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,21 +1031,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第一轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第二轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，意语授课方向，仅限欧盟公民或在意大利居住的非欧盟公民",
+            "round": "第三轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "意大利语证明最迟补交",
+            "source_id": "src_27_south_pd_it_lang",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "意大利语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_it_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +1100,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "不限额但设先修条件。境外学历通用要求：认可高校三年制本科或同等学历，符合本专业课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "仅列非意大利学历申请意大利语授课路径的校级时间、语言及材料规则。成绩单和学位须有英语或意语翻译；双语方向及额外要求另核。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_lm_ingegneria_civile",
+        "verification_status": "needs_review",
+        "materials": [
+          "意大利语简历",
+          "意大利语动机信",
+          "成绩单",
+          "学位或临时证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "意大利语证明或豁免材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_ita_ad"
       }
     ],
     "status": "active",
@@ -700,7 +1199,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,21 +1208,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +1277,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_physics",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_source_id": "src_27_south_pd_en",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1313,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/en/corsi-di-laurea/mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +1322,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第一轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "不限额第二轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，欧盟公民或在意大利居住的非欧盟公民",
+            "round": "不限额第三轮",
+            "source_id": "src_27_south_pd_en",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "持非意大利学历申请人",
+            "round": "英语证明最迟补交",
+            "source_id": "src_27_south_pd_la",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_la",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +1391,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "境外学历通用条件：获认可高校的三年制本科或同等学历，满足所申请项目的课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "英语项目校级清单，上传彩色 PDF，成绩单及学位证需英或意语翻译。通常申请费 60 欧元，最多两个志愿；专项考试及额外文件按具体招生简章。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_mathematics",
+        "verification_status": "needs_review",
+        "materials": [
+          "英文简历",
+          "英文动机信",
+          "成绩单",
+          "学位或临时在读证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "语言证明（按项目及豁免条件）"
+        ],
+        "material_source_id": "src_27_south_pd_en",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1427,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemical Sciences",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/corsi-di-laurea-magistrali/chimica",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1436,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第一轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第二轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，意语授课方向，仅限欧盟公民或在意大利居住的非欧盟公民",
+            "round": "第三轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "意大利语证明最迟补交",
+            "source_id": "src_27_south_pd_it_lang",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "意大利语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_it_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1505,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "不限额但设先修条件。境外学历通用要求：认可高校三年制本科或同等学历，符合本专业课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "仅列非意大利学历申请意大利语授课路径的校级时间、语言及材料规则。成绩单和学位须有英语或意语翻译；双语方向及额外要求另核。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_lm_chimica",
+        "verification_status": "needs_review",
+        "materials": [
+          "意大利语简历",
+          "意大利语动机信",
+          "成绩单",
+          "学位或临时证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "意大利语证明或豁免材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_ita_ad"
       }
     ],
     "status": "active",
@@ -1204,7 +1856,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy, Sociology, Education and Applied Psychology",
-    "official_url": "https://www.unipd.it/en/",
+    "official_url": "https://www.unipd.it/corsi-di-laurea/scienze-filosofiche",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,21 +1865,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-09-15",
+            "date_end": "2026-11-15",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第一轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-01",
+            "date_end": "2027-03-01",
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "第二轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-04-01",
+            "date_end": "2027-06-01",
+            "applicant_group": "非意大利学历，意语授课方向，仅限欧盟公民或在意大利居住的非欧盟公民",
+            "round": "第三轮",
+            "source_id": "src_27_south_pd_ita_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-07-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_efbf4d7fd18e",
-            "verification_status": "needs_review"
+            "applicant_group": "非意大利学历，意语授课方向",
+            "round": "意大利语证明最迟补交",
+            "source_id": "src_27_south_pd_it_lang",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_efbf4d7fd18e",
+            "tests": [
+              {
+                "name": "意大利语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pd_it_lang",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1934,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_efbf4d7fd18e",
+            "status": "required",
+            "description": "不限额但设先修条件。境外学历通用要求：认可高校三年制本科或同等学历，符合本专业课程要求。",
+            "source_id": "src_27_south_pd_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_efbf4d7fd18e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_pd_ad",
+          "verification_status": "needs_review",
+          "notes": "仅列非意大利学历申请意大利语授课路径的校级时间、语言及材料规则。成绩单和学位须有英语或意语翻译；双语方向及额外要求另核。"
         },
         "fees": [],
-        "source_id": "src_efbf4d7fd18e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pd_it_scienze_filosofiche",
+        "verification_status": "needs_review",
+        "materials": [
+          "意大利语简历",
+          "意大利语动机信",
+          "成绩单",
+          "学位或临时证明",
+          "有效护照或符合条件的身份证件",
+          "在意非欧盟公民的居留许可",
+          "意大利语证明或豁免材料"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_pd_ita_ad"
       }
     ],
     "status": "active",

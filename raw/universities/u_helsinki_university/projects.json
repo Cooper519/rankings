@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,51 +16,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hcomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hcomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级门槛：本科或同等学历，在学位授予国具备申请硕士的资格，且有足够相关专业课程；项目附加条件见 Studyinfo。",
+            "status": "required",
+            "source_id": "src_27_helsi_helig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
+          "notes": "列出国际硕士通用材料及英语申请条件；具体项目可能另需附件。",
+          "source_id": "src_27_helsi_helig",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_helsi_hcomputer_science",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_helsi_hcomputer_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_data_science",
@@ -70,7 +126,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,51 +135,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdata_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdata_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级门槛：本科或同等学历，在学位授予国具备申请硕士的资格，且有足够相关专业课程；项目附加条件见 Studyinfo。",
+            "status": "required",
+            "source_id": "src_27_helsi_helig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
+          "notes": "列出国际硕士通用材料及英语申请条件；具体项目可能另需附件。",
+          "source_id": "src_27_helsi_helig",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_helsi_hdata_science",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_helsi_hdata_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Data Science",
+    "teaching_language": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_physics",
@@ -196,7 +308,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/chemistry-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,51 +317,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hen3",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hen3",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "round": "国际硕士材料（23:59，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_hfhen3",
+          "verification_status": "needs_review",
+          "notes": "申请时间以芬兰当地时间 UTC+2 为准，截止 23:59。按英语学位路径申请：英语证明页明确列出 Chemistry；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。",
+          "academic": {
+            "status": "required",
+            "description": "化学硕士项目要求在规定期限内取得本科或同等学位并完成足量相关课程；相关性与课程量由学校在申请后评估。",
+            "source_id": "src_n27_8_hfhen3",
+            "verification_status": "extracted"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_8_hen3",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_8_hen3",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者先交最新成绩单）",
+          "大学正式成绩单",
+          "语言能力证明",
+          "护照、居留许可或照片身份证件",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "申请时间以芬兰当地时间 UTC+2 为准，截止 23:59。按英语学位路径申请：英语证明页明确列出 Chemistry；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。"
   },
   {
     "project_id": "u_helsinki_university_main_biology",
@@ -322,7 +485,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics and Statistics",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/mathematics-and-statistics-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,51 +494,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "round": "国际硕士材料（23:59，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
+          "source_id": "src_27_helsi_hlang",
+          "verification_status": "needs_review",
+          "notes": "Mathematics and Statistics 项目下的数学方向，并非独立招生。申请于芬兰时间 23:59 截止。按英语学位路径申请：英语证明页明确列出 Mathematics and Statistics；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。",
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
           },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_8_hmathematics_and_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者先交最新成绩单）",
+          "大学正式成绩单",
+          "语言能力证明",
+          "护照、居留许可或照片身份证件",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "Mathematics and Statistics 项目下的数学方向，并非独立招生。申请于芬兰时间 23:59 截止。按英语学位路径申请：英语证明页明确列出 Mathematics and Statistics；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。"
   },
   {
     "project_id": "u_helsinki_university_main_statistics",
@@ -385,7 +599,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Department of Mathematics and Statistics",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/mathematics-and-statistics-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,51 +608,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "round": "国际硕士材料（23:59，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
+          "source_id": "src_27_helsi_hlang",
+          "verification_status": "needs_review",
+          "notes": "Mathematics and Statistics 项目下的统计学方向，并非独立招生。申请于芬兰时间 23:59 截止。按英语学位路径申请：英语证明页明确列出 Mathematics and Statistics；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。",
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
           },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_8_hmathematics_and_statistics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_8_hmathematics_and_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者先交最新成绩单）",
+          "大学正式成绩单",
+          "语言能力证明",
+          "护照、居留许可或照片身份证件",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "Mathematics and Statistics 项目下的统计学方向，并非独立招生。申请于芬兰时间 23:59 截止。按英语学位路径申请：英语证明页明确列出 Mathematics and Statistics；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。"
   },
   {
     "project_id": "u_helsinki_university_main_psychology",
@@ -448,7 +713,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Department of Psychology",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/fi/koulutusohjelmat/psykologian-maisteriohjelma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,51 +722,98 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe7",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe7",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "通用申请附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline_psychology",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-06-01",
+            "date_end": null,
+            "round": "心理学专业专属附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_heyki",
+          "verification_status": "needs_review",
+          "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。通用附件截止 4 月 1 日，心理学专业专属附件另延至 6 月 1 日。",
+          "academic": {
+            "status": "required",
+            "description": "联合申请的校级要求：须获大学或应用科学大学学士；海外同等学历须获当地认可并可在授予国申请相应硕士。未分授学士的连读制可用高一级学位。须有足够的相关专业及研究方法课程，限高校计学分课程，须提供正式成绩单。心理学的相关先修课程可在申请当年 5 月底前修完。",
+            "source_id": "src_n27_8_hejmreq",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "所有单项均至少 4 级"
+              }
+            ],
+            "source_id": "src_n27_8_heyki",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_8_mhe7",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "正式成绩单，未毕业者须列明拟授予的学位名称"
+        ],
+        "material_source_id": "src_n27_8_mheform",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。通用附件截止 4 月 1 日，心理学专业专属附件另延至 6 月 1 日。",
+    "teaching_language": [
+      "Finnish",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_economics",
@@ -511,7 +823,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/economics-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,51 +832,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_heconomics",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_heconomics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "round": "国际硕士材料（23:59，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
+          "source_id": "src_27_helsi_hlang",
+          "verification_status": "needs_review",
+          "notes": "申请时间以芬兰当地时间 UTC+2 为准，截止 23:59。按英语学位路径申请：英语证明页明确列出 Economics；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。",
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_8_heconomics",
+            "verification_status": "extracted"
           },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "18000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_8_heconomics",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_8_heconomics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者先交最新成绩单）",
+          "大学正式成绩单",
+          "语言能力证明",
+          "护照、居留许可或照片身份证件",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "申请时间以芬兰当地时间 UTC+2 为准，截止 23:59。按英语学位路径申请：英语证明页明确列出 Economics；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。"
   },
   {
     "project_id": "u_helsinki_university_main_business",
@@ -637,7 +1000,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/fi/koulutusohjelmat/oikeustieteen-maisterin-koulutusohjelma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,51 +1009,87 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe10",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe10",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "通用申请附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_heyki",
+          "verification_status": "needs_review",
+          "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+          "academic": {
+            "status": "required",
+            "description": "联合申请的校级要求：须获大学或应用科学大学学士；海外同等学历须获当地认可并可在授予国申请相应硕士。未分授学士的连读制可用高一级学位。须有足够的相关专业及研究方法课程，限高校计学分课程，须提供正式成绩单。相关先修课程须在申请截止前修完。",
+            "source_id": "src_n27_8_hejmreq",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "所有单项均至少 4 级"
+              }
+            ],
+            "source_id": "src_n27_8_heyki",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_8_mhe10",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "正式成绩单，未毕业者须列明拟授予的学位名称"
+        ],
+        "material_source_id": "src_n27_8_mheform",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+    "teaching_language": [
+      "Finnish",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_education",
@@ -763,7 +1162,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Department of Languages",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/english-studies-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,51 +1171,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_henglish_studies",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_henglish_studies",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级门槛：本科或同等学历，在学位授予国具备申请硕士的资格，且有足够相关专业课程；项目附加条件见 Studyinfo。",
+            "status": "required",
+            "source_id": "src_27_helsi_helig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
+          "notes": "列出国际硕士通用材料及英语申请条件；具体项目可能另需附件。",
+          "source_id": "src_27_helsi_helig",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_helsi_henglish_studies",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_helsi_henglish_studies",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "English Studies",
+    "teaching_language": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_history",
@@ -826,7 +1281,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/fi/koulutusohjelmat/historian-maisteriohjelma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,51 +1290,87 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe13",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe13",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "通用申请附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_heyki",
+          "verification_status": "needs_review",
+          "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。仅限芬兰语方向；以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+          "academic": {
+            "status": "required",
+            "description": "联合申请的校级要求：须获大学或应用科学大学学士；海外同等学历须获当地认可并可在授予国申请相应硕士。未分授学士的连读制可用高一级学位。须有足够的相关专业及研究方法课程，限高校计学分课程，须提供正式成绩单。相关先修课程须在申请截止前修完。",
+            "source_id": "src_n27_8_hejmreq",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "所有单项均至少 4 级"
+              }
+            ],
+            "source_id": "src_n27_8_heyki",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_8_mhe13",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "正式成绩单，未毕业者须列明拟授予的学位名称"
+        ],
+        "material_source_id": "src_n27_8_mheform",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。仅限芬兰语方向；以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+    "teaching_language": [
+      "Finnish",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_philosophy",
@@ -889,7 +1380,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/fi/koulutusohjelmat/filosofian-maisteriohjelma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,51 +1389,87 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe14",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe14",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "通用申请附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_heyki",
+          "verification_status": "needs_review",
+          "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。适用于实践哲学和理论哲学方向；以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+          "academic": {
+            "status": "required",
+            "description": "联合申请的校级要求：须获大学或应用科学大学学士；海外同等学历须获当地认可并可在授予国申请相应硕士。未分授学士的连读制可用高一级学位。须有足够的相关专业及研究方法课程，限高校计学分课程，须提供正式成绩单。相关先修课程须在申请截止前修完。",
+            "source_id": "src_n27_8_hejmreq",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "所有单项均至少 4 级"
+              }
+            ],
+            "source_id": "src_n27_8_heyki",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_8_mhe14",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "正式成绩单，未毕业者须列明拟授予的学位名称"
+        ],
+        "material_source_id": "src_n27_8_mheform",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。适用于实践哲学和理论哲学方向；以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+    "teaching_language": [
+      "Finnish",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_political_sci",
@@ -1015,7 +1542,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Department of Social Sciences",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/contemporary-societies-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,51 +1551,102 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hcontemporary_societies",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "round": "国际硕士申请",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_hcontemporary_societies",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "round": "国际硕士材料（23:59，UTC+2）",
+            "applicant_group": "all",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
-          "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
+          "source_id": "src_27_helsi_hlang",
+          "verification_status": "needs_review",
+          "notes": "Contemporary Societies 项目下的社会学方向，并非独立招生。申请于芬兰时间 23:59 截止。按英语学位路径申请：英语证明页明确列出 Contemporary Societies；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。",
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "source_id": "src_n27_8_hcontemporary_societies",
+            "verification_status": "extracted"
           },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          }
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "13000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "按校方规定须缴纳学费的非欧盟、欧洲经济区学生，豁免条件另计。",
+            "source_id": "src_n27_8_hcontemporary_societies",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_n27_8_hcontemporary_societies",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者先交最新成绩单）",
+          "大学正式成绩单",
+          "语言能力证明",
+          "护照、居留许可或照片身份证件",
+          "非英、芬、瑞典语文件的官方译本（如适用）"
+        ],
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "Contemporary Societies 项目下的社会学方向，并非独立招生。申请于芬兰时间 23:59 截止。按英语学位路径申请：英语证明页明确列出 Contemporary Societies；考试为证明方式之一，符合认可学历等条件也可证明。材料列出通用部分，项目附加材料另计。"
   },
   {
     "project_id": "u_helsinki_university_main_social_work",
@@ -1267,7 +1845,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Faculty of Pharmacy",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/fi/koulutusohjelmat/proviisorin-koulutusohjelma-pf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,51 +1854,86 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe20",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe20",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "通用申请附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_heyki",
+          "verification_status": "needs_review",
+          "notes": "芬兰语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+          "academic": {
+            "status": "required",
+            "description": "联合申请的校级要求：须获大学或应用科学大学学士；海外同等学历须获当地认可并可在授予国申请相应硕士。未分授学士的连读制可用高一级学位。须有足够的相关专业及研究方法课程，限高校计学分课程，须提供正式成绩单。相关先修课程须在申请截止前修完。",
+            "source_id": "src_n27_8_hejmreq",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "所有单项均至少 4 级"
+              }
+            ],
+            "source_id": "src_n27_8_heyki",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_8_mhe20",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "正式成绩单，未毕业者须列明拟授予的学位名称"
+        ],
+        "material_source_id": "src_n27_8_mheform",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+    "teaching_language": [
+      "Finnish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_veterinary",
@@ -1393,7 +2006,7 @@
     "name": "MTh Theology",
     "degree": "MTh",
     "department": "Faculty of Theology",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/fi/koulutusohjelmat/teologian-ja-uskonnontutkimuksen-maisteriohjelma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,51 +2015,87 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "event": "application_open",
+            "timeline_id": "application_open",
+            "date_type": "exact",
+            "date": "2027-03-09",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe22",
+            "verification_status": "extracted"
+          },
+          {
+            "event": "application_deadline",
+            "timeline_id": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-23",
+            "date_end": null,
+            "round": "芬兰本地语言硕士申请（15:00 截止）",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mhe22",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "round": "通用申请附件，15:00 截止",
+            "applicant_group": "all",
+            "source_id": "src_n27_8_mheform",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
+          "source_id": "src_n27_8_heyki",
+          "verification_status": "needs_review",
+          "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+          "academic": {
+            "status": "required",
+            "description": "联合申请的校级要求：须获大学或应用科学大学学士；海外同等学历须获当地认可并可在授予国申请相应硕士。未分授学士的连读制可用高一级学位。须有足够的相关专业及研究方法课程，限高校计学分课程，须提供正式成绩单。相关先修课程须在申请截止前修完。",
+            "source_id": "src_n27_8_hejmreq",
+            "verification_status": "needs_review"
+          },
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "YKI（芬兰语）",
+                "min_score": "所有单项均至少 4 级"
+              }
+            ],
+            "source_id": "src_n27_8_heyki",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "source_id": "src_n27_8_mhe22",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证书（未毕业者按要求后补）",
+          "正式成绩单，未毕业者须列明拟授予的学位名称"
+        ],
+        "material_source_id": "src_n27_8_mheform",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "notes": "芬兰语或瑞典语授课。春季第二轮联合申请，芬兰当地时间 3 月 9 日 08:00 至 3 月 23 日 15:00。材料仅列统一要求，按对应专业在 Opintopolku 复核。以下为芬兰语证明选项之一，不能拼接不同类型考试的单项成绩。",
+    "teaching_language": [
+      "Finnish",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_environmental_sci",
@@ -1519,7 +2168,7 @@
     "name": "MSc Food Sciences",
     "degree": "MSc",
     "department": "Faculty of Agriculture and Forestry",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/food-sciences-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,51 +2177,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hfood_sciences",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hfood_sciences",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级门槛：本科或同等学历，在学位授予国具备申请硕士的资格，且有足够相关专业课程；项目附加条件见 Studyinfo。",
+            "status": "required",
+            "source_id": "src_27_helsi_helig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
+          "notes": "列出国际硕士通用材料及英语申请条件；具体项目可能另需附件。",
+          "source_id": "src_27_helsi_helig",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_helsi_hfood_sciences",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_helsi_hfood_sciences",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Food Science",
+    "teaching_language": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ]
   },
   {
     "project_id": "u_helsinki_university_main_forestry",
@@ -1582,7 +2287,7 @@
     "name": "MSc Forest Sciences",
     "degree": "MSc",
     "department": "Faculty of Agriculture and Forestry",
-    "official_url": "https://www.helsinki.fi/en",
+    "official_url": "https://www.helsinki.fi/en/degree-programmes/forest-sciences-masters-programme",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,50 +2296,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-05",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hforest_sciences",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-19",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hforest_sciences",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-26",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "国际硕士（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_helsi_hdocs",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_helsi_hlang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "校级门槛：本科或同等学历，在学位授予国具备申请硕士的资格，且有足够相关专业课程；项目附加条件见 Studyinfo。",
+            "status": "required",
+            "source_id": "src_27_helsi_helig",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bf98ec416b46",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_bf98ec416b46",
+          "notes": "列出国际硕士通用材料及英语申请条件；具体项目可能另需附件。",
+          "source_id": "src_27_helsi_helig",
           "verification_status": "needs_review"
         },
-        "fees": [],
-        "source_id": "src_bf98ec416b46",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "15000",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_helsi_hforest_sciences",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_helsi_hforest_sciences",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_helsi_hdocs",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者按校方说明补交）",
+          "完整成绩单",
+          "英语能力证明",
+          "身份证明",
+          "非英、芬、瑞典语材料的官方译本（如适用）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "extracted",
+    "subject": "Forestry",
+    "teaching_language": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ]
   }
 ]

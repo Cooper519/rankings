@@ -79,28 +79,84 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_ee_27fall_r1_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 电子与电气工程方向 · 第一轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_ee_27fall_r1_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 电子与电气工程方向 · 第一轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_ee_27fall_r1_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 电子与电气工程方向 · 第一轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_ee_27fall_r2_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 电子与电气工程方向 · 第二轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_ee_27fall_r2_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 电子与电气工程方向 · 第二轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_ee_27fall_r2_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 电子与电气工程方向 · 第二轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -109,17 +165,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须完成 16 年学制并已获或预计取得日本境外大学学士或同等资格。15 年学制申请者还须具备指定课程的优异成绩。亦接受研究科个别同等学力审查。须先与有指导资格的导师讨论研究计划，获得同意并确认申请方向。",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_keio_igp_alias",
+          "verification_status": "extracted",
+          "notes": "9 月入学理工 IGP 硕士 · 电子与电气工程方向。按导师所属课程选择研究方向。须提交有效的 GRE General，定量推理建议 160 分以上，并非硬性最低分。TOEFL iBT 或 IELTS Academic 须在申请截止前两年内考取，全英语授课学位持有人凭校方证明可免交英语成绩。申请费 10,000 日元，须在截止前支付。指南尚未确定 2027 学费。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_keio_igp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及近三个月彩色证件照",
+          "财务声明",
+          "签名后的申请动机陈述",
+          "与拟申请导师沟通的邮件截图",
+          "两封推荐信，由推荐人在线提交；ADB 奖学金申请人至少一封来自工作主管",
+          "护照资料页及申请费支付凭证",
+          "GRE General 和英语官方成绩，须由考试机构直送，另上传成绩单；英语豁免者提交全英文授课证明",
+          "本科院校先上传再密封直寄成绩申请表、正式成绩单、注明学位及日期的毕业或预毕业证明；非英语或日语的证件须附经认证的译文",
+          "已从中国大陆高校毕业者另上传教育部学历证书电子注册备案表"
+        ],
+        "material_source_id": "src_27_keio_igp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -142,28 +212,84 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_mech_eng_27fall_r1_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 机械工程方向 · 第一轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_mech_eng_27fall_r1_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 机械工程方向 · 第一轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_mech_eng_27fall_r1_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 机械工程方向 · 第一轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_mech_eng_27fall_r2_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 机械工程方向 · 第二轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_mech_eng_27fall_r2_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 机械工程方向 · 第二轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_mech_eng_27fall_r2_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 机械工程方向 · 第二轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -172,17 +298,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须完成 16 年学制并已获或预计取得日本境外大学学士或同等资格。15 年学制申请者还须具备指定课程的优异成绩。亦接受研究科个别同等学力审查。须先与有指导资格的导师讨论研究计划，获得同意并确认申请方向。",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_keio_igp_alias",
+          "verification_status": "extracted",
+          "notes": "9 月入学理工 IGP 硕士 · 机械工程方向。按导师所属课程选择研究方向。须提交有效的 GRE General，定量推理建议 160 分以上，并非硬性最低分。TOEFL iBT 或 IELTS Academic 须在申请截止前两年内考取，全英语授课学位持有人凭校方证明可免交英语成绩。申请费 10,000 日元，须在截止前支付。指南尚未确定 2027 学费。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_keio_igp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及近三个月彩色证件照",
+          "财务声明",
+          "签名后的申请动机陈述",
+          "与拟申请导师沟通的邮件截图",
+          "两封推荐信，由推荐人在线提交；ADB 奖学金申请人至少一封来自工作主管",
+          "护照资料页及申请费支付凭证",
+          "GRE General 和英语官方成绩，须由考试机构直送，另上传成绩单；英语豁免者提交全英文授课证明",
+          "本科院校先上传再密封直寄成绩申请表、正式成绩单、注明学位及日期的毕业或预毕业证明；非英语或日语的证件须附经认证的译文",
+          "已从中国大陆高校毕业者另上传教育部学历证书电子注册备案表"
+        ],
+        "material_source_id": "src_27_keio_igp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -205,28 +345,84 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_physics_27fall_r1_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 物理学方向 · 第一轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_physics_27fall_r1_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 物理学方向 · 第一轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_physics_27fall_r1_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 物理学方向 · 第一轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_physics_27fall_r2_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 物理学方向 · 第二轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_physics_27fall_r2_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 物理学方向 · 第二轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_physics_27fall_r2_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 物理学方向 · 第二轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -235,17 +431,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须完成 16 年学制并已获或预计取得日本境外大学学士或同等资格。15 年学制申请者还须具备指定课程的优异成绩。亦接受研究科个别同等学力审查。须先与有指导资格的导师讨论研究计划，获得同意并确认申请方向。",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_keio_igp_alias",
+          "verification_status": "extracted",
+          "notes": "9 月入学理工 IGP 硕士 · 物理学方向。按导师所属课程选择研究方向。须提交有效的 GRE General，定量推理建议 160 分以上，并非硬性最低分。TOEFL iBT 或 IELTS Academic 须在申请截止前两年内考取，全英语授课学位持有人凭校方证明可免交英语成绩。申请费 10,000 日元，须在截止前支付。指南尚未确定 2027 学费。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_keio_igp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及近三个月彩色证件照",
+          "财务声明",
+          "签名后的申请动机陈述",
+          "与拟申请导师沟通的邮件截图",
+          "两封推荐信，由推荐人在线提交；ADB 奖学金申请人至少一封来自工作主管",
+          "护照资料页及申请费支付凭证",
+          "GRE General 和英语官方成绩，须由考试机构直送，另上传成绩单；英语豁免者提交全英文授课证明",
+          "本科院校先上传再密封直寄成绩申请表、正式成绩单、注明学位及日期的毕业或预毕业证明；非英语或日语的证件须附经认证的译文",
+          "已从中国大陆高校毕业者另上传教育部学历证书电子注册备案表"
+        ],
+        "material_source_id": "src_27_keio_igp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -268,28 +478,84 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_chemistry_27fall_r1_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向 · 第一轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_chemistry_27fall_r1_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向 · 第一轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_chemistry_27fall_r1_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向 · 第一轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_chemistry_27fall_r2_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向 · 第二轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_chemistry_27fall_r2_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向 · 第二轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_chemistry_27fall_r2_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向 · 第二轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -298,17 +564,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须完成 16 年学制并已获或预计取得日本境外大学学士或同等资格。15 年学制申请者还须具备指定课程的优异成绩。亦接受研究科个别同等学力审查。须先与有指导资格的导师讨论研究计划，获得同意并确认申请方向。",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_keio_igp_alias",
+          "verification_status": "extracted",
+          "notes": "9 月入学理工 IGP 硕士 · 分子化学与化学生物学方向。按导师所属课程选择研究方向。须提交有效的 GRE General，定量推理建议 160 分以上，并非硬性最低分。TOEFL iBT 或 IELTS Academic 须在申请截止前两年内考取，全英语授课学位持有人凭校方证明可免交英语成绩。申请费 10,000 日元，须在截止前支付。指南尚未确定 2027 学费。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_keio_igp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及近三个月彩色证件照",
+          "财务声明",
+          "签名后的申请动机陈述",
+          "与拟申请导师沟通的邮件截图",
+          "两封推荐信，由推荐人在线提交；ADB 奖学金申请人至少一封来自工作主管",
+          "护照资料页及申请费支付凭证",
+          "GRE General 和英语官方成绩，须由考试机构直送，另上传成绩单；英语豁免者提交全英文授课证明",
+          "本科院校先上传再密封直寄成绩申请表、正式成绩单、注明学位及日期的毕业或预毕业证明；非英语或日语的证件须附经认证的译文",
+          "已从中国大陆高校毕业者另上传教育部学历证书电子注册备案表"
+        ],
+        "material_source_id": "src_27_keio_igp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -331,28 +611,84 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_biology_27fall_r1_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向 · 第一轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_biology_27fall_r1_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向 · 第一轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_biology_27fall_r1_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向 · 第一轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_biology_27fall_r2_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向 · 第二轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_biology_27fall_r2_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向 · 第二轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_biology_27fall_r2_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向 · 第二轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -361,17 +697,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须完成 16 年学制并已获或预计取得日本境外大学学士或同等资格。15 年学制申请者还须具备指定课程的优异成绩。亦接受研究科个别同等学力审查。须先与有指导资格的导师讨论研究计划，获得同意并确认申请方向。",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_keio_igp_alias",
+          "verification_status": "extracted",
+          "notes": "9 月入学理工 IGP 硕士 · 生物科学与信息学方向。按导师所属课程选择研究方向。须提交有效的 GRE General，定量推理建议 160 分以上，并非硬性最低分。TOEFL iBT 或 IELTS Academic 须在申请截止前两年内考取，全英语授课学位持有人凭校方证明可免交英语成绩。申请费 10,000 日元，须在截止前支付。指南尚未确定 2027 学费。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_keio_igp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及近三个月彩色证件照",
+          "财务声明",
+          "签名后的申请动机陈述",
+          "与拟申请导师沟通的邮件截图",
+          "两封推荐信，由推荐人在线提交；ADB 奖学金申请人至少一封来自工作主管",
+          "护照资料页及申请费支付凭证",
+          "GRE General 和英语官方成绩，须由考试机构直送，另上传成绩单；英语豁免者提交全英文授课证明",
+          "本科院校先上传再密封直寄成绩申请表、正式成绩单、注明学位及日期的毕业或预毕业证明；非英语或日语的证件须附经认证的译文",
+          "已从中国大陆高校毕业者另上传教育部学历证书电子注册备案表"
+        ],
+        "material_source_id": "src_27_keio_igp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -394,28 +744,84 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_math_27fall_r1_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-09-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 数学与数理科学方向 · 第一轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_math_27fall_r1_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 数学与数理科学方向 · 第一轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_math_27fall_r1_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-10-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 数学与数理科学方向 · 第一轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_math_27fall_r2_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 数学与数理科学方向 · 第二轮，日本时间 09:00",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_math_27fall_r2_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 数学与数理科学方向 · 第二轮，日本时间 17:00 截止网申",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_math_27fall_r2_document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "9 月入学理工 IGP 硕士 · 数学与数理科学方向 · 第二轮，日本时间 材料提交截止",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -424,17 +830,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常须完成 16 年学制并已获或预计取得日本境外大学学士或同等资格。15 年学制申请者还须具备指定课程的优异成绩。亦接受研究科个别同等学力审查。须先与有指导资格的导师讨论研究计划，获得同意并确认申请方向。",
+            "source_id": "src_27_keio_igp_alias",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_keio_igp_alias",
+          "verification_status": "extracted",
+          "notes": "9 月入学理工 IGP 硕士 · 数学与数理科学方向。按导师所属课程选择研究方向。须提交有效的 GRE General，定量推理建议 160 分以上，并非硬性最低分。TOEFL iBT 或 IELTS Academic 须在申请截止前两年内考取，全英语授课学位持有人凭校方证明可免交英语成绩。申请费 10,000 日元，须在截止前支付。指南尚未确定 2027 学费。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_keio_igp_alias",
+        "verification_status": "extracted",
+        "materials": [
+          "英文申请表及近三个月彩色证件照",
+          "财务声明",
+          "签名后的申请动机陈述",
+          "与拟申请导师沟通的邮件截图",
+          "两封推荐信，由推荐人在线提交；ADB 奖学金申请人至少一封来自工作主管",
+          "护照资料页及申请费支付凭证",
+          "GRE General 和英语官方成绩，须由考试机构直送，另上传成绩单；英语豁免者提交全英文授课证明",
+          "本科院校先上传再密封直寄成绩申请表、正式成绩单、注明学位及日期的毕业或预毕业证明；非英语或日语的证件须附经认证的译文",
+          "已从中国大陆高校毕业者另上传教育部学历证书电子注册备案表"
+        ],
+        "material_source_id": "src_27_keio_igp_alias",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -448,7 +868,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Business Administration",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.kbs.keio.ac.jp/en/graduate/mba/application.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,17 +881,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_business_27fall_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
+            "source_id": "src_map27_keio_zkeio5_107",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,13 +908,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
+            "status": "required",
+            "description": "大学毕业或预计毕业为资格路径之一，其他同等资格参见原文。",
+            "source_id": "src_map27_keio_zkeio5_107",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_keio_zkeio5_107",
+          "verification_status": "needs_review",
+          "notes": "要求良好日语能力。庆应商学院所列 2027 学年 MBA 秋期、春期两轮均对应 2027 年 4 月入学。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",
@@ -511,7 +933,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Economics",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/en/admissions/grad/master/gsecon/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,28 +942,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_keio_main_economics_27fall_application_open_1",
+            "event": "application_open",
+            "date": "2026-12-14",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "一般申请第 II 期 · 网申日本时间 15:00 截止",
+            "source_id": "src_map27_keio_xkeio5_96",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_economics_27fall_application_deadline_1",
+            "event": "application_deadline",
+            "date": "2026-12-24",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "一般申请第 II 期 · 网申日本时间 15:00 截止",
+            "source_id": "src_map27_keio_xkeio5_96",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_keio_main_economics_27fall_document_deadline_1",
+            "event": "document_deadline",
+            "date": "2027-01-07",
+            "date_end": null,
+            "date_type": "exact",
+            "applicant_group": "all",
+            "round": "论文及摘要 · 日本时间 23:00 截止",
+            "source_id": "src_map27_keio_xkeio5_96",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_keio_yxkeio5_96_96",
+            "verification_status": "extracted"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "source_id": "src_map27_keio_yxkeio5_96_96",
+            "verification_status": "extracted"
           },
           "gmat": {
             "status": "unknown",
@@ -550,17 +995,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "入学前完成至少 16 年海外学校教育等资格路径之一。",
+            "source_id": "src_map27_keio_yxkeio5_96_96",
+            "verification_status": "extracted"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_keio_yxkeio5_96_96",
+          "verification_status": "extracted",
+          "notes": "一般申请第 II 期。语言成绩五选一，海外申请人还可选 JLPT N1 或 EJU；GRE 是替代选项，非另行强制。 可用考试：TOEFL iBT、IELTS Academic、GRE General、JLPT N1、EJU。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_keio_yxkeio5_96_96",
+        "verification_status": "extracted",
+        "material_source_id": "src_map27_keio_yxkeio5_96_96",
+        "material_verification_status": "extracted",
+        "materials": [
+          "研究计划、申请表和承诺书",
+          "成绩单及毕业或预毕业证明",
+          "论文及摘要",
+          "语言或替代考试成绩",
+          "导师评价报告（选交，最多两份）"
+        ]
       }
     ],
     "status": "active",
@@ -574,7 +1029,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/en/admissions/grad/master/gslaw/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,17 +1042,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_law_27fall_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
+            "source_id": "src_map27_keio_xkeio5_97",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -618,8 +1074,9 @@
             "source_id": "src_63ff7b0ebb7f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_keio_xkeio5_97",
+          "verification_status": "needs_review",
+          "notes": "院系硕士课程以日语授课，要求较高日语水平；未列考试分数。庆应义塾大学法学研究科仅 4 月入学，无 9 月入学。此项为法学研究科，不是法务研究科的专业 LL.M.。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",
@@ -637,7 +1094,7 @@
     "name": "MA Letters",
     "degree": "MA",
     "department": "Letters",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/en/gsl/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,10 +1107,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_letters_27fall_unknown"
           }
         ],
         "requirements": {
@@ -681,8 +1139,9 @@
             "source_id": "src_63ff7b0ebb7f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_routes27_keio_wrk20",
+          "verification_status": "needs_review",
+          "notes": "庆应义塾大学文学研究科仅 4 月入学，无 9 月入学。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",
@@ -700,7 +1159,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Sociology",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/en/gshr/about/policy/sociology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,10 +1172,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_sociology_27fall_unknown"
           }
         ],
         "requirements": {
@@ -739,16 +1199,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
+            "status": "required",
+            "description": "校方社会学硕士招生政策要求社会学基础及学术研究所需的日语和外语能力。一般选拔包括英语与社会学专业笔试、第二阶段口试。",
+            "source_id": "src_map27_re_keisoc3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_keisoc3",
+          "verification_status": "needs_review",
+          "notes": "日文社会学研究科，英文 Graduate School of Human Relations，下设社会学文学硕士。2027 年度一般入试简章以 3 月底为取得入学资格的节点。庆应义塾大学社会学研究科仅 4 月入学，无 9 月入学。"
         },
         "fees": [],
-        "source_id": "src_63ff7b0ebb7f",
+        "source_id": "src_map27_re_keisoc3",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +1224,7 @@
     "name": "MA Human Relations",
     "degree": "MA",
     "department": "Human Relations",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/en/admissions/grad/master/gshr/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,17 +1237,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_human_rel_27fall_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
+            "source_id": "src_map27_keio_xkeio5_98",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -807,8 +1269,9 @@
             "source_id": "src_63ff7b0ebb7f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_keio_xkeio5_98",
+          "verification_status": "needs_review",
+          "notes": "院系硕士课程以日语授课，要求较高日语水平；未列考试分数。庆应义塾大学社会学研究科仅 4 月入学，无 9 月入学。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",
@@ -826,7 +1289,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "Medicine",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/ja/med/about/policy/master-medical-sciences/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,10 +1302,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_medicine_27fall_unknown"
           }
         ],
         "requirements": {
@@ -865,13 +1329,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
+            "status": "required",
+            "description": "招生方针要求具备医学与生命科学基础知识，能阅读、理解、评析并讨论本领域英文论文；接受自然科学及人文社会科学等背景。",
+            "source_id": "src_direct27_keio_wdjke3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_keio_wdjke3",
+          "verification_status": "needs_review",
+          "notes": "医科学专攻授予修士（医科学），属于研究型硕士。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",
@@ -889,7 +1354,7 @@
     "name": "MSc Pharmacy",
     "degree": "MSc",
     "department": "Pharmacy",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/ja/pha/about/policy/gs-ph-science-master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -902,10 +1367,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_pharmacy_27fall_unknown"
           }
         ],
         "requirements": {
@@ -928,13 +1394,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
+            "status": "required",
+            "description": "要求具备药科学基础；一般和留学生选拔考英语、专业科目并面试。专业科目在有机化学、物理与分析、生命与生物三组中选两组。",
+            "source_id": "src_direct27_keio_wddph0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_direct27_keio_wddph0",
+          "verification_status": "needs_review",
+          "notes": "仅对应研究型药科学专攻，授予修士（薬科学）。 2027 秋季是否招生及具体安排待核。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",
@@ -952,7 +1419,7 @@
     "name": "MSc Health Management",
     "degree": "MSc",
     "department": "Health Management",
-    "official_url": "https://www.keio.ac.jp/en/",
+    "official_url": "https://www.keio.ac.jp/en/admissions/grad/master/gshm/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -965,17 +1432,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_63ff7b0ebb7f",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_keio_main_health_mgmt_27fall_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_63ff7b0ebb7f",
+            "source_id": "src_map27_keio_xkeio5_105",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,13 +1459,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_63ff7b0ebb7f",
+            "status": "required",
+            "description": "一般入试可凭大学毕业或入学前预计毕业等资格申请。综合考查申请材料、小论文和面试。",
+            "source_id": "src_faculty27_keio_wfe10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_63ff7b0ebb7f",
-          "verification_status": "needs_review"
+          "source_id": "src_faculty27_keio_wfe10",
+          "verification_status": "needs_review",
+          "notes": "仅指健康管理研究科医疗管理学硕士的一般入试。课程、入试及其他教学手续均使用日语，2027 年秋季是否开放待核。"
         },
         "fees": [],
         "source_id": "src_63ff7b0ebb7f",

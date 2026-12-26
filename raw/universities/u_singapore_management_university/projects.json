@@ -146,7 +146,7 @@
     "degree": "MasterofScience",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://scis.smu.edu.sg/mscomputing",
+    "official_url": "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,26 +155,26 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "tba",
-            "date": null,
+            "timeline_id": "t27_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7824e4f99857",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_tba_na"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "source_id": "src_27_smu_sm3ca",
+            "verification_status": "needs_review"
           },
           {
+            "timeline_id": "t27_2",
             "event": "application_deadline",
-            "date_type": "tba",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9856528a9814",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_tba_na"
+            "applicant_group": "all",
+            "round": "8 月入学",
+            "source_id": "src_27_smu_sm3ca",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
@@ -191,31 +191,47 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "相关专业良好荣誉本科学位，有意研究信息技术与商业的交叉问题。除非特批豁免，须考 GRE 或 GMAT。",
+            "source_id": "src_27_smu_sm3c",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_07201a1e6d7e",
+          "notes": "本科未用英语授课通常须托福或雅思，成绩有效期两年。SMU、NUS、NTU 或 SUTD 毕业生可申请 GRE/GMAT 豁免，考试成绩有效期五年。非全日制只考虑无法全日制就读的特别优秀申请人；网申称学术推荐人优先，但项目要求页明确至少两份学术推荐报告。",
+          "source_id": "src_27_smu_sm3c",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_id": "tuition_56680_usd",
+            "fee_id": "fee27_1",
             "type": "tuition",
-            "amount": "56680",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "international",
-            "condition": "load brochure Apply Now 1 1 12 to 24 months duration (August & January intake) S$56,680 Tuition fee (Inclusive of GST) APPLICATION PERIOD 1 September to 31 May (for Au",
-            "source_id": "src_7824e4f99857",
-            "verification_status": "extracted"
+            "amount": "21800",
+            "currency": "SGD",
+            "period": "total",
+            "applicant_group": "all",
+            "condition": "全程学费，含消费税。2027 年 8 月起另收年度杂费。",
+            "source_id": "src_27_smu_sm3c",
+            "verification_status": "needs_review"
           }
-        ]
+        ],
+        "verification_status": "needs_review",
+        "source_id": "src_27_smu_sm3c",
+        "materials": [
+          "600 词以内个人陈述",
+          "按身份提交 NRIC 或护照资料页",
+          "适用时提交英语成绩及 GRE 或 GMAT",
+          "本科学历证书、成绩单及评分说明",
+          "硕士证书和成绩单（如适用）",
+          "简历",
+          "至少两份学术推荐报告",
+          "非英语材料附原件副本和正式英译本"
+        ],
+        "material_source_id": "src_27_smu_sm3ca",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:tba; fee:USD56680/unknown(international)"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_singapore_management_university_main_master_of_philosophy_in_information_systems",
@@ -226,7 +242,7 @@
     "degree": "MasterofPhilosophy",
     "subject": null,
     "study_mode": null,
-    "official_url": "https://scis.smu.edu.sg/mphil-is",
+    "official_url": "https://computing.smu.edu.sg/mphil-is/admissions-fees-scholarships",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -235,26 +251,15 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "tba",
+            "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_7824e4f99857",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_tba_na"
-          },
-          {
-            "event": "application_deadline",
-            "date_type": "tba",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9856528a9814",
-            "verification_status": "needs_review",
-            "timeline_id": "application_deadline_tba_na"
+            "source_id": "src_27_smu_sm3p",
+            "verification_status": "needs_review"
           }
         ],
         "requirements": {
@@ -271,31 +276,29 @@
             "min_score": null
           },
           "academic": {
-            "status": "unknown",
-            "description": null
+            "status": "required",
+            "description": "相关专业良好荣誉本科学位，有意研究信息技术与商业的交叉问题。除非特批豁免，须考 GRE 或 GMAT。",
+            "source_id": "src_27_smu_sm3p",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_ed3edffdfc67",
+          "notes": "本科未用英语授课通常须托福或雅思，成绩有效期两年。SMU、NUS、NTU 或 SUTD 毕业生可申请 GRE/GMAT 豁免，考试成绩有效期五年。本项目自费。以上为学院现行项目说明，未确认 2027 秋季开放；旧网申页的日期仅属 2021 入学。",
+          "source_id": "src_27_smu_sm3p",
           "verification_status": "needs_review"
         },
-        "fees": [
-          {
-            "fee_id": "tuition_56680_usd",
-            "type": "tuition",
-            "amount": "56680",
-            "currency": "USD",
-            "period": "unknown",
-            "applicant_group": "international",
-            "condition": "load brochure Apply Now 1 1 12 to 24 months duration (August & January intake) S$56,680 Tuition fee (Inclusive of GST) APPLICATION PERIOD 1 September to 31 May (for Au",
-            "source_id": "src_7824e4f99857",
-            "verification_status": "extracted"
-          }
-        ]
+        "fees": [],
+        "verification_status": "needs_review",
+        "source_id": "src_27_smu_sm3p",
+        "materials": [
+          "至少两份学术推荐报告",
+          "适用的 GRE 或 GMAT、托福或雅思成绩"
+        ],
+        "material_source_id": "src_27_smu_sm3p",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "from official page; deadline:tba; fee:USD56680/unknown(international)"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_singapore_management_university_main_cross_enrolment_of_scis_phd_courses_for_mitb_students",

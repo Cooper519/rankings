@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Computer Science",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/programs/msc-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -46,16 +46,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "四年制计算机荣誉学位，或其他专业四年制荣誉学位辅修计算机并修满至少 10 门相关课程；最后两年全日制大学学习平均至少 75%（B）。",
+            "source_id": "src_ca27b_gf_msc_computer_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_gf_msc_computer_science",
+          "verification_status": "needs_review",
+          "notes": "项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
+        "source_id": "src_ca27b_gf_msc_computer_science",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +71,7 @@
     "name": "MEng Engineering",
     "degree": "MEng",
     "department": "College of Engineering and Physical Sciences",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://calendar.uoguelph.ca/graduate-calendar/graduate-programs/engineering/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -133,7 +134,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Integrative Biology",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/programs/msc-integrative-biology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -172,16 +173,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "综合生物学：相关领域荣誉学士或同等资格，四年制理科学位最后两年平均至少 B（75%），须有愿意指导论文的导师支持。",
+            "source_id": "src_ca27b_gf_msc_integrative_biology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_gf_msc_integrative_biology",
+          "verification_status": "needs_review",
+          "notes": "项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
+        "source_id": "src_ca27b_gf_msc_integrative_biology",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +198,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/programs/msc-chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,13 +207,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-01",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_cd82aaa59aea",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27b_gf_msc_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-01",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27b_gf_msc_chemistry",
             "verification_status": "needs_review"
           }
         ],
@@ -235,16 +249,16 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "化学硕士项目公布的入学平均成绩为 75%。",
+            "source_id": "src_ca27b_gf_msc_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
+          "source_id": "src_ca27b_gf_msc_chemistry",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
+        "source_id": "src_ca27b_gf_msc_chemistry",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +273,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/programs/msc-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -298,17 +312,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "物理荣誉理学学士或同等资格，均分至少 73%；在加拿大境外受教育者还须提交 GRE 物理专项考试。",
+            "source_id": "src_ca27b_gf_msc_physics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_gf_msc_physics",
+          "verification_status": "needs_review",
+          "notes": "项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_gf_msc_physics",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信（通常两封来自学术推荐人）",
+          "英语证明（如适用）",
+          "加拿大境外受教育者须提交 GRE Physics 成绩"
+        ],
+        "material_source_id": "src_ca27b_gf_msc_physics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +344,7 @@
     "name": "MSc Mathematics and Statistics",
     "degree": "MSc",
     "department": "Department of Mathematics and Statistics",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/mathstat/future/graduate-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -361,16 +383,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "荣誉学位，数学或统计学背景相当于拟选方向的主修或辅修；优秀的跨专业申请人也可获考虑。",
+            "source_id": "src_ca27b_gfms",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_gfms",
+          "verification_status": "needs_review",
+          "notes": "项目现行要求未单独注明入学年份，需按 2027 秋季复核。"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
+        "source_id": "src_ca27b_gfms",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +471,7 @@
     "name": "MA Psychology",
     "degree": "MA",
     "department": "Department of Psychology",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://calendar.uoguelph.ca/graduate-calendar/graduate-programs/psychology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,27 +480,76 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_all",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2026-11-24",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_cd82aaa59aea",
+            "applicant_group": "all",
+            "round": "心理学 MA 各方向 · OUAC 网申",
+            "source_id": "src_rca_gf_apply",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "supplemental_documents",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2026-12-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "补充材料与推荐信（非网申截止）",
+            "source_id": "src_rca_gf_apply",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_cd82aaa59aea",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "4.5，单项至少 4.0（2026-01-21 前考试为 89，单项至少 21）"
+              },
+              {
+                "name": "CAEL",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "60，单项至少 60"
+              },
+              {
+                "name": "Oxford ELLT",
+                "min_score": "7（Digital 或 Global）"
+              },
+              {
+                "name": "MELAB",
+                "min_score": "85"
+              },
+              {
+                "name": "University of Guelph English Language Certificate",
+                "min_score": "Advanced Level"
+              },
+              {
+                "name": "University of Guelph Guelph Preparation Program",
+                "min_score": "Advanced Level"
+              }
+            ],
+            "source_id": "src_rca_gf_lang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_cd82aaa59aea",
+            "source_id": "src_rca_gf_apply",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -487,17 +559,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "心理学荣誉学士（BA、BSc 或同等学历），至少 B+，具备心理学及拟申请方向课程、研究方法和统计学基础。须完成荣誉论文研究或同等高年级研究项目，并有意继续攻读博士。",
+            "source_id": "src_rca_gp_psychology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
-          "verification_status": "needs_review"
+          "source_id": "src_rca_gp_psychology",
+          "verification_status": "needs_review",
+          "notes": "MA 包含应用社会心理学、临床儿童与青少年心理学（CCAP）、工业与组织心理学；不含 MSc 神经科学与应用认知科学。2027 秋申请页链接至 2026–27 研究生校历，入学前须复核新校历。按本科最后两年全日制等量课程计分。CCAP 须达 A−（80%–84%）或以上，至少两门统计课为 A− 或以上，且有儿童、青少年或家庭相关工作经验。非英语母语且首次攻读英语授课学位者须提交语言成绩；有英语高等教育经历可咨询豁免。上列为研究生院最低分，院系可提高要求。每个项目或方向申请费 125 加元，不退。"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
-        "verification_status": "needs_review"
+        "source_id": "src_rca_gp_psychology",
+        "verification_status": "needs_review",
+        "materials": [
+          "心理学申请封面表",
+          "所有就读大学的成绩单（申请时可提交非正式版）",
+          "个人简历",
+          "意向陈述（最多两页，含研究兴趣、意向导师及契合度、经历与职业目标）",
+          "两封学术推荐信",
+          "英语成绩（如适用）",
+          "CCAP：如推荐人能评价临床潜力，请其另行邮件提交临床补充推荐表"
+        ],
+        "material_source_id": "src_rca_gf_apply",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +595,7 @@
     "name": "MSc Food Science",
     "degree": "MSc",
     "department": "Department of Food Science",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://calendar.uoguelph.ca/graduate-calendar/graduate-programs/food-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -574,7 +658,7 @@
     "name": "MSc Environmental Sciences",
     "degree": "MSc",
     "department": "School of Environmental Sciences",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/programs/msc-in-environmental-sciences",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,13 +667,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ca27b_deadline_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-15",
             "date_end": null,
-            "applicant_group": null,
             "round": null,
-            "source_id": "src_cd82aaa59aea",
+            "applicant_group": "domestic",
+            "source_id": "src_ca27b_gfen",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ca27b_deadline_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-15",
+            "date_end": null,
+            "round": null,
+            "applicant_group": "international",
+            "source_id": "src_ca27b_gfen",
             "verification_status": "needs_review"
           }
         ],
@@ -613,17 +709,22 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "四年制荣誉理科学位，最后两年全日制本科平均至少 B−（70–72%）。",
+            "source_id": "src_ca27b_gfen",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
+          "source_id": "src_ca27b_gfen",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
-        "verification_status": "needs_review"
+        "source_id": "src_ca27b_gfen",
+        "verification_status": "needs_review",
+        "materials": [
+          "至少两位学术推荐人"
+        ],
+        "material_source_id": "src_ca27b_gfen",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +801,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Gordon S. Lang School of Business",
-    "official_url": "https://www.uoguelph.ca/",
+    "official_url": "https://www.uoguelph.ca/programs/lang/mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -739,16 +840,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_cd82aaa59aea",
+            "status": "required",
+            "description": "认可大学四年制本科学位，最后两年平均至少 B−；一年制校园 MBA 面向应届及近期毕业生。",
+            "source_id": "src_ca27b_gp_mba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_cd82aaa59aea",
-          "verification_status": "needs_review"
+          "source_id": "src_ca27b_gp_mba",
+          "verification_status": "needs_review",
+          "notes": "一年制校园 MBA 的 Fall 2027 栏：本地 6 月 30 日、国际 3 月 3 日提交网申；日期本身未含年份，未推断为精确投递日。"
         },
         "fees": [],
-        "source_id": "src_cd82aaa59aea",
+        "source_id": "src_ca27b_gp_mba",
         "verification_status": "needs_review"
       }
     ],

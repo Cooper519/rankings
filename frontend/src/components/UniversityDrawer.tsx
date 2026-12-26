@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { useLayoutEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, X, ExternalLink, FileText } from 'lucide-react'
 import type { Program, RankingSource } from '../types'
@@ -31,21 +31,27 @@ export default function UniversityDrawer({
     return a.program.localeCompare(b.program)
   })
 
+  const panel = useRef<HTMLDialogElement>(null)
+  useLayoutEffect(() => {
+    const node = panel.current
+    if (!node || !uni) return
+    const trigger = document.activeElement
+    node.showModal()
+    const overflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      node.close()
+      document.body.style.overflow = overflow
+      if (trigger instanceof HTMLElement && trigger.isConnected) trigger.focus({preventScroll:true})
+    }
+  },[uni])
+
+  if (!uni) return null
   return (
-    <AnimatePresence>
-      {uni && (
-        <>
-          <motion.div
-            className="drawer-overlay"
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-            transition={{ duration: 0.3 }}
-            onClick={onClose}
-          />
-          <motion.aside
-            className="drawer"
-            initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }}
-            transition={{ type: 'spring', stiffness: 380, damping: 38, mass: 0.9 }}
-          >
+    <dialog ref={panel} aria-label={uni.name.en} className="drawer"
+      onCancel={onClose} onClick={e => {
+        if (e.target === panel.current && e.clientX < e.currentTarget.getBoundingClientRect().left) onClose()
+      }}>
             <div className="drawer-head">
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <button className="drawer-close" onClick={onClose} data-cursor>
@@ -82,10 +88,10 @@ export default function UniversityDrawer({
                             <>
                               <b style={{ color: 'var(--ink)' }}>#{r.rank}</b>
                               {r.score != null && <span style={{ marginLeft: 12, color: 'var(--ink-3)' }}>{r.score}</span>}
-                              <span className="yr">{r.year}</span>
+                              <span className="yr">{s === 'usnews' ? r.year+'–'+(r.year+1) : r.year}</span>
                             </>
                           ) : (
-                            <span style={{ color: 'var(--ink-5)' }}>未上榜</span>
+                            <span style={{ color: 'var(--ink-5)' }}>当前快照未收录</span>
                           )}
                         </td>
                       </tr>
@@ -117,7 +123,7 @@ export default function UniversityDrawer({
                         <ExternalLink size={12} /> 官方目录 {index + 1}
                       </a>
                     ))}
-                    {officialUrls.length > 6 && <small>另有 {officialUrls.length - 6} 个已审核 URL</small>}
+                    {officialUrls.length > 6 && <small>完整院校页另有 {officialUrls.length - 6} 个入口</small>}
                   </div>
                 )}
               </div>
@@ -131,7 +137,7 @@ export default function UniversityDrawer({
                   </small>
                   {coverage?.indexUrl && (
                     <a className="src-link" href={coverage.indexUrl} target="_blank" rel="noreferrer" data-cursor>
-                      <ExternalLink size={12} /> 查看官方项目目录
+                      <ExternalLink size={12} /> 查看学校入口
                     </a>
                   )}
                 </div>
@@ -143,9 +149,6 @@ export default function UniversityDrawer({
                 {progs.length} 条 · 未校对项目请以官方源为准。
               </div>
             </div>
-          </motion.aside>
-        </>
-      )}
-    </AnimatePresence>
+          </dialog>
   )
 }

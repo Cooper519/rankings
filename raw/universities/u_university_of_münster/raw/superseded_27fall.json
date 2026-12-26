@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "university_id": "u_university_of_münster",
+  "cycle_id": "27fall",
+  "captured_at": "2026-12-26T03:05:49+00:00",
+  "records": [
+    {
+      "project_id": "u_university_of_münster_main_master_of_education",
+      "cycle_id": "27fall",
+      "reason": "旧截止日期来自通用招生入口，指向 2026 年 7 月；2027/28 冬季第一学期另有申请期及项目例外。旧学术字段截取自录取后入学证书补交期限，并非学术门槛。",
+      "original": {
+        "timelines": [
+          {
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2026-07-15",
+            "date_end": null,
+            "applicant_group": null,
+            "round": null,
+            "source_id": "src_17c66acf8b07",
+            "verification_status": "needs_review",
+            "timeline_id": "application_deadline_exact_2026_07_15"
+          }
+        ],
+        "project_notes": "from official page; deadline:exact:2026-07-15",
+        "requirements": {
+          "language": {
+            "status": "unknown",
+            "tests": []
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "academic": {
+            "status": "required",
+            "description": "The bachelor's certificate must be submitted before the enrolment deadline, i."
+          },
+          "notes": "",
+          "source_id": "src_2d12785c2d34",
+          "verification_status": "needs_review"
+        }
+      }
+    }
+  ]
+}

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Computing and Communications",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/computer-science-msc-by-research/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ukd_1",
+            "event": "on_time_deadline",
+            "date_type": "exact",
+            "date": "2027-07-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
+            "applicant_group": "all",
+            "round": "仅 2027 年 10 月入学，逾期逐案考虑",
+            "source_id": "src_ukremap_ltdd11",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmap_lancaster_cs",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +52,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:1 Hons degree (UK or equivalent) in Computer Science or a similar degree. We may also consider non-standard applicants, please contact us for information.",
+            "source_id": "src_ukmap_lancaster_cs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_lancaster_cs",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。2027 年项目页列出的要求。 We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test. 限 2027 年 10 月入学：研究生申请常规截止 7 月 28 日，逾期逐案考虑。具体入学时间需与导师确认；本校生申请材料可能简化，按系统清单提交。"
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_lancaster_cs",
+        "verification_status": "needs_review",
+        "materials": [
+          "As part of your application you will also need to provide a viable research proposal. Guidance can be found on our writing a research proposal webpage.",
+          "学位与成绩证明（在读可交阶段成绩单；非英文文件须附正式译本）",
+          "个人陈述（建议不超过 500 词）",
+          "研究硕士通常需两封推荐信",
+          "研究计划注明拟选导师",
+          "如适用，英语成绩及学生签证申请人护照复印件"
+        ],
+        "material_source_id": "src_ukremap_ltdd11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,30 +87,24 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "School of Computing and Communications",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/data-science-msc/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_data-science-msc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +120,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in any discipline, provided that the applicant has had exposure to quantitative methods such as statistics, or mathematical modelling.",
+            "source_id": "src_ukmore_lancaster_data-science-msc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_data-science-msc",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
+        "source_id": "src_ukmore_lancaster_data-science-msc",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +208,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/physics-msc-by-research/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +217,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "ukd_1",
+            "event": "on_time_deadline",
+            "date_type": "exact",
+            "date": "2027-07-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
+            "applicant_group": "all",
+            "round": "仅 2027 年 10 月入学，逾期逐案考虑",
+            "source_id": "src_ukremap_ltdd11",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmap_lancaster_w0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +253,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:1 Hons degree (UK or equivalent) in Physics or a relevant subject. We may also consider non-standard applicants, please contact us for information.",
+            "source_id": "src_ukmap_lancaster_w0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_lancaster_w0",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。2027 年项目页列出的要求。 We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 5.5 in each element of the test. 限 2027 年 10 月入学：研究生申请常规截止 7 月 28 日，逾期逐案考虑。具体入学时间需与导师确认；本校生申请材料可能简化，按系统清单提交。"
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_lancaster_w0",
+        "verification_status": "needs_review",
+        "material_source_id": "src_ukremap_ltdd11",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "学位与成绩证明（在读可交阶段成绩单；非英文文件须附正式译本）",
+          "个人陈述（建议不超过 500 词）",
+          "研究硕士通常需两封推荐信",
+          "研究计划注明拟选导师",
+          "如适用，英语成绩及学生签证申请人护照复印件"
+        ]
       }
     ],
     "status": "active",
@@ -385,30 +413,24 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Lancaster University Management School",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_master-of-business-administration-mba",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +446,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in any subject. Additional requirements As part of your application, you also need to provide/have: A minimum of three years' professional work experience since graduation. This should be evidenced by providing a copy of your current CV detailing your professional experience and achievements to date. Preference will be given to those who can demonstrate that they have strong business experience and have held significant managerial responsibilities. Please ensure that you include dates of employment and job titles on your CV. Two good references - one from your current employer and, ideally the other from someone who can comment on your academic ability. A detailed personal statement (around 500 words). An interview with a member of Lancaster's admissions team.",
+            "source_id": "src_ukmore_lancaster_master-of-business-administration-mba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_master-of-business-administration-mba",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_lancaster_master-of-business-administration-mba",
+        "verification_status": "needs_review",
+        "materials": [
+          "Two good references - one from your current employer and, ideally the other from someone who can comment on your academic ability.",
+          "A detailed personal statement (around 500 words)."
+        ],
+        "material_source_id": "src_ukmore_lancaster_master-of-business-administration-mba",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,30 +477,24 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Lancaster University Management School",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/finance-msc/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_finance-msc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,16 +510,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in Finance, Accounting, Economics, or another business-related subject. We assess applicants based on their overall academic performance and typically expect strong results in finance and quantitative modules (e.g., mathematics, statistics). Relevant work experience and/or significant programming skills are also viewed favourably. Graduates from non-business disciplines with a strong quantitative focus (Mathematics, Engineering, Physics, Computer and Data Science, and related disciplines) are encouraged to apply.",
+            "source_id": "src_ukmore_lancaster_finance-msc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_finance-msc",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
+        "source_id": "src_ukmore_lancaster_finance-msc",
         "verification_status": "needs_review"
       }
     ],
@@ -511,30 +535,24 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Lancaster University Management School",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-msc/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_management-msc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,16 +568,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in any discipline. We are looking for marks consistently at 2:2 level, or higher, throughout your undergraduate studies. If you do not meet our main academic entry requirements, we may be able to consider your application where you have relevant professional experience. Additional requirements Applicants should have not more than two years’ managerial work experience prior to starting the course.",
+            "source_id": "src_ukmore_lancaster_management-msc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_management-msc",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
+        "source_id": "src_ukmore_lancaster_management-msc",
         "verification_status": "needs_review"
       }
     ],
@@ -574,30 +593,24 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Lancaster University Management School",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/marketing-msc/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_marketing-msc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,16 +626,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in any subject discipline. Marks should be consistently at 2:2 level, or higher, throughout your undergraduate studies, with all marks at least pass level.",
+            "source_id": "src_ukmore_lancaster_marketing-msc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_marketing-msc",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
+        "source_id": "src_ukmore_lancaster_marketing-msc",
         "verification_status": "needs_review"
       }
     ],
@@ -700,30 +714,24 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Lancaster Law School",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/law-llm/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_law-llm",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,16 +747,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in Law or any other subject. We will also consider applications on an individual basis if you have a qualification that is not included on our list of international qualifications, or experience in professional legal practice.",
+            "source_id": "src_ukmore_lancaster_law-llm",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_law-llm",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
+        "source_id": "src_ukmore_lancaster_law-llm",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,30 +1087,24 @@
     "name": "MA English Literature",
     "degree": "MA",
     "department": "Department of English",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/english-literature-ma/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_english-literature-ma",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1120,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in a related subject is normally required. We will also consider applications on an individual basis where you have a degree in other subjects or extensive relevant experience. Additional requirements As part of your application you also need to provide a sample of your academic writing about literature.",
+            "source_id": "src_ukmore_lancaster_english-literature-ma",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_english-literature-ma",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.5 in reading and writing and 6.0 in listening and speaking."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_lancaster_english-literature-ma",
+        "verification_status": "needs_review",
+        "materials": [
+          "As part of your application you also need to provide a sample of your academic writing about literature."
+        ],
+        "material_source_id": "src_ukmore_lancaster_english-literature-ma",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,30 +1150,24 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.lancaster.ac.uk/",
+    "official_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/history-ma/2027/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_6d701bb92b48",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_6d701bb92b48",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_lancaster_history-ma",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,16 +1183,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_6d701bb92b48",
+            "status": "required",
+            "description": "2:2 Hons degree (UK or equivalent) in History, a related combined major or a degree in other related humanities disciplines.",
+            "source_id": "src_ukmore_lancaster_history-ma",
             "verification_status": "needs_review"
           },
-          "source_id": "src_6d701bb92b48",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_lancaster_history-ma",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：We require an IELTS (Academic) Test with an overall score of at least 6.5, and a minimum of 6.0 in each element of the test."
         },
         "fees": [],
-        "source_id": "src_6d701bb92b48",
+        "source_id": "src_ukmore_lancaster_history-ma",
         "verification_status": "needs_review"
       }
     ],

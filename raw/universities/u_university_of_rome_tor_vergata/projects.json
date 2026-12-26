@@ -7,7 +7,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Faculty of Economics",
-    "official_url": "https://web.uniroma2.it/en",
+    "official_url": "https://economia.uniroma2.it/master-science/economics/f-a-q/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,47 +16,67 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a5c4b7d977f0",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-10",
+            "date_end": "2027-05-27",
+            "applicant_group": "申请签证的非欧盟学生",
+            "round": "须在 Delphi 确认缴费",
+            "source_id": "src_27_south_tv_ec",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-10",
+            "date_end": "2027-07-09",
+            "applicant_group": "欧盟、居住在意大利的非欧盟，或持意大利学位及有效居留许可的非欧盟学生",
+            "round": "须在 Delphi 确认缴费",
+            "source_id": "src_27_south_tv_ec",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_a5c4b7d977f0",
+            "source_id": "src_27_south_tv_ec",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a5c4b7d977f0",
+            "source_id": "src_27_south_tv_ec",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a5c4b7d977f0",
+            "source_id": "src_27_south_tv_ec",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a5c4b7d977f0",
+            "status": "required",
+            "description": "本科毕业或在读，最低 GPA 80%，须有经济理论与定量分析基础。通过材料初审后以面试考查专业知识和英语。",
+            "source_id": "src_27_south_tv_ec",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a5c4b7d977f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tv_ec",
+          "verification_status": "needs_review",
+          "notes": "英语证书可选，英语能力在面试中考查。申请费有条件减免。"
         },
         "fees": [],
-        "source_id": "src_a5c4b7d977f0",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tv_ec",
+        "verification_status": "needs_review",
+        "materials": [
+          "有效护照（欧盟学生可用身份证）",
+          "意大利语或英语的官方本科成绩单",
+          "英文简历"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_tv_ec"
       }
     ],
     "status": "active",
@@ -70,7 +90,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Faculty of Economics",
-    "official_url": "https://web.uniroma2.it/en",
+    "official_url": "https://economia.uniroma2.it/master-science/ba/aboutba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +103,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_a5c4b7d977f0",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "timeline_74b53a37afdf"
           }
         ],
         "requirements": {
@@ -114,11 +135,12 @@
             "source_id": "src_a5c4b7d977f0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a5c4b7d977f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_cttventry",
+          "verification_status": "needs_review",
+          "notes": "经济学院工商管理理学硕士（LM-77）第二年的 Management 正式方向，须申请主学位。2027/28 招生页仅预告 2027 年 2 月开放，具体日期和条件待公布。"
         },
         "fees": [],
-        "source_id": "src_a5c4b7d977f0",
+        "source_id": "src_27_south_cttvabout",
         "verification_status": "needs_review"
       }
     ],
@@ -130,10 +152,10 @@
     "university_id": "u_university_of_rome_tor_vergata",
     "campus_id": "main",
     "normalized_program_code": "finance",
-    "name": "MSc Finance",
+    "name": "MSc Finance and Banking",
     "degree": "MSc",
     "department": "Faculty of Economics",
-    "official_url": "https://web.uniroma2.it/en",
+    "official_url": "https://economia.uniroma2.it/master-science/financeandbanking/call-for-applications-a-y-2027-2028/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,47 +164,106 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_a5c4b7d977f0",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-10",
+            "date_end": "2026-12-20",
+            "applicant_group": "欧盟、合法居意非欧盟、境外需签证者",
+            "round": "第 1 轮",
+            "source_id": "src_27_south_tvu_call",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-11",
+            "date_end": "2027-03-11",
+            "applicant_group": "欧盟、合法居意非欧盟、境外需签证者",
+            "round": "第 2 轮",
+            "source_id": "src_27_south_tvu_call",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-22",
+            "date_end": "2027-05-28",
+            "applicant_group": "欧盟、合法居意非欧盟、境外需签证者",
+            "round": "第 3 轮",
+            "source_id": "src_27_south_tvu_call",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-06-03",
+            "date_end": "2027-06-25",
+            "applicant_group": "仅欧盟及合法居意非欧盟申请人",
+            "round": "第 4 轮",
+            "source_id": "src_27_south_tvu_call",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-07-01",
+            "date_end": "2027-07-23",
+            "applicant_group": "仅欧盟及合法居意非欧盟申请人",
+            "round": "第 5 轮",
+            "source_id": "src_27_south_tvu_call",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_5"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a5c4b7d977f0",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_tvu_call",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a5c4b7d977f0",
+            "source_id": "src_27_south_tvu_call",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_a5c4b7d977f0",
+            "source_id": "src_27_south_tvu_call",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a5c4b7d977f0",
+            "status": "required",
+            "description": "三年制本科或相当于 EQF 6 且可升读硕士的境外学历，课程须经评估；需有数学、经济和统计学基础，接受线上英语面试。尚欠至多 18 ECTS 者可申请评估，简历中须列毕业考试日期及剩余课程。",
+            "source_id": "src_27_south_tvu_call",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a5c4b7d977f0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tvu_call",
+          "verification_status": "needs_review",
+          "notes": "LM-16 金融与银行；同学年不能重复申请。申请费 30 欧元，须在截止前回到 Delphi 验证付款。语言证书须 2024 年 1 月起签发，英语母语等可免；面试评估不替代签证语言要求。FAQ 写 7 月 28 日，正式公告两处均为 7 月 23 日，请按较早日期准备并核实。"
         },
         "fees": [],
-        "source_id": "src_a5c4b7d977f0",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tvu_call",
+        "verification_status": "needs_review",
+        "materials": [
+          "护照或欧盟申请人身份证",
+          "意大利语或英语正式成绩单",
+          "简历",
+          "英语证明、英语授课证明或申请面试评估的自述"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_tvu_call"
       }
     ],
     "status": "active",

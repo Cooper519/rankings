@@ -1,0 +1,771 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_tu_muenchen",
+  "captured_at": "2026-12-26T11:59:12+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_tu_muenchen_main_ai",
+    "u_tu_muenchen_main_architecture",
+    "u_tu_muenchen_main_aerospace_eng",
+    "u_tu_muenchen_main_ai_med",
+    "u_tu_muenchen_main_comp_sci",
+    "u_tu_muenchen_main_informatics",
+    "u_tu_muenchen_main_mech_eng",
+    "u_tu_muenchen_main_civil_eng",
+    "u_tu_muenchen_main_chemistry",
+    "u_tu_muenchen_main_biology",
+    "u_tu_muenchen_main_mathematics",
+    "u_tu_muenchen_main_environmental",
+    "u_tu_muenchen_main_software_eng",
+    "u_tu_muenchen_main_chemical_eng",
+    "u_tu_muenchen_main_mathematics2",
+    "u_tu_muenchen_main_ee",
+    "u_tu_muenchen_main_materials",
+    "u_tu_muenchen_main_robotics",
+    "u_tu_muenchen_main_data_eng",
+    "u_tu_muenchen_main_geodesy",
+    "u_tu_muenchen_main_sport",
+    "u_tu_muenchen_main_food_tech"
+  ],
+  "issues": [
+    "官网列出常规冬季申请月份，未指明 2027 年，未生成当届提醒。学费为当前项目页公布的第三国学生费率，须复查实际入学学期。",
+    "仅对应德国慕尼黑及加兴项目；未将新加坡 Aerospace Engineering 归入德国项目。",
+    "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。",
+    "本轮按官方项目页及招生章程核对硕士专业，未注明学年的申请条件仍需复核 2027 年秋季版本。"
+  ],
+  "pages": [
+    {
+      "source_id": "src_27_tumlang",
+      "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+      "retrieved_at": "2026-12-26T03:19:37+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Language Certificates - TUM",
+      "content_hash": "sha256:4f85791b213f9c65895fd1fba07db59b36f37c1bb3fa8a9b95e08ef26a22dd4a",
+      "evidence_text": "at least DSH-2 … reached level 4 in all sections … IELTS Academic with a minimum overall band score of 6.5 … Internet based Test (iBT): 88 … MyBest Score will not be accepted",
+      "markers": {
+        "language": [
+          "at least DSH-2",
+          "reached level 4 in all sections",
+          "IELTS Academic with a minimum overall band score of 6.5",
+          "Internet based Test (iBT): 88",
+          "MyBest Score will not be accepted"
+        ]
+      },
+      "requested_url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "language",
+      "archive": "27fall/src_27_tumlang.html.gz"
+    },
+    {
+      "source_id": "src_27_tum1",
+      "url": "https://www.tum.de/en/studies/degree-programs/detail/ai-in-society",
+      "retrieved_at": "2026-12-26T03:18:42+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "AI in Society - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:f763c139c897e086a962939d8d3a4dbaa037d360372ab45344e3365ff295af7f",
+      "evidence_text": "recognized undergraduate degree … successful completion of the aptitude assessment procedure … best 140 ECTS credits … at least 51 out of a total of 96 points … Main Locations Munich … Required Language Proficiency English … Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Transcript of Records Proof of English Language Proficiency Complete and Current Résumé (in English) List of Best Credits Passport Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany) … Winter semester: 01.01. – 31.05. … tuition fees for international students from third countries for this degree program are 4,600 euros per semester … fees waived … semester fee as a contribution to the student union must be paid additionally",
+      "markers": {
+        "academic": [
+          "recognized undergraduate degree",
+          "successful completion of the aptitude assessment procedure",
+          "best 140 ECTS credits",
+          "at least 51 out of a total of 96 points"
+        ],
+        "location": [
+          "Main Locations Munich"
+        ],
+        "language": [
+          "Required Language Proficiency English"
+        ],
+        "materials": [
+          "Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Transcript of Records Proof of English Language Proficiency Complete and Current Résumé (in English) List of Best Credits Passport Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany)"
+        ],
+        "period": [
+          "Winter semester: 01.01. – 31.05."
+        ],
+        "fees": [
+          "tuition fees for international students from third countries for this degree program are 4,600 euros per semester",
+          "fees waived",
+          "semester fee as a contribution to the student union must be paid additionally"
+        ]
+      },
+      "requested_url": "https://www.tum.de/en/studies/degree-programs/detail/ai-in-society",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / location / language / materials / period / fees",
+      "archive": "27fall/src_27_tum1.html.gz"
+    },
+    {
+      "source_id": "src_27_tum10",
+      "url": "https://www.tum.de/en/studies/degree-programs/detail/architecture-master-of-arts-ma",
+      "retrieved_at": "2026-12-26T03:18:51+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Architecture - Master of Arts (M.A.) - TUM",
+      "content_hash": "sha256:42f2a72d6a4c71672b90c2cb99001bbd7c3e30dfb9192040cf53eb16d07f07ba",
+      "evidence_text": "recognized undergraduate degree … successful completion of the aptitude assessment procedure … Main Locations Munich … Required Language Proficiency German … Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Transcript of Records Proof of German Language Proficiency Statement of purpose (Letter of Motivation) Portfolio of Work Complete and Current Résumé Passport Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany) … Winter semester: 01.04. – 31.05. … tuition fees for international students from third countries for this degree program are 4,600 euros per semester … fees waived … semester fee as a contribution to the student union must be paid additionally",
+      "markers": {
+        "academic": [
+          "recognized undergraduate degree",
+          "successful completion of the aptitude assessment procedure"
+        ],
+        "location": [
+          "Main Locations Munich"
+        ],
+        "language": [
+          "Required Language Proficiency German"
+        ],
+        "materials": [
+          "Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Transcript of Records Proof of German Language Proficiency Statement of purpose (Letter of Motivation) Portfolio of Work Complete and Current Résumé Passport Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany)"
+        ],
+        "period": [
+          "Winter semester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "tuition fees for international students from third countries for this degree program are 4,600 euros per semester",
+          "fees waived",
+          "semester fee as a contribution to the student union must be paid additionally"
+        ]
+      },
+      "requested_url": "https://www.tum.de/en/studies/degree-programs/detail/architecture-master-of-arts-ma",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / location / language / materials / period / fees",
+      "archive": "27fall/src_27_tum10.html.gz"
+    },
+    {
+      "source_id": "src_27_tum12",
+      "url": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-master-of-science-msc",
+      "retrieved_at": "2026-12-26T03:18:47+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Aerospace - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:ef0a56f09bad66b8739ca7449a11953e6a2e16b23f7d447df1e32b42e1ef05e7",
+      "evidence_text": "recognized undergraduate degree … successful completion of the aptitude assessment procedure … Main Locations Garching … Required Language Proficiency German or English … Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Transcript of Records Proof of German or English Language Proficiency Curriculum (e.g. module description) Academic Achievement Overview Form Complete and Current Résumé Passport if applicable: Proof of Internships or Professional Experience (optional) Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany) … Winter semester: 01.04. – 31.05. … tuition fees for international students from third countries for this degree program are 6,800 euros per semester … fees waived … semester fee as a contribution to the student union must be paid additionally",
+      "markers": {
+        "academic": [
+          "recognized undergraduate degree",
+          "successful completion of the aptitude assessment procedure"
+        ],
+        "location": [
+          "Main Locations Garching"
+        ],
+        "language": [
+          "Required Language Proficiency German or English"
+        ],
+        "materials": [
+          "Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Transcript of Records Proof of German or English Language Proficiency Curriculum (e.g. module description) Academic Achievement Overview Form Complete and Current Résumé Passport if applicable: Proof of Internships or Professional Experience (optional) Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany)"
+        ],
+        "period": [
+          "Winter semester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "tuition fees for international students from third countries for this degree program are 6,800 euros per semester",
+          "fees waived",
+          "semester fee as a contribution to the student union must be paid additionally"
+        ]
+      },
+      "requested_url": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / location / language / materials / period / fees",
+      "archive": "27fall/src_27_tum12.html.gz"
+    },
+    {
+      "source_id": "src_27_tum14",
+      "url": "https://www.tum.de/en/studies/degree-programs/detail/ai-in-biomedicine-master-of-science-msc",
+      "retrieved_at": "2026-12-26T03:18:36+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "AI in Biomedicine - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:cbfd8c1392fb1d6e81b383dda5b8f6d8d239cc35d6bf5928b2c0c8920bb1d99c",
+      "evidence_text": "recognized undergraduate degree … successful completion of the aptitude assessment procedure … Main Locations Garching … Required Language Proficiency English … Essay (in English) Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Statement of purpose (Letter of Motivation) Curriculum (e.g. module description) Complete and Current Résumé Passport Proof of English Language Proficiency Transcript of Records Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany) Declaration that the statement of purpose and the essay were written independently and only using the permitted aids and in compliance with the Statute of the Technical University of Munich on Safeguarding Good Academic Practice and Procedures in Cases of Academic Misconduct (TUM-SGwP), and that any ideas taken from external sources are identified as such. … Winter semester: 01.03. – 31.05. … tuition fees for international students from third countries for this degree program are 6,800 euros per semester … fees waived … semester fee as a contribution to the student union must be paid additionally",
+      "markers": {
+        "academic": [
+          "recognized undergraduate degree",
+          "successful completion of the aptitude assessment procedure"
+        ],
+        "location": [
+          "Main Locations Garching"
+        ],
+        "language": [
+          "Required Language Proficiency English"
+        ],
+        "materials": [
+          "Essay (in English) Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date Statement of purpose (Letter of Motivation) Curriculum (e.g. module description) Complete and Current Résumé Passport Proof of English Language Proficiency Transcript of Records Preliminary Documentation (VPD) if the qualification for graduate studies (e.g. a Bachelor’s) was obtained outside Germany) Declaration that the statement of purpose and the essay were written independently and only using the permitted aids and in compliance with the Statute of the Technical University of Munich on Safeguarding Good Academic Practice and Procedures in Cases of Academic Misconduct (TUM-SGwP), and that any ideas taken from external sources are identified as such."
+        ],
+        "period": [
+          "Winter semester: 01.03. – 31.05."
+        ],
+        "fees": [
+          "tuition fees for international students from third countries for this degree program are 6,800 euros per semester",
+          "fees waived",
+          "semester fee as a contribution to the student union must be paid additionally"
+        ]
+      },
+      "requested_url": "https://www.tum.de/en/studies/degree-programs/detail/ai-in-biomedicine-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / location / language / materials / period / fees",
+      "archive": "27fall/src_27_tum14.html.gz"
+    },
+    {
+      "source_id": "src_27_tu20",
+      "url": "https://www.tum.de/studium/studienangebot/detail/informatik-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:00:33+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Informatik - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:a2049fcf650273e45cb8dada477d7e5a2d4066178f1cabc09a30f2a3c9210ad7",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Curricularanalyse Modulhandbuch Essay (in englischer Sprache) Motivationsschreiben (in englischer Sprache) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.02. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Curricularanalyse Modulhandbuch Essay (in englischer Sprache) Motivationsschreiben (in englischer Sprache) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.02. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/informatik-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu20.html.gz"
+    },
+    {
+      "source_id": "src_27_tu3",
+      "url": "https://www.tum.de/studium/studienangebot/detail/maschinenwesen-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:00:38+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Maschinenwesen - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:130bb15535e0e8d99b2a695f72eda1358a505b334d5ea8066ca6fd3e0b589db1",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch oder Englisch Curriculum (z.B. Modulhandbuch) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass ggfs. Nachweis über Berufsausbildung, Berufserfahrung oder Praktikum (optional) Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch oder Englisch Curriculum (z.B. Modulhandbuch) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass ggfs. Nachweis über Berufsausbildung, Berufserfahrung oder Praktikum (optional) Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/maschinenwesen-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu3.html.gz"
+    },
+    {
+      "source_id": "src_27_tu4",
+      "url": "https://www.tum.de/studium/studienangebot/detail/bauingenieurwesen-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:00:42+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Bauingenieurwesen - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:b2eba00f158a079e638545a6ddcfb6e6d32a4bd9f6d811226d3fec53bde1c1c5",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Sprachnachweis Deutsch oder Englisch Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Sprachnachweis Deutsch oder Englisch Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/bauingenieurwesen-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu4.html.gz"
+    },
+    {
+      "source_id": "src_27_tu7",
+      "url": "https://www.tum.de/studium/studienangebot/detail/chemie-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:00:47+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Chemie - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:b455ad7e731907530fd2208845655765f15e771f727be26a2ac5dc77a357287a",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/chemie-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu7.html.gz"
+    },
+    {
+      "source_id": "src_27_tu8",
+      "url": "https://www.tum.de/studium/studienangebot/detail/biologie-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:00:51+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Biologie - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:e7ede84b658112395da97ee7a12c2051cc2f388a97c0f7c864c758272bceb0d4",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch oder Englisch Curricularanalyse Modulhandbuch (optional) Nachweis über die Ablegung des elektronischen TUM Tests Biologie mit einem Ergebnis von mindestens 70 Punkten Lückenloser und aktueller Lebenslauf Motivationsschreiben (Optional) Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.01. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 4.600 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch oder Englisch Curricularanalyse Modulhandbuch (optional) Nachweis über die Ablegung des elektronischen TUM Tests Biologie mit einem Ergebnis von mindestens 70 Punkten Lückenloser und aktueller Lebenslauf Motivationsschreiben (Optional) Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.01. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 4.600 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/biologie-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu8.html.gz"
+    },
+    {
+      "source_id": "src_27_tu9",
+      "url": "https://www.tum.de/studium/studienangebot/detail/mathematik-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:00:56+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Mathematik - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:48f4f360e8bd29845ce049b9bd7bfc230ff36293cef0e2dbd3f68a9c5a382890",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Curriculum (z.B. Modulhandbuch) Formular zur Notenberechnung Lückenloser und aktueller Lebenslauf Motivationsschreiben (in englischer Sprache) Personalausweis oder Reisepass Sprachnachweis Englisch Transcript of Records Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.01. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Curriculum (z.B. Modulhandbuch) Formular zur Notenberechnung Lückenloser und aktueller Lebenslauf Motivationsschreiben (in englischer Sprache) Personalausweis oder Reisepass Sprachnachweis Englisch Transcript of Records Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.01. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/mathematik-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu9.html.gz"
+    },
+    {
+      "source_id": "src_27_tu15",
+      "url": "https://www.tum.de/studium/studienangebot/detail/environmental-engineering-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:01+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Environmental Engineering - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:62620fa91c4fb4d98c42eab195783344e81f77e72e7faf712929e782e4bc4914",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.01. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.01. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/environmental-engineering-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu15.html.gz"
+    },
+    {
+      "source_id": "src_27_tu21",
+      "url": "https://www.tum.de/studium/studienangebot/detail/software-engineering-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:06+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Software Engineering - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:3b906822dd4db2133860d2d96823d5d94869a2f56aeac7e1bd3b0e952db68356",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Die Bewerbung erfolgt über die Universität Augsburg … Schriftliche Bewerbung und persönliches Interview von geeigneten Bewerberinnen und Bewerbern. … Erforderlicher Sprachnachweis Englisch",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge",
+          "Die Bewerbung erfolgt über die Universität Augsburg",
+          "Schriftliche Bewerbung und persönliches Interview von geeigneten Bewerberinnen und Bewerbern."
+        ],
+        "language": [
+          "Erforderlicher Sprachnachweis Englisch"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/software-engineering-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / language",
+      "archive": "27fall/src_27_tu21.html.gz"
+    },
+    {
+      "source_id": "src_27_tu24",
+      "url": "https://www.tum.de/studium/studienangebot/detail/chemieingenieurwesen-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:10+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Chemieingenieurwesen - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:dee8442853394c27cb2d27c0516060aa8e192f51110e682f4ff2850a365b5d30",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Sprachnachweis Deutsch Curriculum (z.B. Modulhandbuch) Curricularanalyse Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.04. - 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Sprachnachweis Deutsch Curriculum (z.B. Modulhandbuch) Curricularanalyse Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.04. - 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/chemieingenieurwesen-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu24.html.gz"
+    },
+    {
+      "source_id": "src_27_tu25",
+      "url": "https://www.tum.de/studium/studienangebot/detail/mathematics-in-data-science-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:15+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Mathematics in Data Science - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:19381527c6a41d1b0030c78ee82dbb5757e47cb5b222ef77c294f2dfa1aefea2",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Motivationsschreiben (in englischer Sprache) Aufsatz (in englischer Sprache) Auflistung der bestbenoteten Credits Curriculum (z.B. Modulhandbuch) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.02. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Motivationsschreiben (in englischer Sprache) Aufsatz (in englischer Sprache) Auflistung der bestbenoteten Credits Curriculum (z.B. Modulhandbuch) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.02. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/mathematics-in-data-science-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu25.html.gz"
+    },
+    {
+      "source_id": "src_27_tu2",
+      "url": "https://www.tum.de/studium/studienangebot/detail/elektrotechnik-und-informationstechnik-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:20+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Elektrotechnik und Informationstechnik - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:99beef099da5b7fc168770d0b57df24c13ffd6757aaeee064ab9351b72656db8",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Sprachnachweis Deutsch Transcript of Records Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. … internationale Studierende aus Drittstatten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Sprachnachweis Deutsch Transcript of Records Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstatten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/elektrotechnik-und-informationstechnik-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu2.html.gz"
+    },
+    {
+      "source_id": "src_27_tu5",
+      "url": "https://www.tum.de/studium/studienangebot/detail/materials-science-and-engineering-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:25+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Materials Science and Engineering - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:0652c7986473b0767449086f3a21d753864faa8ab5bbd8099d12ef3758c971c8",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Abstract (in englische Sprache) Curricularanalyse Motivationsschreiben (in englischer Sprache) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.01. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Abstract (in englische Sprache) Curricularanalyse Motivationsschreiben (in englischer Sprache) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.01. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/materials-science-and-engineering-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu5.html.gz"
+    },
+    {
+      "source_id": "src_27_tu13",
+      "url": "https://www.tum.de/studium/studienangebot/detail/robotics-cognition-intelligence-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:30+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Robotics, Cognition, Intelligence - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:2b655b403573cd4b751fe84d6eafa1902b439280802b58c83db7123f8268af88",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch Sprachnachweis Englisch Curricularanalyse Aufsatz Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.02. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch Sprachnachweis Englisch Curricularanalyse Aufsatz Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.02. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/robotics-cognition-intelligence-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu13.html.gz"
+    },
+    {
+      "source_id": "src_27_tu22",
+      "url": "https://www.tum.de/studium/studienangebot/detail/data-engineering-and-analytics-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:35+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Data Engineering and Analytics - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:02a654d473e251178fabffb332777a6275903e19bbb55b898d1df632bc09c810",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Begründungsschreiben (Motivationsschreiben) Aufsatz Curriculum (z.B. Modulhandbuch) Curricularanalyse Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.02. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Begründungsschreiben (Motivationsschreiben) Aufsatz Curriculum (z.B. Modulhandbuch) Curricularanalyse Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.02. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/data-engineering-and-analytics-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu22.html.gz"
+    },
+    {
+      "source_id": "src_27_tu27",
+      "url": "https://www.tum.de/studium/studienangebot/detail/geodaesie-und-geoinformation-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:40+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Geodäsie und Geoinformation - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:90ab59c7f3f9d5af5c8dc04b36fa3f9946a1e26abbee5dd4820ff7920bdc8390",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass ggfs. Nachweis über Berufsausbildung, Berufserfahrung oder Praktikum (optional) Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung … Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Englisch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass ggfs. Nachweis über Berufsausbildung, Berufserfahrung oder Praktikum (optional) Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.04. – 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/geodaesie-und-geoinformation-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu27.html.gz"
+    },
+    {
+      "source_id": "src_27_tu18",
+      "url": "https://www.tum.de/studium/studienangebot/detail/sport-and-exercise-science-master-of-science-msc",
+      "retrieved_at": "2026-12-26T05:01:47+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Sport and Exercise Science - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:954c91e5ad9707802095d4e1a9b172d581970da8040bb0c22c546bf9cc0dc7ad",
+      "evidence_text": "erster anerkannter Hochschulabschluss … Eignungsverfahren für Masterstudiengänge … Für die Onlinebewerbung erforderliche Dokumente Abstract Auflistung der bestbenoteten Credits Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Sprachnachweis Englisch Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung Zum Zeitpunkt der Bewerbung muss noch kein abgeschlossener Bachelor vorliegen. Es sind anhand des Notentranskripts eine bestimmte Anzahl an Credits vorzulegen: für 6-semestrige Bachelorstudiengänge mindestens 140 Credits für 7-semestrige Bachelorstudiengänge mindestens 164 Credits für 8-semestrige Bachelorstudiengänge mindestens 187 Credits … Bewerbungsfrist für das Wintersemester: 01.01.– 31.05. … internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester",
+      "markers": {
+        "academic": [
+          "erster anerkannter Hochschulabschluss",
+          "Eignungsverfahren für Masterstudiengänge"
+        ],
+        "materials": [
+          "Für die Onlinebewerbung erforderliche Dokumente Abstract Auflistung der bestbenoteten Credits Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Sprachnachweis Englisch Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung Zum Zeitpunkt der Bewerbung muss noch kein abgeschlossener Bachelor vorliegen. Es sind anhand des Notentranskripts eine bestimmte Anzahl an Credits vorzulegen: für 6-semestrige Bachelorstudiengänge mindestens 140 Credits für 7-semestrige Bachelorstudiengänge mindestens 164 Credits für 8-semestrige Bachelorstudiengänge mindestens 187 Credits"
+        ],
+        "period": [
+          "Bewerbungsfrist für das Wintersemester: 01.01.– 31.05."
+        ],
+        "fees": [
+          "internationale Studierende aus Drittstaaten betragen für diesen Studiengang 6.800 Euro je Semester"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/sport-and-exercise-science-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / materials / period / fees",
+      "archive": "27fall/src_27_tu18.html.gz"
+    },
+    {
+      "source_id": "src_27_map_rtu17",
+      "url": "https://www.tum.de/studium/studienangebot/detail/technologie-und-biotechnologie-der-lebensmittel-master-of-science-msc",
+      "retrieved_at": "2026-12-26T07:08:08+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Lebensmitteltechnologie - Master of Science (M.Sc.) - TUM",
+      "content_hash": "sha256:5e82b77ceb217632609d30daf3ab86055e24bc0e22d8b12ac80b569d00eeded7",
+      "evidence_text": "Master of Science (M.Sc.) Lebensmitteltechnologie Der Masterstudiengang Technologie und Biotechnologie der Lebensmittel bildet Ingenieure für die industrielle Lebensmittelherstellung aus, die sowohl fundierte Kenntnisse in Natur-, Wirtschafts- und Ingenieurswissenschaften haben, als auch gute Produktspezialisten sind. Homepage des Studiengangs Eckdaten Art des Studiums Vollzeit Regelstudienzeit 4 (Vollzeit) Credits 120 ECTS Hauptstandorte Weihenstephan (Freising) Bewerbungszeitraum Wintersemester: 01.04. … Mindestvoraussetzungen für ein Masterstudium an der TUM sind ein erster anerkannter Hochschulabschluss (z.B. Bachelor) sowie das erfolgreiche Durchlaufen eines sogenannten Eignungsverfahrens. In diesem prüft die Fakultät Ihre individuelle Begabung und Motivation. Allgemein gilt jedoch, dass Sie sich während der Bewerbungsfrist über das Bewerbungsportal TUMonline bewerben. Ihre Dokumente für die Zulassung laden Sie dabei direkt in TUMonline hoch. Hier finden Sie detaillierte Informationen zu den Anforderungen an die Dokumente, die Sie für die Bewerbung und Zulassung an der TUM hochladen müssen. Studieninteressierte, die ihre Masterzugangsberechtigung (z.B. einen Bachelorabschluss) außerhalb Deutschlands erworben haben, müssen in der Regel vorab eine Vorprüfungsdokumentation bei uni-assist anfordern. Im Detail: Master studieren: Bewerbung, Zulassungsvoraussetzungen … Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung Je nach Ihrer Vorbildung und Herkunft benötigen wir eventuell noch weitere Bewerbungsunterlagen. Welche Unterlagen das sind, erfahren Sie bei der Onlinebewerbung über TUMonline. Für die Einschreibung erforderliche Dokumente Antrag auf Einschreibung (unterschrieben) Bachelor-Zeugnis … Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. Information zur … bei der bewerbung müssen sie ausreichende deutschkenntnisse nachweisen. der nachweis muss bis zum ende der bewerbungsfrist an der tum eingegangen sein. hier finden sie eine übersicht aller zulässigen sprachnachweise . mit diesem nachweis erfüllen sie",
+      "markers": {
+        "academic": [
+          "Master of Science (M.Sc.) Lebensmitteltechnologie Der Masterstudiengang Technologie und Biotechnologie der Lebensmittel bildet Ingenieure für die industrielle Lebensmittelherstellung aus, die sowohl fundierte Kenntnisse in Natur-, Wirtschafts- und Ingenieurswissenschaften haben, als auch gute Produktspezialisten sind. Homepage des Studiengangs Eckdaten Art des Studiums Vollzeit Regelstudienzeit 4 (Vollzeit) Credits 120 ECTS Hauptstandorte Weihenstephan (Freising) Bewerbungszeitraum Wintersemester: 01.04.",
+          "Mindestvoraussetzungen für ein Masterstudium an der TUM sind ein erster anerkannter Hochschulabschluss (z.B. Bachelor) sowie das erfolgreiche Durchlaufen eines sogenannten Eignungsverfahrens. In diesem prüft die Fakultät Ihre individuelle Begabung und Motivation. Allgemein gilt jedoch, dass Sie sich während der Bewerbungsfrist über das Bewerbungsportal TUMonline bewerben. Ihre Dokumente für die Zulassung laden Sie dabei direkt in TUMonline hoch. Hier finden Sie detaillierte Informationen zu den Anforderungen an die Dokumente, die Sie für die Bewerbung und Zulassung an der TUM hochladen müssen. Studieninteressierte, die ihre Masterzugangsberechtigung (z.B. einen Bachelorabschluss) außerhalb Deutschlands erworben haben, müssen in der Regel vorab eine Vorprüfungsdokumentation bei uni-assist anfordern. Im Detail: Master studieren: Bewerbung, Zulassungsvoraussetzungen",
+          "Für die Onlinebewerbung erforderliche Dokumente Bachelor-Zeugnis und Bachelor-Urkunde oder Fächer- und Notentranskript Transcript of Records Sprachnachweis Deutsch Begründungsschreiben (Motivationsschreiben) Lückenloser und aktueller Lebenslauf Personalausweis oder Reisepass Vorprüfungsdokumentation (VPD) bei Bewerbung mit internationaler Masterzugangsberechtigung Je nach Ihrer Vorbildung und Herkunft benötigen wir eventuell noch weitere Bewerbungsunterlagen. Welche Unterlagen das sind, erfahren Sie bei der Onlinebewerbung über TUMonline. Für die Einschreibung erforderliche Dokumente Antrag auf Einschreibung (unterschrieben) Bachelor-Zeugnis",
+          "Bewerbungsfrist für das Wintersemester: 01.04. – 31.05. Information zur"
+        ],
+        "language": [
+          "bei der bewerbung müssen sie ausreichende deutschkenntnisse nachweisen. der nachweis muss bis zum ende der bewerbungsfrist an der tum eingegangen sein. hier finden sie eine übersicht aller zulässigen sprachnachweise . mit diesem nachweis erfüllen sie"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/studienangebot/detail/technologie-und-biotechnologie-der-lebensmittel-master-of-science-msc",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "academic / language",
+      "archive": "27fall/src_27_map_rtu17.html.gz"
+    },
+    {
+      "source_id": "src_27_map_evtumlng",
+      "url": "https://www.tum.de/studium/bewerbung/infoportal-bewerbung/zulassungsvoraussetzungen/sprachnachweise",
+      "retrieved_at": "2026-12-26T08:07:28+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "Sprachnachweise - TUM",
+      "content_hash": "sha256:5e07d5b091c5a1ee0329662b00a8b7943f754e6e4304c0870e6e6ce83e4e8c32",
+      "evidence_text": "Sprachnachweise Deutsch Sie müssen für alle deutschsprachigen Studiengänge bis zum Bewerbungsende ausreichende Deutschkenntnisse nachweisen. Ausgenommen sind Bewerberinnen und Bewerber mit einer deutschen Hochschulzugangs­berechtigung sowie deutsche Staatsangehörige mit internationaler Hochschulzugangs­berechtigung, die über mindestens 2 Jahre eine deutsche Schule besucht haben (Nachweis erfolgt über den Upload von 2 Jahreszeugnissen einer deutschen Schule). Bitte informieren Sie sich über die genauen Anforderungen der KMK (Kultusministerkonferenz) zum Nachweis der deutschen Sprachkenntnisse . Eine Auflistung von Zertifikaten und Zeugnissen, die als … DSH-2 Eine mindestens mit dem Gesamtergebnis DSH-2 bestandene DSH gilt als Nachweis der sprachlichen Studierfähigkeit für die Zulassung oder Einschreibung für alle Studiengänge und Studienabschlüsse. Nur für die Bachelor-Studiengänge Aerospace und Information Engineering auch DSH-1 (oder höher). DSD II Das deutsche Sprachdiplom der Kultusministerkonferenz – zweite Stufe (= DSD II): Hier genügt das Erreichen der Stufe B 2 in allen vier Teilbereichen. Nur für die … DEUTSCH C1 HOCHSCHULE Der bestandene telc Deutsch C1 Hochschule. Nur für die Bachelor-Studiengänge Aerospace und Information Engineering auch telc Deutsch A2 (oder höher). TESTDAF Test Deutsch als Fremdsprache für ausländische Studienbewerber (TestDaF) mit einem Ergebnis, das in allen vier Teilprüfungen die Test-Niveaustufe 4 ausweist. Nur für die Bachelor-Studiengänge Aerospace und Information Engineering auch Test-Niveaustufe 3 in allen vier Teilprüfungen (oder",
+      "markers": {
+        "language": [
+          "Sprachnachweise Deutsch Sie müssen für alle deutschsprachigen Studiengänge bis zum Bewerbungsende ausreichende Deutschkenntnisse nachweisen. Ausgenommen sind Bewerberinnen und Bewerber mit einer deutschen Hochschulzugangs­berechtigung sowie deutsche Staatsangehörige mit internationaler Hochschulzugangs­berechtigung, die über mindestens 2 Jahre eine deutsche Schule besucht haben (Nachweis erfolgt über den Upload von 2 Jahreszeugnissen einer deutschen Schule). Bitte informieren Sie sich über die genauen Anforderungen der KMK (Kultusministerkonferenz) zum Nachweis der deutschen Sprachkenntnisse . Eine Auflistung von Zertifikaten und Zeugnissen, die als",
+          "DSH-2 Eine mindestens mit dem Gesamtergebnis DSH-2 bestandene DSH gilt als Nachweis der sprachlichen Studierfähigkeit für die Zulassung oder Einschreibung für alle Studiengänge und Studienabschlüsse. Nur für die Bachelor-Studiengänge Aerospace und Information Engineering auch DSH-1 (oder höher). DSD II Das deutsche Sprachdiplom der Kultusministerkonferenz – zweite Stufe (= DSD II): Hier genügt das Erreichen der Stufe B 2 in allen vier Teilbereichen. Nur für die",
+          "DEUTSCH C1 HOCHSCHULE Der bestandene telc Deutsch C1 Hochschule. Nur für die Bachelor-Studiengänge Aerospace und Information Engineering auch telc Deutsch A2 (oder höher). TESTDAF Test Deutsch als Fremdsprache für ausländische Studienbewerber (TestDaF) mit einem Ergebnis, das in allen vier Teilprüfungen die Test-Niveaustufe 4 ausweist. Nur für die Bachelor-Studiengänge Aerospace und Information Engineering auch Test-Niveaustufe 3 in allen vier Teilprüfungen (oder"
+        ]
+      },
+      "requested_url": "https://www.tum.de/studium/bewerbung/infoportal-bewerbung/zulassungsvoraussetzungen/sprachnachweise",
+      "http_status": 200,
+      "content_type": "text/html",
+      "locator": "language",
+      "archive": "27fall/src_27_map_evtumlng.html.gz"
+    },
+    {
+      "source_id": "src_27_map_ftumm",
+      "url": "https://www.ls.tum.de/fileadmin/w00bww/ls/download/studies/fpso/FPSO-MSC-16832-LMT_20221.PDF",
+      "retrieved_at": "2026-12-26T11:59:12+00:00",
+      "source_type": "official_web",
+      "verification_status": "extracted",
+      "title": "1 fachprüfungs- und studienordnung für den masterstudiengang lebensmitteltechnologie an der technischen universität",
+      "content_hash": "sha256:b00b3c542b83194fd469c9e7a3cf0710e26bed0698f8701f577cb5a1061a75a1",
+      "evidence_text": "1 fachprüfungs- und studienordnung für den masterstudiengang lebensmitteltechnologie an der technischen universität münchen vom 4. august 2022 aufgrund von art. 13 … § 36 qualifikationsvoraussetzungen (1) die qualifikation für den masterstudiengang lebensmitteltechnologie wird nachgewiesen durch 1. einen an einer in- oder ausländischen hochschule erworbenen, mindestens sechssemestrigen, qualifizierten bachelorabschluss oder einen mindestens gleichwertigen abschluss in den studiengängen lebensmitteltechnologie/technologie und biotechnologie der lebensmittel, bioprozesstechnik/pharmazeutische bioprozesstechnik, brauwesen und getränketechnologie oder vergleichbaren studiengängen 2. und das bestehen des eignungsverfahrens gemäss anlage 2. (2) ein qualifizierter hochschulabschluss im sinne von abs. 1 nr. 1 liegt vor, wenn keine wesentlichen unterschiede hinsichtlich der in dem wissenschaftlich orientierten einschlägigen bachelorstudiengang lebensmitteltechnologie/technologie und biotechnologie der lebensmittel der tum oder mit einem vergleichbaren abschluss erworbenen kompetenzen (lernergebnisse) bestehen und diese den fachlichen anforderungen des masterstudiengangs entsprechen. 3 (3) 1zur feststellung nach abs. 2 wird der modulkatalog des bachelorstudiengangs lebensmitteltechnologie/technologie und biotechnologie der lebensmittel herangezogen. 2fehlen zu dieser feststellung prüfungsleistungen, so kann die auswahlkommission nach anlage 2 nr. 3 fordern, dass zum nachweis der qualifikation nach abs. 1 diese prüfungen als zusätzliche grundlagenprüfungen gemäss anlage 2 nr. 5.1.3 abzulegen sind. 3die studienbewerber und studienbewerberinnen sind hierüber nach sichtung der unterlagen im rahmen der ersten stufe des eignungsverfahrens zu informieren. (4) 1abweichend von abs. 1 nr. 1 können studierende, die in einem in abs. 1 nr. 1 genannten bachelorstudiengang immatrikuliert sind, auf begründeten antrag zum masterstudium zugelassen werden. 2der antrag darf nur gestellt werden, wenn bei einem sechssemestrigen bachelorstudiengang modulprüfungen im umfang von mindestens 120 credits, bei einem siebensemestrigen bachelorstudiengang modulprüfungen im umfang von mindestens 150 credits und bei einem achtsemestrigen bachelorstudiengang modulprüfungen im umfang von mindestens 180 credits zum zeitpunkt der antragstellung nachgewiesen werden. 3der nachweis über den bestandenen bachelorabschluss ist innerhalb eines jahres nach aufnahme des masterstudiums nachzuweisen. § 37 modularisierung, … a) fachliche qualifikation 1die curriculare analyse erfolgt dabei nicht durch schematischen abgleich der module, sondern auf der basis von kompetenzen. 2sie orientiert sich an den in der folgenden tabelle aufgelisteten elementaren fächergruppen des bachelorstudiengangs lebensmitteltechnologie/technologie und biotechnologie der lebensmittel der technischen universität münchen. fächergruppe credits tum chemie (beinhaltete organische, anorganische und biochemie) 10 mathematik inkl. statistik 10 mikrobiologie 5 physik 5 hygienic design und hygienic processing 5 strömungsmechanik 5 technische mechanik 8 thermodynamik 6 lebensmittelanalytik 5 lebensmittelchemie 5 lebensmittelmikrobiologie 5 summe 69 3wenn festgestellt wurde, dass keine wesentlichen unterschiede hinsichtlich der erworbenen … 16 b) note 1für jede zehntelnote, die der anhand der fachlichen qualifikation nach 5.1.1 a) und der zu berücksichtigenden fächergruppen errechnete schnitt besser als 4,0 ist, wird ein punkt vergeben. 2die maximalpunktzahl beträgt 30. 3negative punkte werden nicht vergeben. 4bei ausländischen abschlüssen wird die über die bayerische formel umgerechnete note herangezogen. 5es obliegt den bewerbern und bewerberinnen, die erforderlichen fächergruppen im rahmen des antrags aufzulisten sowie die richtigkeit der gemachten angaben schriftlich zu versichern. 6der gesamtnotenschnitt wird als gewichtetes notenmittel der unter 5.1.1.a) … 5.1.3 1wer mindestens 35 punkte erreicht hat, hat das eignungsverfahren bestanden. 2in fällen, in denen festgestellt wurde, dass nur einzelne fachliche voraussetzungen aus dem erststudium nicht vorliegen, kann die auswahlkommission als auflage fordern, grundlagenprüfungen aus dem bachelorstudiengang lebensmitteltechnologie/ technologie und biotechnologie der lebensmittel im ausmass von maximal 30 credits abzulegen. 3diese grundlagenprüfungen müssen im ersten studienjahr erfolgreich abgelegt werden. 4nicht bestandene grundlagenprüfungen dürfen innerhalb dieser frist nur einmal zum nächsten prüfungstermin wiederholt werden. 5.1.4 wer weniger als 25 punkte erreicht hat, hat das eignungsverfahren nicht bestanden. 5.2 zweite stufe des eignungsverfahrens 5.2.1 1die übrigen bewerber oder bewerberinnen werden zu einem eignungsgespräch eingeladen. 2im rahmen der zweiten stufe des eignungsverfahrens wird die … 5.2.4 1die gesamtpunktzahl der zweiten stufe ergibt sich als summe der punkte aus 5.2.3 sowie der punkte aus 5.1.1 a) (fachliche qualifikation) und 5.1.1 b) (note). 2wer 35 oder mehr punkte erreicht hat, hat das eignungsverfahren bestanden. 3bewerber oder bewerberinnen mit einer gesamtbewertung von weniger als 35 punkten haben das eignungsverfahren nicht bestanden. 5.3 feststellung … 2. verfahren zur prüfung der eignung 2.1 das verfahren zur prüfung der eignung wird jährlich zum wintersemester durchgeführt. 2.2 die anträge auf durchführung des eignungsverfahrens sind zusammen mit den unterlagen nach 2.3.1 bis einschliesslich 2.3.5 für das wintersemester im online- bewerbungsverfahren bis zum 31. mai an die technische universität münchen zu stellen (ausschlussfrist). 2.3 dem antrag sind beizufügen: 2.3.1 ein transcript of records mit modulen im umfang von mindestens 120 credits bei einem sechssemestrigen bachelorstudiengang, im umfang von mindestens 150 credits bei einem siebensemestrigen bachelorstudiengang und im umfang von mindestens 180 credits bei einem achtsemestrigen bachelorstudiengang; das transcript of records muss von der zuständigen prüfungsbehörde oder dem zuständigen studiensekretariat ausgestellt sein, 2.3.2 eine aus dem transcript of records abgeleitete curricular-analyse ist im rahmen des online-bewerbungsverfahrens auszufüllen und zusammen mit den entsprechenden inhalten (modulhandbuch, modulbeschreibungen) hochzuladen, 2.3.3 ein tabellarischer lebenslauf, 2.3.4 eine schriftliche begründung im umfang von einer din-a4 seite für die wahl des studiengangs lebensmitteltechnologie an der technischen universität münchen, in der die bewerber oder bewerberinnen darlegen, aufgrund welcher besonderen leistungsbereitschaft sie sich für den masterstudiengang lebensmitteltechnologie an der technischen universität münchen besonders geeignet halten; die besondere leistungsbereitschaft ist beispielsweise durch ausführungen zu studiengangspezifischen berufsausbildungen, praktika, auslandsaufenthalten 14 oder über eine erfolgte fachgebundene weiterbildung im bachelorstudium, die über präsenzzeiten und pflichtveranstaltungen hinaus gegangen ist, zu begründen; dies ist ggf. durch anlagen zu belegen, 2.3.5 eine versicherung, dass die begründung für die wahl des studiengangs selbstständig und ohne fremde hilfe angefertigt wurde und die aus fremden quellen übernommenen gedanken als solche gekennzeichnet sind. 3. kommission",
+      "markers": {
+        "degree": [
+          "1 fachprüfungs- und studienordnung für den masterstudiengang lebensmitteltechnologie an der technischen universität münchen vom 4. august 2022 aufgrund von art. 13"
+        ],
+        "academic": [
+          "§ 36 qualifikationsvoraussetzungen (1) die qualifikation für den masterstudiengang lebensmitteltechnologie wird nachgewiesen durch 1. einen an einer in- oder ausländischen hochschule erworbenen, mindestens sechssemestrigen, qualifizierten bachelorabschluss oder einen mindestens gleichwertigen abschluss in den studiengängen lebensmitteltechnologie/technologie und biotechnologie der lebensmittel, bioprozesstechnik/pharmazeutische bioprozesstechnik, brauwesen und getränketechnologie oder vergleichbaren studiengängen 2. und das bestehen des eignungsverfahrens gemäss anlage 2. (2) ein qualifizierter hochschulabschluss im sinne von abs. 1 nr. 1 liegt vor, wenn keine wesentlichen unterschiede hinsichtlich der in dem wissenschaftlich orientierten einschlägigen bachelorstudiengang lebensmitteltechnologie/technologie und biotechnologie der lebensmittel der tum oder mit einem vergleichbaren abschluss erworbenen kompetenzen (lernergebnisse) bestehen und diese den fachlichen anforderungen des masterstudiengangs entsprechen. 3 (3) 1zur feststellung nach abs. 2 wird der modulkatalog des bachelorstudiengangs lebensmitteltechnologie/technologie und biotechnologie der lebensmittel herangezogen. 2fehlen zu dieser feststellung prüfungsleistungen, so kann die auswahlkommission nach anlage 2 nr. 3 fordern, dass zum nachweis der qualifikation nach abs. 1 diese prüfungen als zusätzliche grundlagenprüfungen gemäss anlage 2 nr. 5.1.3 abzulegen sind. 3die studienbewerber und studienbewerberinnen sind hierüber nach sichtung der unterlagen im rahmen der ersten stufe des eignungsverfahrens zu informieren. (4) 1abweichend von abs. 1 nr. 1 können studierende, die in einem in abs. 1 nr. 1 genannten bachelorstudiengang immatrikuliert sind, auf begründeten antrag zum masterstudium zugelassen werden. 2der antrag darf nur gestellt werden, wenn bei einem sechssemestrigen bachelorstudiengang modulprüfungen im umfang von mindestens 120 credits, bei einem siebensemestrigen bachelorstudiengang modulprüfungen im umfang von mindestens 150 credits und bei einem achtsemestrigen bachelorstudiengang modulprüfungen im umfang von mindestens 180 credits zum zeitpunkt der antragstellung nachgewiesen werden. 3der nachweis über den bestandenen bachelorabschluss ist innerhalb eines jahres nach aufnahme des masterstudiums nachzuweisen. § 37 modularisierung,",
+          "a) fachliche qualifikation 1die curriculare analyse erfolgt dabei nicht durch schematischen abgleich der module, sondern auf der basis von kompetenzen. 2sie orientiert sich an den in der folgenden tabelle aufgelisteten elementaren fächergruppen des bachelorstudiengangs lebensmitteltechnologie/technologie und biotechnologie der lebensmittel der technischen universität münchen. fächergruppe credits tum chemie (beinhaltete organische, anorganische und biochemie) 10 mathematik inkl. statistik 10 mikrobiologie 5 physik 5 hygienic design und hygienic processing 5 strömungsmechanik 5 technische mechanik 8 thermodynamik 6 lebensmittelanalytik 5 lebensmittelchemie 5 lebensmittelmikrobiologie 5 summe 69 3wenn festgestellt wurde, dass keine wesentlichen unterschiede hinsichtlich der erworbenen",
+          "16 b) note 1für jede zehntelnote, die der anhand der fachlichen qualifikation nach 5.1.1 a) und der zu berücksichtigenden fächergruppen errechnete schnitt besser als 4,0 ist, wird ein punkt vergeben. 2die maximalpunktzahl beträgt 30. 3negative punkte werden nicht vergeben. 4bei ausländischen abschlüssen wird die über die bayerische formel umgerechnete note herangezogen. 5es obliegt den bewerbern und bewerberinnen, die erforderlichen fächergruppen im rahmen des antrags aufzulisten sowie die richtigkeit der gemachten angaben schriftlich zu versichern. 6der gesamtnotenschnitt wird als gewichtetes notenmittel der unter 5.1.1.a)",
+          "5.1.3 1wer mindestens 35 punkte erreicht hat, hat das eignungsverfahren bestanden. 2in fällen, in denen festgestellt wurde, dass nur einzelne fachliche voraussetzungen aus dem erststudium nicht vorliegen, kann die auswahlkommission als auflage fordern, grundlagenprüfungen aus dem bachelorstudiengang lebensmitteltechnologie/ technologie und biotechnologie der lebensmittel im ausmass von maximal 30 credits abzulegen. 3diese grundlagenprüfungen müssen im ersten studienjahr erfolgreich abgelegt werden. 4nicht bestandene grundlagenprüfungen dürfen innerhalb dieser frist nur einmal zum nächsten prüfungstermin wiederholt werden. 5.1.4 wer weniger als 25 punkte erreicht hat, hat das eignungsverfahren nicht bestanden. 5.2 zweite stufe des eignungsverfahrens 5.2.1 1die übrigen bewerber oder bewerberinnen werden zu einem eignungsgespräch eingeladen. 2im rahmen der zweiten stufe des eignungsverfahrens wird die",
+          "5.2.4 1die gesamtpunktzahl der zweiten stufe ergibt sich als summe der punkte aus 5.2.3 sowie der punkte aus 5.1.1 a) (fachliche qualifikation) und 5.1.1 b) (note). 2wer 35 oder mehr punkte erreicht hat, hat das eignungsverfahren bestanden. 3bewerber oder bewerberinnen mit einer gesamtbewertung von weniger als 35 punkten haben das eignungsverfahren nicht bestanden. 5.3 feststellung"
+        ],
+        "materials": [
+          "2. verfahren zur prüfung der eignung 2.1 das verfahren zur prüfung der eignung wird jährlich zum wintersemester durchgeführt. 2.2 die anträge auf durchführung des eignungsverfahrens sind zusammen mit den unterlagen nach 2.3.1 bis einschliesslich 2.3.5 für das wintersemester im online- bewerbungsverfahren bis zum 31. mai an die technische universität münchen zu stellen (ausschlussfrist). 2.3 dem antrag sind beizufügen: 2.3.1 ein transcript of records mit modulen im umfang von mindestens 120 credits bei einem sechssemestrigen bachelorstudiengang, im umfang von mindestens 150 credits bei einem siebensemestrigen bachelorstudiengang und im umfang von mindestens 180 credits bei einem achtsemestrigen bachelorstudiengang; das transcript of records muss von der zuständigen prüfungsbehörde oder dem zuständigen studiensekretariat ausgestellt sein, 2.3.2 eine aus dem transcript of records abgeleitete curricular-analyse ist im rahmen des online-bewerbungsverfahrens auszufüllen und zusammen mit den entsprechenden inhalten (modulhandbuch, modulbeschreibungen) hochzuladen, 2.3.3 ein tabellarischer lebenslauf, 2.3.4 eine schriftliche begründung im umfang von einer din-a4 seite für die wahl des studiengangs lebensmitteltechnologie an der technischen universität münchen, in der die bewerber oder bewerberinnen darlegen, aufgrund welcher besonderen leistungsbereitschaft sie sich für den masterstudiengang lebensmitteltechnologie an der technischen universität münchen besonders geeignet halten; die besondere leistungsbereitschaft ist beispielsweise durch ausführungen zu studiengangspezifischen berufsausbildungen, praktika, auslandsaufenthalten 14 oder über eine erfolgte fachgebundene weiterbildung im bachelorstudium, die über präsenzzeiten und pflichtveranstaltungen hinaus gegangen ist, zu begründen; dies ist ggf. durch anlagen zu belegen, 2.3.5 eine versicherung, dass die begründung für die wahl des studiengangs selbstständig und ohne fremde hilfe angefertigt wurde und die aus fremden quellen übernommenen gedanken als solche gekennzeichnet sind. 3. kommission"
+        ]
+      },
+      "requested_url": "https://www.ls.tum.de/fileadmin/w00bww/ls/download/studies/fpso/FPSO-MSC-16832-LMT_20221.PDF",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "locator": "degree / academic / materials",
+      "archive": "27fall/src_27_map_ftumm.pdf.gz"
+    }
+  ]
+}

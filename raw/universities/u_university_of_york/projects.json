@@ -7,7 +7,7 @@
     "name": "MSc Accounting and Finance",
     "degree": "MSc",
     "department": "York Management School",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-accounting-finance/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_23",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +63,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2.2 in a related subject, such as Management, Economics, Finance, Accounting or Maths. You would also need to have studied at least one Accounting module. We may also accept degrees from different subjects if there is some content in statistics in your degree.",
+            "status": "required",
+            "source_id": "src_supp27_23",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_23",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "18110",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_23",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "34500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_23",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_23",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -70,7 +118,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "York Management School",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://online.york.ac.uk/degree-programmes/mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,17 +131,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_remote_york",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_remote_york",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +163,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "For this course, you will need a second-class (2:2) undergraduate honours degree (or equivalent qualification). You’ll also need a minimum of three years of relevant managerial work experience. Those without a degree may be eligible with at least five years of relevant managerial work experience.",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_remote_york"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_remote_york",
+          "verification_status": "needs_review",
+          "notes": "仅线上课程，以下条件不适用于线下项目，不能作为学生签证依据。仅通用 MBA，非行业方向。非全日制两年；当前显示 2027 年 3 月入学，秋季日期待核。 IELTS: 6.5, with 6.0 in each component"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
+        "source_id": "src_ukremap_remote_york",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +188,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "York Management School",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-finance/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +197,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_28",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +244,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent in an undergraduate degree in any subject. We would expect applicants to have experience of one or more modules containing some statistics/maths/economics/finance/physics/engineering content.",
+            "status": "required",
+            "source_id": "src_supp27_28",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_28",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "18110",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_28",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "34500",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_28",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_28",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -196,7 +299,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "York Management School",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +308,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_31",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +355,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent.",
+            "status": "required",
+            "source_id": "src_supp27_31",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_31",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "15890",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_31",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "32900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_31",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_31",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -322,7 +473,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://online.york.ac.uk/degree-programmes/msc-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,17 +486,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_remote_yorkcs",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_remote_yorkcs",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,16 +518,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "For this course, you will need a second-class (2:2) undergraduate honours degree (or equivalent qualification) or a Masters degree (equivalent in level and credits).",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_remote_yorkcs"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_remote_yorkcs",
+          "verification_status": "needs_review",
+          "notes": "仅线上课程，以下条件不适用于线下项目，不能作为学生签证依据。限非计算机专业背景可入读的转换路径。非全日制两年；当前显示 2027 年 3 月入学，秋季日期待核。 IELTS: 6.5, with 6.0 in each component"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
+        "source_id": "src_ukremap_remote_yorkcs",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +543,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-data-science-computational/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +552,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_26",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +599,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent undergraduate degree in Computer Science or a related field. The degree should have modules in programming, mathematics, and algorithms or data science",
+            "status": "required",
+            "source_id": "src_supp27_26",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_26",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14390",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_26",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "33900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_26",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_26",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -448,7 +654,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +663,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_24",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +710,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent in Computer Science or a relevant discipline. Successful applicants will demonstrate a strong background in the following essential topics: programming, maths and a knowledge of basic algorithms",
+            "status": "required",
+            "source_id": "src_supp27_24",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_24",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14390",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_24",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "33900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_24",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_24",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -511,7 +765,7 @@
     "name": "MSc Cyber Security",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-cyber-security/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +774,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_25",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +821,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent in Computer Science or a relevant discipline. Successful applicants will demonstrate a strong background in most of the following topics: programming, maths and networks",
+            "status": "required",
+            "source_id": "src_supp27_25",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_25",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "14390",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_25",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "33900",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_25",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_25",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -574,7 +876,7 @@
     "name": "MSc Electronic Engineering",
     "degree": "MSc",
     "department": "Department of Electronic Engineering",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/physics-engineering-technology/study/engineering-postgraduate-research/msc-electronic-engineering-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -587,17 +889,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_relectronic-engineering",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4，各项至少 4；旧制 79，听 17、读 18、说 20、写 17"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "52，听 46、读 47、说 53、写 50"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105，单项至少 95"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +933,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "You should have, or be about to complete, a 2:2 or above honours degree (or equivalent) in: electronics electrical engineering physics mathematics computer science music technology or a closely related subject.",
+            "source_id": "src_ukmap_york_relectronic-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_relectronic-engineering",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Engineering IELTS: 6.0, with no less than 5.5 in each component。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_relectronic-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "自拟项目提交 250–350 词英文研究计划；已发布项目按导师要求。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +968,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/physics-engineering-technology/study/physics-postgraduate-research/msc-physics-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,17 +981,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_rphysics",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4，各项至少 4；旧制 79，听 17、读 18、说 20、写 17"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "52，听 46、读 47、说 53、写 50"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105，单项至少 95"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +1025,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "You should have, or be about to complete, a BSc degree at 2:2 (or equivalent) in Physics, or a related subject.",
+            "source_id": "src_ukmap_york_rphysics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_rphysics",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Physics IELTS: 6.0, with no less than 5.5 in each component。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_rphysics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "自拟项目提交 250–350 词英文研究计划；已发布项目按导师要求。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1060,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/chemistry/study/postgraduate-research/msc-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -713,17 +1073,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_rchemistry",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4，各项至少 4；旧制 79，听 17、读 18、说 20、写 17"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "55，单项至少 51"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105，单项至少 95"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,17 +1117,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "The standard entry requirement for the MSc by research is a minimum of a 2:2 or overseas equivalent in a relevant subject chemistry, or chemistry related depending on the nature of the project. Please note that if you are a Student Visa holder, a course transfer can have implications for your visa so you should seek advice before submitting a request. If you have relevant professional or academic experience we may take this into account.",
+            "source_id": "src_ukmap_york_rchemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_rchemistry",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Chemistry IELTS: 6.0, with no less than 5.5 in each component。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_rchemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "无需完整计划书，未申请已发布课题者应说明研究兴趣。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1152,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/biology/study/postgraduate-research/msc-biology-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -776,17 +1165,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_rbiology",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.5，听力 5，其余 4.5；旧制 87，各项 21"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "60，听 52、读 53、说 65、写 59"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120，各项至少 105"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +1209,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "To apply for this course you should hold, or expect to hold, a Bachelors degree in any biological subject with a 2:1 or first-class honours (or overseas equivalent). We will consider applicants with backgrounds in chemistry, computer science, electronics, environment, mathematics, medicine or physics who can demonstrate a commitment to the biosciences.",
+            "source_id": "src_ukmap_york_rbiology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_rbiology",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Biology IELTS: 6.5, with 6.0 in each component。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_rbiology",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "自拟项目提交研究计划；指定课题可能另有要求。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1244,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/maths/study/postgraduate-research/msc-mathematics-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -839,17 +1257,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_rmathematics",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4，各项至少 4；旧制 79，听 17、读 18、说 20、写 17"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "52，听 46、读 47、说 53、写 50"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105，单项至少 95"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1301,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "To apply for this course you should hold, or expect to hold, a Bachelors degree in Mathematics with a 2:1 or first-class honours (or overseas equivalent), or a Bachelor's degree in which Mathematics has formed a substantial part of the course.",
+            "source_id": "src_ukmap_york_rmathematics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_rmathematics",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Mathematics IELTS: 6.0, with no less than 5.5 in each component。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_rmathematics",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "说明研究领域，提交研究计划或选题理由。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1462,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Department of Economics",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-economics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1471,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_27",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1518,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent in Economics. You may also be offered a place if you have a strong degree in Mathematics, Statistics, Computing, Engineering or the sciences and are very keen to study Economics.",
+            "status": "required",
+            "source_id": "src_supp27_27",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_27",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12940",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_27",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "28200",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_27",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_27",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -1078,7 +1573,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "York Law School",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/llm-law/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1582,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_19",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1629,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent in Law, or a closely related degree",
+            "status": "required",
+            "source_id": "src_supp27_19",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_19",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12940",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_19",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "28200",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_19",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_19",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -1141,7 +1684,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "Department of Education",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-education/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1693,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_20",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1740,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 degree in any subject. Some relevant professional experience is desirable, but not essential.",
+            "status": "required",
+            "source_id": "src_supp27_20",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_20",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12420",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_20",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "27840",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_20",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_20",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -1330,7 +1921,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-philosophy/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +1930,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_22",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,17 +1977,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent",
+            "status": "required",
+            "source_id": "src_supp27_22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_22",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12420",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_22",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "27840",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_22",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_22",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -1456,7 +2095,7 @@
     "name": "MA Sociology",
     "degree": "MA",
     "department": "Department of Sociology",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/sociology/study/postgraduate-research/ma-sociology-by-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1469,17 +2108,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_rsociology",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.5，听力 5，其余 4.5；旧制 87，各项 21"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "60，听 52、读 53、说 65、写 59"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120，各项至少 105"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,17 +2152,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "Those who have, or are soon to obtain, a 2:1 or equivalent undergraduate degree (or their international equivalent ) in a relevant subject. We are willing to consider your application if you have lower qualifications, especially if you have high marks in relevant modules and/or appropriate professional experience.",
+            "source_id": "src_ukmap_york_rsociology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_rsociology",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Sociology IELTS: 6.5, with 6.0 in each component。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_rsociology",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "自拟项目提交研究计划；指定课题可能另有要求。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2187,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Department of Archaeology",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/archaeology/study/postgraduate-research/ma-research/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1532,17 +2200,35 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_york_rarchaeology",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "新制 4.5，写作和听力 5，阅读和口语 4.5；旧制 87，写作 23，其他 21"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "61，写作至少 61，其余至少 55"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120，Production 至少 120，其余至少 105"
+              }
+            ],
+            "source_id": "src_ukremap_york_ev0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1558,17 +2244,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "You should have, or be about to complete, an undergraduate degree at First or 2:1 in Archaeology or in a relevant allied discipline.",
+            "source_id": "src_ukmap_york_rarchaeology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_york_rarchaeology",
+          "verification_status": "needs_review",
+          "notes": "仅对应学校列明的研究型硕士路径，不适用于授课型项目。学术条件按现行课程页，2027 年秋季适用情况待核。 2027/28 研究型线下课程语言要求（符合豁免条件者除外）：Archaeology IELTS: 6.5, with a minimum of 6.5 in Writing and no less than 6.0 in all other components。 按 2027/28 年线下研究学位标准。学校按 2026 年 1 月前后区分 TOEFL 旧制与新制；可用家庭版，不接受拼分，成绩须在开学前两年内取得。"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_york_rarchaeology",
+        "verification_status": "needs_review",
+        "materials": [
+          "通用：个人信息及教育经历、推荐信和成绩单",
+          "自拟项目提交研究计划；指定课题可能另有要求。",
+          "两名学术推荐人联系方式（提交后系统发函）",
+          "已毕业者提供学位证和正式成绩单；在读者提交阶段成绩单",
+          "非英语国家学历须附原件及认证英译本",
+          "适用时提交英语证明，可后补"
+        ],
+        "material_source_id": "src_ukremap_yrdoc",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1582,7 +2279,7 @@
     "name": "MA Medieval Studies",
     "degree": "MA",
     "department": "Centre for Medieval Studies",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-medieval-studies/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,21 +2288,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_21",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,17 +2335,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent in a relevant subject.",
+            "status": "required",
+            "source_id": "src_supp27_21",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_21",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12420",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_21",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "27840",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_21",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_21",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -1645,7 +2390,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Department of Language and Linguistics",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-linguistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,21 +2399,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_17",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2446,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 or equivalent",
+            "status": "required",
+            "source_id": "src_supp27_17",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_17",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12420",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_17",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "27840",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_17",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_17",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",
@@ -1708,30 +2501,24 @@
     "name": "MA Social Work",
     "degree": "MA",
     "department": "Department of Social Work",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-social-work/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_ukmore_york_ma-social-work_0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,16 +2534,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "status": "required",
+            "description": "Undergraduate degree 2:2 or equivalent Grade 4 (C) in GCSE English or an equivalent qualification. An offer of a place will also be subject to a satisfactory Disclosure and Barring Service (DBS) check and a satisfactory health declaration. Experience of working in social care, health care or any related field, including voluntary work, or direct experience of service provision, is welcome but not essential.",
+            "source_id": "src_ukmore_york_ma-social-work_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_york_ma-social-work_0",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS (Academic and Indicator) 7.0, with a minimum 7.0 in each component"
         },
         "fees": [],
-        "source_id": "src_3faa8f0ab137",
+        "source_id": "src_ukmore_york_ma-social-work_0",
         "verification_status": "needs_review"
       }
     ],
@@ -1771,7 +2559,7 @@
     "name": "MSc Health Sciences",
     "degree": "MSc",
     "department": "Hull York Medical School",
-    "official_url": "https://www.york.ac.uk/",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-health-sciences/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1780,21 +2568,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-25",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_3faa8f0ab137",
+            "round": "校级最晚申请日（国际、非在线；部分项目提前关闭）",
+            "applicant_group": "international",
+            "source_id": "src_supp27_2",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "app_27_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-03",
+            "date_end": null,
+            "round": "校级最晚申请日（本土；部分项目提前关闭）",
+            "applicant_group": "domestic",
+            "source_id": "src_supp27_2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_3faa8f0ab137",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_supp27_29",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1810,17 +2615,48 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_3faa8f0ab137",
+            "description": "2:2 degree or evidence of previous study at level 7 and/or experience in relevant employment such as Health or Social Care.",
+            "status": "required",
+            "source_id": "src_supp27_29",
             "verification_status": "needs_review"
           },
-          "source_id": "src_3faa8f0ab137",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_29",
+          "verification_status": "needs_review",
+          "notes": "校级清单，附加材料以课程要求为准。英语成绩仅为证明方式之一。IELTS (Academic and Indicator) 6.5, minimum 6.0 in each component"
         },
-        "fees": [],
-        "source_id": "src_3faa8f0ab137",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_domestic",
+            "type": "tuition",
+            "amount": "12420",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "domestic",
+            "condition": "2027/28 全日制英国本土费率",
+            "source_id": "src_supp27_29",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international",
+            "type": "tuition",
+            "amount": "27840",
+            "currency": "GBP",
+            "period": "per_year",
+            "applicant_group": "international",
+            "condition": "2027/28 全日制国际费率",
+            "source_id": "src_supp27_29",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_supp27_29",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_12",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书（已毕业）",
+          "英语能力证明（国际申请人按适用条件）"
+        ]
       }
     ],
     "status": "active",

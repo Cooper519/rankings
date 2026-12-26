@@ -7,7 +7,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "Faculty of Education",
-    "official_url": "https://www.eduhk.hk/",
+    "official_url": "https://gs.eduhk.hk/prospective/med/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_96670b78d13b",
+            "applicant_group": "all",
+            "round": "早轮",
+            "source_id": "src_27_ed2_ed44b",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_96670b78d13b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_ed2_red44a",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,21 +60,43 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_96670b78d13b",
+            "status": "required",
+            "description": "通常须有认可本科或同等资格，可能要求面试或测试。各方向可另定条件。",
+            "source_id": "src_27_ed2_red44a",
             "verification_status": "needs_review"
           },
-          "source_id": "src_96670b78d13b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ed2_ed44b",
+          "verification_status": "needs_review",
+          "notes": "非英语体系申请人还可提交 CET-6 430 等证明；考试须在考点完成，2027/28 申请须为 2025 年 1 月 1 日起的有效成绩。"
         },
-        "fees": [],
-        "source_id": "src_96670b78d13b",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "200000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "24 学分暂定金额",
+            "source_id": "src_27_ed2_ed44b",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ed2_ed44b",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地毕业生：学位证、毕业证、两项验证报告及成绩单",
+          "应届生：最新成绩单和含预计毕业日期的在读证明",
+          "英语能力证明",
+          "其他地区按学历所在地清单提交"
+        ],
+        "material_source_id": "src_27_ed2_red44a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_education_university_of_hong_kong_main_tesol",
@@ -70,7 +106,7 @@
     "name": "MA TESOL",
     "degree": "MA",
     "department": "Department of English",
-    "official_url": "https://www.eduhk.hk/",
+    "official_url": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-teaching-english-to-speakers-of-other-languages-matesol/admission-and-application",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +115,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_96670b78d13b",
+            "applicant_group": "全日制",
+            "round": "第一轮",
+            "source_id": "src_27_ed2_eda14",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_96670b78d13b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "100"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "5.0"
+              }
+            ],
+            "source_id": "src_27_ed2_eda14",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,21 +159,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_96670b78d13b",
+            "status": "required",
+            "description": "认可本科，语言教学资格或英语教学经验优先；非英语专业也可能获考虑。",
+            "source_id": "src_27_ed2_eda14",
             "verification_status": "needs_review"
           },
-          "source_id": "src_96670b78d13b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ed2_eda14",
+          "verification_status": "needs_review",
+          "notes": "非英语体系申请通常须交考点成绩，雅思单项至少 6.5；也可凭等同资格。"
         },
         "fees": [],
-        "source_id": "src_96670b78d13b",
+        "source_id": "src_27_ed2_eda14",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_education_university_of_hong_kong_main_chinese_ed",
@@ -133,7 +185,7 @@
     "name": "MA Chinese Education",
     "degree": "MA",
     "department": "Department of Chinese Language",
-    "official_url": "https://www.eduhk.hk/",
+    "official_url": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-chinese-studies-language-education-macsle/admissions",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,13 +194,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_96670b78d13b",
+            "applicant_group": "全日制",
+            "round": "第一轮",
+            "source_id": "src_27_ed2_red0b",
             "verification_status": "needs_review"
           }
         ],
@@ -172,21 +225,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_96670b78d13b",
+            "status": "required",
+            "description": "中文研究（语文教育）通常须教育学士、中文或人文学科学士、学位教师中文科知识深造文凭或同等学历；一般需面试。",
+            "source_id": "src_27_ed2_red0c",
             "verification_status": "needs_review"
           },
-          "source_id": "src_96670b78d13b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ed2_red0b",
+          "verification_status": "needs_review",
+          "notes": "本地和非本地申请者同日截止。"
         },
         "fees": [],
-        "source_id": "src_96670b78d13b",
+        "source_id": "src_27_ed2_red0b",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_education_university_of_hong_kong_main_math_ed",
@@ -637,7 +692,7 @@
     "name": "MEd Early Childhood Education",
     "degree": "MEd",
     "department": "Department of Early Childhood",
-    "official_url": "https://www.eduhk.hk/",
+    "official_url": "https://gs.eduhk.hk/prospective/med/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +701,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_96670b78d13b",
+            "applicant_group": "all",
+            "round": "早轮",
+            "source_id": "src_27_ed2_ed44b",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_96670b78d13b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_ed2_red44a",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,21 +745,43 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_96670b78d13b",
+            "status": "required",
+            "description": "MEd 下的 Early Childhood Education (ECE) 方向，通常须有认可本科或同等资格，可能要求面试或测试。各方向可另定条件。",
+            "source_id": "src_27_ed2_red44a",
             "verification_status": "needs_review"
           },
-          "source_id": "src_96670b78d13b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ed2_ed44b",
+          "verification_status": "needs_review",
+          "notes": "非英语体系申请人还可提交 CET-6 430 等证明；考试须在考点完成，2027/28 申请须为 2025 年 1 月 1 日起的有效成绩。"
         },
-        "fees": [],
-        "source_id": "src_96670b78d13b",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "200000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "24 学分暂定金额",
+            "source_id": "src_27_ed2_ed44b",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ed2_ed44b",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地毕业生：学位证、毕业证、两项验证报告及成绩单",
+          "应届生：最新成绩单和含预计毕业日期的在读证明",
+          "英语能力证明",
+          "其他地区按学历所在地清单提交"
+        ],
+        "material_source_id": "src_27_ed2_red44a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   },
   {
     "project_id": "u_education_university_of_hong_kong_main_educational_psych",
@@ -700,7 +791,7 @@
     "name": "MEd Educational Psychology",
     "degree": "MEd",
     "department": "Department of Psychology",
-    "official_url": "https://www.eduhk.hk/",
+    "official_url": "https://gs.eduhk.hk/prospective/med/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,21 +800,35 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "t27_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_96670b78d13b",
+            "applicant_group": "all",
+            "round": "早轮",
+            "source_id": "src_27_ed2_ed44b",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_96670b78d13b",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 前）",
+                "min_score": "80"
+              },
+              {
+                "name": "TOEFL iBT（2026-01-21 起）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_27_ed2_red44a",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,20 +844,42 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_96670b78d13b",
+            "status": "required",
+            "description": "MEd 下的 Educational Psychology and Inclusive Education (PSI) 方向，通常须有认可本科或同等资格，可能要求面试或测试。各方向可另定条件。",
+            "source_id": "src_27_ed2_red44a",
             "verification_status": "needs_review"
           },
-          "source_id": "src_96670b78d13b",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ed2_ed44b",
+          "verification_status": "needs_review",
+          "notes": "非英语体系申请人还可提交 CET-6 430 等证明；考试须在考点完成，2027/28 申请须为 2025 年 1 月 1 日起的有效成绩。"
         },
-        "fees": [],
-        "source_id": "src_96670b78d13b",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee27_1",
+            "type": "tuition",
+            "amount": "200000",
+            "currency": "HKD",
+            "period": "programme",
+            "applicant_group": "all",
+            "condition": "24 学分暂定金额",
+            "source_id": "src_27_ed2_ed44b",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_ed2_ed44b",
+        "verification_status": "needs_review",
+        "materials": [
+          "内地毕业生：学位证、毕业证、两项验证报告及成绩单",
+          "应届生：最新成绩单和含预计毕业日期的在读证明",
+          "英语能力证明",
+          "其他地区按学历所在地清单提交"
+        ],
+        "material_source_id": "src_27_ed2_red44a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "项目申请资料和适用范围见本轮要求；请以官网当届公告为准。"
   }
 ]

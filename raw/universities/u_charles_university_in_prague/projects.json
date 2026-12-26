@@ -196,7 +196,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://www.prf.cuni.cz/en/practical-information/admission-requirements-application-deadline",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -209,10 +209,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "source_id": "src_ukmap_cz_54",
+            "verification_status": "needs_review",
+            "timeline_id": "map_1"
           }
         ],
         "requirements": {
@@ -235,17 +236,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "2. Candidates must hold the university degree in law or economics and to attach the legalized copy of the document (by a Public Notary); Note: In case the applicant expects to receive the diploma after the application deadline, it is necessary to submit an official confirmation from the current University. This confirmation should state that the applicant is expected to finish his/her ongoing studies and will receive the diploma after the application deadline but no later than in August of that particular year.",
+            "source_id": "src_ukmap_cz_54",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_cz_54",
+          "verification_status": "needs_review",
+          "notes": "法学院 LL.M.：无有效签证者每年 4 月 30 日前申请，免签者可至 8 月 31 日；未指明 2027 年。官网现行项目条件，2027 年秋季适用情况待确认。 3. For non-native speakers proof of competence in the English language (TOEFL etc.) at B2+ level, unless they carried out their previous university studies predominantly in the English language;"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmap_cz_54",
+        "verification_status": "needs_review",
+        "materials": [
+          "1. Motivation letter;",
+          "2. Candidates must hold the university degree in law or economics and to attach the legalized copy of the document (by a Public Notary);",
+          "3. For non-native speakers proof of competence in the English language (TOEFL etc.) at B2+ level, unless they carried out their previous university studies predominantly in the English language;",
+          "4. Curriculum Vitae;",
+          "5. List of previous scientific publications (if applicable);",
+          "6. Confirmation of the payment of the application fee of 200,- USD (to be paid prior to the date of application) - e.g. a scanned copy of a bank order etc.",
+          "Note: The notarized copy of the University diploma may be submitted to us after the acceptance into LLM programme (but the simple copy of the diploma is sufficient at the moment of the submission of the application)."
+        ],
+        "material_source_id": "src_ukmap_cz_54",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +461,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Faculty of Arts",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://kps.ff.cuni.cz/cs/studium/navazujici-magisterske-studium/prijimaci-rizeni-navazujici-magisterske-studium/charakteristika-oboru/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -461,17 +474,18 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "source_id": "src_rcz_psy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +501,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "须完成心理学本科并在注册时出示学位证书；须具备学习及从业动机、逻辑分析与沟通表达能力。",
+            "source_id": "src_rcz_psy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_rcz_psy",
+          "verification_status": "needs_review",
+          "notes": "文学院两年制 Psychologie（NMgr.），仅可单独修读；未确认授课语种，不套用其他项目的日期。"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "source_id": "src_rcz_psy",
+        "verification_status": "needs_review",
+        "materials": [
+          "心理学本科学位证书（入学注册时出示）"
+        ],
+        "material_source_id": "src_rcz_psy",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +531,7 @@
     "name": "MSc Education",
     "degree": "MSc",
     "department": "Faculty of Education",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://pedf.cuni.cz/PEDF-3650.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +540,33 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_all",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
+            "applicant_group": "all",
+            "round": "教育学院 · 捷克语教育学单学科",
+            "source_id": "src_rcz_pedad",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_all",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "教育学院 · 捷克语教育学单学科",
+            "source_id": "src_rcz_pedad",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "source_id": "src_rcz_pedg",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,16 +582,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "校级要求：入读衔接硕士第一学年前须取得学士学位。",
+            "source_id": "src_rcz_cumin",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_rcz_cumin",
+          "verification_status": "needs_review",
+          "notes": "捷克语教育学 Pedagogika（衔接硕士 Mgr.）单学科仅限混合学习模式。原 MA、MSc 记录同指当地学位；不按英语中学教师教育方向处理。网上申请截至 23:59:59；申请费 1,000 捷克克朗，须在 2027-03-03 前或当日缴付。另须核实方向先修要求。"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
+        "source_id": "src_rcz_pedg",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +607,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://ufar.ff.cuni.cz/cs/pro-uchazece/filosofie/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,22 +616,23 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
+            "timeline_id": "tl_27_czff_ph",
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-11-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "文学院捷克语授课硕士申请人",
+            "round": "2027 年入学：捷克语项目",
+            "source_id": "src_27_map_czff",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_czfph",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -613,17 +647,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_czfph",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须提交本科阶段学术成果、哲学阅读书目及硕士研究计划供入学评审。"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_czfph",
+          "verification_status": "needs_review",
+          "notes": "文学院哲学硕士（Filosofie）；所列时间仅限捷克语项目申请，专业可单独或联合修读。"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_czfph",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科论文或已完成的尽可能完整的部分；未完成时可改交两篇课程论文（最多 30 标准页）",
+          "专业兴趣、硕士计划与初步研究构想（最多 1 标准页）",
+          "详细课程记录",
+          "课程论文或其他书面成果清单",
+          "至少 10 项哲学原著书目"
+        ],
+        "material_source_id": "src_27_map_czfph",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,60 +744,53 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://oajd.ff.cuni.cz/studium/magisterske-studium/anglicky-jazyk/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
-          "language": {
+          "source_id": "src_path27_czech_1_eng",
+          "verification_status": "needs_review",
+          "notes": "文学院 Anglický jazyk（英语语言），侧重语言学和教学法，可单独修读或与另一项目联合修读。须通过入学考试。文学院 2027/28 规定：通过考试后，自最终成绩公布起至 2027 年 8 月 31 日提交学历及语言能力证明，建议于 7 月 8 日前完成。此为材料补交期限；申请截止日依项目教学语言而异，待核。",
+          "academic": {
             "status": "required",
+            "description": "校级入学资格：进入衔接硕士第一学年前须已获学士学位。",
+            "source_id": "src_rcz_cumin",
+            "verification_status": "needs_review"
+          },
+          "language": {
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "source_id": "src_path27_czech_1_eng",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
-          },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+            "min_score": null
+          }
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "source_id": "src_path27_czech_1_eng",
+        "verification_status": "needs_review",
+        "materials": [
+          "前置学历证明（境外院校学历须接受评估）",
+          "语言能力证明（按具体项目规定提交）"
+        ],
+        "material_source_id": "src_path27_czech_1_ff2027",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "notes": "文学院 Anglický jazyk（英语语言），侧重语言学和教学法，可单独修读或与另一项目联合修读。须通过入学考试。文学院 2027/28 规定：通过考试后，自最终成绩公布起至 2027 年 8 月 31 日提交学历及语言能力证明，建议于 7 月 8 日前完成。此为材料补交期限；申请截止日依项目教学语言而异，待核。"
   },
   {
     "project_id": "u_charles_university_in_prague_main_german",
@@ -763,7 +800,7 @@
     "name": "MA German",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://german.ff.cuni.cz/cs/uchazec/prijimaci-zkousky/nemecky-jazyk-a-literatura-magistr/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -784,10 +821,10 @@
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_czfge",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -802,16 +839,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
+            "source_id": "src_27_map_czfge",
+            "verification_status": "needs_review",
             "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "description": null
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_czfge",
+          "verification_status": "needs_review",
+          "notes": "文学院 Germánská a severoevropská studia 硕士下的 Germanistika（德语研究）方向。不是独立授予的德语学位；未确认该方向的申请语种路径。"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
+        "source_id": "src_27_map_czfge",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +864,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://studuj.fsv.cuni.cz/studijni-programy/magisterske-programy/sociologie/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +873,22 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_all",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
+            "applicant_group": "all",
+            "round": "社会科学学院 · 捷克语 Sociologie",
+            "source_id": "src_rcz_soci",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "source_id": "src_rcz_soci",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,16 +904,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "单轮考核：从三个当代现象中选一项，手写 1–2 页 A4 社会学分析并参加答辩（最高 80 分），另评估学习与职业动机（最高 20 分）。",
+            "source_id": "src_rcz_socr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_rcz_socr",
+          "verification_status": "needs_review",
+          "notes": "捷克语授课的两年制 Sociologie（Mgr.）。历史 MA、MSc 标签共用同一当地学位；不适用英语 SCS、IEPS 或博士项目。三个方向在注册时选定。每份申请 1,000 捷克克朗，不退。"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
+        "source_id": "src_rcz_soci",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +929,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://studuj.fsv.cuni.cz/studijni-programy/magisterske-programy/politologie/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +938,22 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_all",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-31",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
+            "applicant_group": "all",
+            "round": "社会科学学院 · 捷克语 Politologie",
+            "source_id": "src_rcz_pols",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
+            "status": "unknown",
             "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "source_id": "src_rcz_pols",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,16 +969,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "须参加单轮口试。部分课程以英语授课。",
+            "source_id": "src_rcz_pols",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_rcz_pols",
+          "verification_status": "needs_review",
+          "notes": "捷克语授课的两年制 Politologie（Mgr.）。历史 MA、MSc 标签共用同一当地学位；不适用英语 SCS、IEPS 或博士项目。每份申请 1,000 捷克克朗，不退。"
         },
         "fees": [],
-        "source_id": "src_9fdabfb4635e",
+        "source_id": "src_rcz_pols",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1120,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Mathematics and Physics",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-master-s-programmes-in-english/2027-2028",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1088,20 +1130,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "admission27_1",
+            "date_type": "exact",
+            "date": "2027-04-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "数理学院英语授课硕士",
+            "verification_status": "needs_review",
+            "source_id": "src_gap27_w24_0"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "5.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_gap27_w24_0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1169,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "须有或正在攻读本科或硕士学位，具备力学、分子物理、电磁学、电动力学、光学等物理基础。",
+            "source_id": "src_gap27_w24_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w24_0",
+          "verification_status": "needs_review",
+          "notes": "限数理学院英语授课方向；认可其他 C1 等效证明并有特定英语教育背景豁免。材料建议 6 月 30 日前送达，正文另列最迟 9 月 30 日；非欧盟或非 EFTA 申请人宜提前递交。"
         },
         "fees": [],
         "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "verification_status": "needs_review",
+        "materials": [
+          "经认证的学位证书副本",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_source_id": "src_gap27_w24_0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1200,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Mathematics and Physics",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-master-s-programmes-in-english/2027-2028",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1151,20 +1210,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "admission27_1",
+            "date_type": "exact",
+            "date": "2027-04-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "数理学院英语授课硕士",
+            "verification_status": "needs_review",
+            "source_id": "src_gap27_w24_0"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "5.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_gap27_w24_0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1249,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "须有或正在攻读本科或硕士学位，具备线性代数、实与复分析、测度论和概率论；另看方向要求。",
+            "source_id": "src_gap27_w24_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w24_0",
+          "verification_status": "needs_review",
+          "notes": "限数理学院英语授课方向；认可其他 C1 等效证明并有特定英语教育背景豁免。材料建议 6 月 30 日前送达，正文另列最迟 9 月 30 日；非欧盟或非 EFTA 申请人宜提前递交。"
         },
         "fees": [],
         "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "verification_status": "needs_review",
+        "materials": [
+          "经认证的学位证书副本",
+          "英语能力证明（豁免者除外）"
+        ],
+        "material_source_id": "src_gap27_w24_0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1280,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Mathematics and Physics",
-    "official_url": "https://cuni.cz/UKEN-1.html",
+    "official_url": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-master-s-programmes-in-english/2027-2028",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1214,20 +1290,41 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "admission27_1",
+            "date_type": "exact",
+            "date": "2027-04-30",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9fdabfb4635e",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "数理学院英语授课硕士",
+            "verification_status": "needs_review",
+            "source_id": "src_gap27_w24_0"
+          },
+          {
+            "event": "document_deadline",
+            "timeline_id": "admission27_2",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "计算机科学居家作业",
+            "verification_status": "needs_review",
+            "source_id": "src_gap27_w24_0"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9fdabfb4635e",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "5.5"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              }
+            ],
+            "source_id": "src_gap27_w24_0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1243,17 +1340,25 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9fdabfb4635e",
+            "status": "required",
+            "description": "须有或正在攻读本科或硕士学位，具备微积分、线性代数、离散数学、概率、逻辑、编程、算法和数据结构等。",
+            "source_id": "src_gap27_w24_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9fdabfb4635e",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w24_0",
+          "verification_status": "needs_review",
+          "notes": "限数理学院英语授课方向；认可其他 C1 等效证明并有特定英语教育背景豁免。材料建议 6 月 30 日前送达，正文另列最迟 9 月 30 日；非欧盟或非 EFTA 申请人宜提前递交。"
         },
         "fees": [],
         "source_id": "src_9fdabfb4635e",
-        "verification_status": "needs_review"
+        "verification_status": "needs_review",
+        "materials": [
+          "经认证的学位证书副本",
+          "英语能力证明（豁免者除外）",
+          "计算机科学居家作业"
+        ],
+        "material_source_id": "src_gap27_w24_0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

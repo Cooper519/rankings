@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-info",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,13 +16,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -30,33 +64,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences informatiques - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +243,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-irel",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,13 +252,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -219,33 +300,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_irel",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_irel",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_irel",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master : ingénieur civil électricien - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_irel",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +416,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-ircn",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,13 +425,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -345,33 +473,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_ircn",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_ircn",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_ircn",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master : ingénieur civil des constructions - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapulb_ircn",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +526,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Faculty of Engineering",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-ircb",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,13 +535,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -408,33 +583,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_ircb",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_ircb",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_ircb",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master : ingénieur civil biomédical - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapulb_ircb",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +636,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-phys",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,13 +645,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -471,33 +693,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_phys",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_phys",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_phys",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences physiques - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_phys",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +746,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-chim",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,13 +755,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -534,33 +803,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulb_chim",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulb_chim",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulb_chim",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences chimiques - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulb_chim",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +856,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-bior",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,13 +865,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -597,33 +913,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_bior",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_bior",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_bior",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en biologie des organismes et écologie - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapulb_bior",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +966,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-math",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,13 +975,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -660,33 +1023,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_math",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_math",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_math",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences mathématiques - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_math",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +1076,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Solvay Brussels School of Economics and Management",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-econ",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,13 +1085,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -723,33 +1133,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_econ",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_econ",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_econ",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences économiques - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_econ",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1438,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Faculty of Psychology and Education Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-psyc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,13 +1447,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -1038,33 +1495,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_psyc",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_psyc",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_psyc",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences psychologiques - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_psyc",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1548,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Faculty of Social and Political Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-soco",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,13 +1557,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -1101,33 +1605,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_soco",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_soco",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_soco",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sociologie - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapulb_soco",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1658,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Social and Political Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-poli",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,13 +1667,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -1164,33 +1715,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_poli",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_poli",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_poli",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en sciences politiques, orientation générale - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_poli",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1768,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Philosophy and Social Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-hhist",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,13 +1777,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -1227,33 +1825,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulp",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulp",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulp",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en histoire - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapulp",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1878,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Philosophy and Social Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-pphil",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,13 +1887,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -1290,33 +1935,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_pphil",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_pphil",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_mapulb_pphil",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en philosophie - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapulb_pphil",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1988,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Faculty of Philosophy and Social Sciences",
-    "official_url": "https://www.ulb.be/en",
+    "official_url": "https://www.ulb.be/fr/programme/ma-ling",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,13 +1997,47 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_non_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-02-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_434aafe5f071",
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-31",
+            "date_end": null,
+            "applicant_group": "non_eu",
+            "round": "ULB 常规硕士 · 非欧盟国籍且不居住在欧盟或申根区",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "open_eu",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eu",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-30",
+            "date_end": null,
+            "applicant_group": "eu",
+            "round": "ULB 常规硕士 · 比利时、其他欧盟国籍或欧盟及申根区居民",
+            "source_id": "src_rbnl_ulbdates",
             "verification_status": "needs_review"
           }
         ],
@@ -1353,33 +2045,46 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_ling",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_ling",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_434aafe5f071",
+            "source_id": "src_bnlm_ulbf_ling",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_434aafe5f071",
+            "status": "required",
+            "description": "比利时法语区大学对口学士可直入对应硕士。外国高等教育背景须经评审；如学位获认可至少 180 学分，申请时可免等值认证。经指定衔接路径可被要求补修至多 60 学分。",
+            "source_id": "src_rbnl_ulbreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_434aafe5f071",
-          "verification_status": "needs_review"
+          "source_id": "src_rbnl_ulbreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master en linguistique - ULB。比利时法语区 Master 专业目录，按所示方向核对。当前为旧学年页面，2027 年秋季招生条件与日历待更新。一般学籍条件未单独标年，各方向另核。2027/28 日期由 ULB 当季申请页直链的投递表确定；同等待遇者仅居住在欧盟时可按欧盟日期。限 MonULB 常规路径，不含独立联招或特殊项目。每学年只可申请一次，缺件将被拒。材料按 ULB 第二周期通用清单；非英、法、德、荷、西、意、葡语文件须由宣誓翻译人员翻译。"
         },
         "fees": [],
-        "source_id": "src_434aafe5f071",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_ulbf_ling",
+        "verification_status": "needs_review",
+        "material_source_id": "src_p11_p11ulb",
+        "materials": [
+          "证件照（3×4 厘米）",
+          "身份证双面或护照复印件",
+          "已获高等教育文凭及学校签章的正式成绩单",
+          "过去五年内取得的中学文凭（如适用）",
+          "过去五年未取得学位的学习及非学术活动的起止时间证明（不接受劳动合同）",
+          "在比利时法语区高校注册者须按要求提交无欠费证明",
+          "动机信、课程摘要（评审委员会要求时）",
+          "申请按欧盟同等待遇处理的非欧盟申请人须附相应资格证明"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

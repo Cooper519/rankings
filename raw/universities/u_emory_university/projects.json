@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,56 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "usmap_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e1413e70f047",
+            "round": "优先轮",
+            "applicant_group": "all",
+            "source_id": "src_usrem_demcs",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "usmap_1",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "round": "最终轮",
+            "applicant_group": "all",
+            "source_id": "src_usrem_demcs",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e1413e70f047",
+            "tests": [
+              {
+                "name": "TOEFL iBT（页面所列旧制）",
+                "min_score": "85"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "7"
+              },
+              {
+                "name": "PTE",
+                "min_score": "60"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_usrem_demcs",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e1413e70f047",
+            "source_id": "src_usrem_demcs",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +75,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "须掌握高级编程语言，具备定量和计算机科学基础；可以项目、实习或工作经历证明。特殊情况下允许入读前或首学期补课。",
+            "source_id": "src_usrem_demcs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usrem_demcs",
+          "verification_status": "needs_review",
+          "notes": "国际生 TOEFL 85 为最低、90 为建议。英语为主要语言或授课语言地区的本科或两年以上硕士学历可申请豁免。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
-        "verification_status": "needs_review"
+        "source_id": "src_usrem_demcs",
+        "verification_status": "needs_review",
+        "materials": [
+          "一页目的陈述",
+          "简历",
+          "各高等院校英文非正式成绩单",
+          "一封计算机专业方向推荐信",
+          "英语成绩（如适用）"
+        ],
+        "material_source_id": "src_usrem_demcs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +172,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://laney.catalog.emory.edu/degreeprograms/doctoral/mz/physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -172,16 +211,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "博士候选人获学位委员会赞成并提交完成表后，可在完成博士前取得阶段性 MS；中途退出者经项目批准、符合研究生院要求方可能获得终结 MS。",
+            "source_id": "src_usproof_pee7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_pee7",
+          "verification_status": "needs_review",
+          "notes": "非独立申请，不沿用博士录取要求。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
+        "source_id": "src_usproof_pee7",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +236,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://laney.catalog.emory.edu/degreeprograms/doctoral/ad/chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -235,16 +275,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "化学博士候选人可申请阶段性 MS，无额外课程或论文要求。特殊情况下中途退出博士项目者可提交论文，经申请、主导师书面支持和审批获终结 MS。",
+            "source_id": "src_usproof_pee0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_pee0",
+          "verification_status": "needs_review",
+          "notes": "非独立招生，未采用博士申请门槛及日期。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
+        "source_id": "src_usproof_pee0",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +363,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "Department of Mathematics",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://laney.catalog.emory.edu/degreeprograms/master/math",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -349,9 +390,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e1413e70f047",
+            "source_id": "src_usproof_ppee5x23",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -361,17 +402,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "适合数学本科学历者。非英语母语者需提交 TOEFL，曾在英语国家长期居住者可能获豁免，未列最低分。",
+            "source_id": "src_usproof_pee5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_ppee5x23",
+          "verification_status": "needs_review",
+          "notes": "此处为常规 MS 申请，院系写 1 月 31 日但未注明年份；不使用博士 12 月 15 日或校内 4+1 日期。申请时可自报成绩，入学前交正式成绩，GRE 专项不要求。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
-        "verification_status": "needs_review"
+        "source_id": "src_usproof_ppee5x23",
+        "verification_status": "needs_review",
+        "materials": [
+          "网申及 75 美元申请费（特定准备项目或经济困难者可申请减免）",
+          "全部高等院校成绩单扫描件（含在读院校）",
+          "目的陈述",
+          "简历",
+          "至少三封熟悉个人学业表现者的推荐信（可附第四封）"
+        ],
+        "material_source_id": "src_usproof_ppee5x23",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +499,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://laney.catalog.emory.edu/degreeprograms/doctoral/el/econonics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -487,16 +538,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "仅录入经济学博士项目后适用。进入博士候选阶段且学业良好可选阶段性硕士；特殊情形下中途退出者可按规定申请终结学位。",
+            "source_id": "src_usproof_pee2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usproof_pee2",
+          "verification_status": "needs_review",
+          "notes": "非独立 MA 入学；另设的 Econolytics MS 并非本项目。终结学位的课程与 GPA 条件不作为入学门槛。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
+        "source_id": "src_usproof_pee2",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +563,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Goizueta Business School",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://goizueta.emory.edu/full-time-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -550,17 +602,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "不限本科专业。已获美国 MBA 者一般不得入读，只有原学位的课程与实践内容不具可比性时才可能获个案例外。",
+            "source_id": "src_usroute_wl25q2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usmap_membiz",
+          "verification_status": "needs_review",
+          "notes": "仅全日制 MBA。 全日制 MBA 可用 GMAT、GRE、EA、有效 MCAT 或 LSAT。申请标化豁免须已获学士且毕业后至少两年全职职业经验。英语授课学位或近五年内至少两年以英语工作可免交英语成绩；DET 120、IELTS 7、PTE 68、TOEFL 5 均为建议值。 一、两年制全日制 MBA 均接受各本科专业；两年全职经验属建议，申请标化豁免时另有硬性要求。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
-        "verification_status": "needs_review"
+        "source_id": "src_usmap_membiz",
+        "verification_status": "needs_review",
+        "materials": [
+          "所有本科和研究生阶段成绩单",
+          "认可考试成绩或获批豁免",
+          "三道短答（每题 40 词以内）",
+          "两篇短文（每篇 300 词以内）",
+          "视频文书",
+          "两封推荐信",
+          "英语证明（如适用）"
+        ],
+        "material_source_id": "src_usev_eexi12q1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +764,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Rollins School of Public Health",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://sph.emory.edu/degrees-programs/mph",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,27 +773,37 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ev27_apply",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-08-02",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e1413e70f047",
+            "round": "SOPHAS 关闭",
+            "applicant_group": "all",
+            "source_id": "src_usev_eexi13q2",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e1413e70f047",
+            "tests": [
+              {
+                "name": "TOEFL",
+                "min_score": "4"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6"
+              }
+            ],
+            "source_id": "src_usev_eexi13q4",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_e1413e70f047",
+            "source_id": "src_usev_eexi13q2",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -739,17 +813,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "至少须具备相当于美国四年制学士的学位。",
+            "source_id": "src_usev_eexi13q2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usev_eexi13q2",
+          "verification_status": "needs_review",
+          "notes": "2027 秋季 SOPHAS 于美东时间 8 月 2 日 23:59 关闭，届时全部材料须到齐。GPA 3.0 为竞争力参考，方向另有先修课。通常不考虑 GRE；生物统计方向可随申请选交。其他资料齐全且核验后，收到两封推荐信即可送审。 国际生英语须提供两年内的官方成绩：TOEFL 新制 4、旧制 79–80 或 IELTS 6。美国永久居民、完成美国学位等可按规定豁免。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
-        "verification_status": "needs_review"
+        "source_id": "src_usev_eexi13q2",
+        "verification_status": "needs_review",
+        "materials": [
+          "SOPHAS 申请",
+          "全部院校正式成绩单（国际成绩单须按规定经 WES 认证）",
+          "至少三封推荐信",
+          "个人陈述",
+          "简历"
+        ],
+        "material_source_id": "src_usev_eexi13q2",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +847,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "Nell Hodgson Woodruff School of Nursing",
-    "official_url": "https://www.emory.edu/",
+    "official_url": "https://nursing.catalog.emory.edu/degreeprograms/postlicensure/msn",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -802,16 +886,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e1413e70f047",
+            "status": "required",
+            "description": "常规 MSN 路径须有认可大学及护理项目的护理学士或 MN 护理学位。",
+            "source_id": "src_usrem_dsib4",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e1413e70f047",
-          "verification_status": "needs_review"
+          "source_id": "src_usrem_dsib4",
+          "verification_status": "needs_review",
+          "notes": "目录另有 MN 衔接路径；此处为常规 MSN，待核 2027 秋季。"
         },
         "fees": [],
-        "source_id": "src_e1413e70f047",
+        "source_id": "src_usrem_dsib4",
         "verification_status": "needs_review"
       }
     ],

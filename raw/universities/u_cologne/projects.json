@@ -7,7 +7,7 @@
     "name": "MSc Business Administration",
     "degree": "MSc",
     "department": "Management",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://wiso.uni-koeln.de/en/studies/application/master/master-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -28,10 +28,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_ka0",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（原分制）",
+                "min_score": "72"
+              },
+              {
+                "name": "TOEFL（新分制）",
+                "min_score": "4"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -46,16 +59,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ka0",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本科须与项目学术要求相符，未毕业者申请时须完成至少 80% 学分，其余最晚 9 月 30 日修完。会计与税务、企业发展、金融、营销方向分别须满足工商管理 60、经济学 18、统计或数学 15 ECTS。供应链方向可选工商管理 30、经济学 15、统计或数学 10 ECTS，或工商管理及统计或数学各 30 ECTS。会计与税务方向无德语高中或本科学历者还须德语 C1。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ka0",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_ka0",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +84,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Management",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://wiso.uni-koeln.de/en/studies/application/master/master-economics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -91,10 +105,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_ka1",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（原分制）",
+                "min_score": "72"
+              },
+              {
+                "name": "TOEFL（新分制）",
+                "min_score": "4"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -109,16 +136,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ka1",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本科须与项目学术要求相符，未毕业者申请时须完成至少 80% 学分，其余最晚 9 月 30 日修完。经济学至少 30、统计或数学至少 15 ECTS，或数学至少 40 ECTS；仅软件应用课程不计。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ka1",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_ka1",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +161,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Management",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://wiso.uni-koeln.de/de/studium/master/master-business-administration/finance",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -154,10 +182,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_dkad",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              },
+              {
+                "name": "IELTS Academic / Online",
+                "min_score": "5.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -166,27 +207,42 @@
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_27976f660dc1",
+            "source_id": "src_27_map_dkad",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dkad",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "相关本科；申请时须已修工商管理 60 ECTS、经济学 18 ECTS、统计或数学方法 15 ECTS，纯软件操作课不计。未毕业者须已取得至少 80% 的学分，剩余课程最迟于 9 月 30 日完成。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_dkf",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Business Administration MSc，限 Finance 方向，非同名单独学位。英语 B2，托福亦接受新制 4 分，符合规定的英语授课学历等可替代考试。常规项目可选交 GMAT，常规申请期 4 月中旬至 6 月 15 日，不含双学位。2027 年秋季确切日期待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_dkf",
+        "verification_status": "needs_review",
+        "materials": [
+          "在 KLIPS 上传德语或英语原件或认证副本",
+          "毕业证书及学位证明，未毕业者须提供至少 80% 学分的官方证明",
+          "含课程学分、成绩与官方平均分的成绩单",
+          "持非德国本科学位须取得科隆大学专用 uni-assist 预审文件 VPD，建议提前至少 8 周申请",
+          "英语水平证明",
+          "专业准入课程自评表",
+          "非本校学生附模块手册或官方课程描述链接；没有德文或英文手册时附情况说明"
+        ],
+        "material_source_id": "src_27_map_dkad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_cologne_main_law",
@@ -196,7 +252,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://zib.jura.uni-koeln.de/masterstudiengaenge/llm-koeln-fuer-im-ausland-graduierte-juristen",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -217,10 +273,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_rgkolz",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -235,17 +296,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_rgkolz",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "境外法学本科 240 学分，或具备相当于德国法学首次国家考试的学位。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_rgkola",
+          "verification_status": "needs_review",
+          "notes": "面向境外法学毕业生的 LL.M.。德语可用 DSH-2 或等效证明，但不接受土耳其德国大学颁发的 DSH-2。先申请 uni-assist VPD，再向 KLIPS 2.0 申请。常规冬季截止 7 月 15 日。官网未明确 2027 年秋季的具体申请日，须复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_rgkola",
+        "verification_status": "needs_review",
+        "materials": [
+          "uni-assist：学位证书（如已取得）与成绩单的认证副本，非德英文本须附认证译文",
+          "中国、越南申请人按简章附有效 APS 证书",
+          "KLIPS：德语简历及德语动机信、VPD、语言证明；另备护照复印件",
+          "中学、大学学历和成绩证明及适用的高校入学考试证明，按要求附经认证的德语译文"
+        ],
+        "material_source_id": "src_27_map_rgkolz",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +518,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Psychology",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/studienangebot/index_ger.html?app=true&id=414",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -469,10 +539,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_evklmas",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              },
+              {
+                "name": "TestDaF（四项各）",
+                "min_score": "4"
+              },
+              {
+                "name": "telc Deutsch Hochschule",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -487,16 +570,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkr7",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "心理学理学学士或同等学历，至少 6 学期、180 LP。基础心理学至少 36 LP，统计、方法与实验共 20 LP，心理诊断 8 LP；三个应用方向各至少 6 LP，其中两个须属于规定的经典方向。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl7",
+          "verification_status": "needs_review",
+          "notes": "如首个职业资格学位并非德语授课，且高校入学资格也并非以德语取得，须按校规提交德语证明。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl7",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +658,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://philosophie.phil-fak.uni-koeln.de/en/studium/studiengaenge/ein-fach-master-of-arts",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -595,10 +679,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mkl9b",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -613,16 +702,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkl9b",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "须持哲学本科或同等学历；相关学科个案审核需至少 40 LP 哲学课程。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl9b",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl9b",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +727,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/studienangebot/index_ger.html?app=true&id=221",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -658,10 +748,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_evklmas",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              },
+              {
+                "name": "TestDaF（四项各）",
+                "min_score": "4"
+              },
+              {
+                "name": "telc Deutsch Hochschule",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -676,16 +779,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkr10",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "历史学或历史方向相关本科，德国制成绩 2.5 或更好，至少 6 学期、180 LP 或同等学历；相关课程至少 48 LP。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl10",
+          "verification_status": "needs_review",
+          "notes": "如首个职业资格学位并非德语授课，且高校入学资格也并非以德语取得，须按校规提交德语证明。冬季首学期常规申请截至 9 月 1 日，章程未限定年份。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl10",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +804,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/range_of_courses/index_eng.html?app=true&id=217",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -721,10 +825,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mkr11",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "C1"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -739,16 +848,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkr11",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "英语研究或英语语言文学学士，德国制成绩 2.5 或更好，至少 6 学期、180 LP 或同等学历；相关课程至少 40 LP。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl11",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl11",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +873,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Sociology",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://wiso.uni-koeln.de/en/studies/application/master/master-sociology-social-research",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -784,10 +894,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_ka2",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（原分制）",
+                "min_score": "72"
+              },
+              {
+                "name": "TOEFL（新分制）",
+                "min_score": "4"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "5.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -802,16 +925,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_ka2",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "本科须与项目学术要求相符，未毕业者申请时须完成至少 80% 学分，其余最晚 9 月 30 日修完。社会研究方向须有社会学或社会心理学 18 ECTS、定量方法或统计等 10 ECTS。社会与经济心理方向须有心理、社科、工商、经济或政治相关课程共 18 ECTS（其中心理至少 6），统计或定量方法等 12 ECTS。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_ka2",
+          "verification_status": "needs_review",
+          "notes": "按官网该硕士项目的现行条件录入，未注明 2027 年冬季学期，须复核。社会与经济心理方向另见 https://wiso.uni-koeln.de/en/studies/application/master/master-sociology-social-and-economic-psychology"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_ka2",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1076,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/studienangebot/index_ger.html?app=true&id=347",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -973,10 +1097,27 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mklpdf",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "93"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "IELTS 各项",
+                "min_score": "6.0"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -991,16 +1132,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mklpdf",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "化学或相关本科，德国制 2.5 或更好，至少 6 学期、180 LP 或同等学历。化学课程至少 60 LP，其中普通与无机、物理与理论、有机与生化各组至少 12 LP，另须数学、统计及物理基础共 12 LP。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl15",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl15",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1157,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Physics",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/studienangebot/index_ger.html?app=true&id=360",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1036,10 +1178,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mkl16",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1054,16 +1201,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkl16",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "物理学或同等本科。按 180 LP 学位计：理论物理至少 15 LP（含量子力学或统计物理），数学和进阶实验物理各 15 LP，实验或实践训练至少 12 LP。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl16",
+          "verification_status": "needs_review",
+          "notes": "官网要求栏与上传材料栏列出的考试分数不同，请向院系确认具体分数。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl16",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1226,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://math.uni-koeln.de/studium-lehre/studierende/studiengaenge/masterstudiengang-mathematik",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1099,10 +1247,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_evklmat",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1117,17 +1270,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkl17",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "数学本科或同等学历，德国制成绩至少为 3.0 或更好。数学至少 100 LP，数学相关辅修至少 18 LP。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl17",
+          "verification_status": "needs_review",
+          "notes": "境外本科学历申请人还须提交 uni-assist 预审证明及德语 DSH-2 或等效证明。依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_mkl17",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历",
+          "高校入学资格证明",
+          "本科毕业或同等学历证明",
+          "成绩单",
+          "境外本科学历另附 uni-assist VPD 和德语证明"
+        ],
+        "material_source_id": "src_27_map_evklmat",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1304,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Computer Science",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/studienangebot/index_ger.html?app=true&id=385",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1162,10 +1325,15 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mkr18",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1180,16 +1348,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkr18",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "计算机科学本科，至少 6 学期、180 LP 或同等学历，德国制 2.5 或更好。理论计算机至少 15 LP，数学 18 LP，编程、软件技术、信息系统合计 18 LP；另须德语 DSH-2 或同等能力。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl18",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl18",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +1436,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "Management",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://wiso.uni-koeln.de/de/studium/master/master-business-administration/accounting-and-taxation",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1288,10 +1457,35 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_dkad",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              },
+              {
+                "name": "IELTS Academic / Online",
+                "min_score": "5.5"
+              },
+              {
+                "name": "德语 CEFR",
+                "min_score": "C1"
+              },
+              {
+                "name": "德语 DSH",
+                "min_score": "2"
+              },
+              {
+                "name": "TestDaF 各项",
+                "min_score": "4"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1300,27 +1494,44 @@
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_27976f660dc1",
+            "source_id": "src_27_map_dkad",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dkad",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "相关本科；申请时须已修工商管理 60 ECTS、经济学 18 ECTS、统计或数学方法 15 ECTS，纯软件操作课不计。未毕业者须已取得至少 80% 的学分，剩余课程最迟于 9 月 30 日完成。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_dka",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Business Administration MSc，限 Accounting and Taxation 方向，非同名单独学位。无德语高校入学资格或德语本科学位者需德语 C1。英语 B2，托福亦接受新制 4 分，符合规定的英语授课学历等可替代考试。常规项目可选交 GMAT，常规申请期 4 月中旬至 6 月 15 日，不含双学位。2027 年秋季确切日期待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_dka",
+        "verification_status": "needs_review",
+        "materials": [
+          "在 KLIPS 上传德语或英语原件或认证副本",
+          "毕业证书及学位证明，未毕业者须提供至少 80% 学分的官方证明",
+          "含课程学分、成绩与官方平均分的成绩单",
+          "持非德国本科学位须取得科隆大学专用 uni-assist 预审文件 VPD，建议提前至少 8 周申请",
+          "英语水平证明",
+          "专业准入课程自评表",
+          "非本校学生附模块手册或官方课程描述链接；没有德文或英文手册时附情况说明",
+          "没有德语高校入学资格或德语本科学位者另交德语证明"
+        ],
+        "material_source_id": "src_27_map_dkad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "German",
+      "English"
+    ]
   },
   {
     "project_id": "u_cologne_main_marketing",
@@ -1330,7 +1541,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Management",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://wiso.uni-koeln.de/de/studium/master/master-business-administration/marketing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1351,10 +1562,23 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_dkad",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "72"
+              },
+              {
+                "name": "IELTS Academic / Online",
+                "min_score": "5.5"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1363,27 +1587,42 @@
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_27976f660dc1",
+            "source_id": "src_27_map_dkad",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_dkad",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "相关本科；申请时须已修工商管理 60 ECTS、经济学 18 ECTS、统计或数学方法 15 ECTS，纯软件操作课不计。未毕业者须已取得至少 80% 的学分，剩余课程最迟于 9 月 30 日完成。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_dkm",
+          "verification_status": "needs_review",
+          "notes": "正式学位为 Business Administration MSc，限 Marketing 方向，非同名单独学位。英语 B2，托福亦接受新制 4 分，符合规定的英语授课学历等可替代考试。常规项目可选交 GMAT，常规申请期 4 月中旬至 6 月 15 日，不含双学位。2027 年秋季确切日期待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
-        "verification_status": "needs_review"
+        "source_id": "src_27_map_dkm",
+        "verification_status": "needs_review",
+        "materials": [
+          "在 KLIPS 上传德语或英语原件或认证副本",
+          "毕业证书及学位证明，未毕业者须提供至少 80% 学分的官方证明",
+          "含课程学分、成绩与官方平均分的成绩单",
+          "持非德国本科学位须取得科隆大学专用 uni-assist 预审文件 VPD，建议提前至少 8 周申请",
+          "英语水平证明",
+          "专业准入课程自评表",
+          "非本校学生附模块手册或官方课程描述链接；没有德文或英文手册时附情况说明"
+        ],
+        "material_source_id": "src_27_map_dkad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "needs_review"
+    "verification_status": "needs_review",
+    "teaching_language": [
+      "English"
+    ]
   },
   {
     "project_id": "u_cologne_main_health_mgmt",
@@ -1519,7 +1758,7 @@
     "name": "MSc Geography",
     "degree": "MSc",
     "department": "Geosciences",
-    "official_url": "https://www.uni-koeln.de/en/",
+    "official_url": "https://studieninteressierte.uni-koeln.de/studienangebot/index_ger.html?app=true&id=352",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1540,10 +1779,19 @@
         ],
         "requirements": {
           "language": {
+            "source_id": "src_27_map_mkl24",
+            "verification_status": "needs_review",
             "status": "required",
-            "tests": [],
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              },
+              {
+                "name": "德语 DSH 或同等",
+                "min_score": "2"
+              }
+            ]
           },
           "gre": {
             "status": "unknown",
@@ -1558,16 +1806,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_27976f660dc1",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_mkl24",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "境外学历须经 uni-assist 预审。尚未毕业者可在修满至少 80% 学分后申请，最后一项考核须在首个硕士学期开始前完成。"
           },
-          "source_id": "src_27976f660dc1",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_mkl24",
+          "verification_status": "needs_review",
+          "notes": "依官网项目页及其现行规定，2027 年秋季适用性待复核。"
         },
         "fees": [],
-        "source_id": "src_27976f660dc1",
+        "source_id": "src_27_map_mkl24",
         "verification_status": "needs_review"
       }
     ],

@@ -70,7 +70,7 @@
     "name": "MSc Electronic Engineering",
     "degree": "MSc",
     "department": "Department of Electronics and Telecommunications",
-    "official_url": "https://www.polito.it/en/",
+    "official_url": "https://www.polito.it/en/education/master-s-degree-programmes/electronic-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +79,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d0bc8b89a029",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-18",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第一轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第二轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d0bc8b89a029",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_tu_pdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +126,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d0bc8b89a029",
+            "status": "required",
+            "description": "非意大利学历通用条件：认可的外国高校一级学位（EQF 6 或同等学历），可衔接 EQF 7。还须满足 27/28 专业表的课程及成绩条件。",
+            "source_id": "src_27_south_tu_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d0bc8b89a029",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tu_ad",
+          "verification_status": "needs_review",
+          "notes": "每学年仅可选择一轮，申请费 50 欧元，缴费后须点击 Continue 正式提交。全意语或部分意语授课另须意语 B2。按专业表核对课程大纲、作品集及 GRE 建议。 27/28 附表建议背景：工程或物理。课程大纲选交。"
         },
         "fees": [],
-        "source_id": "src_d0bc8b89a029",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tu_electronic_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "欧盟身份证或非欧盟护照",
+          "非欧盟且居住意大利者的居留许可",
+          "简历",
+          "本科学位或预计毕业证明",
+          "成绩单和评分标准",
+          "语言证明或豁免依据"
+        ],
+        "material_source_id": "src_27_south_tu_ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +161,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.polito.it/en/",
+    "official_url": "https://www.polito.it/en/education/master-s-degree-programmes/mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +170,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d0bc8b89a029",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-18",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第一轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第二轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d0bc8b89a029",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_tu_pdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +217,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d0bc8b89a029",
+            "status": "required",
+            "description": "非意大利学历通用条件：认可的外国高校一级学位（EQF 6 或同等学历），可衔接 EQF 7。还须满足 27/28 专业表的课程及成绩条件。",
+            "source_id": "src_27_south_tu_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d0bc8b89a029",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tu_ad",
+          "verification_status": "needs_review",
+          "notes": "每学年仅可选择一轮，申请费 50 欧元，缴费后须点击 Continue 正式提交。全意语或部分意语授课另须意语 B2。按专业表核对课程大纲、作品集及 GRE 建议。 27/28 附表建议背景：机械、航空、汽车、工业、管理、能源、生医或材料工程及相近领域。课程大纲必交。"
         },
         "fees": [],
-        "source_id": "src_d0bc8b89a029",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tu_mechanical_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "欧盟身份证或非欧盟护照",
+          "非欧盟且居住意大利者的居留许可",
+          "简历",
+          "本科学位或预计毕业证明",
+          "成绩单和评分标准",
+          "语言证明或豁免依据",
+          "课程大纲（按专业要求附表）"
+        ],
+        "material_source_id": "src_27_south_tu_ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +253,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Structural, Geotechnical and Building Engineering",
-    "official_url": "https://www.polito.it/en/",
+    "official_url": "https://www.polito.it/en/education/master-s-degree-programmes/civil-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +262,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d0bc8b89a029",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-18",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第一轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第二轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d0bc8b89a029",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_tu_pdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +309,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d0bc8b89a029",
+            "status": "required",
+            "description": "非意大利学历通用条件：认可的外国高校一级学位（EQF 6 或同等学历），可衔接 EQF 7。还须满足 27/28 专业表的课程及成绩条件。",
+            "source_id": "src_27_south_tu_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d0bc8b89a029",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tu_ad",
+          "verification_status": "needs_review",
+          "notes": "每学年仅可选择一轮，申请费 50 欧元，缴费后须点击 Continue 正式提交。全意语或部分意语授课另须意语 B2。按专业表核对课程大纲、作品集及 GRE 建议。 27/28 附表建议背景：土木、建筑或环境工程。课程大纲必交。"
         },
         "fees": [],
-        "source_id": "src_d0bc8b89a029",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tu_civil_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "欧盟身份证或非欧盟护照",
+          "非欧盟且居住意大利者的居留许可",
+          "简历",
+          "本科学位或预计毕业证明",
+          "成绩单和评分标准",
+          "语言证明或豁免依据",
+          "课程大纲（按专业要求附表）"
+        ],
+        "material_source_id": "src_27_south_tu_ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -256,10 +342,10 @@
     "university_id": "u_politecnico_di_torino",
     "campus_id": "main",
     "normalized_program_code": "chemical_eng",
-    "name": "MSc Chemical Engineering",
+    "name": "MSc Chemical and Sustainable Processes Engineering",
     "degree": "MSc",
     "department": "Department of Applied Science and Technology",
-    "official_url": "https://www.polito.it/en/",
+    "official_url": "https://www.polito.it/en/education/master-s-degree-programmes/chemical-and-sustainable-processes-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +354,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d0bc8b89a029",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-18",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第一轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第二轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d0bc8b89a029",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_tu_pdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +401,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d0bc8b89a029",
+            "status": "required",
+            "description": "非意大利学历通用条件：认可的外国高校一级学位（EQF 6 或同等学历），可衔接 EQF 7。还须满足 27/28 专业表的课程及成绩条件。",
+            "source_id": "src_27_south_tu_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d0bc8b89a029",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tu_ad",
+          "verification_status": "needs_review",
+          "notes": "每学年仅可选择一轮，申请费 50 欧元，缴费后须点击 Continue 正式提交。全意语或部分意语授课另须意语 B2。按专业表核对课程大纲、作品集及 GRE 建议。 27/28 附表建议背景：工程类。课程大纲选交。"
         },
         "fees": [],
-        "source_id": "src_d0bc8b89a029",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tu_chemical_and_sustainable_processes_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "欧盟身份证或非欧盟护照",
+          "非欧盟且居住意大利者的居留许可",
+          "简历",
+          "本科学位或预计毕业证明",
+          "成绩单和评分标准",
+          "语言证明或豁免依据"
+        ],
+        "material_source_id": "src_27_south_tu_ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -508,10 +622,10 @@
     "university_id": "u_politecnico_di_torino",
     "campus_id": "main",
     "normalized_program_code": "environmental_eng",
-    "name": "MSc Environmental Engineering",
+    "name": "MSc Environmental and Land Engineering",
     "degree": "MSc",
     "department": "Department of Structural, Geotechnical and Building Engineering",
-    "official_url": "https://www.polito.it/en/",
+    "official_url": "https://www.polito.it/en/education/master-s-degree-programmes/environmental-and-land-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +634,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d0bc8b89a029",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-18",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第一轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "第二轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d0bc8b89a029",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_tu_pdf",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +681,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d0bc8b89a029",
+            "status": "required",
+            "description": "非意大利学历通用条件：认可的外国高校一级学位（EQF 6 或同等学历），可衔接 EQF 7。还须满足 27/28 专业表的课程及成绩条件。",
+            "source_id": "src_27_south_tu_ad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d0bc8b89a029",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tu_ad",
+          "verification_status": "needs_review",
+          "notes": "每学年仅可选择一轮，申请费 50 欧元，缴费后须点击 Continue 正式提交。全意语或部分意语授课另须意语 B2。按专业表核对课程大纲、作品集及 GRE 建议。 27/28 附表建议背景：工程类。课程大纲选交。"
         },
         "fees": [],
-        "source_id": "src_d0bc8b89a029",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_tu_environmental_and_land_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "欧盟身份证或非欧盟护照",
+          "非欧盟且居住意大利者的居留许可",
+          "简历",
+          "本科学位或预计毕业证明",
+          "成绩单和评分标准",
+          "语言证明或豁免依据"
+        ],
+        "material_source_id": "src_27_south_tu_ad",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +905,7 @@
     "name": "MSc Nuclear Engineering",
     "degree": "MSc",
     "department": "Department of Energy, Environment and Chemical Engineering",
-    "official_url": "https://www.polito.it/en/",
+    "official_url": "https://www.polito.it/en/education/master-s-degree-programmes/energy-and-nuclear-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +914,38 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_d0bc8b89a029",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-12-18",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历，英语授课的可持续核能方向",
+            "round": "第一轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-31",
+            "applicant_group": "持非意大利学历，英语授课的可持续核能方向",
+            "round": "第二轮，意大利时间 14:00",
+            "source_id": "src_27_south_tu_ad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_d0bc8b89a029",
+            "tests": [
+              {
+                "name": "英语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_pptureq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +961,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_d0bc8b89a029",
+            "status": "required",
+            "description": "境外学历申请人须持认可的一级学位（EQF 6 或同等学历），可衔接 EQF 7。2027/28 专业附表建议具备工业工程类背景，须提交课程大纲。",
+            "source_id": "src_27_south_pptureq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_d0bc8b89a029",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_tu_ad",
+          "verification_status": "needs_review",
+          "notes": "仅限能源与核工程硕士（LM-30）的可持续核能方向 Sustainable nuclear energy，英语授课，通过主学位申请。每学年仅可选择一轮，申请费 50 欧元；缴费后须点击 Continue 提交。"
         },
         "fees": [],
-        "source_id": "src_d0bc8b89a029",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ppte",
+        "verification_status": "needs_review",
+        "materials": [
+          "欧盟身份证或非欧盟护照",
+          "非欧盟且居住意大利者的居留许可",
+          "简历",
+          "本科学位或预计毕业证明",
+          "成绩单和评分标准",
+          "语言证明或豁免依据",
+          "所修课程大纲（专业附表要求）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_tu_ad"
       }
     ],
     "status": "active",

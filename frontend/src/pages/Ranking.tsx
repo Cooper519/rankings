@@ -12,9 +12,10 @@ import {
   SlidersHorizontal,
 } from 'lucide-react'
 import { rankingEdition, useData } from '../hooks/useData'
+import { fold, matches } from '../data/search'
+import { hasRequirement } from '../components/ProgramCard'
 import type { Program, RankingSource } from '../types'
 import { RANKING_SOURCES } from '../types'
-import Reveal from '../components/Reveal'
 import LikeButton from '../components/LikeButton'
 import { useDrawer } from '../store/drawer'
 import { isLiked, useUser } from '../store/likes'
@@ -24,18 +25,6 @@ const SRC_LABEL: Record<RankingSource, string> = {
 }
 
 type CoverageFilter = 'all' | 'incomplete' | 'covered' | 'missing' | 'outside'
-
-const foldSearch = (value: string) => value
-  .normalize('NFKD')
-  .replace(/[\u0300-\u036f]/g, '')
-  .toLowerCase()
-  .replace(/[^a-z0-9]+/g, ' ')
-  .trim()
-
-function hasRequirement(program: Program): boolean {
-  const r = program.requirements
-  return Boolean(r.gpa || r.ielts || r.toefl || r.language || r.academic)
-}
 
 function programStats(programs: Program[]) {
   return {
@@ -61,14 +50,21 @@ export default function Ranking() {
   const navigate = useNavigate()
   const { open } = useDrawer()
   useUser()
-  const src = (params.get('src') as RankingSource) || 'qs'
+  const src = RANKING_SOURCES.find(key => key === params.get('src')) || 'qs'
   const setSrc = (s: RankingSource) => {
     const next = new URLSearchParams(params)
     next.set('src', s)
+    setLimit(100)
     setParams(next, { replace: true })
   }
 
-  const [q, setQ] = useState(params.get('q') || '')
+  const q = params.get('q') || ''
+  const setQ = (v: string) => {
+    const next = new URLSearchParams(params)
+    if (v) next.set('q',v)
+    else next.delete('q')
+    setParams(next,{replace:true})
+  }
   const [region, setRegion] = useState('')
   const [onlyEuro, setOnlyEuro] = useState(false)
   const [onlyPrograms, setOnlyPrograms] = useState(false)
@@ -87,36 +83,37 @@ export default function Ranking() {
     canonicalById,
     feature2CoverageByUni,
     schoolUrlByUni,
-    ready,
+    ready, schoolSearch, programSearch, dataManifest,
   } = data
   const entries = rankings[src] || []
   const europeSet = useMemo(() => new Set(europeIds), [europeIds])
 
   const subjects = useMemo(() => {
     const s = new Set<string>()
+    // 跨榜切换时保留已选学科，即使下一榜暂时没有匹配项。
+    if (subject) s.add(subject)
     entries.forEach((e) => {
-      const cid = canonicalById[e.universityId] || e.universityId
-      for (const p of programsByUni[e.universityId] || programsByUni[cid] || []) {
+      for (const p of programsByUni[e.universityId] || []) {
         if (p.subject && p.subject !== 'General') s.add(p.subject)
       }
     })
     return Array.from(s).sort()
-  }, [entries, programsByUni, canonicalById])
+  }, [entries, programsByUni, subject])
 
   const regions = useMemo(() => {
     const s = new Set<string>()
+    if (region) s.add(region)
     entries.forEach((e) => {
       const u = unis[e.universityId]
       s.add(u?.region || e.country || '-')
     })
     return Array.from(s).sort()
-  }, [entries, unis])
+  }, [entries, unis, region])
 
   const filtered = useMemo(() => {
-    const ql = foldSearch(q.trim())
+    const ql = fold(q)
     return entries.filter((e) => {
       const u = unis[e.universityId]
-      const name = u?.name?.en || e.name
       const reg = u?.region || e.country || '-'
       const canonicalId = canonicalById[e.universityId] || e.universityId
       const progs = programsByUni[e.universityId] || programsByUni[canonicalId] || []
@@ -125,20 +122,22 @@ export default function Ranking() {
       const isCovered = coverage?.coverageStatus === 'covered' && coverage.urlCount > 0
       const isMissing = coverage?.coverageStatus === 'missing'
       const isOutside = !coverage
-      if (onlyEuro && !europeSet.has(e.universityId)) return false
+      if (onlyEuro && !europeSet.has(canonicalId)) return false
       if (onlyPrograms && stats.total === 0) return false
       if (onlyRequirements && stats.requirements === 0) return false
       if (coverageFilter === 'covered' && !isCovered) return false
       if (coverageFilter === 'missing' && !isMissing) return false
       if (coverageFilter === 'outside' && !isOutside) return false
       if (coverageFilter === 'incomplete' && isCovered) return false
-      if (subject && !progs.some((p) => p.subject === subject)) return false
       if (region && reg !== region) return false
-      if (ql && !foldSearch(name).includes(ql) && !foldSearch(e.country).includes(ql)) return false
-      return true
+      // 学科、申请要求、项目关键词必须落在同一项目上，不能跨项目拼出命中。
+      const bySchool = matches(schoolSearch[canonicalId],ql)
+      if (!subject && !onlyRequirements && bySchool) return true
+      return progs.some(p => (!subject || p.subject === subject) &&
+        (!onlyRequirements || hasRequirement(p)) && (bySchool || matches(programSearch[p.id],ql)))
     })
   }, [
-    entries,
+    entries, schoolSearch, programSearch,
     unis,
     q,
     region,
@@ -157,41 +156,43 @@ export default function Ranking() {
 
   return (
     <div className="wrap" style={{ paddingTop: 'calc(var(--nav-h) + 50px)' }}>
-      <Reveal>
+      <div>
         <div className="sec-head" style={{ marginBottom: 30 }}>
           <div className="l">
-            <span className="no">02 / 排名</span>
-            <h2>硕士留学<em>信息账本</em></h2>
+            <h1>大学排名</h1>
           </div>
           <p className="note">
-            {SRC_LABEL[src]} {rankingEdition(src, entries)} · {ready ? filtered.length : '-'} 所 · 点击任一行展开五榜汇总、硕士项目、申请材料和语言要求。
+            {SRC_LABEL[src]} {rankingEdition(src, entries)} · {ready ? filtered.length : '-'} 所 · 学科按官方分类或项目名称归类。
           </p>
         </div>
-      </Reveal>
+      </div>
 
-      <Reveal delay={0.04}>
+      {dataManifest.rankingRefresh?.sources[src]?.fallback && <p role="status" className="notice">本次未能刷新 {SRC_LABEL[src]}，当前显示上次有效快照。</p>}
+      <div>
         <div className="tabs">
           {RANKING_SOURCES.map((s) => (
             <button
               key={s}
               className={`tab${s === src ? ' active' : ''}`}
+              aria-pressed={s === src}
+              aria-label={SRC_LABEL[s]+' '+rankingEdition(s, rankings[s])}
               data-cursor
               onClick={() => setSrc(s)}
             >
-              {SRC_LABEL[s]}
+              {s === 'csrankings' ? <>CS<span className="cs-long"> Rankings</span></> : SRC_LABEL[s]}
               <span className="yr">{rankingEdition(s, rankings[s])}</span>
             </button>
           ))}
         </div>
-      </Reveal>
+      </div>
 
-      <Reveal delay={0.08}>
-        <div className="toolbar">
+      <div>
+        <div className="toolbar rank-tools">
           <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
             <Search size={14} style={{ position: 'absolute', left: 12, color: 'var(--ink-4)', pointerEvents: 'none' }} />
             <input
               className="field"
-              placeholder="搜索院校 / 国家"
+              placeholder="院校、国家或专业" aria-label="搜索榜单"
               value={q}
               onChange={(e) => setQ(e.target.value)}
               style={{ paddingLeft: 34, minWidth: 220 }}
@@ -199,14 +200,14 @@ export default function Ranking() {
           </div>
           <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
             <SlidersHorizontal size={13} style={{ position: 'absolute', left: 12, color: 'var(--ink-4)', pointerEvents: 'none' }} />
-            <select className="field" value={region} onChange={(e) => setRegion(e.target.value)} style={{ paddingLeft: 34, paddingRight: 30 }}>
+            <select className="field" aria-label="地区" value={region} onChange={(e) => setRegion(e.target.value)} style={{ paddingLeft: 34, paddingRight: 30 }}>
               <option value="">全部地区</option>
               {regions.map((r) => <option key={r} value={r}>{r}</option>)}
             </select>
           </div>
           <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
             <GraduationCap size={13} style={{ position: 'absolute', left: 12, color: 'var(--ink-4)', pointerEvents: 'none' }} />
-            <select className="field" value={subject} onChange={(e) => setSubject(e.target.value)} style={{ paddingLeft: 34, paddingRight: 30 }}>
+            <select className="field" aria-label="学科" value={subject} onChange={(e) => setSubject(e.target.value)} style={{ paddingLeft: 34, paddingRight: 30 }}>
               <option value="">全部学科</option>
               {subjects.map((sb) => <option key={sb} value={sb}>{sb}</option>)}
             </select>
@@ -227,20 +228,21 @@ export default function Ranking() {
               <option value="outside">当前范围外</option>
             </select>
           </div>
-          <button className={`mbtn${onlyEuro ? ' solid' : ''}`} data-cursor style={{ padding: '9px 16px', fontSize: 12 }} onClick={() => setOnlyEuro((v) => !v)}>
+          <button aria-pressed={onlyEuro} className={`mbtn${onlyEuro ? ' solid' : ''}`} onClick={() => setOnlyEuro((v) => !v)}>
             <Heart size={13} fill={onlyEuro ? 'currentColor' : 'none'} /> 欧洲目标
           </button>
-          <button className={`mbtn${onlyPrograms ? ' solid' : ''}`} data-cursor style={{ padding: '9px 16px', fontSize: 12 }} onClick={() => setOnlyPrograms((v) => !v)}>
+          <button aria-pressed={onlyPrograms} className={`mbtn${onlyPrograms ? ' solid' : ''}`} onClick={() => setOnlyPrograms((v) => !v)}>
             <GraduationCap size={13} /> 有项目
           </button>
-          <button className={`mbtn${onlyRequirements ? ' solid' : ''}`} data-cursor style={{ padding: '9px 16px', fontSize: 12 }} onClick={() => setOnlyRequirements((v) => !v)}>
+          <button aria-pressed={onlyRequirements} className={`mbtn${onlyRequirements ? ' solid' : ''}`} onClick={() => setOnlyRequirements((v) => !v)}>
             <FileCheck2 size={13} /> 有要求
           </button>
           <div className="spacer" />
           <span className="meta-line">{ready ? filtered.length : '-'} 所 · 显示 {visible.length}</span>
         </div>
-      </Reveal>
+      </div>
 
+      {ready && !filtered.length && <p className="notice">暂无匹配院校，请更改榜单或筛选条件。</p>}
       {!ready ? (
         <p className="empty">加载中...</p>
       ) : (
@@ -258,7 +260,7 @@ export default function Ranking() {
             </tr>
           </thead>
           <tbody>
-            {visible.map((e, i) => {
+            {visible.map((e) => {
               const u = unis[e.universityId]
               const name = u?.name?.en || e.name
               const entry = index.byId[e.universityId]
@@ -272,12 +274,12 @@ export default function Ranking() {
               const schoolUrl = schoolUrlByUni[e.universityId] || schoolUrlByUni[canonicalId]
               const secondaryUrl = schoolUrl?.url !== officialUrl ? schoolUrl?.url : undefined
               return (
-                <Reveal as="tr" key={e.universityId + e.rank} delay={(i % 20) * 0.018} y={16}
+                <tr key={e.universityId}
                   className={`uni-row${liked ? ' liked' : ''}`}
-                  onClick={() => open(e.universityId)}>
+                  onClick={() => open(canonicalId)}>
                   <td className="rank-no num">{e.rank}</td>
                   <td className="uni-cell">
-                    <div className="uni-name">{name}</div>
+                    <button className="uni-name" onClick={event => {event.stopPropagation(); open(canonicalId)}}>{name}</button>
                     <div className="uni-sub"><span className="flag">{e.country}</span></div>
                   </td>
                   <td><span className="flag">{u?.region || e.country || '-'}</span></td>
@@ -341,7 +343,7 @@ export default function Ranking() {
                   <td className="c" onClick={(ev) => ev.stopPropagation()}>
                     <LikeButton universityId={e.universityId} size={28} />
                   </td>
-                </Reveal>
+                </tr>
               )
             })}
           </tbody>

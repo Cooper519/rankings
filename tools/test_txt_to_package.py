@@ -68,6 +68,13 @@ def parse_txt_from_text(text: str):
 
 
 class TxtToPackageTests(unittest.TestCase):
+    def test_exclusive_deadline(self) -> None:
+        sample = SAMPLE.replace("date = 2026-12-15", "date = 2026-12-15\nbefore_date = true")
+        data = build_package(parse_txt_from_text(sample), "before.txt")
+        self.assertTrue(data["projects"][0]["admission_cycles"][0]["timelines"][0]["before_date"])
+        with self.assertRaises(PackageError):
+            build_package(parse_txt_from_text(sample.replace("before_date = true", "before_date = 1")), "bad.txt")
+
     def test_build_and_write_package(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -150,6 +157,29 @@ reviewed_at = 2026-08-19T12:00:00Z
         bad = SAMPLE.replace("date = 2026-12-15", "date = 2026-13-45")
         with self.assertRaises(PackageError):
             build_package(parse_txt_from_text(bad), "bad.txt")
+
+    def test_materials_and_manual_status(self) -> None:
+        sample = SAMPLE.replace("official_url =", "verification_status = verified\nofficial_url =")
+        sample = sample.replace("status = current", """status = current
+verification_status = verified
+materials = CV; 推荐信
+material_source_id = src_001
+material_verification_status = verified""")
+        project = build_package(parse_txt_from_text(sample), "input.txt")["projects"][0]
+        cycle = project["admission_cycles"][0]
+        self.assertEqual(project["verification_status"], "verified")
+        self.assertEqual(cycle["verification_status"], "verified")
+        self.assertEqual(cycle["materials"], ["CV", "推荐信"])
+        self.assertEqual(cycle["material_source_id"], "src_001")
+        for invalid in (
+            sample.replace("material_source_id = src_001", ""),
+            sample.replace("material_source_id = src_001", "material_source_id = no_such_source"),
+            sample.replace("verification_status = verified", "verification_status = yes", 1),
+            sample.replace("entry_term = fall", "entry_term = spring"),
+            sample.replace("date_type = exact", "date_type = exact\ndate_end = 2027-01-01"),
+        ):
+            with self.assertRaises(PackageError):
+                build_package(parse_txt_from_text(invalid), "invalid.txt")
 
 
 if __name__ == "__main__":

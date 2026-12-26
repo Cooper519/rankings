@@ -7,7 +7,7 @@
     "name": "Graduate Program in Computer Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisansustu-programlari/457",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -46,13 +46,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "非计算机工程学士如本科学位属于相关领域也可申请，需另补本科必修课程。",
+            "source_id": "src_gap27_bo11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_bo11",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -70,7 +71,7 @@
     "name": "Graduate Program in Electrical-Electronics Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://ee.bogazici.edu.tr/en/pages/graduate-admissions/1304",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -109,13 +110,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "硕士申请人须在入学前完成本科，GPA 至少 2.50/4.00 或等值，另有考试条件。",
+            "source_id": "src_gap27_w26_1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w26_1",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -133,7 +135,7 @@
     "name": "Graduate Program in Industrial Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://ie.bogazici.edu.tr/en/pages/graduate-admissions/8993",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -172,13 +174,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "工业工程硕士最低 GPA 2.50/4.00，GRE 数量部分至少 165 或 ALES 数量部分至少 85，另须证明英语能力。",
+            "source_id": "src_gap27_w0_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w0_2",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -196,7 +199,7 @@
     "name": "Graduate Program in Physics",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/593",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -206,20 +209,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +248,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。非物理本科或先修课不足者须补修一年，预备课程 GPA 至少 2.5 方可继续，可通过豁免考试免修。",
+            "source_id": "src_27_south_bgphys",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_bo593",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -259,7 +286,7 @@
     "name": "Masters Program in Computational Science and Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://cse.bogazici.edu.tr/en/pages/admission/11993",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -298,13 +325,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "GPA 至少 2.25/4，依据面试选拔，面试前应联系相关领域教师。",
+            "source_id": "src_gap27_w37_1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w37_1",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -322,7 +350,7 @@
     "name": "Graduate Program in Civil Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://ce.bogazici.edu.tr/en/pages/admission/864",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -361,13 +389,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "土木工程硕士录取综合评估 ALES（或等效 GRE）、GPA 与口试或面试。",
+            "source_id": "src_gap27_w36_3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w36_3",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -385,7 +414,7 @@
     "name": "Graduate Program in Chemical Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/582",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -395,26 +424,36 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "optional",
+            "min_score": "国际生数量 160 或 165（依本科 GPA 分档，可替代 ALES）",
+            "source_id": "src_27_south_bgche",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -424,17 +463,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。国际申请人：本科 GPA ≥2.50/4 时，ALES 数量至少 80 或 GRE 数量至少 160；GPA 2.25–2.49 时分别为 85 或 165。入围后面试。",
+            "source_id": "src_27_south_bgche",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_bo582",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -448,7 +501,7 @@
     "name": "Graduate Program in Chemistry",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/583",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -458,20 +511,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +550,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。",
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_bo583",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -511,7 +588,7 @@
     "name": "Graduate Program in Mathematics",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/590",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -521,26 +598,36 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "optional",
+            "min_score": "数量 153（可替代 ALES）",
+            "source_id": "src_27_south_bgmath",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -550,17 +637,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。本科 GPA 至少 2.50/4，ALES 数量至少 70 或 GRE 数量至少 153。硕士入学笔试分三部分。",
+            "source_id": "src_27_south_bgmath",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_bo590",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -574,7 +675,7 @@
     "name": "Graduate Program in Mechanical Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://me.bogazici.edu.tr/en/pages/graduate-applications/2641",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,13 +714,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "最低本科 GPA 2.50/4.00；ALES 数量 ≥75、旧 GRE 数量 ≥710 或新 GRE 数量 ≥155，并满足英语要求。",
+            "source_id": "src_gap27_w0_3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w0_3",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -637,7 +739,7 @@
     "name": "Graduate Program in Molecular Biology and Genetics",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/592",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -647,20 +749,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +788,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。院系遴选包括专业入学考试及教师面试。",
+            "source_id": "src_27_south_bgmbg",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_bo592",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -700,7 +826,7 @@
     "name": "Masters Program in Systems and Control Engineering",
     "degree": "MSc",
     "department": "Institute of Science",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://sco.bogazici.edu.tr/en/pages/admission/5363",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -739,13 +865,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "本科 GPA 至少 2.50/4.00 或等值，须参加入学笔试；国际路径用 GRE。",
+            "source_id": "src_gap27_w0_6",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w0_6",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -763,7 +890,7 @@
     "name": "Graduate Programs in Biomedical Engineering",
     "degree": "MSc",
     "department": "Institute of Biomedical Engineering",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/573",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -773,20 +900,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +939,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。",
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bc254",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -826,7 +977,7 @@
     "name": "Graduate Programs in Environmental Sciences",
     "degree": "MSc",
     "department": "Institute of Environmental Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/574",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -836,20 +987,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1026,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。",
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bc255",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -889,7 +1064,7 @@
     "name": "Graduate Programs in Environmental Technology",
     "degree": "MSc",
     "department": "Institute of Environmental Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisans-programlari/574",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -899,20 +1074,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,17 +1113,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。",
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bc255",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -952,7 +1151,7 @@
     "name": "Graduate Programs in Economics",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://econ.bogazici.edu.tr/en/pages/ma/11690",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -991,13 +1190,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "经济学 MA 要求本科 GPA 至少 2.5/4 或 75/100；ALES 等权成绩门槛为 80，替代考试见系里要求。",
+            "source_id": "src_gap27_w40_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w40_0",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1015,7 +1215,7 @@
     "name": "Graduate Programs in Business Administration",
     "degree": "MBA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisansustu-programlari/489",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1054,13 +1254,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "管理学硕士方向面向管理学学士，非管理学本科也可申请，需经过预备阶段。",
+            "source_id": "src_gap27_bo25",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_bo25",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1078,7 +1279,7 @@
     "name": "Graduate Programs in Psychology",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/graduate-programs-in-psychology/702",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1088,20 +1289,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1328,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。仅秋季入学。跨专业申请资格每年按方向公告确认；非心理学本科生获录取后须先通过一年心理学预备课程。",
+            "source_id": "src_27_south_bgpsy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bo8",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -1141,7 +1366,7 @@
     "name": "Graduate Programs in Political Science and International Relations",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://pols.bogazici.edu.tr/en/pages/admission/3078",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1180,13 +1405,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "硕士申请本科平均成绩至少 2.75/4.00 或 70.83/100，需三封学术推荐信；按身份适用 ALES 或 GRE。",
+            "source_id": "src_gap27_w0_5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w0_5",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1204,7 +1430,7 @@
     "name": "Graduate Programs in English Literature",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisansustu-programlari/476",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1243,13 +1469,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "英语文学硕士须参加笔试与口试，以证明学科基础。",
+            "source_id": "src_gap27_bo21",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_bo21",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1267,7 +1494,7 @@
     "name": "Graduate Programs in Linguistics",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/graduate-programs-in-linguistics/697",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1277,20 +1504,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1306,17 +1543,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "认可院校本科毕业，面向对普通及理论语言学感兴趣的申请者。",
+            "source_id": "src_map27_bo5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_bo5",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 现行要求，须复核 2027 秋适用性。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bo5",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -1330,7 +1581,7 @@
     "name": "Graduate Programs in Philosophy",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/lisansustu-programlari/486",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1369,13 +1620,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "通常要求哲学学士；其他背景者也可申请，被录取后需补修哲学本科课程。",
+            "source_id": "src_gap27_bo23",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_bo23",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1393,7 +1645,7 @@
     "name": "Graduate Programs in History",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/graduate-programs-in-history/694",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1403,20 +1655,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,17 +1694,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。",
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bo4",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -1456,7 +1732,7 @@
     "name": "Masters Program in Sociology",
     "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://sociology.bogazici.edu.tr/en/pages/application/12805",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1478,8 +1754,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（写作 ≥6.5）"
+              }
+            ],
+            "source_id": "src_gap27_w40_1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,13 +1776,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "本科 GPA 至少 3.00/4.00，ALES 至少 70，亦可用相应 GRE 或 GMAT；外系申请人需两封推荐信。",
+            "source_id": "src_gap27_w40_1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w40_1",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1517,9 +1799,9 @@
     "campus_id": "main",
     "normalized_program_code": "cognitive_sci",
     "name": "Masters Program in Cognitive Science",
-    "degree": "MSc",
+    "degree": "MA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/graduate-program-in-cognitive-science/688",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1529,26 +1811,36 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "optional",
+            "min_score": "数量 155（可替代 ALES）",
+            "source_id": "src_27_south_bgcog",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1558,17 +1850,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。论文型 MA 兼收各专业。本科 GPA 至少 2.50/4，ALES 综合至少 75 或 GRE 数量至少 155。所有申请人参加筛选考试，另有面试。两封推荐信至少一封须评价学术能力，接受英语或土耳其语。",
+            "source_id": "src_27_south_bgcog",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bc279",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",
@@ -1582,7 +1888,7 @@
     "name": "Graduate Programs in Data Science and Artificial Intelligence",
     "degree": "MSc",
     "department": "Institute of Data Science and AI",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://dsai.bogazici.edu.tr/en/pages/graduate-programs/9386",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1592,21 +1898,22 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
-            "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estbogdept",
+            "verification_status": "needs_review",
+            "status": "unknown",
+            "tests": []
           },
           "gre": {
             "status": "unknown",
@@ -1621,16 +1928,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "source_id": "src_27_map_estbogdept",
+            "verification_status": "needs_review",
+            "status": "required",
+            "description": "开始学习前须具备入门编程、概率、统计与数学基础。接受工程、法学、医学、生命科学及社会科学等背景，基础不足者可另修一年预备课程。"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_map_estbogdept",
+          "verification_status": "needs_review",
+          "notes": "数据科学与人工智能研究所两年制理学硕士，第二年完成研究论文。院系的暂停招生通知仅针对 2026/27 学年春季，2027 秋季是否招生及项目专属安排尚待确认。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
+        "source_id": "src_27_map_estbogdept",
         "verification_status": "needs_review"
       }
     ],
@@ -1645,7 +1953,7 @@
     "name": "Executive MBA",
     "degree": "MBA",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/executive-mba-program/711",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1655,13 +1963,14 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
@@ -1684,16 +1993,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "不接受应届生，只计算毕业后职业经历，偏好 5 年工作经验，未满 5 年仍可申请。境外四年制院校须获土耳其高教委员会等效认可。",
+            "source_id": "src_map27_re_bogexe0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bogexe0",
+          "verification_status": "needs_review",
+          "notes": "不要求 ALES 或 GMAT。须符合英语要求，接受 BUEPT、TOEFL、IELTS，后两者有效期 24 个月。可有条件申请，注册期结束前补交合格成绩；豁免条件与当届政策见 FAQ。 校级统一截止，仅适用于当届开放且按校历受理的项目；EMBA 问答称仅 6 月前三周受理，学校截止早于该时段末，请向项目确认 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
+        "source_id": "src_map27_bc303",
         "verification_status": "needs_review"
       }
     ],
@@ -1708,7 +2018,7 @@
     "name": "Masters Program in Financial Engineering",
     "degree": "MSc",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/graduate-program-in-financial-engineering/723",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1748,12 +2058,13 @@
           },
           "academic": {
             "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "description": "金融工程专业建议具备工作经验，但并非硬性要求。",
+            "source_id": "src_gap27_bc314",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_bc314",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1771,7 +2082,7 @@
     "name": "Masters Program in Software Engineering",
     "degree": "MSc",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://swe.bogazici.edu.tr/en/pages/non-thesis-program-application-requirements/13803",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1810,13 +2121,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "非论文制：GPA 至少 2.00/4.00，无需 ALES、GRE 或 GMAT。",
+            "source_id": "src_gap27_w0_0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w0_0",
+          "verification_status": "needs_review",
+          "notes": "现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_fdbc2247f17d",
@@ -1834,7 +2146,7 @@
     "name": "Masters Program in Mechatronics Engineering",
     "degree": "MSc",
     "department": "Institute of Social Sciences",
-    "official_url": "https://bogazici.edu.tr/en",
+    "official_url": "https://bogazici.edu.tr/en/pages/graduate-program-in-mechatronics-engineering/726",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1844,20 +2156,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-06-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_fdbc2247f17d",
-            "verification_status": "needs_review"
+            "applicant_group": "2027 秋校历 I、II 类研究生申请人",
+            "round": "校级截止，项目开放及例外另核",
+            "source_id": "src_27_south_bgcalpdf",
+            "verification_status": "needs_review",
+            "timeline_id": "bogazici_fall_2027"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_fdbc2247f17d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.5 或通过校方 TWE）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "自 2026-06-12 起总分及各项 ≥4.5；仅写作不足可用 TWE 补足"
+              }
+            ],
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1873,17 +2195,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_fdbc2247f17d",
+            "status": "required",
+            "description": "已取得或具备取得本科学位的资格。",
+            "source_id": "src_map27_re_bog0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_fdbc2247f17d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_bog0",
+          "verification_status": "needs_review",
+          "notes": "官网同时列出多种学位，须按硕士对应方向核对。 校级硕士通则，须复核 2027 秋各系要求。英语可用 BUEPT、CAE（至少 C）等或按条件豁免；雅思和托福有效期两年，不接受 IELTS Online 或 TOEFL Home Edition。通常须交 ALES，部分非论文制豁免；GRE 或 GMAT 可替代，部分方向要求额外提交。英语预备班名额另有规定。 2027 秋校历规定 I、II 类研究生申请均于 6 月 10 日截止；各系是否招生、特殊途径与当届门槛另核。"
         },
         "fees": [],
-        "source_id": "src_fdbc2247f17d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_bc317",
+        "verification_status": "needs_review",
+        "materials": [
+          "毕业证与毕业证明，或符合毕业资格的证明（按学籍适用）",
+          "正式成绩单",
+          "至少两封推荐信",
+          "英文目的陈述（预备班可用土耳其语）",
+          "英语能力证明（符合条件可豁免）",
+          "研究生入学考试成绩（按项目）",
+          "简历及研究计划（部分项目）",
+          "纪律记录（土耳其高校毕业生，按校规豁免）",
+          "境外学历认可证明（按国籍与学历所在地）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_re_bog0"
       }
     ],
     "status": "active",

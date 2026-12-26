@@ -7,7 +7,7 @@
     "name": "Executive MBA",
     "degree": "MBA",
     "department": "College of Business and Law",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/executive-master-of-business-administration-mc162",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,8 +29,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc2_rmit_executive_master_of_business_administration_mc162",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +51,37 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
+            "status": "required",
+            "description": "不限专业本科或以上且 GPA 2.0/4，或本科或以上且 GMAT 至少 600，亦可凭本校对应研究生证书申请。另需至少五年全职等量工作经历，含管理、高级专业领导或创办企业经历。",
+            "source_id": "src_27_oc2_rmit_executive_master_of_business_administration_mc162",
             "verification_status": "needs_review"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_rmit_executive_master_of_business_administration_mc162",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 雅思学术类：各项至少 6.0。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "55680",
+            "condition": "2027 年国际生年度预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc2_rmit_executive_master_of_business_administration_mc162",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc2_rmit_executive_master_of_business_administration_mc162",
+        "verification_status": "needs_review",
+        "materials": [
+          "简历，说明管理职责",
+          "个人陈述，最多 500 词",
+          "两封推荐意见，来自上级或同行"
+        ],
+        "material_source_id": "src_27_oc2_rmit_executive_master_of_business_administration_mc162",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +95,7 @@
     "name": "Master of Cyber Security",
     "degree": "MCybSec",
     "department": "College of Science, Engineering and Health",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-cyber-security-mc159",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +117,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_rmit_cyber_security",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +139,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：不限专业本科，GPA 至少 2/4；至少 5 年指定相关工作经验者也可考虑。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_rmit_cyber_security"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_rmit_cyber_security",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "47040",
+            "condition": "2027 年国际生年度预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_cyber_security",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_rmit_cyber_security",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：成绩单及毕业证书",
+          "英语能力证明"
+        ],
+        "material_source_id": "src_27_oc_rmit_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +182,7 @@
     "name": "Master of Computer Science",
     "degree": "MCompSc",
     "department": "College of Science, Engineering and Health",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/masters-by-research/master-of-science-computer-science-mr221",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +204,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (Australia)",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_oc6_rm_mr221",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +230,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
+            "status": "required",
+            "description": "研究型路径：通常须完成至少四年的相关荣誉本科，研究部分占至少四分之一全日制学年，末年平均成绩至少 Credit（60%）；也可凭校方认可的资历或经历申请。",
+            "source_id": "src_27_oc6_rm_mr221",
             "verification_status": "needs_review"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc6_rm_mr221",
+          "verification_status": "needs_review",
+          "notes": "仅研究型 MR221，校方学位名 Master of Science (Computer Science)。不接受居家或在线考试。托福阅读 13、听力 12、口语 18、写作 21。2027 适用性另核。 雅思学术类：各项至少 6.0。"
         },
         "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc6_rm_mr221",
+        "verification_status": "needs_review",
+        "materials": [
+          "2 至 5 页研究计划",
+          "事先与拟任导师沟通并提交导师姓名"
+        ],
+        "material_source_id": "src_27_oc6_rm_mr221",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +261,7 @@
     "name": "Master of Data Science",
     "degree": "MDatSc",
     "department": "College of Science, Engineering and Health",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-mc267",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,8 +283,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_rmit_data_science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +305,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：计算机科学、数据科学、人工智能、软件工程、信息技术或统计学本科，GPA 至少 2/4。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_rmit_data_science"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_rmit_data_science",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "47040",
+            "condition": "2027 年国际生年度预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_data_science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_rmit_data_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：成绩单及毕业证书",
+          "英语能力证明"
+        ],
+        "material_source_id": "src_27_oc_rmit_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +348,7 @@
     "name": "Master of Artificial Intelligence",
     "degree": "MAI",
     "department": "College of Science, Engineering and Health",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-artificial-intelligence-mc271",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +370,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_rmit_ai",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +392,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：计算机科学、数据科学、人工智能、软件工程、信息技术或统计学本科，GPA 至少 2/4。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_rmit_ai"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_rmit_ai",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "47040",
+            "condition": "2027 年国际生年度预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_ai",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_rmit_ai",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：成绩单及毕业证书",
+          "英语能力证明"
+        ],
+        "material_source_id": "src_27_oc_rmit_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +435,7 @@
     "name": "Master of Engineering",
     "degree": "MEng",
     "department": "College of Science, Engineering and Health",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/masters-by-research/master-of-engineering-civil-engineering-mr218",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +457,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (Australia)",
+                "min_score": "79"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "58"
+              },
+              {
+                "name": "Cambridge English Advanced",
+                "min_score": "176"
+              }
+            ],
+            "source_id": "src_27_oc7_uni_079820m",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +491,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
+            "status": "required",
+            "description": "常规路径：至少四年全日制相关荣誉本科，论文、其他研究项目或研究方法课程至少占四分之一全日制学年，最后一年平均成绩达到 Credit（60%）。也可凭获认可的学术资历或研究经历证明研究潜力。",
+            "source_id": "src_27_oc7_uni_079820m",
             "verification_status": "needs_review"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc7_uni_079820m",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 RMIT 墨尔本市中心校区 MR218（土木工程研究型方向）。校方标注连续入学，奖学金另设截止；须核实 2027 具体接收情况。不接受居家或线上英语测试。托福阅读 13、听力 12、口语 18、写作 21；PTE 单项 50，剑桥英语单项 169。 雅思学术类：各项至少 6.0。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international_year",
+            "amount": "44160",
+            "condition": "2027 年国际生全日制首年预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc7_uni_079820m",
+            "verification_status": "needs_review"
+          },
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international_program",
+            "amount": "90240",
+            "condition": "2027 年国际生全程预估学费。",
+            "period": "program",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc7_uni_079820m",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc7_uni_079820m",
+        "verification_status": "needs_review",
+        "materials": [
+          "2 至 5 页研究计划，说明研究问题、意义、方法与资源需求",
+          "申请前与拟任主副导师或联合主导师讨论研究课题，提交相关导师姓名"
+        ],
+        "material_source_id": "src_27_oc7_uni_079820m",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +545,7 @@
     "name": "Master of Architecture",
     "degree": "MArch",
     "department": "College of Design and Social Context",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-architecture-mc163",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,8 +567,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_rmit_architecture",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +589,35 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：建筑学本科；按成绩与选拔作业竞争录取，入围者可能须演示作品集。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_rmit_architecture"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_rmit_architecture",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "54720",
+            "condition": "2027 年国际生年度预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_architecture",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_rmit_architecture",
+        "verification_status": "needs_review",
+        "materials": [
+          "选拔作业（随申请提交）"
+        ],
+        "material_source_id": "src_27_oc_rmit_architecture",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +631,7 @@
     "name": "Master of Design",
     "degree": "MDes",
     "department": "College of Design and Social Context",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/masters-by-research/master-of-design-mr235",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +653,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (Australia)",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_oc5_rmit_design",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +679,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
+            "status": "required",
+            "description": "研究型设计硕士：常规路径为相关领域至少四年全日制荣誉学位，研究部分占至少四分之一全日制学年，最后一年平均成绩不低于 Credit（60%）。也可凭学校认可的同等资历或经历申请。",
+            "source_id": "src_27_oc5_rmit_design",
             "verification_status": "needs_review"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc5_rmit_design",
+          "verification_status": "needs_review",
+          "notes": "MR235 研究型 Master of Design。现行入学条件须复核 2027 年适用性；雅思单项不低于 6，托福阅读 13、听力 12、口语 18、写作 21。奖学金截止另查。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "fee_27_international_year",
+            "type": "tuition",
+            "amount": "46080",
+            "condition": "2027 年国际生墨尔本校区年度学费。",
+            "period": "year",
+            "applicant_group": "international",
+            "currency": "AUD",
+            "source_id": "src_27_oc5_rmit_design",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "fee_27_international_program",
+            "type": "tuition",
+            "amount": "94080",
+            "condition": "2027 年国际生墨尔本校区入学全程估算学费。",
+            "period": "program",
+            "applicant_group": "international",
+            "currency": "AUD",
+            "source_id": "src_27_oc5_rmit_design",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc5_rmit_design",
+        "verification_status": "needs_review",
+        "materials": [
+          "2 至 5 页研究计划，按学校要求列明研究问题、贡献、方法及资源需求",
+          "拟申请学院中已沟通研究课题的导师姓名；申请前须先与主、副导师或联合主导师讨论"
+        ],
+        "material_source_id": "src_27_oc5_rmit_design",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +733,7 @@
     "name": "Master of Business",
     "degree": "MBus",
     "department": "College of Business and Law",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/masters-by-research/master-of-business-business--law-mr205",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +755,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (Australia)",
+                "min_score": "79"
+              },
+              {
+                "name": "PTE Academic",
+                "min_score": "58"
+              },
+              {
+                "name": "Cambridge English Advanced",
+                "min_score": "176"
+              }
+            ],
+            "source_id": "src_27_oc7_uni_079686a",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +789,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
+            "status": "required",
+            "description": "常规路径：至少四年全日制相关荣誉本科，论文、其他研究项目或研究方法课程至少占四分之一全日制学年，最后一年平均成绩达到 Credit（60%）。也可凭获认可的学术资历或研究经历证明研究潜力。",
+            "source_id": "src_27_oc7_uni_079686a",
             "verification_status": "needs_review"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc7_uni_079686a",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 RMIT 墨尔本市中心校区 MR205（商学与法律研究型方向）。校方标注连续入学，奖学金另设截止；须核实 2027 具体接收情况。不接受居家或线上英语测试。托福阅读 13、听力 12、口语 18、写作 21；PTE 单项 50，剑桥英语单项 169。 雅思学术类：各项至少 6.0。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international_year",
+            "amount": "40320",
+            "condition": "2027 年国际生全日制首年预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc7_uni_079686a",
+            "verification_status": "needs_review"
+          },
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international_program",
+            "amount": "82560",
+            "condition": "2027 年国际生全程预估学费。",
+            "period": "program",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc7_uni_079686a",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc7_uni_079686a",
+        "verification_status": "needs_review",
+        "materials": [
+          "2 至 5 页研究计划，说明研究问题、意义、方法与资源需求",
+          "申请前与拟任主副导师或联合主导师讨论研究课题，提交相关导师姓名"
+        ],
+        "material_source_id": "src_27_oc7_uni_079686a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +843,7 @@
     "name": "Master of Finance",
     "degree": "MFin",
     "department": "College of Business and Law",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-finance-mc201",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +865,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_rmit_finance",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +887,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
+            "status": "required",
+            "description": "国际申请：两年制接受认可的任意专业本科及以上学历；1.5 年制另有学分减免条件。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_rmit_finance"
+          },
+          "source_id": "src_27_oc_rmit_finance",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
+        },
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "103680",
+            "condition": "仅限 2027 年入读两年制 MC201P15 国际生全程预估；其他方案适用不同费率。",
+            "period": "program",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_finance",
             "verification_status": "needs_review"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
-        },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international_shorter",
+            "amount": "77280",
+            "condition": "仅限 2027 年入读 MC201EXE15 方案的国际生全程预估，须满足该方案入学要求。",
+            "period": "program",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_finance",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_rmit_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：成绩单及毕业证书",
+          "英语能力证明"
+        ],
+        "material_source_id": "src_27_oc_rmit_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +941,7 @@
     "name": "Master of Analytics",
     "degree": "MAn",
     "department": "College of Business and Law",
-    "official_url": "https://www.rmit.edu.au/",
+    "official_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-analytics-mc242",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +963,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_bfcc38710ba0",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_rmit_analytics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +985,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_bfcc38710ba0",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：不限专业本科；具备至少 10 年指定相关工作经历者也可考虑。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_rmit_analytics"
           },
-          "source_id": "src_bfcc38710ba0",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_rmit_analytics",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_bfcc38710ba0",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "47040",
+            "condition": "2027 年国际生年度预估学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_rmit_analytics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_rmit_analytics",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：成绩单及毕业证书",
+          "英语能力证明"
+        ],
+        "material_source_id": "src_27_oc_rmit_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

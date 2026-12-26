@@ -70,7 +70,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Faculty of Engineering and Architecture",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/fas/cs/Pages/GraduateAdmissions.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -109,13 +109,14 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "认可高校学士或等效学历，常规录取需专业平均至少 80、总平均至少 75；有条件录取路径分别为 77 和 75。另须符合英语就读要求。",
+            "source_id": "src_gap27_w11_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_gap27_w11_2",
+          "verification_status": "needs_review",
+          "notes": "该系网页仍链接 2025–26 目录，分数必须向学院复核。 现行专业要求，未单列 2027 秋条件，申请前须复核。"
         },
         "fees": [],
         "source_id": "src_30cbefd8c8b5",
@@ -196,7 +197,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Suliman S. Olayan School of Business",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/osb-mba.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +206,31 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "event": "application_window",
+            "timeline_id": "mba_fall_2027",
+            "date_type": "range",
+            "date": "2026-11-20",
+            "date_end": "2027-03-15",
+            "round": "秋季 MBA 常规申请",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubev0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,21 +246,33 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "须持 AUB 认可院校的学士学位，成绩良好（校方换算参考约 80%，约 3.2–3.3/4），至少两年相关工作经验。",
+            "source_id": "src_map27_re_aubev0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubev0",
+          "verification_status": "needs_review",
+          "notes": "研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。 商学院 MBA 已公布 2027 秋申请期，滚动评审；多数申请人要求 GMAT 或 GRE，成绩可后补。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_osb-mba",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "学位证书",
+          "简历",
+          "目的陈述",
+          "推荐信",
+          "GMAT 或 GRE（多数申请人须提供，可后补）",
+          "英语证明（TOEFL、IELTS 或 Duolingo，豁免另核）"
+        ],
+        "material_source_id": "src_map27_re_aubev0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_finance",
@@ -448,7 +471,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "Faculty of Health Sciences",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/fhs-mph.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,21 +480,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "aub_grad_regular",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "round": "校级研究生常规申请，具体项目是否开放及例外另核",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,21 +520,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "校级常规硕士：AUB 学士或认可院校同等学历，通常本科主修 GPA 至少 3.3/4、累计至少 3.0/4 或同等成绩。",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubmore0",
+          "verification_status": "needs_review",
+          "notes": "2027 秋校级申请期已公布，开设方向、下列现行录取标准与材料须按当届复核。辅修 GPA 至少 3.3 可申请相应领域；有突出创造力和学术潜力者可经院系推荐个案评估。试读另核，不享受 GFAP。 研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。 仅供核对的 2026/27 专业目录信息（非 2027 秋确认要求）：MPH 还列研究生学历累积 GPA 3.3、仅有总 GPA 等替代情形和个案评估；申请时按意向排序方向，可能面试。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_fhs-mph",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信至少两封",
+          "按每个专业或方向分别提交约 400–500 词目的陈述",
+          "非 AUB 学历：正式成绩单及评分制度说明（4 分制或字母等值）；说明可改用教务处历届均分、标准差及班级人数函"
+        ],
+        "material_source_id": "src_map27_re_aubmore0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_nursing",
@@ -511,7 +552,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "School of Nursing",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/hson-msn.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +561,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "aub_grad_regular",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "round": "校级研究生常规申请，具体项目是否开放及例外另核",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,21 +601,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "校级常规硕士：AUB 学士或认可院校同等学历，通常本科主修 GPA 至少 3.3/4、累计至少 3.0/4 或同等成绩。",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubmore0",
+          "verification_status": "needs_review",
+          "notes": "2027 秋校级申请期已公布，开设方向、下列现行录取标准与材料须按当届复核。辅修 GPA 至少 3.3 可申请相应领域；有突出创造力和学术潜力者可经院系推荐个案评估。试读另核，不享受 GFAP。 研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。 仅供核对的 2026/27 专业目录信息（非 2027 秋确认要求）：MSN 另列护理学士、居住地执照和体格评估能力证明（护理行政管理方向免后者），临床及社区与公共卫生方向至少一年护理经验，护理行政管理方向至少两年工作经验，可能面试。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_hson-msn",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信至少两封",
+          "按每个专业或方向分别提交约 400–500 词目的陈述",
+          "非 AUB 学历：正式成绩单及评分制度说明（4 分制或字母等值）；说明可改用教务处历届均分、标准差及班级人数函"
+        ],
+        "material_source_id": "src_map27_re_aubmore0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_pharmacy",
@@ -826,7 +885,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/fas-doe.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +894,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "aub_grad_regular",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "round": "校级研究生常规申请，具体项目是否开放及例外另核",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,21 +934,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "校级常规硕士：AUB 学士或认可院校同等学历，通常本科主修 GPA 至少 3.3/4、累计至少 3.0/4 或同等成绩。",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubmore0",
+          "verification_status": "needs_review",
+          "notes": "2027 秋校级申请期已公布，开设方向、下列现行录取标准与材料须按当届复核。辅修 GPA 至少 3.3 可申请相应领域；有突出创造力和学术潜力者可经院系推荐个案评估。试读另核，不享受 GFAP。 研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。 仅供核对的 2026/27 专业目录信息（非 2027 秋确认要求）：经济学系列经济学 BA，其他学士须修同等 ECON 214、217、227 和 MATH 201、202；列 GRE 或 GMAT 正式成绩二选一。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_fas-doe",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信至少两封",
+          "按每个专业或方向分别提交约 400–500 词目的陈述",
+          "非 AUB 学历：正式成绩单及评分制度说明（4 分制或字母等值）；说明可改用教务处历届均分、标准差及班级人数函"
+        ],
+        "material_source_id": "src_map27_re_aubmore0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_education",
@@ -889,7 +966,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/fas-doed.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +975,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "aub_grad_regular",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "round": "校级研究生常规申请，具体项目是否开放及例外另核",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,21 +1015,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "校级常规硕士：AUB 学士或认可院校同等学历，通常本科主修 GPA 至少 3.3/4、累计至少 3.0/4 或同等成绩。",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubmore0",
+          "verification_status": "needs_review",
+          "notes": "2027 秋校级申请期已公布，开设方向、下列现行录取标准与材料须按当届复核。辅修 GPA 至少 3.3 可申请相应领域；有突出创造力和学术潜力者可经院系推荐个案评估。试读另核，不享受 GFAP。 研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。 仅供核对的 2026/27 专业目录信息（非 2027 秋确认要求）：教育系列教师文凭或同等专业认证，经验或研究生课程可酌情抵免，教育管理与政策方向另列至少一年相关经验。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_fas-doed",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信至少两封",
+          "按每个专业或方向分别提交约 400–500 词目的陈述",
+          "非 AUB 学历：正式成绩单及评分制度说明（4 分制或字母等值）；说明可改用教务处历届均分、标准差及班级人数函"
+        ],
+        "material_source_id": "src_map27_re_aubmore0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_politics",
@@ -952,7 +1047,7 @@
     "name": "MA Political Studies",
     "degree": "MA",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/fas-pspa.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,27 +1056,37 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "aub_grad_regular",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "round": "校级研究生常规申请，具体项目是否开放及例外另核",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_30cbefd8c8b5",
+            "source_id": "src_map27_re_yapols0",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -991,21 +1096,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "校级常规硕士：AUB 学士或认可院校同等学历，通常本科主修 GPA 至少 3.3/4、累计至少 3.0/4 或同等成绩。",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubmore0",
+          "verification_status": "needs_review",
+          "notes": "2027 秋校级申请期已公布，开设方向、下列现行录取标准与材料须按当届复核。辅修 GPA 至少 3.3 可申请相应领域；有突出创造力和学术潜力者可经院系推荐个案评估。试读另核，不享受 GFAP。 研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。 政治与公共行政系 MA 招生页列 GRE、两封近期推荐信，目的陈述需说明研究重点、实践及职业规划。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_fas-pspa",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信至少两封",
+          "按每个专业或方向分别提交约 400–500 词目的陈述",
+          "非 AUB 学历：正式成绩单及评分制度说明（4 分制或字母等值）；说明可改用教务处历届均分、标准差及班级人数函"
+        ],
+        "material_source_id": "src_map27_re_aubmore0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_psychology",
@@ -1015,7 +1128,7 @@
     "name": "MA Psychology",
     "degree": "MA",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/fas-dopsy.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1059,16 +1172,17 @@
             "source_id": "src_30cbefd8c8b5",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubps",
+          "verification_status": "needs_review",
+          "notes": "该学位在 2026/27 研究生目录标为冻结，未确认 2027 秋恢复招生。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
+        "source_id": "src_map27_re_aubps",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_american_university_of_beirut_main_mathematics",
@@ -1078,7 +1192,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Arts and Sciences",
-    "official_url": "https://www.aub.edu.lb/",
+    "official_url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/gr/Pages/fas-dom.aspx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1201,31 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "aub_grad_regular",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_30cbefd8c8b5",
+            "round": "校级研究生常规申请，具体项目是否开放及例外另核",
+            "applicant_group": "all",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_30cbefd8c8b5",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0（免修英语课）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "97（免修英语课）"
+              }
+            ],
+            "source_id": "src_map27_re_aube",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,20 +1241,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_30cbefd8c8b5",
+            "status": "required",
+            "description": "校级常规硕士：AUB 学士或认可院校同等学历，通常本科主修 GPA 至少 3.3/4、累计至少 3.0/4 或同等成绩。",
+            "source_id": "src_map27_re_aubmore0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_30cbefd8c8b5",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_re_aubmore0",
+          "verification_status": "needs_review",
+          "notes": "2027 秋校级申请期已公布，开设方向、下列现行录取标准与材料须按当届复核。辅修 GPA 至少 3.3 可申请相应领域；有突出创造力和学术潜力者可经院系推荐个案评估。试读另核，不享受 GFAP。 研究生院现行 RUSE 英语要求，2027 秋须复核。所列为直接满足 RUSE、无需加读英语课的分数，有效期两年，并非唯一录取路径。另可使用 DET 120 等；IELTS 6.0 或 TOEFL 88–96 等对应并修 English 300 路径。符合指定院校、授课语言等条件可豁免。"
         },
         "fees": [],
-        "source_id": "src_30cbefd8c8b5",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_m_fas-dom",
+        "verification_status": "needs_review",
+        "materials": [
+          "推荐信至少两封",
+          "按每个专业或方向分别提交约 400–500 词目的陈述",
+          "非 AUB 学历：正式成绩单及评分制度说明（4 分制或字母等值）；说明可改用教务处历届均分、标准差及班级人数函"
+        ],
+        "material_source_id": "src_map27_re_aubmore0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   }
 ]

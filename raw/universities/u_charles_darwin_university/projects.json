@@ -70,7 +70,7 @@
     "name": "Master of Business Administration",
     "degree": "MBA",
     "department": "Faculty of Business and Law",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-business-administration-sbua01",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +92,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_cdu_business_admin",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +114,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "认可的任意专业本科、研究生证书、研究生文凭或硕士，或海外同等学历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_cdu_business_admin"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_cdu_business_admin",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "38192",
+            "condition": "2027 年全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_cdu_business_admin",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_cdu_business_admin",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +160,7 @@
     "name": "Master of Data Science",
     "degree": "MDatSc",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-data-science-sdasc3",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +182,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_cdu_data_science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +204,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "认可的本科或海外同等学历；也可通过 CDU 指定的国际硕士衔接课程申请。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_cdu_data_science"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_cdu_data_science",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "36440",
+            "condition": "2027 年全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_cdu_data_science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_cdu_data_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +313,7 @@
     "name": "Master of Information Technology",
     "degree": "MIT",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-information-technology-artificial-intelligence-sitai1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +335,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc2_cdu_master_information_technology_artificial_intelligence_sitai1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +357,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
+            "status": "required",
+            "description": "人工智能方向：认可本科或同等国际学历。",
+            "source_id": "src_27_oc2_cdu_master_information_technology_artificial_intelligence_sitai1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_cdu_master_information_technology_artificial_intelligence_sitai1",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 仅适用于 Master of Information Technology (Artificial Intelligence)。 雅思学术类：各项至少 6.0。 材料为校级通用清单，项目和申请通道可能另有要求。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "36440",
+            "condition": "2027 年该方向全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc2_cdu_master_information_technology_artificial_intelligence_sitai1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc2_cdu_master_information_technology_artificial_intelligence_sitai1",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +403,7 @@
     "name": "Master of Environmental Management",
     "degree": "MEnvMgmt",
     "department": "Faculty of Science and Technology",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-environmental-management-senvm1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +425,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_cdu_environmental_mgmt",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +447,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "相关本科，或非相关本科加相关研究生文凭；可接受海外同等学历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_cdu_environmental_mgmt"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_cdu_environmental_mgmt",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "37224",
+            "condition": "2027 年全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_cdu_environmental_mgmt",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_cdu_environmental_mgmt",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +556,7 @@
     "name": "Master of Public Health",
     "degree": "MPH",
     "department": "Faculty of Health",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-public-health-spubh1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +578,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_cdu_public_health",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,17 +600,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "相关专业本科、研究生证书、研究生文凭或硕士，或本科加非相关方向荣誉学位、研究生文凭或硕士。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_cdu_public_health"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_cdu_public_health",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "34736",
+            "condition": "2027 年全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_cdu_public_health",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_cdu_public_health",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +646,7 @@
     "name": "Master of Social Work",
     "degree": "MSW",
     "department": "Faculty of Arts and Society",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-social-work-qualifying-sscwk1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +668,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_oc2_cdu_master_social_work_qualifying_sscwk1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +690,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
+            "status": "required",
+            "description": "职业资格路径：不限专业认可本科，另需一年全日制等量的行为科学或社会科学课程，可在本科内或以高等教育文凭及以上补修。",
+            "source_id": "src_27_oc2_cdu_master_social_work_qualifying_sscwk1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_cdu_master_social_work_qualifying_sscwk1",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 仅适用于 Master of Social Work (Qualifying)。 雅思学术类：各项至少 7.0。 材料为校级通用清单，项目和申请通道可能另有要求。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "36480",
+            "condition": "2027 年该方向全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc2_cdu_master_social_work_qualifying_sscwk1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc2_cdu_master_social_work_qualifying_sscwk1",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +736,7 @@
     "name": "Master of Education",
     "degree": "MEd",
     "department": "Faculty of Arts and Society",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-education-sedu01",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +758,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_oc_cdu_education",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +780,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "认可的本科、研究生证书、研究生文凭或硕士，或海外同等学历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_cdu_education"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_cdu_education",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 雅思各单项至少 6.0。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "32760",
+            "condition": "2027 年全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_cdu_education",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_cdu_education",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +826,7 @@
     "name": "Master of Teaching",
     "degree": "MT",
     "department": "Faculty of Arts and Society",
-    "official_url": "https://www.cdu.edu.au/",
+    "official_url": "https://www.cdu.edu.au/study/course/master-teaching-primary-stchp1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +848,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_eec0beda585d",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              }
+            ],
+            "source_id": "src_27_oc2_cdu_master_teaching_primary_stchp1",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +870,39 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_eec0beda585d",
+            "status": "required",
+            "description": "小学方向：认可本科或同等国际学历，含至少一年全日制等量的小学课程相关学习。",
+            "source_id": "src_27_oc2_cdu_master_teaching_primary_stchp1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_eec0beda585d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_cdu_master_teaching_primary_stchp1",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 仅适用于 Master of Teaching Primary。 雅思学术类：各项至少 7.0。 材料为校级通用清单，项目和申请通道可能另有要求。"
         },
-        "fees": [],
-        "source_id": "src_eec0beda585d",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "32760",
+            "condition": "2027 年该方向全日制国际生学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc2_cdu_master_teaching_primary_stchp1",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc2_cdu_master_teaching_primary_stchp1",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：护照信息页副本",
+          "英语考试证明（豁免按校方规定）",
+          "学习目的陈述（按单人或家庭情形）",
+          "认证的完整成绩单及学位证明，附评分体系及所需英文译本",
+          "简历"
+        ],
+        "material_source_id": "src_27_oc_cdu_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

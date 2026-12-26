@@ -95,7 +95,7 @@
     "campus_id": "main",
     "normalized_program_code": "master_of_business_administration",
     "name": "Master of Business Administration",
-    "degree": "MasterofBusiness",
+    "degree": "MBA",
     "subject": null,
     "study_mode": null,
     "official_url": "https://business.ucr.edu/mba",
@@ -109,30 +109,48 @@
         "requirements": {
           "language": {
             "status": "unknown",
-            "tests": []
+            "tests": [],
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "academic": {
-            "status": "required",
-            "description": "aled that MBAs were expected to receive a salary boost in 2023, even after accounting for inflation while average earnings for those with a bachelor’s degree were projected to take a dip, returning to normal levels."
+            "status": "unknown",
+            "description": "接受所有本科专业。须完成视频面试。",
+            "source_id": "src_admissions27_620abdd343ae560f",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_e7d507f7bf40",
+          "notes": "现行项目页未单列 2027 秋，申请前须复核。MBA 专页称工作经验非必需，但学院招生页规定全日制及在线 MBA 必需，申请前须向学院确认。",
+          "source_id": "src_admissions27_620abdd343ae560f",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "简历（写明工作经历）",
+          "目的陈述（750 词）",
+          "一封学术或职业推荐信",
+          "所有就读高校成绩单及学位证书（申请可用非正式成绩单）",
+          "TOEFL 或 IELTS 成绩（国际学生，豁免按研究生院规则）",
+          "GRE、GMAT 或 Executive Assessment 成绩（可选）"
+        ],
+        "material_source_id": "src_admissions27_9708b03a3a66c28a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "须复核申请人所属路径与当届适用性。"
   },
   {
     "project_id": "u_university_of_california_riverside_main_graduation_procedures_phd_masters_degrees",
@@ -185,7 +203,7 @@
     "campus_id": "main",
     "normalized_program_code": "master_of_professional_accountancy",
     "name": "Master of Professional Accountancy",
-    "degree": "MasterofProfessional",
+    "degree": "MPAc",
     "subject": null,
     "study_mode": null,
     "official_url": "https://business.ucr.edu/mpac",
@@ -199,30 +217,48 @@
         "requirements": {
           "language": {
             "status": "unknown",
-            "tests": []
+            "tests": [],
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
-            "description": null
+            "description": "专业页列两条路径：会计背景须具备财务会计原理与实务、审计与鉴证或同等课程；另有无会计背景路径。无需工作经验。",
+            "source_id": "src_admissions27_4a3b5eae9ad135ef",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_4e8c20dfc504",
+          "notes": "现行项目页未单列 2027 秋，申请前须复核。学院招生页另列中级财务会计等先修课，两处说明不完全一致，须核对所属路径。",
+          "source_id": "src_admissions27_4a3b5eae9ad135ef",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "简历（写明工作经历）",
+          "目的陈述（750 词）",
+          "一封学术或职业推荐信",
+          "所有就读高校成绩单及学位证书（申请可用非正式成绩单）",
+          "TOEFL 或 IELTS 成绩（国际学生，豁免按研究生院规则）",
+          "GRE、GMAT 或 Executive Assessment 成绩（可选）"
+        ],
+        "material_source_id": "src_admissions27_9708b03a3a66c28a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "须复核申请人所属路径与当届适用性。"
   },
   {
     "project_id": "u_university_of_california_riverside_main_master_of_science_in_business_analytics",
@@ -230,7 +266,7 @@
     "campus_id": "main",
     "normalized_program_code": "master_of_science_in_business_analytics",
     "name": "Master of Science in Business Analytics",
-    "degree": "MasterofScience",
+    "degree": "MSBA",
     "subject": null,
     "study_mode": null,
     "official_url": "https://business.ucr.edu/msba",
@@ -244,30 +280,48 @@
         "requirements": {
           "language": {
             "status": "unknown",
-            "tests": []
+            "tests": [],
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
-            "description": null
+            "description": "定量或 STEM 背景优先，但非必需。",
+            "source_id": "src_admissions27_d898ae682c1d2619",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_ff12b0e0c6ba",
+          "notes": "现行项目页未单列 2027 秋，申请前须复核。",
+          "source_id": "src_admissions27_d898ae682c1d2619",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "简历（写明工作经历）",
+          "目的陈述（750 词）",
+          "一封学术或职业推荐信",
+          "所有就读高校成绩单及学位证书（申请可用非正式成绩单）",
+          "TOEFL 或 IELTS 成绩（国际学生，豁免按研究生院规则）",
+          "GRE、GMAT 或 Executive Assessment 成绩（可选）"
+        ],
+        "material_source_id": "src_admissions27_9708b03a3a66c28a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "须复核申请人所属路径与当届适用性。"
   },
   {
     "project_id": "u_university_of_california_riverside_main_online_master_of_science_in_engineering_program",
@@ -320,7 +374,7 @@
     "campus_id": "main",
     "normalized_program_code": "master_of_finance",
     "name": "Master of Finance",
-    "degree": "MasterofFinance",
+    "degree": "MFin",
     "subject": null,
     "study_mode": null,
     "official_url": "https://business.ucr.edu/mfin",
@@ -334,30 +388,48 @@
         "requirements": {
           "language": {
             "status": "unknown",
-            "tests": []
+            "tests": [],
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
-            "min_score": null
+            "status": "optional",
+            "min_score": null,
+            "source_id": "src_admissions27_9708b03a3a66c28a",
+            "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
-            "description": null
+            "description": "建议具备商科、工程、数学、统计或物理等定量背景；非定量背景可申请，可能需要补修课程。无需工作经验。",
+            "source_id": "src_admissions27_532485f2fad06db8",
+            "verification_status": "needs_review"
           },
-          "notes": "",
-          "source_id": "src_874f04a1adcf",
+          "notes": "现行项目页未单列 2027 秋，申请前须复核。",
+          "source_id": "src_admissions27_532485f2fad06db8",
           "verification_status": "needs_review"
         },
-        "fees": []
+        "fees": [],
+        "materials": [
+          "简历（写明工作经历）",
+          "目的陈述（750 词）",
+          "一封学术或职业推荐信",
+          "所有就读高校成绩单及学位证书（申请可用非正式成绩单）",
+          "TOEFL 或 IELTS 成绩（国际学生，豁免按研究生院规则）",
+          "GRE、GMAT 或 Executive Assessment 成绩（可选）"
+        ],
+        "material_source_id": "src_admissions27_9708b03a3a66c28a",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted",
-    "notes": "official page captured; facts pending review"
+    "verification_status": "needs_review",
+    "notes": "须复核申请人所属路径与当届适用性。"
   },
   {
     "project_id": "u_university_of_california_riverside_main_m_a",

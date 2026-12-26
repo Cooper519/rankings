@@ -7,7 +7,7 @@
     "name": "MSc Architectural Engineering",
     "degree": "MSc",
     "department": "School of Architecture",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/architectural-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,27 +16,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -46,17 +82,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "面向工程（尤其建筑与土木工程）及建筑学本科，须通过委员会课程审核。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_architectural_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_architectural_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -70,7 +116,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "School of Architecture",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/architecture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,27 +125,52 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "建筑与设计常规轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -109,17 +180,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "必须具有建筑学本科学位并提交作品集。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_architecture",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_architecture",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据",
+          "作品集（依招生处清单）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -130,10 +212,10 @@
     "university_id": "u_politecnico_di_milano",
     "campus_id": "main",
     "normalized_program_code": "urban_planning",
-    "name": "MSc Urban Planning",
+    "name": "MSc Urban Planning and Policy Design",
     "degree": "MSc",
     "department": "School of Architecture",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/urban-planning-and-policy-design",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +224,46 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "建筑与设计常规轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +279,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "主要接受城市规划、建筑、工程、社会科学、地理、经济、政治、环境等背景，其他专业逐案审查。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_urban_planning_and_policy_design",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_urban_planning_and_policy_design",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据",
+          "作品集（依招生处清单）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -256,10 +374,10 @@
     "university_id": "u_politecnico_di_milano",
     "campus_id": "main",
     "normalized_program_code": "fashion",
-    "name": "MSc Fashion",
+    "name": "MSc Design for the Fashion System",
     "degree": "MSc",
     "department": "School of Design",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/design-for-the-fashion-system",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +386,46 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2027-01-28",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "建筑与设计常规轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +441,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "要求时装、纺织、配饰设计、时尚传播或时尚材料背景，须经项目委员会审核。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_design_for_the_fashion_system",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_design_for_the_fashion_system",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据",
+          "作品集（依招生处清单）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -385,7 +539,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/electrical-engineering-m",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,27 +548,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -424,17 +614,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "专业先修以米理电气工程本科培养计划为参照。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_electrical_engineering_m",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_electrical_engineering_m",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -448,7 +648,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mechanical-engineering-1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,27 +657,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -487,17 +723,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_m_req",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_mechanical_engineering_1",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -508,10 +754,10 @@
     "university_id": "u_politecnico_di_milano",
     "campus_id": "main",
     "normalized_program_code": "materials_eng",
-    "name": "MSc Materials Engineering",
+    "name": "MSc Materials Engineering and Nanotechnology",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,27 +766,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -550,17 +832,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "要求工业工程或材料相关本科，如应用物理或化学。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_materials_engineering_and_nanotechnology",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_materials_engineering_and_nanotechnology",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -574,7 +866,7 @@
     "name": "MSc Management Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/management-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,27 +875,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -613,17 +941,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "委员会审核学历认可情况、课程适配度及培养质量。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_management_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_management_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -700,7 +1038,7 @@
     "name": "MSc Energy Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/energy-engineering-1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,27 +1047,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -739,17 +1113,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "要求具备工程基础与能源工程相关学科背景。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_energy_engineering_1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_energy_engineering_1",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -763,7 +1147,7 @@
     "name": "MSc Nuclear Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/nuclear-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,27 +1156,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -802,17 +1222,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "本科须修读工程基础与核心专业课程。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_nuclear_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_nuclear_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -949,10 +1379,10 @@
     "university_id": "u_politecnico_di_milano",
     "campus_id": "main",
     "normalized_program_code": "comp_sci",
-    "name": "MSc Computer Science",
+    "name": "MSc Computer Science and Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,27 +1391,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -991,17 +1457,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "非计算机科学与工程背景也须具备计算机、基础科学和工程先修课程，可能要求补修。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_computer_science_and_engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_computer_science_and_engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -1015,7 +1491,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "School of Industrial Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/biomedical-engineering-1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,27 +1500,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1054,17 +1566,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "要求工程基础与生物医学工程相关学科背景。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_biomedical_engineering_1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_biomedical_engineering_1",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -1078,7 +1600,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "School of Civil, Environmental and Land Management Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/civil-engineering-1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,27 +1609,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1117,17 +1675,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "具体先修要求见项目教学规章第 6 节。非意大利学历通用条件：入学前取得可衔接 EQF 7 的相关本科学位。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_mi_civil_engineering_1",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "同领域申请，每学期只可申请一次；跨领域组合另查日期。早鸟申请费 50 欧元，标准申请费 150 欧元。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考，另有国籍豁免。意语或双语方向另核意语 B2。 工程表头学年有冲突，所列轮次均明确指向 2027 年 9 月，请复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_mi_civil_engineering_1",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",
@@ -1141,7 +1709,7 @@
     "name": "MSc Environmental Engineering",
     "degree": "MSc",
     "department": "School of Civil, Environmental and Land Management Engineering",
-    "official_url": "https://www.polimi.it/en/",
+    "official_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/environmental-and-land-planning-engineering-1",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,27 +1718,63 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_83d8c9a071f6",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2026-12-01",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第一轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-01-12",
+            "date_end": "2027-02-25",
+            "applicant_group": "持非意大利学历申请人",
+            "round": "工程第二轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-03-01",
+            "date_end": "2027-03-18",
+            "applicant_group": "非意大利学历，EEA 或在意大利持指定许可的非 EEA 申请人",
+            "round": "追加轮，23:59 CET",
+            "source_id": "src_27_south_m_dead",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_83d8c9a071f6",
+            "tests": [
+              {
+                "name": "IELTS Academic / General Training",
+                "min_score": "6"
+              },
+              {
+                "name": "TOEFL iBT（截至 2026-01-20）",
+                "min_score": "78"
+              },
+              {
+                "name": "TOEFL iBT（自 2026-01-21）",
+                "min_score": "4.5"
+              }
+            ],
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_83d8c9a071f6",
+            "source_id": "src_27_south_m_doc",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1180,17 +1784,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_83d8c9a071f6",
+            "status": "required",
+            "description": "境外学历须达到可衔接 EQF 7 的本科层级，具备工程基础和环境与国土规划工程相关课程背景。中国本科学历须提交学士学位证书，申请均分至少 80%；无其他官方换算时相当于 3.0/4.0。",
+            "source_id": "src_27_south_pmben",
             "verification_status": "needs_review"
           },
-          "source_id": "src_83d8c9a071f6",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_m_req",
+          "verification_status": "needs_review",
+          "notes": "仅限环境与国土规划工程硕士的全英语正式方向 Environmental Engineering for Sustainability（M2E）。同领域每学期仅限申请一次，跨领域组合另查日期。英语授课本科满三年且至少 75% 课程为英语者可依规定申请免考。工程日程表头与各轮年份不一致，所列轮次均明确指向 2027 年 9 月，须复核。"
         },
         "fees": [],
-        "source_id": "src_83d8c9a071f6",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_pmben",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位或在读证明",
+          "完整成绩单",
+          "累计均分与评分标准（可列在成绩单中）",
+          "简历（至多两页）",
+          "获得录取信前须提供英语证明或豁免依据"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_m_doc"
       }
     ],
     "status": "active",

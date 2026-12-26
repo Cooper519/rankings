@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/COMP-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -29,14 +29,27 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7.0"
+              },
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "100"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne8",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_e2969ff6aa8d",
+            "source_id": "src_27_us_ne8",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -51,12 +64,25 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne8",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。项目仅列旧量表 TOEFL，未换算新版。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_ne8",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "简历",
+          "个人陈述：研究兴趣、目标和潜在导师",
+          "3–5 封推荐信"
+        ],
+        "material_source_id": "src_27_us_ne8",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +96,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/ELEC-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,14 +118,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "校级 IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 后）",
+                "min_score": "4"
+              },
+              {
+                "name": "校级 Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne41",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e2969ff6aa8d",
+            "source_id": "src_27_us_ne12",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -114,12 +157,25 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne12",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_ne12",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "个人陈述",
+          "3 封推荐信",
+          "简历"
+        ],
+        "material_source_id": "src_27_us_ne12",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +189,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/MEAM-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,14 +211,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "校级 IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 后）",
+                "min_score": "4"
+              },
+              {
+                "name": "校级 Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne41",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e2969ff6aa8d",
+            "source_id": "src_27_us_nem2",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -177,12 +250,27 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem2",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_nem2",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "简历",
+          "目的陈述（研究方向和目标）",
+          "研究兴趣",
+          "3 封推荐信",
+          "如自报 GRE：由 ETS 送分，定量至少 155，语文与定量合计至少 305"
+        ],
+        "material_source_id": "src_27_us_nem2",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +284,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil Engineering",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/CIVE-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,14 +306,31 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "校级 IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 后）",
+                "min_score": "4"
+              },
+              {
+                "name": "校级 Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne41",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e2969ff6aa8d",
+            "source_id": "src_27_us_ne6",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -240,12 +345,25 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne6",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_ne6",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "简历",
+          "目的陈述",
+          "3 封推荐信"
+        ],
+        "material_source_id": "src_27_us_ne6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +377,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "Department of Chemical Engineering",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/CHME-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +399,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_us_ne5",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -303,12 +430,26 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne5",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。项目仅列旧量表 TOEFL，未换算新版。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_ne5",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "简历",
+          "一页目的或意向陈述",
+          "导师及研究兴趣",
+          "3 封推荐信"
+        ],
+        "material_source_id": "src_27_us_ne5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +463,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/PHYA-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -361,16 +502,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2969ff6aa8d",
+            "status": "required",
+            "description": "官网为 Physics and Astronomy MS，仅作为该博士项目的一部分。",
+            "source_id": "src_27_us_nem3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem3",
+          "verification_status": "needs_review",
+          "notes": "官网为 Physics and Astronomy MS，仅作为该博士项目的一部分。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
+        "source_id": "src_27_us_nem3",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +527,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/CHEM-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -424,16 +566,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2969ff6aa8d",
+            "status": "required",
+            "description": "化学 MS 仅与化学博士项目一起提供，不单独招生。",
+            "source_id": "src_27_us_ne3",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne3",
+          "verification_status": "needs_review",
+          "notes": "化学 MS 仅与化学博士项目一起提供，不单独招生。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
+        "source_id": "src_27_us_ne3",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +591,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "School of Biological Sciences",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/BIOS-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +613,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "85"
+              }
+            ],
+            "source_id": "src_27_us_nem5",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -492,12 +644,26 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem5",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。项目仅列旧量表 TOEFL，未换算新版。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_nem5",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "3 封推荐信",
+          "简历",
+          "不超过 2 页目的陈述",
+          "列出至多 4 位潜在导师"
+        ],
+        "material_source_id": "src_27_us_nem5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +677,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "Department of Mathematics",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/MATH-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +699,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "校级 IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 后）",
+                "min_score": "4"
+              },
+              {
+                "name": "校级 Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne41",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -555,12 +738,26 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne15",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。项目建议提交 GRE。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_ne15",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "简历",
+          "个人陈述",
+          "3–5 封推荐信",
+          "可选：至多两篇投稿或发表的研究论文"
+        ],
+        "material_source_id": "src_27_us_ne15",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +771,7 @@
     "name": "MS Statistics",
     "degree": "MS",
     "department": "Department of Statistics",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/STAT-MS/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -618,11 +815,12 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ne19",
+          "verification_status": "needs_review",
+          "notes": "校方宣布取消统计学 MS，建议改申其他项目。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
+        "source_id": "src_27_us_ne19",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +961,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "College of Business",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/BUSN-MBA/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -785,20 +983,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "80"
+              }
+            ],
+            "source_id": "src_27_us_nem7",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e2969ff6aa8d",
+            "source_id": "src_27_us_nem7",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_e2969ff6aa8d",
+            "source_id": "src_27_us_nem7",
             "verification_status": "needs_review"
           },
           "academic": {
@@ -807,12 +1014,25 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem7",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。项目仅列旧量表 TOEFL，未换算新版。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_nem7",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "职业简历",
+          "个人陈述（不超过 750 词）",
+          "3 位现任或前任主管或教授的联系信息，无需推荐信"
+        ],
+        "material_source_id": "src_27_us_nem7",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1172,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "College of Education and Human Sciences",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/TEAC-MED/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -996,11 +1216,12 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_pru_unlmed3",
+          "verification_status": "needs_review",
+          "notes": "仅线上教学、学习与教师教育方向，36 学分。招生页只列夏季截止 2 月 1 日；未确认秋季入学。该页列申请费 50 美元、非英语母语者 TOEFL iBT 79 或 IELTS 6.5、简历、700 至 1,000 词个人陈述及三封推荐信，不作为 2027 秋要求。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
+        "source_id": "src_map27_pru_unlmed3",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1299,7 @@
     "name": "MM Music",
     "degree": "MM",
     "department": "Glenn Korff School of Music",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/MUSC-MM/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1100,8 +1321,25 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "校级 IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 后）",
+                "min_score": "4"
+              },
+              {
+                "name": "校级 Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne41",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1355,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e2969ff6aa8d",
+            "status": "required",
+            "description": "音乐学士，GPA 至少 2.75。",
+            "source_id": "src_27_us_nem0",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem0",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。试演日期页仍列旧学年，不平移。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_nem0",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "至少 3 封推荐信，建议 4 封",
+          "指挥方向：预选视频；作曲方向：3–5 份乐谱",
+          "音乐教育方向：教育理念陈述及视频；音乐史和理论方向：写作样本",
+          "按方向参加试演或面试"
+        ],
+        "material_source_id": "src_27_us_nem0",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1393,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "College of Architecture",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/ARCH-MARC/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1402,39 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_ne_arch",
             "event": "application_deadline",
-            "date_type": "unknown",
+            "date_type": "rolling",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e2969ff6aa8d",
+            "applicant_group": "unknown",
+            "round": "不申请完整资助的常规申请",
+            "source_id": "src_27_us_nem1",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "校级 IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 前）",
+                "min_score": "79"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026-01-21 后）",
+                "min_score": "4"
+              },
+              {
+                "name": "校级 Duolingo",
+                "min_score": "120"
+              }
+            ],
+            "source_id": "src_27_us_ne41",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1185,12 +1455,26 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem1",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_nem1",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "3 封推荐信",
+          "简历（可选）",
+          "个人陈述（最多 500 词）",
+          "设计作品集 PDF（两年制必交，三年制可选）"
+        ],
+        "material_source_id": "src_27_us_nem1",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1488,7 @@
     "name": "MA Journalism",
     "degree": "MA",
     "department": "College of Journalism and Mass Communications",
-    "official_url": "https://www.unl.edu/",
+    "official_url": "https://graduate.unl.edu/academics/programs/JAMC-MA/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1226,8 +1510,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e2969ff6aa8d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT（旧量表）",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_us_nem4",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1248,12 +1541,26 @@
             "source_id": "src_e2969ff6aa8d",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e2969ff6aa8d",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_nem4",
+          "verification_status": "needs_review",
+          "notes": "仅列常规申请，非 UNL 本科加速通道；校级申请费通常 50 美元，在读生及符合豁免条件者另计。项目仅列旧量表 TOEFL，未换算新版。"
         },
         "fees": [],
-        "source_id": "src_e2969ff6aa8d",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_nem4",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及申请费",
+          "非正式成绩单（录取入学时交正式件）",
+          "国际生附学历证明及认证英文翻译",
+          "英语能力证明（如适用）",
+          "非美国公民且拟申请 F/J 签证：资金证明",
+          "简历",
+          "约 500 词个人陈述",
+          "作品集（最多 10 件）",
+          "3 封推荐信（至少 2 封来自学术推荐人）"
+        ],
+        "material_source_id": "src_27_us_nem4",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

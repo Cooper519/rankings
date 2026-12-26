@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://website.cs.vt.edu/academic/graduate/MSThesis.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -17,20 +17,30 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "path27_1",
+            "date_type": "exact",
+            "date": "2026-12-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9dfd3f801165",
-            "verification_status": "needs_review"
+            "round": "Blacksburg 与 Alexandria 常规 MS",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_vcsc"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_rusa_p3cs",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +56,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "计算机系列明 GPA 3.5。",
+            "source_id": "src_27_rusa_p3cs",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3cs",
+          "verification_status": "needs_review",
+          "notes": "此处为硕士论文路径，非博士阶段顺授。2027 秋常规 MS 两个校区均于 2026 年 12 月 1 日截止，不采用 MEng 或校内加速路径日期。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p3cs",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信"
+        ],
+        "material_source_id": "src_27_rusa_p3cs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +86,7 @@
     "name": "MS Electrical Engineering",
     "degree": "MS",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://ece.vt.edu/grad/msadmissions.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -97,9 +113,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_mapus_s3el",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -114,12 +130,21 @@
             "source_id": "src_9dfd3f801165",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_s3el",
+          "verification_status": "needs_review",
+          "notes": "ECE 研究型硕士，学位方向须按申请系统选择。 建议最近 60 学分 GPA 至少 3.3/4.0，不是硬性下限。非英语院校学位申请人须提供 TOEFL 或 IELTS。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s3el",
+        "verification_status": "needs_review",
+        "materials": [
+          "各校正式成绩单电子副本",
+          "三封推荐信",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_27_mapus_s3el",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +158,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://me.vt.edu/for-students/graduate/mechanical-engineering.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -143,26 +168,32 @@
         "timelines": [
           {
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "path27_1",
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9dfd3f801165",
-            "verification_status": "needs_review"
+            "round": "常规机械工程 MS，不含虚拟校区",
+            "applicant_group": "all",
+            "verification_status": "needs_review",
+            "source_id": "src_map27_ptu_vmec"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_map27_ptu_vmec",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -172,17 +203,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院规定 GPA 至少 3.0；未达标的硕士申请人可能在特殊条件下获录取。",
+            "source_id": "src_map27_ptu_vmec",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_ptu_vmec",
+          "verification_status": "needs_review",
+          "notes": "机械工程硕士含论文及非论文选项。2027 年 1 月 4 日为资助优先日。GRE 如交须不足五年；国际生托福成绩须不足两年，亦接受雅思。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p3met",
+        "verification_status": "needs_review",
+        "materials": [
+          "每所就读院校的非正式本科成绩单，录取后交正式授位成绩单",
+          "三位推荐人线上提交推荐材料",
+          "一页目的陈述",
+          "简历",
+          "补充材料，如过往研究经历或写作样本"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_ptu_vmec"
       }
     ],
     "status": "active",
@@ -196,7 +237,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil and Environmental Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://sem.cee.vt.edu/academics.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,8 +259,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,16 +281,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "校级常规累计 GPA 至少 3.0，可结合职业成就等予以豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_nusa_n3sem",
+          "verification_status": "needs_review",
+          "notes": "仅证实结构工程与材料方向的土木与环境工程 MS。论文方案至少 24 课程学分，非独立环境工程硕士。 旧制托福为未获豁免的非英语母语国际生的校级底线，英语授课认可院校学历、美国永久居民等可免，院系可能要求更高。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_nusa_n3sem",
         "verification_status": "needs_review"
       }
     ],
@@ -259,7 +306,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "Department of Chemical Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://che.vt.edu/programs/graduate-program.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,14 +328,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_mapus_p3x6",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_mapus_p3x6",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -303,12 +359,20 @@
             "source_id": "src_9dfd3f801165",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
+          "source_id": "src_27_mapus_p3x6",
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p3x6",
+        "verification_status": "needs_review",
+        "materials": [
+          "成绩单（初审可用非正式件）",
+          "推荐信（最好三封）",
+          "个人陈述或学术与职业目标",
+          "简历"
+        ],
+        "material_source_id": "src_27_mapus_p3x6",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +386,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "Department of Biomedical Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://bme.vt.edu/graduate/biomedical/masters.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +408,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,16 +430,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3bio",
+          "verification_status": "needs_review",
+          "notes": "此处对应生物医学工程论文型 MS，非博士在读顺授路径。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3bio",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +455,7 @@
     "name": "MS Materials Science",
     "degree": "MS",
     "department": "Department of Materials Science",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://mse.vt.edu/Programs/graduate-program.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,14 +477,19 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_fgusa_f3mae",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -424,16 +499,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，职业经验与成就突出者可获豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fgusa_f3mae",
+          "verification_status": "needs_review",
+          "notes": "校方项目为材料科学与工程 MS（论文型），须修 30 学分，不是非论文型 MEng。 材料科学与工程系不要求 GRE。 校级旧制托福基准适用于非英语母语国际生。认可英语授课院校毕业生、美国永久居民等可免。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_fgusa_f3mae",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +524,7 @@
     "name": "MS Aerospace Engineering",
     "degree": "MS",
     "department": "Department of Aerospace and Ocean Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://www.aoe.vt.edu/graduate/degrees-and-certificates.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +546,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,16 +568,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3aero",
+          "verification_status": "needs_review",
+          "notes": "此处对应航空航天工程，不含海洋工程。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3aero",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +593,7 @@
     "name": "MS Mining Engineering",
     "degree": "MS",
     "department": "Department of Mining and Minerals Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://www.mining.vt.edu/programs/graduate.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,14 +615,19 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_rusa_p3mine",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -550,16 +637,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3mine",
+          "verification_status": "needs_review",
+          "notes": "矿业与矿物工程系研究型 MS。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3mine",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +662,7 @@
     "name": "MS Nuclear Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://me.vt.edu/for-students/nuclear-engineering/nuclear-graduate-program.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,8 +684,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,16 +706,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3nuc",
+          "verification_status": "needs_review",
+          "notes": "仅对应核工程 MS，非 MEng。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3nuc",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +731,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://www.phys.vt.edu/content/dam/phys_vt_edu/graduateprogramdocuments/GraduateHandbook_2026.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +753,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_fgusa_f3ph",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +775,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "认可院校 BA/BS，本科累计 GPA 至少 3.0/4.0，最后两年物理和数学 GPA 至少 3.0。要求普通物理以外 20 学分物理（现代、热学、高年级力学、电磁学、量子力学），以及向量微积分和偏微分方程；缺课可酌情录取，首年补齐。",
+            "source_id": "src_27_fgusa_f3ph",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fgusa_f3ph",
+          "verification_status": "needs_review",
+          "notes": "物理系 2026 秋起适用手册第 7、21 页列 MS 论文及非论文路径、系级准入条件；2027 秋是否单独招生尚待核实。 手册列国际生托福旧制校级底线，豁免需另核。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fgusa_f3ph",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及学位院校正式成绩单扫描件",
+          "ETS 成绩（适用时）",
+          "三封推荐信",
+          "申请费 75 美元（获豁免除外）"
+        ],
+        "material_source_id": "src_27_fgusa_f3ph",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +808,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://chem.vt.edu/content/dam/chem_vt_edu/grad/GraduateOrangeBook_Final_8-6-2026.docx",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -744,16 +852,17 @@
             "source_id": "src_9dfd3f801165",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_cru_vdoc",
+          "verification_status": "needs_review",
+          "notes": "化学系 2026 年 8 月研究生章程第 3 节列明 30 学分的论文及非论文 MS，并明确博士转入硕士路径。仅核实授位和转硕，未确认 2027 秋独立招生。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_map27_cru_vdoc",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_virginia_tech_main_biology",
@@ -763,7 +872,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "Department of Biology",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://www.biol.vt.edu/Graduates.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -785,14 +894,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_fgusa_f3ba",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_fgusa_f3ba",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -802,17 +920,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "生物科学系研究生申请 GPA 至少 3.0。",
+            "source_id": "src_27_fgusa_f3ba",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_fgusa_f3bi",
+          "verification_status": "needs_review",
+          "notes": "校方学位名为 Biological Sciences MS。常规秋季优先日 12 月 1 日，国际与本土申请分别滚动审至 3 月 31 日、5 月 15 日，未注明学年。 托福旧制读、听、说各至少 20；GRE 不要求且不纳入评审。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_fgusa_f3bi",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "非正式英文成绩单，录取后提交正式件"
+        ],
+        "material_source_id": "src_27_fgusa_f3ba",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +951,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "Department of Mathematics",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://math.vt.edu/grads-math/future-grads.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -848,14 +973,19 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_rusa_p3mm",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -865,16 +995,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3mm",
+          "verification_status": "needs_review",
+          "notes": "数学系 MS 路径。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3mm",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +1020,7 @@
     "name": "MS Statistics",
     "degree": "MS",
     "department": "Department of Statistics",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://www.stat.vt.edu/academics/graduate/ms-statistics.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -911,8 +1042,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,16 +1064,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3sta",
+          "verification_status": "needs_review",
+          "notes": "统计学硕士论文和非论文方案。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3sta",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1089,7 @@
     "name": "MS Psychology",
     "degree": "MS",
     "department": "Department of Psychology",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://support.psyc.vt.edu/grads/program",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -996,16 +1133,17 @@
             "source_id": "src_9dfd3f801165",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_fau_vpsy2",
+          "verification_status": "needs_review",
+          "notes": "弗吉尼亚理工心理系明确仅在攻读博士期间授予 MS，各方向均无独立终结性硕士。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_map27_fau_vpsy2",
         "verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_virginia_tech_main_economics",
@@ -1015,7 +1153,7 @@
     "name": "MA Economics",
     "degree": "MA",
     "department": "Department of Economics",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://econ.vt.edu/graduate/prospectivestudents1.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,27 +1162,37 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_rus_p3ec_11_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9dfd3f801165",
+            "applicant_group": "all",
+            "round": "经济学 MA 截止",
+            "source_id": "src_27_rusa_p3ec",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_rusa_p3ec",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_27_rusa_p3ec",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1054,17 +1202,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "须持认可院校学士，累计 GPA 通常至少 3.0/4.0，可依据综合评估豁免。",
+            "source_id": "src_27_rusa_p3ec",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3ec",
+          "verification_status": "needs_review",
+          "notes": "经济学 ECSG 项目的 MA 路径。 GRE 定量建议至少 155，并非硬门槛。非英语母语国际生托福 iBT 最低 90、偏好 100；可用雅思替代，英语授课本科或研究生学历可豁免。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p3ec",
+        "verification_status": "needs_review",
+        "materials": [
+          "正式成绩单扫描件",
+          "两封推荐信",
+          "简历",
+          "约 500 词目的陈述",
+          "英语成绩（适用时）"
+        ],
+        "material_source_id": "src_27_rusa_p3ec",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1236,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Pamplin College of Business",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://mba.vt.edu/flex/application.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1245,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_rus_p3mb_5_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-03-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9dfd3f801165",
+            "applicant_group": "all",
+            "round": "提前申请",
+            "source_id": "src_27_rusa_p3mb",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_rus_p3mb_5_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际申请截止",
+            "source_id": "src_27_rusa_p3mb",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_rus_p3mb_5_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-15",
+            "date_end": null,
+            "applicant_group": "domestic",
+            "round": "最终截止（国际申请另见 4 月 1 日）",
+            "source_id": "src_27_rusa_p3mb",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1303,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3mb",
+          "verification_status": "needs_review",
+          "notes": "此处仅对应 Flex MBA；GMAT 或 GRE 二选一，也可提交豁免申请。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。 入学时至少两年毕业后全职职业经历，学位前服役时间可计入。国际申请人适用 4 月 1 日截止。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_27_rusa_p3mb",
+        "verification_status": "needs_review",
+        "materials": [
+          "GMAT 或 GRE 成绩副本，或豁免申请",
+          "授予学位院校的正式成绩单扫描件（本校生可用非正式副本）",
+          "简历",
+          "两封推荐信",
+          "两分钟视频",
+          "申请文书及目标陈述（各至少 300 词）"
+        ],
+        "material_source_id": "src_27_rusa_p3mb",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1338,7 @@
     "name": "MACIS Accounting",
     "degree": "MACIS",
     "department": "Pamplin College of Business",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://acis.pamplin.vt.edu/academic-programs/masters-degree/admissions/deadlines.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1163,8 +1360,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,16 +1382,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3ac",
+          "verification_status": "needs_review",
+          "notes": "会计与信息系统 MACIS 项目。官网注明常规秋季本土 7 月 1 日、国际 4 月 1 日截止，未标年。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3ac",
         "verification_status": "needs_review"
       }
     ],
@@ -1330,7 +1533,7 @@
     "name": "MPA Public Administration",
     "degree": "MPA",
     "department": "School of Public and International Affairs",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://spia.vt.edu/graduate/mpa.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1352,8 +1555,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,16 +1577,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "通常要求累计 GPA 至少 3.0；可结合职业经验和成就综合评审后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_mapus_s3mpa",
+          "verification_status": "needs_review",
+          "notes": "研究生院通则，院系可提高分数。非英语母语的国际生须交托福；认可英语授课院校毕业生、美国永久居民和已归化公民等可免。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_mapus_s3mpa",
         "verification_status": "needs_review"
       }
     ],
@@ -1393,7 +1602,7 @@
     "name": "MArch Architecture",
     "degree": "MArch",
     "department": "School of Architecture",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://arch.vt.edu/graduate/degrees/master-of-architecture.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1415,8 +1624,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,16 +1646,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3ar",
+          "verification_status": "needs_review",
+          "notes": "按建筑学院目录的专业建筑学硕士入口。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3ar",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1671,7 @@
     "name": "MLA Landscape Architecture",
     "degree": "MLA",
     "department": "School of Architecture",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://design.vt.edu/landscape-architecture/master-of-landscape-architecture.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1478,8 +1693,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1495,16 +1715,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "研究生院通常要求累计 GPA 至少 3.0，可结合职业经历与成就综合评估后豁免。",
+            "source_id": "src_27_rusa_p3faq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_27_rusa_p3lan",
+          "verification_status": "needs_review",
+          "notes": "景观建筑学专业硕士。 学校 FAQ 列明旧制托福网考门槛，适用于未获豁免的非英语母语国际生。认可大学英语授课毕业生、美国永久居民等可免，院系可有更高要求。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
+        "source_id": "src_27_rusa_p3lan",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +1803,7 @@
     "name": "MS Food Science",
     "degree": "MS",
     "department": "Department of Food Science",
-    "official_url": "https://www.vt.edu/",
+    "official_url": "https://www.fst.vt.edu/degrees-and-programs/graduate/ms-in-life-science.html",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1604,14 +1825,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9dfd3f801165",
+            "tests": [
+              {
+                "name": "TOEFL（旧制）",
+                "min_score": "90"
+              },
+              {
+                "name": "IELTS",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_map27_cru_vcfst",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_9dfd3f801165",
+            "source_id": "src_map27_cru_vcfst",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1621,20 +1851,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9dfd3f801165",
+            "status": "required",
+            "description": "不限定食品科学本科，期望具备生物学、普通微生物学、有机化学、物理、生物化学及统计学课程基础。",
+            "source_id": "src_map27_cru_vcfst",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9dfd3f801165",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_cru_vcfst",
+          "verification_status": "needs_review",
+          "notes": "食品科学与技术系说明该学位正式记为 Master in Life Sciences in Food Science and Technology，等同 MS，非线上食品安全项目。申请清单列本科 GPA 3.0，FAQ 明确低于 3.0 可综合评估。非食品科学本科者录取后须补修三门食品课程。英语分数面向未获豁免的国际生。常规秋季截止为 2 月 1 日，未标年。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_9dfd3f801165",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_cru_vffs",
+        "verification_status": "needs_review",
+        "materials": [
+          "个人陈述",
+          "简历",
+          "三封推荐信，Virginia Tech 本科生只需两封",
+          "所有就读院校的正式成绩单扫描件",
+          "国际生按适用情形提交托福或雅思成绩"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_cru_vcfst"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   }
 ]

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Computing",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/K299/computer_science_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_computer-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +52,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in any subject that is not computer science.",
+            "source_id": "src_27_uk_leeds_computer-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_computer-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component. 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_computer-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34600",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_computer-science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_computer-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证和成绩单；在读提供阶段成绩单",
+          "两名学术推荐人的联系方式",
+          "个人陈述",
+          "最新简历",
+          "适用者：英语考试成绩"
+        ],
+        "material_source_id": "src_27_uk_leeds_computer-science",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +109,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "School of Computing",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/K319/data_science_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +118,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_data-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_data-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_data-science",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +176,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in any subject.",
+            "source_id": "src_27_uk_leeds_data-science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_data-science",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component."
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "15200",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_data-science",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "34600",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_data-science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_data-science",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +230,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "School of Computing",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/D500/artificial_intelligence__online__msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -146,17 +243,23 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_remote_leeds",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukremap_remote_leeds",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,16 +275,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "Standard Entry You must have a 2.1 or above honours degree in a mathematical, computational, engineering or other numerate discipline, including but not limited to: Computer Science, Data Science, AI Mathematics, Statistics, Physics Engineering Economics or quantitative Social Sciences Your degree should include at least one numerate or programming-related module. Professional Entry You are eligible through this route if you meet at least one of the following: A 2.2 or above in a non-numerate degree plus 1 year of relevant professional experience A third-class degree in any discipline plus 2 years of relevant professional experience At least 3 years of relevant professional experience in a technical, analytical or digital role Relevant experience includes, but not limited to data analysis, coding, automation, software testing, reporting, digital transformation, or any role involving analytical or technical problem-solving. A short numeracy or programming readiness task may be required",
+            "verification_status": "needs_review",
+            "source_id": "src_ukremap_remote_leeds"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_ukremap_remote_leeds",
+          "verification_status": "needs_review",
+          "notes": "仅线上课程，以下条件不适用于线下项目，不能作为学生签证依据。非全日制。2027 年当前列出 1、3、5 月入学，秋季开放和要求适用性待核。标准入学与职业经验入学为两条可选路径。 A degree taught and assessed in English at a recognised institution, comprising a minimum of two years' study at undergraduate level or one year at Masters level. Documentary evidence, including transcripts and confirmation of the language of instruction, will be required. A recognised English language qualification - IELTS (Academic) with a minimum overall score of 6.5 and no less than 6.0 in each component, or an approved equivalent, obtained within the last two years."
         },
         "fees": [],
-        "source_id": "src_335a7ea5c2a9",
+        "source_id": "src_ukremap_remote_leeds",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +300,7 @@
     "name": "MSc Electronic and Electrical Engineering",
     "degree": "MSc",
     "department": "School of Electronic and Electrical Engineering",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/F054/electronic_and_electrical_engineering_msc__eng_",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +309,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +367,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in electronic and electrical engineering, computer science, physics or a related subject with mathematical and technical content.",
+            "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33800",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_electronic-and-electrical-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +547,7 @@
     "name": "MSc Aerospace Engineering",
     "degree": "MSc",
     "department": "School of Mechanical Engineering",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/G600/aerospace_engineering_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,21 +556,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_aerospace-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_aerospace-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_aerospace-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,17 +614,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in a relevant engineering or science discipline.",
+            "source_id": "src_27_uk_leeds_aerospace-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_aerospace-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14900",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_aerospace-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33800",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_aerospace-engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_aerospace-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +731,7 @@
     "name": "MSc Materials Science and Engineering",
     "degree": "MSc",
     "department": "School of Chemical and Process Engineering",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/G591/materials_science_and_engineering_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,21 +740,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_materials-science-and-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_materials-science-and-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_materials-science-and-engineering",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +798,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:2 (hons) in engineering, science, mathematics or a related subject.",
+            "source_id": "src_27_uk_leeds_materials-science-and-engineering",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_materials-science-and-engineering",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14900",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_materials-science-and-engineering",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33800",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_materials-science-and-engineering",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_materials-science-and-engineering",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +852,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "School of Physics and Astronomy",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/I252/physics_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,21 +861,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_physics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_physics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_physics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -613,17 +919,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in physics, astrophysics or a related subject with a strong foundation in physics.",
+            "source_id": "src_27_uk_leeds_physics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_physics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_physics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33800",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_physics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_physics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +973,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "School of Chemistry",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/I588/chemistry_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -646,21 +982,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_chemistry",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +1040,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:2 (hons) in chemistry or another subject that includes a significant chemistry component.",
+            "source_id": "src_27_uk_leeds_chemistry",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_chemistry",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component."
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_chemistry",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33800",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_chemistry",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_chemistry",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +1157,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "School of Mathematics",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/F669/mathematics_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +1166,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_mathematics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_mathematics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_mathematics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +1224,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in mathematics or programmes with significant advanced mathematics content.",
+            "source_id": "src_27_uk_leeds_mathematics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_mathematics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in all components"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "13400",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_mathematics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "30000",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_mathematics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_mathematics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1278,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "School of Mathematics",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/F038/statistics_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,21 +1287,49 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "uk_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "UK",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leeds_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": null,
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_statistics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -865,17 +1345,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in a subject with a significant mathematics or statistics component.",
+            "source_id": "src_27_uk_leeds_statistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_statistics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in all components"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "14400",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_statistics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "32100",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_statistics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_statistics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1399,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "School of Psychology",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/K438/psychology__conversion__msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,21 +1408,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "map_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-09-10",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "Home",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_ukmap_leeds_psych",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "map_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_ukmap_leeds_psych",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmap_leeds_psych",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -928,16 +1455,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) or international equivalent in any subject.",
+            "source_id": "src_ukmap_leeds_psych",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmap_leeds_psych",
+          "verification_status": "needs_review",
+          "notes": "仅对应心理学转换课程（Conversion）。 IELTS 6.5 overall, with no less than 6.0 in any component. For other English qualifications, read English language equivalent qualifications ."
         },
         "fees": [],
-        "source_id": "src_335a7ea5c2a9",
+        "source_id": "src_ukmap_leeds_psych",
         "verification_status": "needs_review"
       }
     ],
@@ -952,7 +1480,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "Leeds University Business School",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/F922/economics_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,21 +1489,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_economics",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,17 +1525,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) with a background in economics and a strong grounding in quantitative subjects.",
+            "source_id": "src_27_uk_leeds_economics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_economics",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component. 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "13500",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_economics",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "31200",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_economics",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_economics",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证和成绩单；在读提供阶段成绩单",
+          "两名学术推荐人的联系方式",
+          "个人陈述",
+          "最新简历",
+          "适用者：英语考试成绩"
+        ],
+        "material_source_id": "src_27_uk_leeds_economics",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1582,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Leeds University Business School",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/a992/full-time-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,21 +1591,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "ukmore_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-07-30",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "International",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_ukmore_leeds_mbanew",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "ukmore_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-08-13",
+            "date_end": null,
+            "applicant_group": "UK",
+            "round": null,
+            "source_id": "src_ukmore_leeds_mbanew",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_leeds_mbanew",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1054,17 +1638,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "More than three years of postgraduate work experience is required before you apply. Five years minimum of postgraduate work experience is usually desirable. All work experience must include at least three years of appropriate management responsibility (projects, teams, divisions, business units etc.) and show significant career progression. A bachelor degree (equivalent of a UK 2:1 hons degree), or an acceptable professional qualification. A GMAT score is not a mandatory requirement in most cases; however, if your degree qualification is below a 2:1 (hons) or overseas equivalent, or you don’t have a formal or professional qualification, you may be asked to complete a Graduate Management Admissions Test (GMAT) (Focus Edition) with a minimum score of 555 (GMAT scores should be valid for the year of entry). These applications are considered at the discretion of the Programme Director. We do encourage candidates who have undertaken the GMAT examination to submit their scores to enhance their application. Please upload a copy of your official GMAT score report in the qualifications section of your online application – we do not accept paper copies by post.",
+            "source_id": "src_ukmore_leeds_mbanew",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_leeds_mbanew",
+          "verification_status": "needs_review",
+          "notes": "全日制 MBA；通常不强制 GMAT。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS 6.5 overall, with no less than 6.0 in any component. For other English qualifications, read English language equivalent qualifications ."
         },
         "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "source_id": "src_ukmore_leeds_mbanew",
+        "verification_status": "needs_review",
+        "material_source_id": "src_ukmore_leeds_mbanew",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "申请表",
+          "反映管理职责及职业晋升的最新简历",
+          "成绩单、学历证书及非英语材料的认证译文",
+          "英语非母语者须提供语言证明，可先递交申请",
+          "个人陈述",
+          "两名推荐人联系方式（一般为学术及职业推荐人各一名，特殊情形见项目页）",
+          "如有 GMAT 成绩，上传正式成绩单副本",
+          "含护照号及有效期的护照副本",
+          "曾持学生签证在英国就读者：CAS、签证及 BRP 等凭证"
+        ]
       }
     ],
     "status": "active",
@@ -1141,7 +1739,7 @@
     "name": "MSc Management",
     "degree": "MSc",
     "department": "Leeds University Business School",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/a078/management-msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,21 +1748,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1180,17 +1784,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in any subject.",
+            "source_id": "src_27_uk_leeds_management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_management",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_management",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证和成绩单；在读提供阶段成绩单",
+          "两名学术推荐人的联系方式",
+          "个人陈述",
+          "最新简历",
+          "适用者：英语考试成绩"
+        ],
+        "material_source_id": "src_27_uk_leeds_management",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1967,7 @@
     "name": "MSc Human Resource Management",
     "degree": "MSc",
     "department": "Leeds University Business School",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/K194/human_resource_management_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,21 +1976,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_human-resource-management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1369,17 +2012,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) usually in a social science subject.",
+            "source_id": "src_27_uk_leeds_human-resource-management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_human-resource-management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "16600",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_human-resource-management",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33200",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_human-resource-management",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_human-resource-management",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1393,7 +2066,7 @@
     "name": "MSc International Business",
     "degree": "MSc",
     "department": "Leeds University Business School",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/E763/international_business_msc",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1402,21 +2075,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_international-business",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1432,17 +2111,50 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in any subject",
+            "source_id": "src_27_uk_leeds_international-business",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_international-business",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "18200",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_international-business",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33500",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_international-business",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_international-business",
+        "verification_status": "needs_review",
+        "materials": [
+          "学位证和成绩单；在读提供阶段成绩单",
+          "两名学术推荐人的联系方式",
+          "个人陈述",
+          "最新简历",
+          "适用者：英语考试成绩"
+        ],
+        "material_source_id": "src_27_uk_leeds_international-business",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +2231,7 @@
     "name": "MA Education",
     "degree": "MA",
     "department": "School of Education",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/A591/education_ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1528,21 +2240,49 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-30",
+            "date_end": null,
+            "applicant_group": "International",
+            "round": null,
+            "source_id": "src_27_uk_leeds_education",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "uk_3",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-09-10",
+            "date_end": null,
+            "applicant_group": "UK",
+            "round": null,
+            "source_id": "src_27_uk_leeds_education",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_education",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1558,17 +2298,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in any subject",
+            "source_id": "src_27_uk_leeds_education",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_education",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "12100",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_education",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "27300",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_education",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_education",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2415,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "School of History",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/K308/history_ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1654,21 +2424,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_history",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,17 +2460,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons)",
+            "source_id": "src_27_uk_leeds_history",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_history",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "12400",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_history",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "27300",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_history",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_history",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +2514,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "School of Philosophy, Religion and History of Science",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/7965/philosophy_ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,21 +2523,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_philosophy",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,17 +2559,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) in Philosophy or a related subject.",
+            "source_id": "src_27_uk_leeds_philosophy",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_philosophy",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "12400",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_philosophy",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "27300",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_philosophy",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_philosophy",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1960,7 +2802,7 @@
     "name": "MA Design",
     "degree": "MA",
     "department": "School of Design",
-    "official_url": "https://www.leeds.ac.uk/",
+    "official_url": "https://courses.leeds.ac.uk/A672/design_ma",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1969,21 +2811,27 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "uk_1",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-10-01",
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "all",
             "round": null,
-            "source_id": "src_335a7ea5c2a9",
+            "source_id": "src_27_uk_leedsapp",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_335a7ea5c2a9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_27_uk_leeds_design",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1999,17 +2847,47 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_335a7ea5c2a9",
+            "status": "required",
+            "description": "A bachelor degree with a 2:1 (hons) preferably in a relevant design subject.",
+            "source_id": "src_27_uk_leeds_design",
             "verification_status": "needs_review"
           },
-          "source_id": "src_335a7ea5c2a9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_leeds_design",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.5 overall, with no less than 6.0 in any component 学校一般截止日期为国际生 2027-07-30、英国学生 2027-09-10，部分专业更早，未作项目倒计时。"
         },
-        "fees": [],
-        "source_id": "src_335a7ea5c2a9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "uk_1",
+            "type": "tuition",
+            "amount": "16500",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "UK",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_design",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "uk_2",
+            "type": "tuition",
+            "amount": "33700",
+            "currency": "GBP",
+            "period": "programme",
+            "applicant_group": "International",
+            "condition": "2027 秋季入学，全日制；按学校认定的学费身份。",
+            "source_id": "src_27_uk_leeds_design",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_uk_leeds_design",
+        "verification_status": "needs_review",
+        "materials": [
+          "学校通用：正式学位证书和成绩单；在读提供阶段成绩单",
+          "如成绩单未写明评分等级，附评分标准"
+        ],
+        "material_source_id": "src_27_uk_leedsapp",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

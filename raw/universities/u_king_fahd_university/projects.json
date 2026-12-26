@@ -70,7 +70,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "College of Computer Sciences and Engineering",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=142&title=master-of-science-in-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +92,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,21 +118,31 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "计算机或相关专业 BS，累积 GPA 至少 3.0/4。须掌握数据结构、计算机体系结构、算法、编程语言、数据库、网络和操作系统。可酌情预录，补修课至少获 B 后方可转为正式录取。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_142",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_142",
+          "verification_status": "needs_review",
+          "notes": "专业页要求至少三封推荐信并列 IELTS 或 TOEFL，不依据校规推定可用其他考试替代。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_142",
+        "verification_status": "needs_review",
+        "materials": [
+          "意向书",
+          "毕业证明",
+          "成绩单",
+          "至少三封推荐信",
+          "IELTS 或 TOEFL 正式成绩（豁免须核实）"
+        ],
+        "material_source_id": "src_map27_kf_142",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_science",
@@ -196,7 +215,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "College of Industrial Management",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://kbs.kfupm.edu.sa/mba/program-overview/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,38 +237,59 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfkbs11",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_4f8db099420d",
+            "source_id": "src_map27_kfkbs11",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_4f8db099420d",
+            "source_id": "src_map27_kfkbs11",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "项目门户列商、工或理科四年制认可学士，GPA 至少 2.5/4 或同等成绩，大学微积分（微分与积分）、统计、计算机课各至少一门；商学院明确至少三年毕业后工作经验。",
+            "source_id": "src_map27_kfmsgo",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kfkbs11",
+          "verification_status": "needs_review",
+          "notes": "常规两年制 MBA，非创业 MBA 或 EMBA。英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 语言按商学院标准，申请门户 TOEFL iBT 为 69，建议确认差异。2027/28 首轮只对开放项目有效，MBA 在抓取时标为 Closed，未确认列入本轮。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kfkbs11",
+        "verification_status": "needs_review",
+        "materials": [
+          "三封推荐信",
+          "一页目的陈述",
+          "个人介绍视频（至多两分钟）"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_kfkbs11"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_applied_math",
@@ -259,7 +299,7 @@
     "name": "MSc Applied Mathematics",
     "degree": "MSc",
     "department": "College of Sciences",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=131&title=master-of-science-in-mathematics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +321,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,21 +351,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "数学或相关领域学士，GPA 至少 3/4；如获准补修，所补课程不计学位学分。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_131",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_131",
+          "verification_status": "needs_review",
+          "notes": "原记录对应数学 MS 下的应用数学方向，不是独立授位。 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_131",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_physics",
@@ -322,7 +381,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "College of Sciences",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=125&title=master-of-science-in-physics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +403,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,21 +433,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "认可院校物理学 BS 或同等学历。院系可能另要求 GRE 物理专项成绩。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_125",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_125",
+          "verification_status": "needs_review",
+          "notes": " 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_125",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_chemistry",
@@ -385,7 +463,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "College of Sciences",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1122&title=master-of-science-in-chemistry",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,8 +485,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -424,21 +515,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "本科须在近五年内取得 BS，总 GPA 和化学 GPA 均须达到 3.0/4。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_1122",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_1122",
+          "verification_status": "needs_review",
+          "notes": " 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_1122",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_geology",
@@ -448,7 +545,7 @@
     "name": "MSc Geology",
     "degree": "MSc",
     "department": "College of Sciences",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=152&title=master-of-science-in-geology-(thesis-option)",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,8 +567,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -487,21 +593,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "论文型地质学 MS 按奖学金与非奖学金两档审查。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_152",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_152",
+          "verification_status": "needs_review",
+          "notes": "仅限论文路径。TOEFL 由考试机构直送研究生院（0868）。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_152",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_ee",
@@ -511,7 +623,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "College of Engineering",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1123&title=master-of-science-in-electrical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +645,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,21 +675,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "受认可大学电气工程或相关领域 BS，GPA 至少 2.5/4 或同等成绩。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_1123",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_1123",
+          "verification_status": "needs_review",
+          "notes": " 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_1123",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_mech_eng",
@@ -574,7 +705,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "College of Engineering",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=149&title=master-of-science-in-mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,14 +727,23 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "required",
             "min_score": null,
-            "source_id": "src_4f8db099420d",
+            "source_id": "src_map27_kf_149",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -613,21 +753,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "机械工程学士或背景适合的同等学历；累积和专业 GPA 均须全日制至少 3.0/4、非全日制至少 2.5/4。须提供合格的 GRE 定量成绩，单项未达标可酌情考虑预录。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_149",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_149",
+          "verification_status": "needs_review",
+          "notes": "院系列 IELTS 5.5、TOEFL iBT 69，同时要求满足校级标准；此处列校级分数，须向院系核对。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_149",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_chemical_eng",
@@ -637,7 +783,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "College of Engineering",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1121&title=master-of-science-in-chemical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +805,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,21 +835,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "工科或理科学士，原课程在学制、内容、质量上须与 KFUPM 基本相当。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kfche11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kfche11",
+          "verification_status": "needs_review",
+          "notes": " 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kfche11",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_civil_eng",
@@ -700,7 +865,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "College of Engineering",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://ce.kfupm.edu.sa/academic-programs/academic-programs",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -722,8 +887,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -739,21 +917,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kflead80",
+          "verification_status": "needs_review",
+          "notes": "论文型土木 MS 需在结构与材料、岩土、水资源与环境或交通四个方向中选择。 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kflead80",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_petroleum_eng",
@@ -763,7 +947,7 @@
     "name": "MSc Petroleum Engineering",
     "degree": "MSc",
     "department": "College of Engineering",
-    "official_url": "https://www.kfupm.edu.sa/",
+    "official_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=128&title=master-of-science-in-petroleum-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -785,8 +969,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_4f8db099420d",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.0"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "70"
+              },
+              {
+                "name": "Duolingo",
+                "min_score": "105"
+              }
+            ],
+            "source_id": "src_map27_kfth11",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,21 +999,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_4f8db099420d",
+            "status": "required",
+            "description": "石油工程学士，须与 KFUPM 课程等效。其他工程或紧密相关工程科学学位获录后须补课，不计研究生学分。校级论文型 MS：认可院校理工类四年制学士，同专业或有合适背景证明。奖学金申请者 GPA 至少 3.00/4，非奖学金至少 2.50/4；院系可另设更高门槛。",
+            "source_id": "src_map27_kf_128",
             "verification_status": "needs_review"
           },
-          "source_id": "src_4f8db099420d",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_kf_128",
+          "verification_status": "needs_review",
+          "notes": " 校级亦接受 DET 105。 英语要求可按校规豁免 KFUPM 或美国、加拿大、英国、澳大利亚、新西兰院校毕业生。 校方研究生院时间表未列明本项目入学学期，未套用项目制 MS 的期限。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_4f8db099420d",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_kf_128",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线推荐信两封，优先由曾授课的大学教师提交"
+        ],
+        "material_source_id": "src_map27_kfth11",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "needs_review"
   },
   {
     "project_id": "u_king_fahd_university_main_systems_eng",

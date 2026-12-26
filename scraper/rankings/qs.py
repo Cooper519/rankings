@@ -1,97 +1,64 @@
-﻿"""QS World University Rankings 抓取(前 500)。
-
-数据策略(2026-08 验证):
-  ⚠️ QS 站点数据端点(/rankings/download/*、/api/*)被 Cloudflare JS challenge 拦截,
-     纯 urllib 无法通过。世界排名主列表也不再以静态 .txt 暴露在 /sites/default/files/。
-  ✅ 可靠来源:Wayback Machine 归档的 QS 静态数据文件
-     https://www.topuniversities.com/sites/default/files/qs-rankings-data/en/<nid>.txt
-     nid=3897789 为 QS 世界大学排名(QS World University Rankings 2025 版,1498 所,MIT #1)。
-     归档快照通过 web.archive.org/web/<ts>id_/... 获取(无 Cloudflare)。
-
-  本脚本优先尝试 Live 端点(供未来 Cloudflare 放行/装了 Playwright 的机器),
-  失败则回退 Wayback 归档,保证离线可复现。
-
-输出: rankings/qs.json  schema: [{rank, universityId, name, country, score, year}]
-"""
+"""通过 QS 官方站点地图发现版次，只接收公开的结果工作簿。"""
 from __future__ import annotations
-import json
+
+import html
+import io
 import re
-from pathlib import Path
+import zipfile
+from xml.etree import ElementTree
 
-from utils import fetch, write_json, slug, top_n, SOURCE_YEAR, first_int
-
-# Live 页面(发现数据端点;当前会被 Cloudflare 拦截)
-LIVE_PAGE = "https://www.topuniversities.com/world-university-rankings"
-DATA_FILE_RE = re.compile(r"/sites/default/files/qs-rankings-data/[^\s\"<>]+\.json")
-
-# Wayback 归档回退(已验证:QS World University Rankings 2025 版,1498 所,MIT #1,1401 个名次)
-WAYBACK_TS = "20260414104605"
-WAYBACK_NID = "3897789"
-WAYBACK_URL = (
-    f"https://web.archive.org/web/{WAYBACK_TS}id_/"
-    f"https://www.topuniversities.com/sites/default/files/qs-rankings-data/en/{WAYBACK_NID}.txt"
-)
-TAG_RE = re.compile(r"<[^>]+>")
+from .adapter import Adapter, TOP
+from .arwu import parse_rank
 
 
-def _clean_name(title: str) -> str:
-    return TAG_RE.sub("", title or "").strip()
+class QS(Adapter):
+    source = "qs"
+    endpoint = "https://www.qs.com/sitemap.xml"
+    pagination_strategy = "xlsx"
+    report = re.compile(
+        r"https://www\.qs\.com/insights/qs-world-university-rankings-(20\d\d)-results-table-excel/?"
+    )
+
+    def fetch(self, capture):
+        index = capture.get(self.endpoint, "sitemap.xml")
+        pages = [self.report.fullmatch((loc.text or "").strip())
+                 for loc in ElementTree.fromstring(index.text).iterfind(".//{*}loc")]
+        reports = {int(m[1]): m[0] for m in pages if m}
+        if not reports:
+            raise ValueError("QS 站点地图没有世界大学排名结果表")
+        self.year = max(reports)
+        page = capture.get(reports[self.year], "report.html").text
+        links = {html.unescape(u) for u in re.findall(
+            r'href=["\'](https://insights\.qs\.com/[^"\'<>]+\.xlsx(?:\?[^"\'<>]*)?)["\']', page, re.I
+        ) if str(self.year) in u}
+        if len(links) != 1:
+            raise ValueError("QS 当年公开 Excel 链接缺失或不唯一")
+        return capture.get(links.pop(), "results.xlsx")._decompress()
+
+    def parse(self, payload):
+        """按官方表头确认列的位置，避免误读上一年名次。"""
+        with zipfile.ZipFile(io.BytesIO(payload)) as doc:
+            strings = ["".join(s.itertext()) for s in ElementTree.fromstring(doc.read("xl/sharedStrings.xml"))]
+            sheet = ElementTree.fromstring(doc.read("xl/worksheets/sheet1.xml")).find("{*}sheetData")
+        rows = []
+        for row in sheet[:TOP + 3]:
+            cells = {}
+            for cell in row.findall("{*}c"):
+                raw = cell.findtext("{*}v")
+                if raw is not None:
+                    cells[cell.get("r").rstrip("0123456789")] = strings[int(raw)] if cell.get("t") == "s" else raw
+            rows.append(cells)
+        title, edition, columns = rows[:3]
+        if (title.get("A") != f"{self.year} QS World University Rankings"
+                or edition.get("B") != str(self.year)
+                or [columns.get(c) for c in ("B", "D", "E", "AC")] !=
+                ["Rank", "Name", "Country/Territory", "Overall SCORE"]):
+            raise ValueError("QS 工作簿版次或表头不匹配")
+        return [{"rank": parse_rank(c["B"].rstrip("="))[1], "name": c["D"],
+                 "country": c["E"], "score": round(float(c["AC"]), 1)} for c in rows[3:]]
 
 
-def _parse_rows(rows: list) -> list[dict]:
-    items = []
-    for n in rows:
-        try:
-            name = _clean_name(n.get("title") or n.get("name") or "")
-            if not name:
-                continue
-            rank = first_int(n.get("rank_display") or n.get("rank"))
-            if not rank:
-                continue
-            score = n.get("score")
-            try:
-                score = float(score) if score not in (None, "", "N/A") else None
-            except (TypeError, ValueError):
-                score = None
-            items.append({
-                "rank": rank,
-                "universityId": slug(name),
-                "name": name,
-                "country": (n.get("country") or n.get("location") or "").strip(),
-                "score": score,
-                "year": SOURCE_YEAR["qs"],
-            })
-        except Exception as e:
-            print(f"  跳过: {e}")
-    return items
-
-
-def _try_live() -> list[dict]:
-    try:
-        html = fetch(LIVE_PAGE).text
-        m = DATA_FILE_RE.search(html)
-        if not m:
-            return []
-        data_url = "https://www.topuniversities.com" + m.group(0)
-        payload = fetch(data_url).json()
-        rows = payload.get("nodes") or payload.get("data") or []
-        return _parse_rows(rows)
-    except Exception as e:
-        print(f"  [QS] Live 端点不可用({e}),回退 Wayback 归档")
-        return []
-
-
-def scrape(output_dir: Path) -> None:
-    print("[QS] 尝试 Live 端点...")
-    items = _try_live()
-    if not items:
-        print(f"[QS] 抓取 Wayback 归档 {WAYBACK_URL}")
-        payload = fetch(WAYBACK_URL).json()
-        rows = payload.get("data") or payload.get("nodes") or []
-        print(f"  归档原始条目: {len(rows)}")
-        items = _parse_rows(rows)
-    items = top_n(items)
-    print(f"[QS] 解析有效条目: {len(items)}")
-    if items:
-        print(f"  #1 {items[0]['name']} ({items[0]['country']}) score={items[0]['score']}")
-    write_json(output_dir / "rankings" / "qs.json", items)
+def scrape(output_dir):
+    """兼容旧调用签名；不再直接改写前端。"""
+    from .refresh import check_source
+    return check_source("qs")

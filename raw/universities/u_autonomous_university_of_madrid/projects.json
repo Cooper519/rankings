@@ -70,7 +70,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "Faculty of Economics",
-    "official_url": "https://www.uam.es/en",
+    "official_url": "https://www.uam.es/uam/master-universitario-administracion-empresas",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,21 +79,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e7205661368f",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2027-01-08",
+            "applicant_group": "成绩优异的国际申请人（西班牙换算均分至少 8.70/10）",
+            "round": "Early Admission 提前批",
+            "source_id": "src_27_south_map_uaad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-02-03",
+            "date_end": "2027-04-05",
+            "applicant_group": "全体申请人，包括尚未完成前置学位者",
+            "round": "常规第一轮",
+            "source_id": "src_27_south_fuacal",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-06-03",
+            "date_end": "2027-09-01",
+            "applicant_group": "仅限第一轮结束后仍有名额且开放提前申请的项目",
+            "round": "第二轮提前开放（有条件）",
+            "source_id": "src_27_south_fuacal",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-06-17",
+            "date_end": "2027-09-01",
+            "applicant_group": "仅限第一轮录取者注册后仍有名额的项目",
+            "round": "常规第二轮（有条件）",
+            "source_id": "src_27_south_fuacal",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e7205661368f",
+            "tests": [
+              {
+                "name": "非西语母语者：西班牙语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_ms_uaad",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +148,30 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e7205661368f",
+            "status": "required",
+            "description": "须具备本科或同等资格；项目考察英语、管理软件和统计应用能力，相关证明列为选交。",
+            "source_id": "src_27_south_ms_uaad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e7205661368f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_uaad",
+          "verification_status": "needs_review",
+          "notes": "MBA 依校历第 4 页经济与商学院专用日程。国际提前批须电邮申请表与扫描件，换算均分至少 8.70/10，此门槛不适用于常规轮次。第二轮按项目余位决定是否开放及何时开放，两个起始日不是两次独立申请。常规要求以当届项目简章为准。"
         },
         "fees": [],
-        "source_id": "src_e7205661368f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ms_uaad",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证或护照",
+          "本科成绩单",
+          "简历",
+          "境外学历的均分等值证明",
+          "学位证或申领证明（如已毕业）",
+          "非西语母语申请人的西语 B2 证明",
+          "动机信（最多 1,000 词，国际生说明回国应用计划）",
+          "方向选择表"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ms_uaad"
       }
     ],
     "status": "active",
@@ -763,7 +815,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Faculty of Sciences",
-    "official_url": "https://www.uam.es/en",
+    "official_url": "https://www.uam.es/uam/master-universitario-matematicas-aplicaciones",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,21 +824,60 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_e7205661368f",
-            "verification_status": "needs_review"
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2026-10-01",
+            "date_end": "2027-01-08",
+            "applicant_group": "成绩优异的国际申请人（西班牙换算均分至少 8.70/10）",
+            "round": "Early Admission 提前批",
+            "source_id": "src_27_south_map_uaad",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_1"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-02-03",
+            "date_end": "2027-04-05",
+            "applicant_group": "全体申请人，包括尚未完成前置学位者",
+            "round": "常规第一轮",
+            "source_id": "src_27_south_fuacal",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_2"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-06-03",
+            "date_end": "2027-09-01",
+            "applicant_group": "仅限第一轮结束后仍有名额且开放提前申请的项目",
+            "round": "第二轮提前开放（有条件）",
+            "source_id": "src_27_south_fuacal",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_3"
+          },
+          {
+            "event": "application_window",
+            "date_type": "range",
+            "date": "2027-06-17",
+            "date_end": "2027-09-01",
+            "applicant_group": "仅限第一轮录取者注册后仍有名额的项目",
+            "round": "常规第二轮（有条件）",
+            "source_id": "src_27_south_fuacal",
+            "verification_status": "needs_review",
+            "timeline_id": "south27_4"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_e7205661368f",
+            "tests": [
+              {
+                "name": "非西语母语者：西班牙语 CEFR",
+                "min_score": "B2"
+              }
+            ],
+            "source_id": "src_27_south_ms_uama",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -802,17 +893,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_e7205661368f",
+            "status": "required",
+            "description": "数学或物理学 240 ECTS 本科可直接满足学术背景要求；其他 240 ECTS 本科须有至少 120 ECTS 数学等效内容，并证明其中具备 36 ECTS 相当于数学本科三、四年级的课程。",
+            "source_id": "src_27_south_ms_uama",
             "verification_status": "needs_review"
           },
-          "source_id": "src_e7205661368f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_south_ms_uama",
+          "verification_status": "needs_review",
+          "notes": "数学与应用硕士依校历第 3 页通用日程。国际提前批须电邮申请表与扫描件，换算均分至少 8.70/10，此门槛不适用于常规轮次。第二轮按项目余位决定是否开放及何时开放，两个起始日不是两次独立申请。常规要求以当届项目简章为准。"
         },
         "fees": [],
-        "source_id": "src_e7205661368f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_south_ms_uama",
+        "verification_status": "needs_review",
+        "materials": [
+          "身份证或护照",
+          "本科成绩单",
+          "简历",
+          "境外学历的均分等值证明",
+          "学位证或申领证明（如已毕业）",
+          "非西语母语申请人的西语 B2 证明"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_27_south_ms_uama"
       }
     ],
     "status": "active",

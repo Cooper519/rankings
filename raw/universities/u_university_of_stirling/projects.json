@@ -70,7 +70,7 @@
     "name": "MBA Business Administration",
     "degree": "MBA",
     "department": "Stirling Management School",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,10 +83,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_925bcc26a641",
-            "verification_status": "needs_review"
+            "source_id": "src_ukremap_stirmba",
+            "verification_status": "needs_review",
+            "timeline_id": "ukr_1"
           }
         ],
         "requirements": {
@@ -115,10 +116,11 @@
             "verification_status": "needs_review"
           },
           "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "verification_status": "needs_review",
+          "notes": "斯特灵大学官方 MBA 课程页明确标为 Withdrawn 且不再开设，不能按该版本申请 2027 年秋季。"
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
+        "source_id": "src_ukremap_stirmba",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +135,7 @@
     "name": "MSc Finance",
     "degree": "MSc",
     "department": "Stirling Management School",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/finance/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,8 +157,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_uk_stirling_finance",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +179,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A minimum of a second class honours degree or equivalent. Applicants without these formal qualifications but with significant appropriate/relevant work/life experience are encouraged to apply.",
+            "source_id": "src_27_uk_stirling_finance",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_stirling_finance",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic or UKVI 6.0 with a minimum of 5.5 in each sub-skill."
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_stirling_finance",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科成绩单和毕业证明，在读可交阶段成绩单",
+          "学历证明复印件",
+          "申请动机陈述",
+          "欧盟和国际申请人：必要时附认证译本",
+          "适用者提供英语能力证明",
+          "需签证的国际生：有效护照个人信息页",
+          "已在英国就读且需签证者：当前学生签证复印件"
+        ],
+        "material_source_id": "src_27_uk_stir_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +278,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "Stirling Management School",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/marketing/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +300,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_uk_stirling_marketing",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +322,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A minimum of a second class honours degree or equivalent. Applicants without these formal qualifications but with significant appropriate/relevant work experience are encouraged to apply.",
+            "source_id": "src_27_uk_stirling_marketing",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_stirling_marketing",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic or UKVI 6.0 with a minimum of 5.5 in each sub-skill."
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_stirling_marketing",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科成绩单和毕业证明，在读可交阶段成绩单",
+          "学历证明复印件",
+          "申请动机陈述",
+          "欧盟和国际申请人：必要时附认证译本",
+          "适用者提供英语能力证明",
+          "需签证的国际生：有效护照个人信息页",
+          "已在英国就读且需签证者：当前学生签证复印件"
+        ],
+        "material_source_id": "src_27_uk_stir_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +358,7 @@
     "name": "MSc International Business",
     "degree": "MSc",
     "department": "Stirling Management School",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/international-business/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +380,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_uk_stirling_international-business",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +402,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A minimum of a second class honours degree or equivalent. Applicants without these formal qualifications but with significant appropriate/relevant work/life experience are encouraged to apply.",
+            "source_id": "src_27_uk_stirling_international-business",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_stirling_international-business",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic or UKVI 6.0 with a minimum of 5.5 in each sub-skill."
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_stirling_international-business",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科成绩单和毕业证明，在读可交阶段成绩单",
+          "学历证明复印件",
+          "申请动机陈述",
+          "欧盟和国际申请人：必要时附认证译本",
+          "适用者提供英语能力证明",
+          "需签证的国际生：有效护照个人信息页",
+          "已在英国就读且需签证者：当前学生签证复印件"
+        ],
+        "material_source_id": "src_27_uk_stir_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +564,7 @@
     "name": "MSc Artificial Intelligence",
     "degree": "MSc",
     "department": "School of Computer Science",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/artificial-intelligence/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +586,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_uk_stirling_artificial-intelligence",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +608,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A minimum of a second class honours degree or equivalent. Applicants without these formal qualifications but with significant appropriate/relevant work experience are encouraged to apply.",
+            "source_id": "src_27_uk_stirling_artificial-intelligence",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_stirling_artificial-intelligence",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS Academic or UKVI 6.0 with a minimum of 5.5 in each sub-skill."
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_stirling_artificial-intelligence",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科成绩单和毕业证明，在读可交阶段成绩单",
+          "学历证明复印件",
+          "申请动机陈述",
+          "欧盟和国际申请人：必要时附认证译本",
+          "适用者提供英语能力证明",
+          "需签证的国际生：有效护照个人信息页",
+          "已在英国就读且需签证者：当前学生签证复印件"
+        ],
+        "material_source_id": "src_27_uk_stir_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,30 +1022,24 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "School of Natural Sciences",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/psychology-accredited-conversion-course/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_925bcc26a641",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_ukmore_stirling_psych",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -991,16 +1055,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A British Psychological Society accredited psychology conversion course for students who have a degree in another subject but want to pursue a career in psychology. A minimum of a second class honours degree or equivalent. Applicants without these formal qualifications but with significant appropriate/relevant work/life experience are encouraged to apply.",
+            "source_id": "src_ukmore_stirling_psych",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_stirling_psych",
+          "verification_status": "needs_review",
+          "notes": "仅适用 2027 年 9 月开学的认证心理学转换课程。\n官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS Academic or UKVI 6.0 with a minimum of 5.5 in each sub-skill."
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
+        "source_id": "src_ukmore_stirling_psych",
         "verification_status": "needs_review"
       }
     ],
@@ -1645,30 +1710,24 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "School of Health Sciences",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/public-health/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
         "academic_year": 2027,
         "entry_term": "fall",
         "status": "current",
-        "timelines": [
-          {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
-            "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_925bcc26a641",
-            "verification_status": "needs_review"
-          }
-        ],
+        "timelines": [],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              }
+            ],
+            "source_id": "src_ukmore_stirling_mph",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1684,16 +1743,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A minimum of a second class honours degree or equivalent in a relevant subject. Applicants without these formal qualifications but with significant appropriate/relevant work/life experience are encouraged to apply.",
+            "source_id": "src_ukmore_stirling_mph",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_ukmore_stirling_mph",
+          "verification_status": "needs_review",
+          "notes": "官网现行项目要求，适用 2027 秋季的细节仍须向院系确认。\n英语要求：IELTS Academic or UKVI 6.5 with a minimum of 6.0 in each sub-skill."
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
+        "source_id": "src_ukmore_stirling_mph",
         "verification_status": "needs_review"
       }
     ],
@@ -1708,7 +1768,7 @@
     "name": "MSc Sport Management",
     "degree": "MSc",
     "department": "School of Sport, Health and Applied Sciences",
-    "official_url": "https://www.stir.ac.uk/",
+    "official_url": "https://www.stir.ac.uk/courses/pg-taught/sport-management/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1730,8 +1790,13 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_925bcc26a641",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.0"
+              }
+            ],
+            "source_id": "src_27_uk_stirling_sport-management",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,17 +1812,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_925bcc26a641",
+            "status": "required",
+            "description": "A minimum of a second class honours degree or equivalent. Applicants without these formal qualifications but with significant appropriate/relevant work/life experience are encouraged to apply.",
+            "source_id": "src_27_uk_stirling_sport-management",
             "verification_status": "needs_review"
           },
-          "source_id": "src_925bcc26a641",
-          "verification_status": "needs_review"
+          "source_id": "src_27_uk_stirling_sport-management",
+          "verification_status": "needs_review",
+          "notes": "英语考试可选 IELTS，单项与等效资格见官网：IELTS 6.0 with 5.5 in each skill"
         },
         "fees": [],
-        "source_id": "src_925bcc26a641",
-        "verification_status": "needs_review"
+        "source_id": "src_27_uk_stirling_sport-management",
+        "verification_status": "needs_review",
+        "materials": [
+          "本科成绩单和毕业证明，在读可交阶段成绩单",
+          "学历证明复印件",
+          "申请动机陈述",
+          "欧盟和国际申请人：必要时附认证译本",
+          "适用者提供英语能力证明",
+          "需签证的国际生：有效护照个人信息页",
+          "已在英国就读且需签证者：当前学生签证复印件"
+        ],
+        "material_source_id": "src_27_uk_stir_docs",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

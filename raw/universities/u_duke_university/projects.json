@@ -16,13 +16,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f092a0d857b7",
+            "round": "常规，美国东部标准时间 23:59:59",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1003",
             "verification_status": "needs_review"
           }
         ],
@@ -55,8 +56,18 @@
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_1001",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "推荐信",
+          "目的陈述",
+          "个人经历陈述",
+          "简历",
+          "英语证明（非英语母语申请人按要求）"
+        ]
       }
     ],
     "status": "active",
@@ -70,7 +81,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,13 +90,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p18x5_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-16",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f092a0d857b7",
+            "applicant_group": "unknown",
+            "round": "保证审理截止",
+            "source_id": "src_27_mapus_p18x5",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p18x5_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-25",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "仅在有余位时继续审理的截止日",
+            "source_id": "src_27_mapus_p18x5",
             "verification_status": "needs_review"
           }
         ],
@@ -93,13 +116,13 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_f092a0d857b7",
+            "source_id": "src_map27_c9u_dulang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_f092a0d857b7",
+            "source_id": "src_27_mapus_p18x5",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -109,17 +132,29 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f092a0d857b7",
+            "status": "required",
+            "description": "杜克研究生院通则：须有美国获地区认证院校授予的学士学位或同等学历。境外授予学位的院校须获所在国教育主管机构认可。",
+            "source_id": "src_supp27_1001",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_1001",
+          "verification_status": "needs_review",
+          "notes": "母语非英语者须提交 TOEFL、IELTS 或 Duolingo English Test，部分申请者可免。首轮截止后仅在仍有名额时审查。 研究生院一般期望 TOEFL iBT 旧制 90、新制 5，或 IELTS Academic 7.0、Duolingo 125。2026 年 8 月至 2027 年 5 月提交的 2027 秋申请，英语成绩单日期不得早于 2024 年 8 月 1 日，Duolingo 必须包含单项成绩。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p18x5",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单（录取后交正式件）",
+          "三封推荐信",
+          "目的陈述",
+          "简历",
+          "按四分制计算的本科 GPA",
+          "线上录制视频回答",
+          "院系简答题"
+        ],
+        "material_source_id": "src_27_mapus_p18x5",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +168,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://gradschool.duke.edu/academics/programs-degrees/mechanical-engineering-and-materials-science-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,13 +177,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p18x8_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-19",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f092a0d857b7",
+            "applicant_group": "unknown",
+            "round": "保证审理截止",
+            "source_id": "src_27_mapus_p18x8",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p18x8_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-03-17",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "仅在有余位时继续审理的截止日",
+            "source_id": "src_27_mapus_p18x8",
             "verification_status": "needs_review"
           }
         ],
@@ -156,13 +203,13 @@
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_f092a0d857b7",
+            "source_id": "src_map27_c9u_dulang",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_f092a0d857b7",
+            "source_id": "src_27_mapus_p18x8",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -172,17 +219,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f092a0d857b7",
+            "status": "required",
+            "description": "杜克研究生院通则：须有美国获地区认证院校授予的学士学位或同等学历。境外授予学位的院校须获所在国教育主管机构认可。",
+            "source_id": "src_supp27_1001",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_supp27_1001",
+          "verification_status": "needs_review",
+          "notes": "母语非英语者须提交 TOEFL、IELTS 或 Duolingo English Test，部分申请者可免。首轮截止后仅在仍有名额时审查。 研究生院一般期望 TOEFL iBT 旧制 90、新制 5，或 IELTS Academic 7.0、Duolingo 125。2026 年 8 月至 2027 年 5 月提交的 2027 秋申请，英语成绩单日期不得早于 2024 年 8 月 1 日，Duolingo 必须包含单项成绩。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p18x8",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单（录取后交正式件）",
+          "三封推荐信",
+          "目的陈述",
+          "简历",
+          "按四分制计算的本科 GPA",
+          "线上录制视频回答"
+        ],
+        "material_source_id": "src_27_mapus_p18x8",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +254,7 @@
     "name": "MSc Civil Engineering",
     "degree": "MSc",
     "department": "Department of Civil and Environmental Engineering",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://gradschool.duke.edu/academics/programs-degrees/civil-and-environmental-engineering-ms/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,27 +263,44 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "time_p18x3_1",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-01-10",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f092a0d857b7",
+            "applicant_group": "unknown",
+            "round": "保证审理截止",
+            "source_id": "src_27_mapus_p18x3",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "time_p18x3_2",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-25",
+            "date_end": null,
+            "applicant_group": "unknown",
+            "round": "仅在有余位时继续审理的截止日",
+            "source_id": "src_27_mapus_p18x3",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f092a0d857b7",
+            "tests": [
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "90"
+              }
+            ],
+            "source_id": "src_map27_c9u_ducms",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_f092a0d857b7",
+            "source_id": "src_27_mapus_p18x3",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -235,17 +310,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f092a0d857b7",
+            "status": "required",
+            "description": "本科 GPA 最低 3.2。通常需土木、环境工程或相关 STEM 学位，具数学、物理和工程基础；地球科学、应用数学、计算机等相邻学科具备相应技术准备也可申请。",
+            "source_id": "src_map27_c9u_ducms",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_c9u_ducms",
+          "verification_status": "needs_review",
+          "notes": "母语非英语者须提交 TOEFL、IELTS 或 Duolingo English Test，部分申请者可免。首轮截止后仅在仍有名额时审查。 研究生院一般期望 TOEFL iBT 旧制 90、新制 5，或 IELTS Academic 7.0、Duolingo 125。2026 年 8 月至 2027 年 5 月提交的 2027 秋申请，英语成绩单日期不得早于 2024 年 8 月 1 日，Duolingo 必须包含单项成绩。 土木与环境工程系另明确列出旧制 TOEFL iBT 90 的最低要求；采用新制或其他考试时按研究生院及院系最新说明核对。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_p18x3",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单（录取后交正式件）",
+          "三封推荐信",
+          "目的陈述",
+          "简历",
+          "按四分制计算的本科 GPA",
+          "线上录制视频回答"
+        ],
+        "material_source_id": "src_27_mapus_p18x3",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -268,13 +354,14 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "app_27_0",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f092a0d857b7",
+            "round": "视名额审核，美国东部标准时间 23:59:59",
+            "applicant_group": "all",
+            "source_id": "src_supp27_1003",
             "verification_status": "needs_review"
           }
         ],
@@ -307,8 +394,18 @@
           "verification_status": "needs_review"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_supp27_1001",
+        "verification_status": "needs_review",
+        "material_source_id": "src_supp27_1001",
+        "material_verification_status": "needs_review",
+        "materials": [
+          "成绩单",
+          "推荐信",
+          "目的陈述",
+          "个人经历陈述",
+          "简历",
+          "英语证明（非英语母语申请人按要求）"
+        ]
       }
     ],
     "status": "active",
@@ -385,7 +482,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://chem.duke.edu/sites/chem.duke.edu/files/documents/GSHandbook_2025-26.pdf",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -429,11 +526,12 @@
             "source_id": "src_f092a0d857b7",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_diu_dchem",
+          "verification_status": "needs_review",
+          "notes": "化学系 2025/26 手册第 38 页仅确认博士转硕，彼时不受理以 MS 为最终目标的申请；不据此推断 2027 秋政策。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
+        "source_id": "src_map27_diu_dchem",
         "verification_status": "needs_review"
       }
     ],
@@ -448,7 +546,7 @@
     "name": "MS Biology",
     "degree": "MS",
     "department": "Department of Biological Sciences",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://biology.duke.edu/concurrent-biology-master-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -487,17 +585,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f092a0d857b7",
+            "status": "required",
+            "description": "本校其他项目在读博士，须取得生物系论文导师同意及原博士项目批准。",
+            "source_id": "src_map27_diu_dbio",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_diu_dbio",
+          "verification_status": "needs_review",
+          "notes": "仅核实校内博士兼读生物学 MS，向生物系研究生项目主任书面申请。以下学分为课程计划要求，并非申请时须已取得的学分。 现行要求，须复核 2027 秋适用性。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_map27_diu_dbio",
+        "verification_status": "needs_review",
+        "materials": [
+          "课程计划（总计至少 30 学分，含至少 24 计分学分，其中生物学至少 9 学分）",
+          "论文课题简介、导师及另两位委员名单",
+          "导师确认函或邮件",
+          "原博士项目主任确认"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_diu_dbio"
       }
     ],
     "status": "active",
@@ -700,7 +807,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Fuqua School of Business",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://www.fuqua.duke.edu/programs/daytime-mba",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -739,17 +846,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f092a0d857b7",
+            "status": "required",
+            "description": "须在入学前取得认可院校学士学位，不限专业。接受五年内的 GMAT、GRE 或 EA，无最低分要求。",
+            "source_id": "src_27_eusa_e18md",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_27_eusa_e18md",
+          "verification_status": "needs_review",
+          "notes": "限日间 MBA。申请时可自报成绩，录取后交正式成绩。Fuqua 不接收 ESL 考试成绩；MBA/MEM 双学位中的 MEM 需另交。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s18mba",
+        "verification_status": "needs_review",
+        "materials": [
+          "非正式成绩单，非英文须附认证译本",
+          "简历",
+          "一题短答及两篇较长文书",
+          "首次申请者一封推荐信",
+          "GMAT、GRE 或 EA 成绩"
+        ],
+        "material_source_id": "src_27_eusa_e18md",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1006,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "Duke University School of Nursing",
-    "official_url": "https://www.duke.edu/",
+    "official_url": "https://nursing.duke.edu/academic-programs/msn-master-science-nursing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -916,9 +1033,9 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_f092a0d857b7",
+            "source_id": "src_map27_awu_dn",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -928,17 +1045,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f092a0d857b7",
+            "status": "required",
+            "description": "须持 ACEN 或 CCNE 认证护理学士，或获认可的护理副学士及任意学士学位；须持拟执业州有效注册护士执照。GPA 3.0/4.0 优先考虑。 须完成 3 学分普通或入门统计学，成绩 C 或以上；AP 统计学 3 分或以上亦可。急性护理方向申请前须至少一年护理经验。",
+            "source_id": "src_map27_awu_dn",
             "verification_status": "needs_review"
           },
-          "source_id": "src_f092a0d857b7",
-          "verification_status": "needs_review"
+          "source_id": "src_map27_awu_dn",
+          "verification_status": "needs_review",
+          "notes": "学院现行 MSN 政策为滚动审理、满额即止；部分方向另有经验要求。未标明 2027 秋专属截止日。"
         },
         "fees": [],
-        "source_id": "src_f092a0d857b7",
-        "verification_status": "needs_review"
+        "source_id": "src_27_mapus_s18nu",
+        "verification_status": "needs_review",
+        "materials": [
+          "所有获得大学学分的院校成绩单",
+          "三封专业推荐信，NP 申请人至少一封须由申请方向的 MD、DO、PA 或 NP 提供",
+          "三篇必答短文，每个文本框上限 2,000 字符",
+          "简历或履历"
+        ],
+        "material_verification_status": "needs_review",
+        "material_source_id": "src_map27_awu_dn"
       }
     ],
     "status": "active",

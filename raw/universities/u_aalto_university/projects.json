@@ -7,7 +7,7 @@
     "name": "MSc Electronics and Nanotechnology",
     "degree": "MSc",
     "department": "School of Electrical Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/electronics-and-nanotechnology-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,62 +16,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "电气工程、物理或相关本科；其他背景须证明已有足够的相关技能与知识。",
+            "status": "required",
+            "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_aelectronics_and_nanotechnology",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "项目动机问卷",
+          "简历",
+          "AI 工具使用说明（如有）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Electrical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_comms_eng",
@@ -81,7 +127,7 @@
     "name": "MSc Communications Engineering",
     "degree": "MSc",
     "department": "School of Electrical Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/communications-engineering-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -90,62 +136,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_acommunications_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_acommunications_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "description": "相关本科；须有线代、微积分、概率统计、编程和软件工程等课程基础。",
+            "status": "required",
+            "source_id": "src_27_aalto_acommunications_engineering",
+            "verification_status": "extracted"
           },
-          "source_id": "src_f34a6127c003",
+          "gre": {
+            "status": "optional",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "optional",
+            "min_score": null
+          },
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_acommunications_engineering",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_acommunications_engineering",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_acommunications_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_acommunications_engineering",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "动机问卷（须按项目模板）",
+          "简历",
+          "AI 工具使用或未使用声明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Electrical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_automation_ee",
@@ -155,7 +247,7 @@
     "name": "MSc Automation and Electrical Engineering",
     "degree": "MSc",
     "department": "School of Electrical Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/automation-and-electrical-engineering-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -164,62 +256,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "电气、自动化、控制工程、物理等相关本科，其他背景按先修课评估；数学、编程及物理或化学是考察内容。",
+            "status": "required",
+            "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_aautomation_and_electrical_engineering",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "项目动机问卷",
+          "简历",
+          "AI 工具使用说明（如有）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Electrical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_acoustics",
@@ -229,7 +367,7 @@
     "name": "MSc Acoustics and Audio Technology",
     "degree": "MSc",
     "department": "School of Electrical Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/acoustics-and-audio-technology-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -238,62 +376,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aacoustics_and_audio_technology",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aacoustics_and_audio_technology",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "description": "相关本科，须具备线代、傅里叶分析、概率统计、经典物理与力学、数字信号处理、机器学习基础和编程能力。",
+            "status": "required",
+            "source_id": "src_27_aalto_aacoustics_and_audio_technology",
+            "verification_status": "extracted"
           },
-          "source_id": "src_f34a6127c003",
+          "gre": {
+            "status": "optional",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "optional",
+            "min_score": null
+          },
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_aacoustics_and_audio_technology",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_aacoustics_and_audio_technology",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_aacoustics_and_audio_technology",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_aacoustics_and_audio_technology",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "动机问卷（须按项目模板）",
+          "简历",
+          "AI 工具使用或未使用声明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Electrical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_speech_lang",
@@ -377,7 +561,7 @@
     "name": "MSc Water and Environmental Engineering",
     "degree": "MSc",
     "department": "School of Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/water-and-environmental-engineering-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -386,62 +570,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_awater_and_environmental_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_awater_and_environmental_engineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "水利、环境、土木等相关本科或同等学位，须有数学及计算方法基础。",
+            "status": "required",
+            "source_id": "src_27_aalto_awater_and_environmental_engineering",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_awater_and_environmental_engineering",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_awater_and_environmental_engineering",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_awater_and_environmental_engineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_awater_and_environmental_engineering",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "英文动机信（最多 1 页）",
+          "英文简历（最多 2 页）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Environmental Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_signal_processing",
@@ -451,7 +680,7 @@
     "name": "MSc Signal Processing and Data Science",
     "degree": "MSc",
     "department": "School of Electrical Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/signal-processing-and-data-science-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -460,62 +689,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_asignal_processing_and_data_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_asignal_processing_and_data_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "description": "相关本科，须具备线代、微积分、概率论、编程、机器学习基础、数字信号处理、算法及数据结构基础。",
+            "status": "required",
+            "source_id": "src_27_aalto_asignal_processing_and_data_science",
+            "verification_status": "extracted"
           },
-          "source_id": "src_f34a6127c003",
+          "gre": {
+            "status": "optional",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "optional",
+            "min_score": null
+          },
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_asignal_processing_and_data_science",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_asignal_processing_and_data_science",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_asignal_processing_and_data_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_asignal_processing_and_data_science",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "动机问卷（须按项目模板）",
+          "简历",
+          "AI 工具使用或未使用声明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Data Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_hydrogen_elec",
@@ -599,7 +874,7 @@
     "name": "MSc Geoengineering",
     "degree": "MSc",
     "department": "School of Engineering",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/geoengineering-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -608,62 +883,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_ageoengineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_ageoengineering",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "相关本科，重点审查数学与计算、力学、材料强度、地质和岩土工程基础。",
+            "status": "required",
+            "source_id": "src_27_aalto_ageoengineering",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_ageoengineering",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_ageoengineering",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_ageoengineering",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_ageoengineering",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "动机信",
+          "简历",
+          "评分制度说明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Civil Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_comp_sci",
@@ -673,7 +994,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "School of Science",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -682,62 +1003,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_acomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_acomputer_science",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gre": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "gmat": {
-            "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "description": "相关本科；须有线代、微积分、概率统计、离散数学、编程、算法与数据结构、数据库、计算理论、操作系统、网络与分布式系统和软件工程基础。",
+            "status": "required",
+            "source_id": "src_27_aalto_acomputer_science",
+            "verification_status": "extracted"
           },
-          "source_id": "src_f34a6127c003",
+          "gre": {
+            "status": "optional",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "optional",
+            "min_score": null
+          },
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_acomputer_science",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_acomputer_science",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_acomputer_science",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_acomputer_science",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "动机信",
+          "简历",
+          "AI 工具使用或未使用声明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Computer Science",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_machine_learning",
@@ -747,7 +1114,7 @@
     "name": "MSc Machine Learning, Data Science and AI",
     "degree": "MSc",
     "department": "School of Science",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -756,62 +1123,109 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "相关本科；须修线代、微积分、概率统计、离散数学、编程、算法与数据结构和数据库。以本科院校所在地分组：第 2 组须提交 GRE，不设最低分；欧盟、欧洲经济区或瑞士院校本科属第 1 组。",
+            "status": "required",
+            "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "动机信",
+          "简历",
+          "AI 工具使用或未使用声明",
+          "GRE 成绩（仅第 2 组必交）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Machine Learning",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_life_tech",
@@ -821,7 +1235,7 @@
     "name": "MSc Life Science Technologies",
     "degree": "MSc",
     "department": "School of Science",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/life-science-technologies-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -830,62 +1244,107 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_alife_science_technologies",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_alife_science_technologies",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "理工科相关本科。适合的学位应在计算科学、数学、自然科学与工程三类中覆盖至少两类，合计至少 90 ECTS。",
+            "status": "required",
+            "source_id": "src_27_aalto_alife_science_technologies",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_alife_science_technologies",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_alife_science_technologies",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_alife_science_technologies",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_alife_science_technologies",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "在线自评表及摘要 PDF",
+          "英文动机信"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Biomedical Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_digital_media",
@@ -1117,7 +1576,7 @@
     "name": "MSc Business Analytics",
     "degree": "MSc",
     "department": "School of Business",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/business-analytics-master-of-science-economics-and-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1126,62 +1585,109 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_abusiness_analytics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_abusiness_analytics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "商科分析相关课程第 1 组至少 18 ECTS、第 2 组至少 24 ECTS。芬兰应用科学大学或境外高校本科属第 2 组：须提交 GMAT 600（Focus 555）或 GRE 语文 157、数学 158。第 1 组不要求该考试。",
+            "status": "required",
+            "source_id": "src_27_aalto_abusiness_analytics",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "测试为分组二选一，不应展示为所有申请者的两项硬性要求；详见 Aalto GMAT/GRE 条件。",
+          "source_id": "src_27_aalto_abusiness_analytics",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
-            "amount": "17000",
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "unknown",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
-            "verification_status": "extracted"
+            "condition": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。",
+            "source_id": "src_27_aalto_abusiness_analytics",
+            "verification_status": "needs_review"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_abusiness_analytics",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_abusiness_analytics",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "相关课程描述 PDF",
+          "动机信",
+          "简历",
+          "GMAT 或 GRE 成绩（仅第 2 组）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Business",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_finance",
@@ -1265,7 +1771,7 @@
     "name": "MSc Accounting",
     "degree": "MSc",
     "department": "School of Business",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/accounting-master-of-science-economics-and-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1274,62 +1780,109 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aaccounting",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aaccounting",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "考察会计基础，成功申请者通常已修至少 18 ECTS 会计课，涵盖财务和管理会计。芬兰应用科学大学或境外高校本科属第 2 组：须提交 GMAT 550（Focus 515）或 GRE 语文 154、数学 155。第 1 组不要求该考试。",
+            "status": "required",
+            "source_id": "src_27_aalto_aaccounting",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "测试为分组二选一，不应展示为所有申请者的两项硬性要求；详见 Aalto GMAT/GRE 条件。",
+          "source_id": "src_27_aalto_aaccounting",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
-            "amount": "17000",
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "unknown",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
-            "verification_status": "extracted"
+            "condition": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。",
+            "source_id": "src_27_aalto_aaccounting",
+            "verification_status": "needs_review"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_aaccounting",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_aaccounting",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "相关课程描述 PDF",
+          "动机信或动机视频",
+          "简历",
+          "GMAT 或 GRE 成绩（仅第 2 组）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Business",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_management",
@@ -1413,7 +1966,7 @@
     "name": "MSc Marketing",
     "degree": "MSc",
     "department": "School of Business",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/marketing-master-of-science-economics-and-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1422,62 +1975,108 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_amarketing",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_amarketing",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "须修本科市场营销入门与统计学，或同等课程。芬兰应用科学大学或境外高校本科属第 2 组：须提交 GMAT 550（Focus 515）或 GRE 语文 154、数学 155。第 1 组不要求该考试。",
+            "status": "required",
+            "source_id": "src_27_aalto_amarketing",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "测试为分组二选一，不应展示为所有申请者的两项硬性要求；详见 Aalto GMAT/GRE 条件。",
+          "source_id": "src_27_aalto_amarketing",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
-            "amount": "17000",
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "unknown",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
-            "verification_status": "extracted"
+            "condition": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。",
+            "source_id": "src_27_aalto_amarketing",
+            "verification_status": "needs_review"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_amarketing",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_amarketing",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "相关课程描述 PDF",
+          "动机视频（2 分钟）",
+          "GMAT 或 GRE 成绩（仅第 2 组）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Business",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_economics",
@@ -1487,7 +2086,7 @@
     "name": "MSc Economics",
     "degree": "MSc",
     "department": "School of Business",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/economics-master-of-science-economics-and-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1496,62 +2095,109 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aeconomics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aeconomics",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "通常修过中级宏观经济学、微观经济学、计量经济学和经济学数学方法或等效课程。芬兰应用科学大学或境外高校本科属第 2 组：须提交 GMAT 550（Focus 515）或 GRE 语文 154、数学 155。第 1 组不要求该考试。",
+            "status": "required",
+            "source_id": "src_27_aalto_aeconomics",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "测试为分组二选一，不应展示为所有申请者的两项硬性要求；详见 Aalto GMAT/GRE 条件。",
+          "source_id": "src_27_aalto_aeconomics",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
-            "amount": "17000",
+            "fee_id": "tuition_international",
+            "type": "tuition",
+            "amount": "unknown",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
-            "verification_status": "extracted"
+            "condition": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。",
+            "source_id": "src_27_aalto_aeconomics",
+            "verification_status": "needs_review"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_aeconomics",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_aeconomics",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "相关课程描述 PDF",
+          "动机信",
+          "简历",
+          "GMAT 或 GRE 成绩（仅第 2 组）"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Business",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_industrial_mgmt",
@@ -1561,7 +2207,7 @@
     "name": "MSc Industrial Engineering and Management",
     "degree": "MSc",
     "department": "School of Science",
-    "official_url": "https://www.aalto.fi/en",
+    "official_url": "https://www.aalto.fi/en/study-options/industrial-engineering-and-management-master-of-science-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1570,62 +2216,109 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "range",
+            "timeline_id": "application_open",
+            "event": "application_open",
+            "date_type": "exact",
             "date": "2026-12-07",
-            "date_end": "2027-01-05",
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_f34a6127c003",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aindustrial_engineering_and_management",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-01-05",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aindustrial_engineering_and_management",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "document_deadline",
+            "event": "document_deadline",
+            "date_type": "exact",
+            "date": "2027-01-12",
+            "date_end": null,
+            "applicant_group": "all",
+            "round": "常规申请（截止当日 23:59，UTC+2）",
+            "source_id": "src_27_aalto_aapply",
             "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（写作 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 起总分 ≥4.5、单项 ≥4；此前总分 ≥92、写作 ≥22"
+              }
+            ],
+            "source_id": "src_27_aalto_alang",
+            "verification_status": "extracted"
+          },
+          "academic": {
+            "description": "通常要求工程本科且含至少 25 ECTS 商科课程；其他学位需另满足数学、计算机、理工基础及工程方向课程条件。",
+            "status": "required",
+            "source_id": "src_27_aalto_aindustrial_engineering_and_management",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
           "gmat": {
             "status": "unknown",
-            "min_score": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
+            "min_score": null
           },
-          "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_f34a6127c003",
-            "verification_status": "needs_review"
-          },
-          "source_id": "src_f34a6127c003",
+          "notes": "通用申请材料及翻译要求见校级申请页。英语可按校方规定以学历等途径证明。",
+          "source_id": "src_27_aalto_aindustrial_engineering_and_management",
           "verification_status": "needs_review"
         },
         "fees": [
           {
-            "fee_type": "tuition",
+            "fee_id": "tuition_international",
+            "type": "tuition",
             "amount": "17000",
             "currency": "EUR",
-            "period": "year",
+            "period": "per_year",
             "applicant_group": "non_eu_eea",
-            "condition": "Master's studies",
-            "source_id": "src_f34a6127c003",
+            "condition": "非欧盟或欧洲经济区公民，豁免情形以官网为准。",
+            "source_id": "src_27_aalto_aindustrial_engineering_and_management",
             "verification_status": "extracted"
           }
         ],
-        "source_id": "src_f34a6127c003",
-        "verification_status": "extracted"
+        "source_id": "src_27_aalto_aindustrial_engineering_and_management",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_aalto_aindustrial_engineering_and_management",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（已毕业者）",
+          "本科成绩单",
+          "英语能力证明",
+          "身份证件（按校方豁免条件）",
+          "英文动机信",
+          "简历",
+          "至少一封推荐信",
+          "评分制度说明"
+        ]
       }
     ],
     "status": "active",
-    "verification_status": "extracted"
+    "verification_status": "extracted",
+    "subject": "Industrial Engineering",
+    "teaching_language": [
+      "English"
+    ],
+    "study_mode": "full_time"
   },
   {
     "project_id": "u_aalto_university_main_architecture",

@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "project_id": "u_university_of_twente_main_comp_sci",
+    "university_id": "u_university_of_twente",
+    "campus_id": "main",
+    "normalized_program_code": "comp_sci",
+    "name": "MSc Computer Science",
+    "degree": "MSc",
+    "status": "active",
+    "admission_cycles": [
+      {
+        "cycle_id": "27fall",
+        "academic_year": 2027,
+        "entry_term": "fall",
+        "status": "current",
+        "source_id": "src_27_twent_twtool",
+        "verification_status": "needs_review",
+        "material_source_id": "src_27_twent_twentry",
+        "material_verification_status": "extracted",
+        "materials": [
+          "学位证书（在读者可后补）",
+          "成绩单及均分证明",
+          "课程说明",
+          "英文论文摘要或论文计划",
+          "简历",
+          "动机信（最多 1,000 词）",
+          "英语能力证明"
+        ],
+        "timelines": [
+          {
+            "timeline_id": "deadline_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "before_date": true,
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "按当前国籍：非 EEA（须在此日前提交完整材料）",
+            "source_id": "src_27_twent_twfacts",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "deadline_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-07-01",
+            "before_date": true,
+            "date_end": null,
+            "applicant_group": "eu_eea",
+            "round": "按当前国籍：EEA（不含荷兰，须在此日前提交完整材料）",
+            "source_id": "src_27_twent_twfacts",
+            "verification_status": "extracted"
+          }
+        ],
+        "requirements": {
+          "language": {
+            "status": "required",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2027 秋季专栏：新版总分 5，阅读、听力、写作各 ≥5，口语 ≥4.5；旧版总分 100、单项 ≥25。通用清单另列旧版 90，须向校方核实"
+              }
+            ],
+            "source_id": "src_27_twent_twentry",
+            "verification_status": "needs_review"
+          },
+          "academic": {
+            "description": "国际学历：研究型大学计算机科学、计算机工程、商务信息技术或同等本科；计算机 ≥60 ECTS，数学 ≥20 ECTS，研究项目与方法 ≥15 ECTS。须先完成资格检查。截止日按当前国籍，不按学历或居留许可；荷兰籍另查。",
+            "status": "required",
+            "source_id": "src_27_twent_twentry",
+            "verification_status": "extracted"
+          },
+          "gre": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "gmat": {
+            "status": "unknown",
+            "min_score": null
+          },
+          "notes": "申请费 €100 适用于非荷兰高等教育学历的国际申请人，非注册费。均分门槛依学历国而异。所有申请材料须在对应截止日前完整提交。",
+          "source_id": "src_27_twent_twentry",
+          "verification_status": "needs_review"
+        },
+        "fees": [
+          {
+            "fee_id": "tuition_non_eea",
+            "type": "tuition",
+            "amount": "22320",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 学年全日制项目，非 EU/EEA 适用的院校费率，豁免另计。",
+            "source_id": "src_27_twent_twfee",
+            "verification_status": "extracted"
+          },
+          {
+            "fee_id": "tuition_eea",
+            "type": "tuition",
+            "amount": "2771",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "eu_eea",
+            "condition": "2027/28 学年，限符合荷兰法定学费条件的 EU/EEA 学生，非自动适用。",
+            "source_id": "src_27_twent_twfee",
+            "verification_status": "extracted"
+          }
+        ]
+      }
+    ],
+    "subject": "Computer Science",
+    "official_url": "https://www.utwente.nl/en/education/master/programmes/computer-science/",
+    "teaching_language": [
+      "English"
+    ],
+    "verification_status": "extracted",
+    "study_mode": "full_time"
+  }
+]

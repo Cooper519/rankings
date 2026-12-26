@@ -7,7 +7,7 @@
     "name": "Master of Accounting",
     "degree": "MAcc",
     "department": "College of Business, Government and Law",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-accounting",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -46,17 +46,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：受认可的非会计专业本科，不要求工作经历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_accounting"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_accounting",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "46300",
+            "condition": "2027 年国际生两年制课程年度学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_flinders_accounting",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_flinders_accounting",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +89,7 @@
     "name": "Master of Business Administration",
     "degree": "MBA",
     "department": "College of Business, Government and Law",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/business/master-business-administration",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +111,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_a1adc6604fe9",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT (Australia)",
+                "min_score": "79"
+              }
+            ],
+            "source_id": "src_27_oc8_fl_english",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,16 +137,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "通用 MBA 通常要求认可院校的本科或工商管理 Graduate Certificate；可凭工作经历申请该证书课程，不同 MBA 方向另核。",
+            "source_id": "src_27_oc4_u_flinders_university_main_business",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc8_fl_english",
+          "verification_status": "needs_review",
+          "notes": "MBA 专项标准，雅思各项至少 6；托福口语 18、写作 21、阅读 13、听力 12。国际生现行规则：须在注册考点考试；符合条件的英语授课学历、认可语言课程等可作替代证明。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc8_fl_english",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +414,7 @@
     "name": "Master of Project Management",
     "degree": "MPM",
     "department": "College of Business, Government and Law",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/master-project-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -424,17 +453,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "本科同等学历，或本校项目管理研究生文凭或证书；其他学校的研究生文凭、证书逐案审核。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_project_mgmt"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_project_mgmt",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc_flinders_project_mgmt",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +484,7 @@
     "name": "Master of Public Administration",
     "degree": "MPA",
     "department": "College of Business, Government and Law",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MPADFP",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -487,16 +523,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "通常须有认可本科或同等学历；仅持公共管理、公共政策或国际关系研究生证书等资格的申请人另有 GPA 要求。",
+            "source_id": "src_27_oc4_fhandbook_mpadfp",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_mpadfp",
+          "verification_status": "needs_review",
+          "notes": "2027 手册 MPADFP，限 Flinders City 校区两年制。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_mpadfp",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +548,7 @@
     "name": "Master of Laws",
     "degree": "LLM",
     "department": "College of Business, Government and Law",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MLAW",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -550,16 +587,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "限研究型：澳大利亚荣誉本科且包含拟研究领域的相关学习，或经认定的同等学历；申请人还须证明能在最长年限内完成学位。",
+            "source_id": "src_27_oc4_fhandbook_mlaw",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_mlaw",
+          "verification_status": "needs_review",
+          "notes": "2027 官方手册 MLAW，只适用于研究型路径。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_mlaw",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +612,7 @@
     "name": "Master of Social Work",
     "degree": "MSW",
     "department": "College of Education, Psychology and Social Work",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MSWGE",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -613,16 +651,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "Graduate Entry 需本科或同等学历，并有至少一年全日制等量的社会及行为科学课程。",
+            "source_id": "src_27_oc4_fhandbook_mswge",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_mswge",
+          "verification_status": "needs_review",
+          "notes": "2027 课程手册 MSWGE，限 Graduate Entry。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_mswge",
         "verification_status": "needs_review"
       }
     ],
@@ -637,7 +676,7 @@
     "name": "Master of Education",
     "degree": "MEd",
     "department": "College of Education, Psychology and Social Work",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/master-education",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -676,17 +715,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常要求本科或同等学历，或教育研究生证书及相近资历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_education"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_education",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "40000",
+            "condition": "2027 年国际生两年制课程年度学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_flinders_education",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_flinders_education",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -700,7 +758,7 @@
     "name": "Master of Teaching",
     "degree": "MT",
     "department": "College of Education, Psychology and Social Work",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-teaching-primary",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -739,17 +797,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "小学方向：认可本科或同等学历；已持同领域教学资质者通常不获录取。",
+            "source_id": "src_27_oc2_flinders_postgraduate_teaching_primary",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc2_flinders_postgraduate_teaching_primary",
+          "verification_status": "needs_review",
+          "notes": "现行项目页申请条件摘要；未注明年份的条件须复核 2027 年适用性。 限小学方向。 材料为校级通用清单，项目和申请通道可能另有要求。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc2_flinders_postgraduate_teaching_primary",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -763,7 +828,7 @@
     "name": "Master of Psychology",
     "degree": "MPsych",
     "department": "College of Education, Psychology and Social Work",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MPSC",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -802,16 +867,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "仅 Clinical 方向：认可院校心理学一等或高二等荣誉学位，或同等资格。",
+            "source_id": "src_27_oc4_fhandbook_mpsc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_mpsc",
+          "verification_status": "needs_review",
+          "notes": "2027 课程手册 MPSC，仅临床心理学方向。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_mpsc",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +892,7 @@
     "name": "Master of Counselling",
     "degree": "MCouns",
     "department": "College of Education, Psychology and Social Work",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MCBH",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -865,16 +931,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "仅行为健康方向：通常须有认可院校健康相关学位或同等资格，也可凭弗林德斯大学认知行为治疗或行为健康（咨询）Graduate Diploma 申请。",
+            "source_id": "src_27_oc6_fli_mcbh",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc6_fli_mcbh",
+          "verification_status": "needs_review",
+          "notes": "仅适用于 2027 手册 MCBH 所列行为健康方向。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc6_fli_mcbh",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +956,7 @@
     "name": "Master of Public Health",
     "degree": "MPH",
     "department": "College of Medicine and Public Health",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/master-public-health",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -928,17 +995,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "两年制通常要求本科或同等学历；1.5 年制通常要求健康相关本科，或本科加至少 2 年公共卫生相关工作经历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_public_health"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_public_health",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc_flinders_public_health",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1026,7 @@
     "name": "Master of Health Administration",
     "degree": "MHA",
     "department": "College of Medicine and Public Health",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MHAD",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -996,11 +1070,12 @@
             "source_id": "src_a1adc6604fe9",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_mhad",
+          "verification_status": "needs_review",
+          "notes": "【暂停招生】2027 校方手册 MHAD 唯一授课点自 2024 年起转入在读生收尾教学，不据此接受新生申请。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_mhad",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1153,7 @@
     "name": "Master of Nursing",
     "degree": "MN",
     "department": "College of Nursing and Health Sciences",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-nursing",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1117,17 +1192,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "护理本科或同等学历，须有现行注册护士资格，近 5 年至少 1 年等效全职注册护士经历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_nursing"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_nursing",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc_flinders_nursing",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1223,7 @@
     "name": "Master of Computer Science",
     "degree": "MCompSc",
     "department": "College of Science and Engineering",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-master-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1180,17 +1262,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：计算机、IT、ICT 工程等相关本科或计算机科学研究生文凭，默认具备本科二年级计算机知识。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_computer_science"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_computer_science",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "45000",
+            "condition": "2027 年国际生两年制课程年度学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_flinders_computer_science",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_flinders_computer_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1204,7 +1305,7 @@
     "name": "Master of Information Technology",
     "degree": "MIT",
     "department": "College of Science and Engineering",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-information-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1243,17 +1344,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：通常须获认可的本科或同等学历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_information_technology"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_information_technology",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "45000",
+            "condition": "2027 年国际生两年制课程年度学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_flinders_information_technology",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_flinders_information_technology",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1267,7 +1387,7 @@
     "name": "Master of Data Science",
     "degree": "MDatSc",
     "department": "College of Science and Engineering",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1306,17 +1426,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "国际申请：计算机、IT、ICT 数学或统计等相关本科，或数据科学研究生文凭；默认具备本科二年级计算机知识和高中数学基础。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_data_science"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_data_science",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc_flinders_data_science",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1457,7 @@
     "name": "Master of Engineering",
     "degree": "MEng",
     "department": "College of Science and Engineering",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MENGR",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1369,16 +1496,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "限研究型：澳大利亚荣誉本科且包含拟研究领域的相关学习，或经认定的同等学历；申请人还须证明能在最长年限内完成学位。",
+            "source_id": "src_27_oc4_fhandbook_mengr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_mengr",
+          "verification_status": "needs_review",
+          "notes": "2027 官方手册 MENGR，只适用于研究型路径。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_mengr",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +1584,7 @@
     "name": "Master of Science",
     "degree": "MSc",
     "department": "College of Science and Engineering",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MSC",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1495,16 +1623,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "限研究型：澳大利亚荣誉本科且包含拟研究领域的相关学习，或经认定的同等学历；申请人还须证明能在最长年限内完成学位。",
+            "source_id": "src_27_oc4_fhandbook_msc",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_msc",
+          "verification_status": "needs_review",
+          "notes": "2027 官方手册 MSC，只适用于研究型路径。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_msc",
         "verification_status": "needs_review"
       }
     ],
@@ -1519,7 +1648,7 @@
     "name": "Master of Biotechnology",
     "degree": "MBiotech",
     "department": "College of Science and Engineering",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/master-biotechnology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1558,17 +1687,24 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "通常需获认可的生物、农业或医学科学相关学位。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_biotechnology"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_biotechnology",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "source_id": "src_27_oc_flinders_biotechnology",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +1844,7 @@
     "name": "Master of Arts",
     "degree": "MA",
     "department": "College of Humanities, Arts and Social Sciences",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://handbook.flinders.edu.au/courses/2027/MA",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1747,16 +1883,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
+            "status": "required",
+            "description": "限研究型：澳大利亚荣誉本科且包含拟研究领域的相关学习，或经认定的同等学历；申请人还须证明能在最长年限内完成学位。",
+            "source_id": "src_27_oc4_fhandbook_ma",
             "verification_status": "needs_review"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc4_fhandbook_ma",
+          "verification_status": "needs_review",
+          "notes": "2027 官方手册 MA，只适用于研究型路径。"
         },
         "fees": [],
-        "source_id": "src_a1adc6604fe9",
+        "source_id": "src_27_oc4_fhandbook_ma",
         "verification_status": "needs_review"
       }
     ],
@@ -1771,7 +1908,7 @@
     "name": "Master of International Relations",
     "degree": "MIR",
     "department": "College of Humanities, Arts and Social Sciences",
-    "official_url": "https://www.flinders.edu.au/",
+    "official_url": "https://www.flinders.edu.au/study/courses/postgraduate-international-relations",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1810,17 +1947,36 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_a1adc6604fe9",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "若没有国际关系研究生证书、文凭或认可的同等资历，通常须有认可的学位或同等学历。",
+            "verification_status": "needs_review",
+            "source_id": "src_27_oc_flinders_international_rel"
           },
-          "source_id": "src_a1adc6604fe9",
-          "verification_status": "needs_review"
+          "source_id": "src_27_oc_flinders_international_rel",
+          "verification_status": "needs_review",
+          "notes": "澳新学期按校方名称区分；以下为官网现行申请条件摘要，未单独注明 2027 届的要求请以申请时为准。 材料为校方通用清单，项目及申请渠道可能另有补充。"
         },
-        "fees": [],
-        "source_id": "src_a1adc6604fe9",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "type": "tuition",
+            "fee_id": "fee_27_international",
+            "amount": "41700",
+            "condition": "2027 年国际生两年制课程年度学费。",
+            "period": "year",
+            "currency": "AUD",
+            "applicant_group": "international",
+            "source_id": "src_27_oc_flinders_international_rel",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_27_oc_flinders_international_rel",
+        "verification_status": "needs_review",
+        "materials": [
+          "国际生：电子提交的学术文件须认证",
+          "部分国家申请人需附认证的护照副本"
+        ],
+        "material_source_id": "src_27_oc_flinders_guide",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

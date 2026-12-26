@@ -1,4 +1,6 @@
-import { useEffect, useState } from 'react'
+import { createContext, useContext } from 'react'
+import { classify, fold, schoolWords, programWords } from '../data/search'
+import { bindAliases } from '../store/likes'
 import type {
   Feature2Coverage,
   Feature2CoverageSchool,
@@ -25,270 +27,180 @@ import {
   loadSchoolUrls,
   loadUniversityAliases,
   loadUniversities,
-  normalizeName,
   type UniIndex,
-  type UniIndexEntry,
 } from '../data/loaders'
 
 export interface DataSource {
   unis: Record<string, University>
   rankings: Record<RankingSource, RankingEntry[]>
   programs: Program[]
-  /** programs de-duplicated through canonical aliases (same sourceUrl + program name kept once) */
+  /** 折叠同校同周期的空目录记录，不合并不同校区或不同申请条件。 */
   uniquePrograms: Program[]
   index: UniIndex
-  /** all university ids that appear on at least one ranking */
+  /** 至少出现在一张榜单中的规范院校 ID。 */
   rankedIds: Set<string>
-  /** program intel grouped by university id */
+  /** 同一院校的不同榜单 ID 指向同一个项目列表。 */
   programsByUni: Record<string, Program[]>
-  /** program crawl coverage, resolved through canonical university ids */
+  /** 按规范 ID 关联的院校项目覆盖率。 */
   coverageByUni: Record<string, ProgramCoverage>
-  /** Feature 2 coverage document and its source metadata */
+  /** 原始目录审计与汇总。 */
   feature2Coverage: Feature2Coverage
-  /** Feature 2 coverage propagated to ranking-specific university ids */
   feature2CoverageByUni: Record<string, Feature2CoverageSchool>
-  /** Feature 2 coverage summary for aggregate UI metrics */
   feature2Summary: Feature2CoverageSummary
-  /** school-level raw capture status for the four top-500 rankings */
+  /** 四榜的历史采集记录，不代表当前项目覆盖率。 */
   captureReport: CaptureReport
-  /** compact, evidence-backed school and official programme URLs */
   schoolUrls: SchoolUrlIndex
-  /** canonical SQLite build identity and current quality summary */
   dataManifest: DataManifest
-  /** URL records propagated from canonical IDs to ranking-specific IDs */
   schoolUrlByUni: Record<string, SchoolUrlRecord>
-  /** ranking-specific university id -> canonical university id */
   canonicalById: Record<string, string>
-  /** ids of European-target unis (non CN/US/UK/AU/IE) that appear on rankings */
+  /** 上榜的欧洲目标院校，每校只保留规范 ID。 */
   europeIds: string[]
   ready: boolean
+  today?: string
+  schoolSearch: Record<string, string>
+  programSearch: Record<string, string>
+  byProgramId: Record<string, Program>
 }
 
-let cache: DataSource | null = null
-let inflight: Promise<DataSource> | null = null
+
+export const DataContext = createContext<DataSource | null>(null)
+export function useData(): DataSource {
+  const data = useContext(DataContext)
+  if (!data) throw new Error('请在数据加载完成后读取项目')
+  return data
+}
 
 const EUROPE_REGIONS = new Set(['Western Europe', 'Northern Europe', 'Southern Europe', 'Eastern Europe'])
 const EXCLUDE = new Set(['China', 'United States', 'USA', 'United Kingdom', 'Australia', 'Ireland'])
 
-const EMPTY_FEATURE2_COVERAGE: Feature2Coverage = {
-  schemaVersion: 0,
-  generatedAt: '',
-  scope: {
-    rankingSources: [],
-    rankingRowLimit: 0,
-    selectionBasis: '',
-    mainlandChinaInstitutionsExcluded: false,
-    hongKongAndMacauIncluded: false,
-    coverageDefinition: '',
-    requirementsComplete: false,
-  },
-  summary: {
-    schools: 0,
-    coveredSchools: 0,
-    missingSchools: 0,
-    coveragePercent: 0,
-    recordsInFile: 0,
-    officialUrlAssignments: 0,
-    uniqueOfficialUrls: 0,
-  },
-  schools: [],
-}
-
-const EMPTY_CAPTURE_REPORT: CaptureReport = {
-  schemaVersion: 0,
-  generatedAt: '',
-  scope: {
-    rankingSources: [],
-    rankingRowLimit: 0,
-    entityDefinition: '',
-    mainlandChinaPolicy: '',
-    sourceOfTruth: '',
-  },
-  summary: {
-    schools: 0,
-    statusCounts: {},
-    rawProgramCandidates: 0,
-    rawProgramCaptured: 0,
-    mainlandChinaSchools: 0,
-  },
-  sourceFiles: { goalCoverage: '', applicationAudit: '', rankings: {} },
-  schools: [],
-}
-
-const EMPTY_SCHOOL_URLS: SchoolUrlIndex = {
-  schemaVersion: 0,
-  generatedAt: '',
-  summary: { schoolsWithUrl: 0, byUrlKind: {}, byVerificationStatus: {} },
-  sourceFiles: [],
-  schools: [],
-}
-
-const EMPTY_DATA_MANIFEST: DataManifest = {
-  schemaVersion: 0,
-  dataTimestamp: '',
-  corpusHash: '',
-  sourceOfTruth: '',
-  counts: {
-    universities: 0, data_packages: 0, projects: 0, admission_cycles: 0,
-    timelines: 0, requirements: 0, fees: 0, sources: 0, reviews: 0,
-    ranking_entries: 0, validation_issues: 0,
-  },
-  quality: {
-    issuesBySeverity: {}, unknownTimelines: 0, unknownTimelinePercent: 0,
-    programsWithDeadline: 0, programsWithRequirement: 0, programsVerified: 0,
-  },
-}
-
-function coverageNameKey(name: string): string {
-  return normalizeName(name)
-    .replace(/ae/g, 'a')
-    .replace(/oe/g, 'o')
-    .replace(/ue/g, 'u')
-}
-
 export function isEuropeTarget(u: University): boolean {
-  if (EXCLUDE.has(u.country)) return false
-  return EUROPE_REGIONS.has(u.region)
+  return !EXCLUDE.has(u.country) && EUROPE_REGIONS.has(u.region)
 }
 
-export function useData(): DataSource {
-  const [data, setData] = useState<DataSource | null>(cache)
-  useEffect(() => {
-    if (cache) return
-    if (!inflight) {
-      inflight = (async () => {
-        const [unis, programs, aliases, coverage, feature2Coverage, captureReport, schoolUrls, dataManifest, ...rankingsArr] = await Promise.all([
-          loadUniversities(),
-          loadPrograms(),
-          loadUniversityAliases(),
-          loadProgramCoverage(),
-          loadFeature2Coverage(),
-          loadCaptureReport(),
-          loadSchoolUrls(),
-          loadDataManifest(),
-          ...RANKING_SOURCES.map((s) => loadRanking(s)),
-        ])
-        const rankings = Object.fromEntries(
-          RANKING_SOURCES.map((s, i) => [s, rankingsArr[i]]),
-        ) as Record<RankingSource, RankingEntry[]>
-        const canonicalById = aliases.canonicalById || {}
-        const index = await buildUniversityIndex(unis, rankings, canonicalById)
-        const rankedIds = new Set<string>()
-        for (const s of RANKING_SOURCES) for (const e of rankings[s]) rankedIds.add(e.universityId)
-        const canonicalPrograms: Record<string, Program[]> = {}
-        for (const p of programs) {
-          const canonicalId = canonicalById[p.universityId] || p.universityId
-          ;(canonicalPrograms[canonicalId] ||= []).push(p)
-        }
-        const programsByUni: Record<string, Program[]> = {}
-        for (const universityId of Object.keys(unis)) {
-          const canonicalId = canonicalById[universityId] || universityId
-          const seen = new Set<string>()
-          programsByUni[universityId] = (canonicalPrograms[canonicalId] || []).filter((program) => {
-            const key = `${program.sourceUrl}|${normalizeName(program.program)}`
-            if (seen.has(key)) return false
-            seen.add(key)
-            return true
-          })
-        }
-        const uniquePrograms: Program[] = []
-        const uniqueCanonicalSeen = new Set<string>()
-        for (const canonicalId of Object.keys(canonicalPrograms)) {
-          if (uniqueCanonicalSeen.has(canonicalId)) continue
-          uniqueCanonicalSeen.add(canonicalId)
-          const groupSeen = new Set<string>()
-          for (const program of canonicalPrograms[canonicalId]) {
-            const key = `${program.sourceUrl}|${normalizeName(program.program)}`
-            if (groupSeen.has(key)) continue
-            groupSeen.add(key)
-            uniquePrograms.push(program)
-          }
-        }
-        const coverageByCanonical = Object.fromEntries(coverage.map((row) => [row.universityId, row]))
-        const coverageByUni: Record<string, ProgramCoverage> = {}
-        for (const universityId of Object.keys(unis)) {
-          const canonicalId = canonicalById[universityId] || universityId
-          const row = coverageByCanonical[canonicalId]
-          if (row) coverageByUni[universityId] = row
-        }
-        const feature2CoverageByCanonical = Object.fromEntries(
-          feature2Coverage.schools.map((row) => [row.canonicalId, row]),
-        )
-        const feature2CoverageByName = Object.fromEntries(
-          feature2Coverage.schools
-            .filter((row) => row.name)
-            .map((row) => [coverageNameKey(row.name), row]),
-        )
-        const feature2CoverageByUni: Record<string, Feature2CoverageSchool> = {
-          ...feature2CoverageByCanonical,
-        }
-        for (const row of feature2Coverage.schools) {
-          for (const rankingUniversityId of row.rankingUniversityIds || []) {
-            feature2CoverageByUni[rankingUniversityId] = row
-          }
-        }
-        const feature2UniversityIds = new Set([
-          ...Object.keys(unis),
-          ...Object.keys(canonicalById),
-        ])
-        for (const source of RANKING_SOURCES) {
-          for (const entry of rankings[source]) feature2UniversityIds.add(entry.universityId)
-        }
-        for (const universityId of feature2UniversityIds) {
-          const canonicalId = canonicalById[universityId] || universityId
-          const universityName = unis[universityId]?.name?.en || index.byId[universityId]?.name || ''
-          const row = feature2CoverageByCanonical[canonicalId]
-            || feature2CoverageByName[coverageNameKey(universityName)]
-          if (row) feature2CoverageByUni[universityId] = row
-        }
-        const schoolUrlByCanonical = Object.fromEntries(
-          schoolUrls.schools.map((row) => [row.canonicalId, row]),
-        )
-        const schoolUrlByUni: Record<string, SchoolUrlRecord> = { ...schoolUrlByCanonical }
-        for (const universityId of feature2UniversityIds) {
-          const canonicalId = canonicalById[universityId] || universityId
-          const row = schoolUrlByCanonical[canonicalId]
-          if (row) schoolUrlByUni[universityId] = row
-        }
-        const europeIds = Object.values(unis)
-          .filter((u) => isEuropeTarget(u) && rankedIds.has(u.id))
-          .map((u) => u.id)
-        const ds: DataSource = {
-          unis, rankings, programs, uniquePrograms, index, rankedIds, programsByUni, coverageByUni,
-          feature2Coverage, feature2CoverageByUni, feature2Summary: feature2Coverage.summary, captureReport,
-          schoolUrls, schoolUrlByUni, dataManifest, canonicalById, europeIds, ready: true,
-        }
-        cache = ds
-        return ds
-      })().catch((e) => {
-        inflight = null
-        console.error(`[${new Date().toISOString()}] 数据加载失败`, e)
-        throw e
-      })
-    }
-    inflight.then(setData).catch(() => {})
-  }, [])
-  return (
-    data ?? {
-      unis: {}, rankings: {} as Record<RankingSource, RankingEntry[]>,
-      programs: [], uniquePrograms: [], index: { byId: {}, byName: {} } as UniIndex,
-      rankedIds: new Set(), programsByUni: {}, coverageByUni: {},
-      feature2Coverage: EMPTY_FEATURE2_COVERAGE, feature2CoverageByUni: {},
-      feature2Summary: EMPTY_FEATURE2_COVERAGE.summary,
-      captureReport: EMPTY_CAPTURE_REPORT,
-      schoolUrls: EMPTY_SCHOOL_URLS, schoolUrlByUni: {},
-      dataManifest: EMPTY_DATA_MANIFEST,
-      canonicalById: {}, europeIds: [], ready: false,
-    }
-  )
+let inflight: Promise<DataSource> | null = null
+export function loadData() {
+  return inflight ??= assemble().catch(error => {
+    inflight = null
+    console.error(new Date().toISOString(), '数据加载失败', error)
+    throw error
+  })
 }
 
-/** aggregate rank score across boards (lower = better); used to feature top European unis */
-export function aggregateRank(entry: UniIndexEntry | undefined): number | null {
-  if (!entry || entry.ranks.length === 0) return null
-  const scores = entry.ranks.map((r) => r.rank)
-  const sum = scores.reduce((a, b) => a + b, 0)
-  return sum / scores.length
+async function assemble(): Promise<DataSource> {
+  const [schools, rawPrograms, aliases, coverage, feature2Coverage, captureReport, schoolUrls, dataManifest, ...rows] =
+    await Promise.all([loadUniversities(), loadPrograms(), loadUniversityAliases(), loadProgramCoverage(),
+      loadFeature2Coverage(), loadCaptureReport(), loadSchoolUrls(), loadDataManifest(), ...RANKING_SOURCES.map(loadRanking)])
+  const rankings = Object.fromEntries(RANKING_SOURCES.map((key, i) => [key, rows[i]])) as Record<RankingSource, RankingEntry[]>
+  // 地址栏和旧备份中的未知 ID 不能命中对象原型上的同名属性。
+  const unis: DataSource['unis'] = Object.assign(Object.create(null), schools)
+  // 原始校址保留给采集与核对，站内搜索、对比、收藏和导出不能把冲突地址当作招生来源。
+  const conflicts = new Map<string, string>()
+  for (const u of Object.values(unis)) {
+    if (!u.websiteConflict) continue
+    conflicts.set(u.id, u.website)
+    unis[u.id] = { ...u, website:'' }
+  }
+  const canonicalById = Object.assign(Object.create(null), aliases.canonicalById) as Record<string,string>
+  const canon = (id: string) => canonicalById[id] || id
+  const index = buildUniversityIndex(unis, rankings, canonicalById)
+  const rankedIds = new Set(rows.flat().map(e => canon(e.universityId)))
+  const europeIds = [...rankedIds].filter(id => isEuropeTarget(unis[id]))
+  const schoolSearch: DataSource['schoolSearch'] = Object.create(null)
+  const programSearch: DataSource['programSearch'] = Object.create(null)
+  const groups = new Map<string, Program[]>()
+  const programs = rawPrograms.map(raw => {
+    const p = classify(raw)
+    const blocked = conflicts.get(p.universityId)
+    if (!blocked || p.sourceUrl !== blocked) return p
+    return { ...p, sourceUrl:'', sourceConflict:true,
+      evidenceUrls:p.evidenceUrls?.filter(url => url !== blocked) }
+  })
+  const byProgramId: DataSource['byProgramId'] = Object.create(null)
+  for (const u of Object.values(unis)) {
+    const id = canon(u.id)
+    schoolSearch[id] = [schoolSearch[id], schoolWords(u,id)].join(' ')
+    if (!unis[id].websiteConflict && !unis[id].website && u.website) unis[id].website = u.website
+  }
+  for (const board of rows) for (const e of board) schoolSearch[canon(e.universityId)] += ' ' + fold(e.name)
+  for (const p of programs) {
+    byProgramId[p.id] = p
+    const id = canon(p.universityId)
+    if (!groups.has(id)) groups.set(id, [])
+    groups.get(id)!.push(p)
+    programSearch[p.id] = schoolSearch[id] + ' ' + programWords(p)
+  }
+  const programsByUni: DataSource['programsByUni'] = Object.create(null)
+  const uniquePrograms: Program[] = []
+  for (const [id, group] of groups) {
+    programsByUni[id] = catalogEntries(group,unis).sort((a,b) => information(b) - information(a))
+    uniquePrograms.push(...programsByUni[id])
+  }
+  const coverageByUni = Object.fromEntries(coverage.map(r => [r.universityId, r]))
+  const feature2CoverageByUni: DataSource['feature2CoverageByUni'] = Object.create(null)
+  const schoolUrlByUni: DataSource['schoolUrlByUni'] = Object.create(null)
+  for (const row of feature2Coverage.schools) {
+    const id = canon(row.canonicalId)
+    if (!feature2CoverageByUni[id] || row.urlCount > feature2CoverageByUni[id].urlCount) feature2CoverageByUni[id] = row
+  }
+  for (const row of schoolUrls.schools) {
+    const id = canon(row.canonicalId)
+    if (!schoolUrlByUni[id] || row.verificationStatus === 'verified') schoolUrlByUni[id] = row
+  }
+  for (const id of Object.keys(unis)) {
+    const cid = canon(id)
+    programsByUni[id] = programsByUni[cid] || []
+    coverageByUni[id] = coverageByUni[cid]
+    feature2CoverageByUni[id] = feature2CoverageByUni[cid]
+    schoolUrlByUni[id] = schoolUrlByUni[cid]
+    schoolSearch[id] = schoolSearch[cid]
+  }
+  bindAliases(canonicalById)
+  return {unis, rankings, programs, uniquePrograms, byProgramId, index, rankedIds, programsByUni,
+    coverageByUni, feature2Coverage, feature2CoverageByUni, feature2Summary: feature2Coverage.summary,
+    captureReport, schoolUrls, dataManifest, schoolUrlByUni, canonicalById, europeIds, schoolSearch, programSearch, ready: true}
+}
+
+/** 旧院校包常只有校方首页和项目名称。若另有唯一的项目证据，列表只展示后者，旧 ID 仍可直接访问。 */
+export function catalogEntries(group: Program[], unis: Record<string, University>) {
+  const key = (p: Program) => JSON.stringify([p.program.trim().toLowerCase(),p.campusId,p.cycleId])
+  const subject = (p: Program) => p.subjectInferred || p.subject === 'General' ? undefined : p.subject
+  const detailed = new Map<string,Program | null>()
+  for (const p of group) {
+    // 校方首页可能仍是项目入口；按字段核对申请指南等独立来源，不能只凭链接判断。
+    const hasSource = (url?: string) => !!url && url !== unis[p.universityId].website
+    if ((p.materials.length && p.materialVerificationStatus !== 'rejected' && hasSource(p.materialSourceUrl)) ||
+        (Object.values(p.requirements).some(Boolean) && p.requirementVerificationStatus !== 'rejected' &&
+          (hasSource(p.requirementSourceUrl) || Object.values(p.requirementSourceUrls || {}).some(hasSource))) ||
+        p.timeline?.some(t => t.dateType !== 'unknown' && t.verificationStatus !== 'rejected' && hasSource(t.sourceUrl)) ||
+        p.fees?.some(f => f.amount && f.amount !== 'unknown' && f.verificationStatus !== 'rejected' && hasSource(f.sourceUrl))) {
+      const name = key(p)
+      detailed.set(name,detailed.has(name) ? null : p)
+    }
+  }
+  const seen = new Set<string>()
+  return group.filter(p => {
+    if (!p.campusId || !p.cycleId || p.sourceUrl !== unis[p.universityId].website || p.verified ||
+      p.materials.length || p.deadlines.length || p.applicationWindows?.length || p.fees?.length ||
+      Object.values(p.requirements).some(Boolean) || p.requirementNotes ||
+      p.timeline?.some(t => t.dateType !== 'unknown') || p.evidenceUrls?.some(url => url !== p.sourceUrl)) return true
+    const name = key(p)
+    const detail = detailed.get(name)
+    // 旧目录常只标“语言必需”，仅当另一条记录覆盖所有已知条件和明确方向时才折叠。
+    const statusKeys = ['language','gre','gmat','academic'] as const
+    const statuses = statusKeys.map(k => p.requirementStatus?.[k] || 'unknown')
+    if (detail && (!subject(p) || subject(p) === subject(detail)) && statuses.every((value,i) =>
+      value === 'unknown' || value === detail.requirementStatus?.[statusKeys[i]])) return false
+    const entry = JSON.stringify([name,p.sourceUrl,subject(p),statuses])
+    if (seen.has(entry)) return false
+    seen.add(entry)
+    return true
+  })
+}
+
+/** 优先呈现能直接核对申请信息的项目，未知字段不增加权重。 */
+export function information(p: Program) {
+  return Number(p.verified) * 16 + Number(p.materials.length > 0) * 8 +
+    Number(p.deadlines.length > 0) * 4 + Number(Object.values(p.requirements).some(Boolean)) * 2 + Number(!!p.fees?.length)
 }
 
 /** 从实际榜单读取版本；U.S. News 的 year 表示跨年版的起始年份。 */
@@ -297,5 +209,3 @@ export function rankingEdition(source: RankingSource, entries: RankingEntry[] = 
   if (!year) return '—'
   return source === 'usnews' ? `${year}–${year + 1}` : String(year)
 }
-
-export { normalizeName }

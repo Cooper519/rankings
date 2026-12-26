@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Mathematics and Computer Science",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-computer-science-and-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,46 +16,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "EU/EEA",
+            "source_id": "src_cb9_cat856",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_cb9_cat856",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_cb9_cat856",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem82",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem82",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_682d156ac99f",
+            "status": "required",
+            "description": "TU/e 计算机学士可直入；非对应学历须另核。",
+            "source_id": "src_bnlx_tuea",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_tuea",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Computer Science and Engineering。官网先修条件未单独标年，其他学历与 2027 秋适用性须另核。荷兰 Study in NL 本专业所列语言分数未单独注明生效学年，单项、豁免和新版考试要求须按学校规定复核。截止见 Study in NL 本专业 2027 年 9 月入学表。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_maptuem82",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +92,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Mathematics and Computer Science",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-data-science-and-artificial-intelligence",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -83,42 +105,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_682d156ac99f",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_maptuem84",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem84",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem84",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem84",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_682d156ac99f",
+            "status": "required",
+            "description": "相关高校理学本科，具备英语及数学、数据科学、计算机课程基础。",
+            "source_id": "src_bnlx_xb_maptuem84",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_maptuem84",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Data Science and Artificial Intelligence。官网先修条件未单独标年，其他学历与 2027 秋适用性须另核。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_maptuem84",
         "verification_status": "needs_review"
       }
     ],
@@ -133,7 +157,7 @@
     "name": "MSc Electrical Engineering",
     "degree": "MSc",
     "department": "Department of Electrical Engineering",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-electrical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,46 +166,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "EU/EEA",
+            "source_id": "src_ebnl_edu_ee",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_ebnl_edu_ee",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_ebnl_edu_ee",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem86",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem86",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem86",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_edu_ee",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Electrical Engineering。英语分数来自荷兰 Study in NL 本专业硕士条目，未注明生效学年，2027 秋单项、豁免与新版考试要求须按学校规定复核。截止见 Study in NL 本专业 2027 年 9 月入学表。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_maptuem86",
         "verification_status": "needs_review"
       }
     ],
@@ -196,7 +242,7 @@
     "name": "MSc Mechanical Engineering",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-mechanical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,46 +251,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "EU/EEA",
+            "source_id": "src_cb9_cat857",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_cb9_cat857",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_cb9_cat857",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue25",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue25",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_682d156ac99f",
+            "status": "required",
+            "description": "仅 TU/e 直入路径：应用物理或机械工程本科。",
+            "source_id": "src_bnlx_xb_mapmaptue25",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_mapmaptue25",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Mechanical Engineering。官网先修条件未单独标年，其他学历与 2027 秋适用性须另核。荷兰 Study in NL 本专业所列语言分数未单独注明生效学年，单项、豁免和新版考试要求须按学校规定复核。截止见 Study in NL 本专业 2027 年 9 月入学表。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_mapmaptue25",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +390,7 @@
     "name": "MSc Chemical Engineering",
     "degree": "MSc",
     "department": "Department of Chemical Engineering",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-chemical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,46 +399,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "EU/EEA",
+            "source_id": "src_ebnl_edu_ch",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_ebnl_edu_ch",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_ebnl_edu_ch",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem81",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem81",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_682d156ac99f",
+            "status": "required",
+            "description": "TU/e 化学工程与化学学士可直入；相关荷兰应用科学大学 HBO 本科可申请一年制预科。",
+            "source_id": "src_ebnl_tue_ch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_tue_ch",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Chemical Engineering。官网先修条件未单独标年，申请 2027 秋前须核对。英语分数来自荷兰 Study in NL 本专业硕士条目，未注明生效学年，2027 秋单项、豁免与新版考试要求须按学校规定复核。截止见 Study in NL 本专业 2027 年 9 月入学表。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_maptuem81",
         "verification_status": "needs_review"
       }
     ],
@@ -385,7 +475,7 @@
     "name": "MSc Biomedical Engineering",
     "degree": "MSc",
     "department": "Department of Biomedical Engineering",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-biomedical-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,42 +488,53 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_682d156ac99f",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_maptuem80",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_ebnl_edu_bio",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem80",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem80",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_maptuem80",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_edu_bio",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Biomedical Engineering。英语分数来自荷兰 Study in NL 本专业硕士条目，未注明生效学年，2027 秋单项、豁免与新版考试要求须按学校规定复核。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_maptuem80",
         "verification_status": "needs_review"
       }
     ],
@@ -511,7 +612,7 @@
     "name": "MSc Architecture",
     "degree": "MSc",
     "department": "Department of Architecture",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-architecture-building-and-planning/specializations/architectural-urban-design-and-engineering",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -520,46 +621,72 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "ABP 主专业 · EU/EEA",
+            "source_id": "src_fcb_fstudy",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "ABP 主专业 · 非 EU/EEA",
+            "source_id": "src_fcb_fstudy",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表）"
+              },
+              {
+                "name": "Cambridge Certificate of Proficiency in English",
+                "min_score": "C1"
+              }
+            ],
+            "source_id": "src_fcb_fstudy",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_fcb_tuearch",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_fcb_tuearch",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_fcb_tuearch",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_fcb_fstudy",
+          "verification_status": "needs_review",
+          "notes": "MSc Architecture, Building and Planning 下的 Architectural Urban Design and Engineering 专业分设 Architecture 与 Urbanism，此条限 Architecture 方向。主专业官网列 9 月入学、5 月 1 日截止。Study in NL 明列 2027 年 9 月两组截止日，英语要求未单独标年，豁免、单项和新版 TOEFL 需按学历取得地在校方申请工具复核。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_fcb_tuearch",
         "verification_status": "needs_review"
       }
     ],
@@ -574,7 +701,7 @@
     "name": "MSc Industrial Design",
     "degree": "MSc",
     "department": "Department of Industrial Design",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-industrial-design",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,46 +710,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "EU/EEA",
+            "source_id": "src_ebnl_edu_id",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_ebnl_edu_id",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_ebnl_edu_id",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue22",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue22",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue22",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_edu_id",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Industrial Design。英语分数来自荷兰 Study in NL 本专业硕士条目，未注明生效学年，2027 秋单项、豁免与新版考试要求须按学校规定复核。截止见 Study in NL 本专业 2027 年 9 月入学表。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_mapmaptue22",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +912,7 @@
     "name": "MSc Sustainable Energy Technology",
     "degree": "MSc",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-sustainable-energy-technology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,46 +921,68 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "eu_eea",
+            "round": "EU/EEA",
+            "source_id": "src_cb9_cat859",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_cb9_cat859",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_cb9_cat859",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue29",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue29",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_682d156ac99f",
+            "status": "required",
+            "description": "仅 TU/e 直入路径：应用物理、汽车技术、化工、电气工程、机械工程或可持续创新能源方向本科。",
+            "source_id": "src_bnlx_xb_mapmaptue29",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_mapmaptue29",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Sustainable Energy Technology。官网先修条件未单独标年，其他学历与 2027 秋适用性须另核。荷兰 Study in NL 本专业所列语言分数未单独注明生效学年，单项、豁免和新版考试要求须按学校规定复核。截止见 Study in NL 本专业 2027 年 9 月入学表。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_mapmaptue29",
         "verification_status": "needs_review"
       }
     ],
@@ -826,7 +997,7 @@
     "name": "MSc Innovation Management",
     "degree": "MSc",
     "department": "Department of Industrial Engineering",
-    "official_url": "https://www.tue.nl/en/",
+    "official_url": "https://www.tue.nl/en/education/graduate-school/master-innovation-management",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,46 +1006,57 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_682d156ac99f",
+            "applicant_group": "non_eu_eea",
+            "round": "非 EU/EEA",
+            "source_id": "src_ebnl_edu_im",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_682d156ac99f",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（总分；仅须提供英语证明者）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "90（旧量表，2026 年起新版换算另核）"
+              }
+            ],
+            "source_id": "src_ebnl_edu_im",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue23",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_682d156ac99f",
+            "source_id": "src_bnlm_mapmaptue23",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_682d156ac99f",
+            "status": "required",
+            "description": "TU/e 工业工程、可持续创新及与 Tilburg 合办的数据科学学士可直入所有方向；荷兰 HBO 学士可走 30 ECTS 预科。",
+            "source_id": "src_ebnl_tue_im",
             "verification_status": "needs_review"
           },
-          "source_id": "src_682d156ac99f",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_tue_im",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master Innovation Management。官网先修条件未单独标年，申请 2027 秋前须核对。英语分数来自荷兰 Study in NL 本专业硕士条目，未注明生效学年，2027 秋单项、豁免与新版考试要求须按学校规定复核。EU/EEA 组在 Study in NL 所列截止与开学同日，校页另列 5 月 1 日，未采信有冲突的日期，须向学校确认。"
         },
         "fees": [],
-        "source_id": "src_682d156ac99f",
+        "source_id": "src_bnlm_mapmaptue23",
         "verification_status": "needs_review"
       }
     ],

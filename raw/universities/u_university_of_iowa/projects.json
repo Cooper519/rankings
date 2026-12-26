@@ -7,7 +7,7 @@
     "name": "MS Computer Science",
     "degree": "MS",
     "department": "Department of Computer Science",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/computer-science-mcs-and-ms",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -46,16 +46,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_572c77db034f",
+            "status": "required",
+            "description": "计算机科学 MS 通常仅向博士在读生授予，独立硕士请查 MCS。",
+            "source_id": "src_27_us_iai76",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai76",
+          "verification_status": "needs_review",
+          "notes": "计算机科学 MS 通常仅向博士在读生授予，独立硕士请查 MCS。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
+        "source_id": "src_27_us_iai76",
         "verification_status": "needs_review"
       }
     ],
@@ -70,7 +71,7 @@
     "name": "MS Electrical and Computer Engineering",
     "degree": "MS",
     "department": "Department of Electrical and Computer Engineering",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/electrical-computer-engineering-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -92,8 +93,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -109,17 +131,28 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_572c77db034f",
+            "status": "required",
+            "description": "硕士申请本科 GPA 至少 3.0/4.0，特殊情况个案审查。",
+            "source_id": "src_27_us_iai75",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai75",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai75",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "简历",
+          "目的陈述",
+          "研究生奖助申请表"
+        ],
+        "material_source_id": "src_27_us_iai75",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +166,7 @@
     "name": "MS Mechanical Engineering",
     "degree": "MS",
     "department": "Department of Mechanical Engineering",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/mechanical-engineering-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -155,14 +188,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai121",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -177,12 +231,22 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai121",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai121",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "目的陈述",
+          "简历"
+        ],
+        "material_source_id": "src_27_us_iai121",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +260,7 @@
     "name": "MS Civil Engineering",
     "degree": "MS",
     "department": "Department of Civil and Environmental Engineering",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/civil-environmental-engineering-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -218,14 +282,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai63",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -240,12 +325,23 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai63",
+          "verification_status": "needs_review",
+          "notes": "官网项目名为 Civil & Environmental Engineering；U2G 申请人另有豁免。英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai63",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "目的陈述",
+          "简历",
+          "院系补充申请信息表（U2G 免交补充材料）"
+        ],
+        "material_source_id": "src_27_us_iai63",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +355,7 @@
     "name": "MS Chemical Engineering",
     "degree": "MS",
     "department": "Department of Chemical and Biochemical Engineering",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/chemical-and-biochemical-engineering-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +377,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -303,12 +420,21 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai59",
+          "verification_status": "needs_review",
+          "notes": "官网项目名为 Chemical and Biochemical Engineering。英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai59",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "目的陈述"
+        ],
+        "material_source_id": "src_27_us_iai59",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +448,7 @@
     "name": "MS Biomedical Engineering",
     "degree": "MS",
     "department": "Department of Biomedical Engineering",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/biomedical-engineering-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,14 +470,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai116",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -366,12 +513,22 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai116",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai116",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "简历",
+          "目的陈述"
+        ],
+        "material_source_id": "src_27_us_iai116",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +542,7 @@
     "name": "MS Physics",
     "degree": "MS",
     "department": "Department of Physics and Astronomy",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/physics-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -407,14 +564,19 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "TOEFL（旧量表）",
+                "min_score": "100"
+              }
+            ],
+            "source_id": "src_27_us_iai251",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai251",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -429,12 +591,21 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai251",
+          "verification_status": "needs_review",
+          "notes": "物理系 TOEFL 采用旧量表；GRE 普通考试不要求，强烈建议提交物理专项。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai251",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "研究生奖助申请表"
+        ],
+        "material_source_id": "src_27_us_iai251",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +619,7 @@
     "name": "MS Chemistry",
     "degree": "MS",
     "department": "Department of Chemistry",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/chemistry-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -470,14 +641,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai60",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -492,12 +684,21 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai60",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai60",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "简短目的陈述"
+        ],
+        "material_source_id": "src_27_us_iai60",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +775,7 @@
     "name": "MS Mathematics",
     "degree": "MS",
     "department": "Department of Mathematics",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/mathematics-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -596,14 +797,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai192",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -618,12 +840,21 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai192",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai192",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "课程信息表"
+        ],
+        "material_source_id": "src_27_us_iai192",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +868,7 @@
     "name": "MS Statistics",
     "degree": "MS",
     "department": "Department of Statistics",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/statistics-ms-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +890,29 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -681,12 +933,20 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai296",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai296",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信"
+        ],
+        "material_source_id": "src_27_us_iai296",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1086,7 @@
     "name": "MFA English",
     "degree": "MFA",
     "department": "Department of English",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://catalog.registrar.uiowa.edu/liberal-arts-sciences/creative-writing-iowa-writers-workshop/english-mfa/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -848,9 +1108,26 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "81"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_27_us_ia30"
           },
           "gre": {
             "status": "unknown",
@@ -870,11 +1147,12 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_ia30",
+          "verification_status": "needs_review",
+          "notes": "国际申请者可凭指定国家公民身份或在当地获得的合资格学位豁免。雅思各项不低于 6；入校语言分级另有标准。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
+        "source_id": "src_27_us_ia30",
         "verification_status": "needs_review"
       }
     ],
@@ -889,7 +1167,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Department of History",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/history-ma-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -911,14 +1189,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai157",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -933,12 +1232,23 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai157",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai157",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "论文或优秀写作样本",
+          "1–2 页目的陈述",
+          "补充文件"
+        ],
+        "material_source_id": "src_27_us_iai157",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1262,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Department of Philosophy",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/philosophy-ma-or-phd",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -991,16 +1301,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_572c77db034f",
+            "status": "required",
+            "description": "哲学 MA 不单独招生，MA/JD 联读除外。",
+            "source_id": "src_27_us_iai245",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai245",
+          "verification_status": "needs_review",
+          "notes": "哲学 MA 不单独招生，MA/JD 联读除外。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
+        "source_id": "src_27_us_iai245",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1326,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "Tippie College of Business",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://catalog.registrar.uiowa.edu/tippie-business/master-of-business-administration/mba/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1042,28 +1353,29 @@
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_usev_eexo10",
             "verification_status": "needs_review"
           },
           "gmat": {
-            "status": "unknown",
+            "status": "optional",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_usev_eexo10",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_572c77db034f",
+            "status": "required",
+            "description": "通常须获地区认证院校学士及以上学位，累计 GPA 3.0 及以上，毕业后至少 18 个月职业经验。",
+            "source_id": "src_usev_eexo10",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_usev_eexo10",
+          "verification_status": "needs_review",
+          "notes": "为普通路径典型背景，低 GPA 或经验不足者可另查 MBA Access；GMAT/GRE 可选交。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
+        "source_id": "src_usev_eexo10",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1390,7 @@
     "name": "MS Finance",
     "degree": "MS",
     "department": "Tippie College of Business",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/finance-ms",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1100,8 +1412,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级 IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1122,12 +1447,18 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai136",
+          "verification_status": "needs_review",
+          "notes": "材料清单须核对 Tippie 商学院项目页，校方通用英语基线不代表项目最终分数。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai136",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际学生 100 美元）"
+        ],
+        "material_source_id": "src_27_us_iai136",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1472,7 @@
     "name": "MAc Accounting",
     "degree": "MAc",
     "department": "Tippie College of Business",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/accounting-mac",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1163,8 +1494,21 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级 IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级 TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1185,12 +1529,18 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai48",
+          "verification_status": "needs_review",
+          "notes": "材料清单须核对 Tippie 商学院项目页，校方通用英语基线不代表项目最终分数。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai48",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际学生 100 美元）"
+        ],
+        "material_source_id": "src_27_us_iai48",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1330,7 +1680,7 @@
     "name": "MSN Nursing",
     "degree": "MSN",
     "department": "College of Nursing",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/nursing-msn-nsa",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1352,14 +1702,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai223",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1374,12 +1745,25 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai223",
+          "verification_status": "needs_review",
+          "notes": "仅限 Nursing Systems Administration 方向，国际生不能通过本方向取得 F-1 或 J-1 身份。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai223",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "目的陈述",
+          "补充信息表",
+          "简历",
+          "注册护士执照副本",
+          "披露声明"
+        ],
+        "material_source_id": "src_27_us_iai223",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1519,7 +1903,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "College of Public Health",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/public-health-mph",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1558,17 +1942,23 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_572c77db034f",
+            "status": "required",
+            "description": "学士或专业学位，GPA 至少 3.00。",
+            "source_id": "src_27_us_iai259",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai259",
+          "verification_status": "needs_review",
+          "notes": "提交平台按方向区分，仅列已明确的入口。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai259",
+        "verification_status": "needs_review",
+        "materials": [
+          "Professionals 方向：校方研究生申请表；其他方向：SOPHAS 申请"
+        ],
+        "material_source_id": "src_27_us_iai259",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1645,7 +2035,7 @@
     "name": "MSW Social Work",
     "degree": "MSW",
     "department": "School of Social Work",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://catalog.registrar.uiowa.edu/liberal-arts-sciences/social-work/master-of-social-work/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1667,9 +2057,26 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "TOEFL iBT（新制）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "TOEFL iBT（旧制）",
+                "min_score": "81"
+              },
+              {
+                "name": "IELTS Academic",
+                "min_score": "7.0"
+              },
+              {
+                "name": "Duolingo English Test",
+                "min_score": "120"
+              }
+            ],
+            "verification_status": "needs_review",
+            "source_id": "src_27_us_ia30"
           },
           "gre": {
             "status": "unknown",
@@ -1684,17 +2091,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_572c77db034f",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "54 学分路径须有美国地区认证院校学士或海外同等学历及相应文理课程；36 学分路径须有 CSWE 认证社工学士。本科 GPA 或 12 学分按字母评级的研究生课程 GPA 至少 3.0，须会操作电脑及电子表格。",
+            "verification_status": "needs_review",
+            "source_id": "src_usmap_maia2z337"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_usmap_maia2z337",
+          "verification_status": "needs_review",
+          "notes": "国际申请者可凭指定国家公民身份或在当地获得的合资格学位豁免。雅思各项不低于 6；入校语言分级另有标准。 现行基准，项目可另设更高要求，申请 2027 秋季前须复核。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_usmap_maia2z337",
+        "verification_status": "needs_review",
+        "materials": [
+          "研究生院网申及社工学院补充信息表",
+          "两页目的陈述（进阶路径另答一题）",
+          "简历",
+          "一名学术和一名职业推荐人的姓名、邮箱和电话",
+          "历次就读院校非正式成绩单（本校除外）"
+        ],
+        "material_source_id": "src_usmap_maia2z337",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1771,7 +2188,7 @@
     "name": "MFA Art",
     "degree": "MFA",
     "department": "School of Art and Art History",
-    "official_url": "https://www.uiowa.edu/",
+    "official_url": "https://grad.admissions.uiowa.edu/academics/art-ma-or-mfa",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1793,14 +2210,35 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_572c77db034f",
+            "tests": [
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月前）",
+                "min_score": "81"
+              },
+              {
+                "name": "校级：TOEFL iBT（2026 年 1 月后）",
+                "min_score": "4.5"
+              },
+              {
+                "name": "校级：IELTS",
+                "min_score": "7（单项 6）"
+              },
+              {
+                "name": "校级：Duolingo",
+                "min_score": "120"
+              },
+              {
+                "name": "校级：PTE",
+                "min_score": "68（单项 58）"
+              }
+            ],
+            "source_id": "src_27_us_ia30",
             "verification_status": "needs_review"
           },
           "gre": {
-            "status": "unknown",
+            "status": "not_required",
             "min_score": null,
-            "source_id": "src_572c77db034f",
+            "source_id": "src_27_us_iai25",
             "verification_status": "needs_review"
           },
           "gmat": {
@@ -1815,12 +2253,23 @@
             "source_id": "src_572c77db034f",
             "verification_status": "needs_review"
           },
-          "source_id": "src_572c77db034f",
-          "verification_status": "needs_review"
+          "source_id": "src_27_us_iai25",
+          "verification_status": "needs_review",
+          "notes": "英语成绩为未获豁免的国际生校级基线，部门可另设要求。"
         },
         "fees": [],
-        "source_id": "src_572c77db034f",
-        "verification_status": "needs_review"
+        "source_id": "src_27_us_iai25",
+        "verification_status": "needs_review",
+        "materials": [
+          "在线申请及申请费（60 美元；国际申请人 100 美元）",
+          "非正式成绩单",
+          "3 封推荐信",
+          "1–2 页目的陈述",
+          "作品集",
+          "简历"
+        ],
+        "material_source_id": "src_27_us_iai25",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

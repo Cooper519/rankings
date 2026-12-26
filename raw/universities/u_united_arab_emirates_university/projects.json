@@ -259,7 +259,7 @@
     "name": "MEd Education",
     "degree": "MEd",
     "department": "College of Education",
-    "official_url": "https://www.uaeu.ac.ae/en/",
+    "official_url": "https://uaeu.ac.ae/en/catalog/graduate/programs/master-of-education.shtml",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -281,8 +281,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0b9da1ddd397",
+            "tests": [
+              {
+                "name": "IELTS Academic（英语授课）",
+                "min_score": "6.0"
+              },
+              {
+                "name": "IELTS Academic（阿语授课）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +307,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0b9da1ddd397",
+            "status": "required",
+            "description": "须取得阿联酋教育部门认可高校本学科或相关领域学士学位，常规累计 GPA 至少 3.0/4.0。GPA 至少 2.5 但未到 3.0 或雅思 5.5 的申请者可按单项例外申请有条件录取，不得叠加。",
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
-          "source_id": "src_0b9da1ddd397",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_ued",
+          "verification_status": "needs_review",
+          "notes": "研究生院规定的硕士最低标准，院系可另加要求。英语为主的课程通常须提交两年内成绩，特定英语教育背景可免；阿语授课的硕士另有标准。"
         },
         "fees": [],
-        "source_id": "src_0b9da1ddd397",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_ued",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及适用的申请费付款凭据",
+          "身份证明（国际生提交护照副本）",
+          "各就读高校正式成绩单认证件两份，直接送交招生办公室",
+          "适用时直送正式雅思学术类或同等成绩",
+          "推荐信按专业要求提供"
+        ],
+        "material_source_id": "src_supp27_9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +341,7 @@
     "name": "MBA",
     "degree": "MBA",
     "department": "College of Business and Economics",
-    "official_url": "https://www.uaeu.ac.ae/en/",
+    "official_url": "https://uaeu.ac.ae/en/catalog/graduate/programs/master-of-business-administration.shtml",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -344,8 +363,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0b9da1ddd397",
+            "tests": [
+              {
+                "name": "IELTS Academic（英语授课）",
+                "min_score": "6.0"
+              },
+              {
+                "name": "IELTS Academic（阿语授课）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +389,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0b9da1ddd397",
+            "status": "required",
+            "description": "须取得阿联酋教育部门认可高校本学科或相关领域学士学位，常规累计 GPA 至少 3.0/4.0。GPA 至少 2.5 但未到 3.0 或雅思 5.5 的申请者可按单项例外申请有条件录取，不得叠加。",
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
-          "source_id": "src_0b9da1ddd397",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_umb",
+          "verification_status": "needs_review",
+          "notes": "研究生院规定的硕士最低标准，院系可另加要求。英语为主的课程通常须提交两年内成绩，特定英语教育背景可免；阿语授课的硕士另有标准。"
         },
         "fees": [],
-        "source_id": "src_0b9da1ddd397",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_umb",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及适用的申请费付款凭据",
+          "身份证明（国际生提交护照副本）",
+          "各就读高校正式成绩单认证件两份，直接送交招生办公室",
+          "适用时直送正式雅思学术类或同等成绩",
+          "推荐信按专业要求提供"
+        ],
+        "material_source_id": "src_supp27_9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -511,7 +549,7 @@
     "name": "MSc Food Science",
     "degree": "MSc",
     "department": "College of Food and Agriculture",
-    "official_url": "https://www.uaeu.ac.ae/en/",
+    "official_url": "https://uaeu.ac.ae/en/catalog/graduate/programs/master-of-science-in-food-science.shtml",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -533,8 +571,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0b9da1ddd397",
+            "tests": [
+              {
+                "name": "IELTS Academic（英语授课）",
+                "min_score": "6.0"
+              },
+              {
+                "name": "IELTS Academic（阿语授课）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -550,17 +597,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0b9da1ddd397",
+            "status": "required",
+            "description": "须取得阿联酋教育部门认可高校本学科或相关领域学士学位，常规累计 GPA 至少 3.0/4.0。GPA 至少 2.5 但未到 3.0 或雅思 5.5 的申请者可按单项例外申请有条件录取，不得叠加。",
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
-          "source_id": "src_0b9da1ddd397",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_ufood2",
+          "verification_status": "needs_review",
+          "notes": "研究生院规定的硕士最低标准，院系可另加要求。英语为主的课程通常须提交两年内成绩，特定英语教育背景可免；阿语授课的硕士另有标准。"
         },
         "fees": [],
-        "source_id": "src_0b9da1ddd397",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_ufood2",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及适用的申请费付款凭据",
+          "身份证明（国际生提交护照副本）",
+          "各就读高校正式成绩单认证件两份，直接送交招生办公室",
+          "适用时直送正式雅思学术类或同等成绩",
+          "推荐信按专业要求提供"
+        ],
+        "material_source_id": "src_supp27_9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +694,7 @@
     "name": "MPH Public Health",
     "degree": "MPH",
     "department": "College of Medicine and Health Sciences",
-    "official_url": "https://www.uaeu.ac.ae/en/",
+    "official_url": "https://www.uaeu.ac.ae/en/catalog/graduate/programs/master-of-public-health.shtml",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -659,8 +716,17 @@
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_0b9da1ddd397",
+            "tests": [
+              {
+                "name": "IELTS Academic（英语授课）",
+                "min_score": "6.0"
+              },
+              {
+                "name": "IELTS Academic（阿语授课）",
+                "min_score": "4.0"
+              }
+            ],
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -676,17 +742,27 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_0b9da1ddd397",
+            "status": "required",
+            "description": "须取得阿联酋教育部门认可高校本学科或相关领域学士学位，常规累计 GPA 至少 3.0/4.0。GPA 至少 2.5 但未到 3.0 或雅思 5.5 的申请者可按单项例外申请有条件录取，不得叠加。",
+            "source_id": "src_supp27_9",
             "verification_status": "needs_review"
           },
-          "source_id": "src_0b9da1ddd397",
-          "verification_status": "needs_review"
+          "source_id": "src_27_gulf_uaep",
+          "verification_status": "needs_review",
+          "notes": "研究生院规定的硕士最低标准，院系可另加要求。英语为主的课程通常须提交两年内成绩，特定英语教育背景可免；阿语授课的硕士另有标准。 公共卫生硕士为非全日制。"
         },
         "fees": [],
-        "source_id": "src_0b9da1ddd397",
-        "verification_status": "needs_review"
+        "source_id": "src_27_gulf_uaep",
+        "verification_status": "needs_review",
+        "materials": [
+          "申请表及适用的申请费付款凭据",
+          "身份证明（国际生提交护照副本）",
+          "各就读高校正式成绩单认证件两份，直接送交招生办公室",
+          "适用时直送正式雅思学术类或同等成绩",
+          "推荐信按专业要求提供"
+        ],
+        "material_source_id": "src_supp27_9",
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

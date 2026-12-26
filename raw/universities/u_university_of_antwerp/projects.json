@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/computer-science/master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,47 +16,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（只适用于荷语方向；2025-01-01 起考试。可凭一学年 60 学分荷语学历课程等替代）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_anta_m",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_anta_m",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "仅荷兰语 Computer Networks 方向：信息科学、计算机科学或工程科学（计算机科学）学术型学士可直入，其他学术型学士须获批准。",
+            "source_id": "src_p11_p11antco",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_p11_p11antco",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of Computer Science。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_anta_m",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +122,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "Department of Computer Science",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-data-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,47 +131,104 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5，单项 6.0（须提供证明者，考场考试）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 前 80，自该日起 4.5"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_lwr_antgrad",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_lwr_antgrad",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "比荷卢地区信息科学、计算机或计算机工程学术本科可直入。其他学历须相当于安特卫普计算机本科；计算机、人工智能或相关专业背景由招生委员会审核。",
+            "source_id": "src_lwr_antgrad",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_lwr_antgrad",
+          "verification_status": "needs_review",
+          "notes": "官方项目：理学院数学与计算机科学系 Master of Computer Science 的 Data Science and Artificial Intelligence 方向（专业介绍列为 Data Science）。招生条件未单独标年，须复核 2027 秋是否开设及最终要求。仅限须经 Mobility Online 申请者；比利时指定居留须至少有效至 2027 年 8 月底。两组认证材料另分别于 5 月 31 日、6 月 30 日截止，直接注册与学院独立审核另计。学院要求弗拉芒区以外高校的学士提供英语证明；校级页另列比荷卢学历豁免，涉及该例外时请向学院确认。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_lwr_anthome",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）",
+          "本专业预审表（按学院要求）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +305,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-physics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,47 +314,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0；英语授课、非豁免者在考点参加，考试不早于 2025-01-01）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant187",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant187",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "物理、物理与天文学学术本科；其他精确科学、医学、工程或工业科学学位须批准。需具备量子力学、固体物理等基础。",
+            "source_id": "src_bnlx_mapant187_r_r",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_mapant187_r_r",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of Physics。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。官网先修条件未单独标年，申请 2027 秋前须核对。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant187",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +420,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-chemistry/admission-and-enrolment/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,13 +429,25 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eea",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "non_eea",
+            "round": "须审核的非 EEA 国籍申请人：3 月 1 日前；未标年份",
+            "source_id": "src_bnl27_antchem",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_eea",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "eea",
+            "round": "须审核的 EEA 国籍申请人：截至 5 月 15 日；未标年份",
+            "source_id": "src_bnl27_antchem",
             "verification_status": "needs_review"
           }
         ],
@@ -298,16 +471,17 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "非比利时高校化学学士或硕士须经理学院委员会审核，审查方式和期限取决于学位国及国籍。",
+            "source_id": "src_bnl27_antchem",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_antchem",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
+        "source_id": "src_bnl27_antchem",
         "verification_status": "needs_review"
       }
     ],
@@ -322,7 +496,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Department of Biology",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/biology-programmes/master-biology/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,47 +505,94 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant43_m",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant43_m",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant43_m",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "仅生物多样性保护与恢复方向：非弗拉芒区大学理学、应用科学或生命科学本科须以生物学为重点，由招生委员会审核。弗拉芒区大学学术型生物学士可直入。职业本科不能通过预科直入。",
+            "source_id": "src_ebnl_antbioreq",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_antbioreq",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master in Biology。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。官网先修条件未单独标年，申请 2027 秋前须核对。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant43_m",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +606,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Department of Mathematics",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/mathematics-programmes/master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,47 +615,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（只适用于荷语方向；2025-01-01 起考试。可凭一学年 60 学分荷语学历课程等替代）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant162_m",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant162_m",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "仅基础数学方向：数学或数学与数据科学学术型本科可直入，其他本科经审核可先读预科。",
+            "source_id": "src_bnlx_xb_antmath",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_antmath",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of Mathematics。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。官网先修条件未单独标年，申请 2027 秋前须核对。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant162_m",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -574,7 +847,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Faculty of Law",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-of-laws/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -583,47 +856,81 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_non_eea_visa",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-02-28",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
-            "verification_status": "needs_review"
+            "applicant_group": "non_eea_visa",
+            "round": "Mobility Online：非 EEA 国籍或须签证者",
+            "source_id": "src_bnlm_mapant147_r_r",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "eea",
+            "round": "Mobility Online：EEA 国籍且无需签证",
+            "source_id": "src_bnlm_mapant147_r_r",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（各 6.0）"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "2026-01-21 以前 90，之后含当日 4.5"
+              }
+            ],
+            "source_id": "src_bnlm_mapant147_r_r",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant147",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant147",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "比利时学术型法学本科至少 180 ECTS，或同等资格。比荷卢高校法学本科可直接注册，其他人通过 Mobility Online 申请。",
+            "source_id": "src_bnlm_mapant147_r_r",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapant147_r_r",
+          "verification_status": "needs_review",
+          "notes": "英语成绩仅针对比荷卢以外学历，考试日不早于 2025-01-01，须在考点参加。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant147",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1196,7 @@
     "name": "MSc Sociology",
     "degree": "MSc",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/sociology-programmes/master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,47 +1205,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（只适用于荷语方向；2025-01-01 起考试。可凭一学年 60 学分荷语学历课程等替代）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant213_m",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant213_m",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "荷兰语项目，社会学、传播、政治及部分社会科学本科可直入；其他人文社科学术本科可能需预科。",
+            "source_id": "src_bnlx_mapant213_m",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_mapant213_m",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of Sociology。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。官网先修条件未单独标年，申请 2027 秋前须核对。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant213_m",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1311,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Faculty of Social Sciences",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/master-political-science/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,47 +1320,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（考试不早于 2025-01-01；可按校方规定以至少一学年 60 学分的荷语学历课程等证明）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant190",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant190",
             "verification_status": "needs_review"
           },
           "academic": {
             "status": "unknown",
             "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant190",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_ant_req",
+          "verification_status": "needs_review",
+          "notes": "英文 Political Science 最后一届为 2026/27；2027/28 起仅适用社会科学学院荷兰语 Master in de politieke wetenschappen（一年 60 学分）。院系具体学术条件待公布。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant190",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1015,7 +1426,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/history-programmes/master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,47 +1435,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（只适用于荷语方向；2025-01-01 起考试。可凭一学年 60 学分荷语学历课程等替代）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant128_m",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant128_m",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "荷兰语项目，历史学术本科可直入，其他学术本科须经许可；部分师范本科须修桥梁课。",
+            "source_id": "src_bnlx_mapant128_m",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_mapant128_m",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of History。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。官网先修条件未单独标年，申请 2027 秋前须核对。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant128_m",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1078,7 +1541,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/philosophy-programmes/master/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,47 +1550,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "B2（只适用于荷语方向；2025-01-01 起考试。可凭一学年 60 学分荷语学历课程等替代）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant182_m",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_bnlm_mapant182_m",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "荷兰语项目，哲学学术本科可直入，其他学术本科或硕士需经许可。",
+            "source_id": "src_bnlx_mapant182_m",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_mapant182_m",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Master of Philosophy。2027/28 仅适用于须经 Mobility Online 的普通硕士申请，排除直接注册、Erasmus Mundus 等独立通道。比利时指定居留须至少有效至 2027 年 8 月底；两组认证材料另分别于 5 月 31 日、6 月 30 日截止。官网先修条件未单独标年，申请 2027 秋前须核对。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapant182_m",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1656,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Faculty of Arts",
-    "official_url": "https://www.uantwerpen.be/en",
+    "official_url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/linguistics-literary-studies-programmes/master/linguistics/",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,47 +1665,99 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "open_mobility_non_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_9a47ca4175b1",
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
             "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_non_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-28",
+            "date_end": null,
+            "applicant_group": "mobility_non_eea",
+            "round": "仅须 Mobility Online 预审的申请人：非 EEA 且非瑞士国籍、无合格比利时居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "open_mobility_eea",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2026-11-04",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_mobility_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-31",
+            "date_end": null,
+            "applicant_group": "mobility_eea",
+            "round": "仅须 Mobility Online 预审的申请人：EEA 或瑞士国籍，或居比且持合格居留许可",
+            "source_id": "src_bnlx_xb_anttime",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_9a47ca4175b1",
+            "tests": [
+              {
+                "name": "荷兰语 ITNA",
+                "min_score": "C1（考试不早于 2025-01-01；可按校方规定以至少一学年 60 学分的荷语学历课程等证明）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_ant_req",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_lwr_antli",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_9a47ca4175b1",
+            "source_id": "src_lwr_antli",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_9a47ca4175b1",
+            "status": "required",
+            "description": "语言学与文学学术本科可直入；荷兰指定语言文化本科亦有直接入学资格。其他学术本科须获许可，部分职业本科须通过衔接课程。",
+            "source_id": "src_lwr_antli",
             "verification_status": "needs_review"
           },
-          "source_id": "src_9a47ca4175b1",
-          "verification_status": "needs_review"
+          "source_id": "src_lwr_antli",
+          "verification_status": "needs_review",
+          "notes": "官方项目：文学院 Master of Linguistics and Literary Studies 下的 Linguistics 方向，60 学分，荷兰语及目标语言授课。招生条件未单独标年，须复核 2027 秋是否开设及最终要求。仅限须经 Mobility Online 申请者；比利时指定居留须至少有效至 2027 年 8 月底。两组认证材料另分别于 5 月 31 日、6 月 30 日截止，直接注册与学院独立审核另计。此处列出 Mobility Online 首轮电子材料，直接注册者另核。"
         },
         "fees": [],
-        "source_id": "src_9a47ca4175b1",
-        "verification_status": "needs_review"
+        "source_id": "src_lwr_antli",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnlx_xb_anttime",
+        "materials": [
+          "护照或身份证彩色扫描件",
+          "简历",
+          "动机信",
+          "学位证彩色扫描件（应届生可交学校签字的预计毕业证明）",
+          "成绩单和课程说明彩色扫描件；学位证、成绩单和课程说明非荷、法、德、英文本须附相应译文",
+          "授课语言能力证明（按适用路径）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

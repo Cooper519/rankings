@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_aalto_university",
+  "captured_at": "2026-12-26T01:17:34+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_aalto_university_main_comp_sci",
+    "u_aalto_university_main_machine_learning",
+    "u_aalto_university_main_signal_processing",
+    "u_aalto_university_main_acoustics",
+    "u_aalto_university_main_comms_eng",
+    "u_aalto_university_main_automation_ee",
+    "u_aalto_university_main_electronics_nanotech",
+    "u_aalto_university_main_life_tech",
+    "u_aalto_university_main_industrial_mgmt",
+    "u_aalto_university_main_geoengineering",
+    "u_aalto_university_main_water_env_eng",
+    "u_aalto_university_main_business_tech",
+    "u_aalto_university_main_accounting",
+    "u_aalto_university_main_economics",
+    "u_aalto_university_main_marketing"
+  ],
+  "issues": [
+    {
+      "project_id": "u_aalto_university_main_business_tech",
+      "field": "fees.tuition",
+      "status": "needs_review",
+      "previous_source_id": "src_f34a6127c003",
+      "previous_amount": "17000",
+      "candidate_source_id": "src_27_aalto_abusiness_analytics",
+      "candidate_amount": "15000",
+      "currency": "EUR",
+      "reason": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。"
+    },
+    {
+      "project_id": "u_aalto_university_main_accounting",
+      "field": "fees.tuition",
+      "status": "needs_review",
+      "previous_source_id": "src_f34a6127c003",
+      "previous_amount": "17000",
+      "candidate_source_id": "src_27_aalto_aaccounting",
+      "candidate_amount": "15000",
+      "currency": "EUR",
+      "reason": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。"
+    },
+    {
+      "project_id": "u_aalto_university_main_economics",
+      "field": "fees.tuition",
+      "status": "needs_review",
+      "previous_source_id": "src_f34a6127c003",
+      "previous_amount": "17000",
+      "candidate_source_id": "src_27_aalto_aeconomics",
+      "candidate_amount": "15000",
+      "currency": "EUR",
+      "reason": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。"
+    },
+    {
+      "project_id": "u_aalto_university_main_marketing",
+      "field": "fees.tuition",
+      "status": "needs_review",
+      "previous_source_id": "src_f34a6127c003",
+      "previous_amount": "17000",
+      "candidate_source_id": "src_27_aalto_amarketing",
+      "candidate_amount": "15000",
+      "currency": "EUR",
+      "reason": "旧校级记录为 17000 EUR，2027 项目页为 15000 EUR，待人工裁定后再显示金额。"
+    }
+  ],
+  "pages": [
+    {
+      "source_id": "src_27_aalto_aapply",
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+      "requested_url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Apply to master’s programmes | Aalto University",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:15:00+00:00",
+      "content_hash": "sha256:199041029a3bcd3caa1d215c8c1b970bf58fea06ed3c9ac71f7c08d72b7b0913",
+      "raw_file": "27fall/src_27_aalto_aapply.html.gz",
+      "anchor": "",
+      "locator": "Apply to master’s programmes | Aalto University",
+      "markers": {
+        "application_period": [
+          "7 December 2026 to 5 January 2027"
+        ],
+        "deadline": [
+          "5 January 2027 at 23:59"
+        ],
+        "documents": [
+          "Document deadline: all application documents",
+          "12 January 2027 at 23:59"
+        ],
+        "materials": [
+          "1. Bachelor’s degree certificate",
+          "Transcript of study records for your Bachelor's degree",
+          "Proof of language proficiency",
+          "Copy of passport or official government-issued photo ID"
+        ],
+        "group": [
+          "Admission Group 2: Bachelor’s degree from a university of applied sciences in Finland or from a higher education institution outside Finland"
+        ]
+      },
+      "text_snippet": "7 December 2026 to 5 January 2027 · 5 January 2027 at 23:59 · Document deadline: all application documents · 1. Bachelor’s degree certificate · Admission Group 2: Bachelor’s degree from a university of applied sciences in Finland or from a higher education institution outside Finland"
+    },
+    {
+      "source_id": "src_27_aalto_alang",
+      "url": "https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions",
+      "requested_url": "https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Language requirements in Master's admissions | Aalto University",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:14:58+00:00",
+      "content_hash": "sha256:ff0f2e0f37d51435b677c4451455846903b39e36e0f992da76816eb57658cc90",
+      "raw_file": "27fall/src_27_aalto_alang.html.gz",
+      "anchor": "",
+      "locator": "Language requirements in Master's admissions | Aalto University",
+      "markers": {
+        "language.ielts": [
+          "overall score 6.5 and writing score 6.0"
+        ],
+        "language.toefl": [
+          "21 January 2026: total score 4.5 and 4.0 in all subtests",
+          "total score 92 and writing score 22"
+        ]
+      },
+      "text_snippet": "overall score 6.5 and writing score 6.0 · 21 January 2026: total score 4.5 and 4.0 in all subtests"
+    },
+    {
+      "source_id": "src_27_aalto_agmat",
+      "url": "https://www.aalto.fi/en/admission-services/gmat-and-gre-exams",
+      "requested_url": "https://www.aalto.fi/en/admission-services/gmat-and-gre-exams",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "GMAT and GRE exams | Aalto University",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:17:34+00:00",
+      "content_hash": "sha256:c4727da67a11c11ae005946b02a856b5552665ae70414a6019fcc835494ec13a",
+      "raw_file": "27fall/src_27_aalto_agmat.html.gz",
+      "anchor": "",
+      "locator": "GMAT and GRE exams | Aalto University",
+      "markers": {
+        "test_scores": [
+          "Accounting Not required 550 515 154 v / 155 q",
+          "Business Analytics Not required 600 555 157 v / 158 q",
+          "Economics Not required 550 515 154 v /155 q",
+          "Marketing Not required 550 515 154 v /155 q"
+        ],
+        "group": [
+          "ADMISSION GROUP 2: Bachelor’s degree from a university of applied science in Finland or from a higher education institution outside Finland"
+        ]
+      },
+      "text_snippet": "Accounting Not required 550 515 154 v / 155 q · ADMISSION GROUP 2: Bachelor’s degree from a university of applied science in Finland or from a higher education institution outside Finland"
+    },
+    {
+      "source_id": "src_27_aalto_acomputer_science",
+      "url": "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Master's in Computer Science | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:14:49+00:00",
+      "content_hash": "sha256:6959cb45761d0a260ca3f832ca8a06f1a41b0e7304bd0d28cb728dd7814c0286",
+      "raw_file": "27fall/src_27_aalto_acomputer_science.html.gz",
+      "anchor": "",
+      "locator": "Master's in Computer Science | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "theory of computation",
+          "operating systems, computer networks",
+          "software engineering"
+        ],
+        "materials": [
+          "motivation letter",
+          "Curriculum Vitae (CV)",
+          "Declaration on the use of AI"
+        ],
+        "gre_or_gmat": [
+          "GRE or GMAT results (if available)"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · theory of computation · motivation letter · GRE or GMAT results (if available)"
+    },
+    {
+      "source_id": "src_27_aalto_amachine_learning_data_science_and_artificial_intelligence",
+      "url": "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Machine Learning, Data Science and Artificial Intelligence, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:14:56+00:00",
+      "content_hash": "sha256:c09dbaf761341c3d69aa8aca9c4c006142b75ea1110df4f5a5dc5edeaf926cb9",
+      "raw_file": "27fall/src_27_aalto_amachine_learning_data_science_and_artificial_intelligence.html.gz",
+      "anchor": "",
+      "locator": "Machine Learning, Data Science and Artificial Intelligence, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "The required university-level studies for Macadamia",
+          "good programming skills, data structures and algorithms, databases",
+          "Graduate Records Examination (GRE) test is obligatory",
+          "We have not set minimum GRE scores",
+          "an EU/EEA country or Switzerland"
+        ],
+        "materials": [
+          "motivation letter",
+          "Curriculum Vitae (CV)",
+          "Declaration on the use of AI"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · The required university-level studies for Macadamia · motivation letter"
+    },
+    {
+      "source_id": "src_27_aalto_asignal_processing_and_data_science",
+      "url": "https://www.aalto.fi/en/study-options/signal-processing-and-data-science-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/signal-processing-and-data-science-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Signal Processing and Data Science, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:14:52+00:00",
+      "content_hash": "sha256:4bb5a9fe9615a86288d0c2c8e5ab9ba11ca55e45daed40fb204480c17535ac1e",
+      "raw_file": "27fall/src_27_aalto_asignal_processing_and_data_science.html.gz",
+      "anchor": "",
+      "locator": "Signal Processing and Data Science, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "machine learning (basics) digital signal processing (basics)",
+          "algorithms and data structures (basics)"
+        ],
+        "materials": [
+          "motivation questionnaire, curriculum vitae, and the declaration on the use of AI"
+        ],
+        "gre_or_gmat": [
+          "GRE or GMAT results (if available)"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · machine learning (basics) digital signal processing (basics) · motivation questionnaire, curriculum vitae, and the declaration on the use of AI · GRE or GMAT results (if available)"
+    },
+    {
+      "source_id": "src_27_aalto_aacoustics_and_audio_technology",
+      "url": "https://www.aalto.fi/en/study-options/acoustics-and-audio-technology-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/acoustics-and-audio-technology-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Acoustics and Audio Technology, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:15:47+00:00",
+      "content_hash": "sha256:d06f4383b9242677e06ecaa09aa50d95b5a77a7e40ed2a56797a45186f29dcbc",
+      "raw_file": "27fall/src_27_aalto_aacoustics_and_audio_technology.html.gz",
+      "anchor": "",
+      "locator": "Acoustics and Audio Technology, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "Fourier analysis",
+          "classical physics and mechanics"
+        ],
+        "materials": [
+          "motivation questionnaire, curriculum vitae, and the declaration on the use of AI"
+        ],
+        "gre_or_gmat": [
+          "GRE or GMAT results (if available)"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · Fourier analysis · motivation questionnaire, curriculum vitae, and the declaration on the use of AI · GRE or GMAT results (if available)"
+    },
+    {
+      "source_id": "src_27_aalto_acommunications_engineering",
+      "url": "https://www.aalto.fi/en/study-options/communications-engineering-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/communications-engineering-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Communications Engineering, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:15:49+00:00",
+      "content_hash": "sha256:ff7fb599347614f001d5a2d81b6b626814925ffe0d6f2fddf0a5083d457ecaf6",
+      "raw_file": "27fall/src_27_aalto_acommunications_engineering.html.gz",
+      "anchor": "",
+      "locator": "Communications Engineering, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "mathematics (linear algebra, calculus, probability theory, and statistics)",
+          "programming and software engineering"
+        ],
+        "materials": [
+          "motivation questionnaire, curriculum vitae, and the declaration on the use of AI"
+        ],
+        "gre_or_gmat": [
+          "GRE or GMAT results (if available)"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · mathematics (linear algebra, calculus, probability theory, and statistics) · motivation questionnaire, curriculum vitae, and the declaration on the use of AI · GRE or GMAT results (if available)"
+    },
+    {
+      "source_id": "src_27_aalto_aautomation_and_electrical_engineering",
+      "url": "https://www.aalto.fi/en/study-options/automation-and-electrical-engineering-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/automation-and-electrical-engineering-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Automation and Electrical Engineering, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:14:54+00:00",
+      "content_hash": "sha256:ffb72c34eb157bf0db6f3d2d514a5a695a22529fe0e7eebc7c2f4054b9406eeb",
+      "raw_file": "27fall/src_27_aalto_aautomation_and_electrical_engineering.html.gz",
+      "anchor": "",
+      "locator": "Automation and Electrical Engineering, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "Electrical Engineering, Automation, Control Engineering, or Physics",
+          "programming skills physics and/or chemistry"
+        ],
+        "materials": [
+          "Motivation questionnaire",
+          "CV",
+          "declare any use of AI tools"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · Electrical Engineering, Automation, Control Engineering, or Physics · Motivation questionnaire"
+    },
+    {
+      "source_id": "src_27_aalto_aelectronics_and_nanotechnology",
+      "url": "https://www.aalto.fi/en/study-options/electronics-and-nanotechnology-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/electronics-and-nanotechnology-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Master's in Electronics & Nanotechnology | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:15:45+00:00",
+      "content_hash": "sha256:110ac008fdaea23c74c152787303b4d4850fe6d026996b46667f87ae6d128f55",
+      "raw_file": "27fall/src_27_aalto_aelectronics_and_nanotechnology.html.gz",
+      "anchor": "",
+      "locator": "Master's in Electronics & Nanotechnology | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "electrical engineering, in physics, or in a related field is required"
+        ],
+        "materials": [
+          "Motivation questionnaire",
+          "CV",
+          "declare any use of AI tools"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · electrical engineering, in physics, or in a related field is required · Motivation questionnaire"
+    },
+    {
+      "source_id": "src_27_aalto_alife_science_technologies",
+      "url": "https://www.aalto.fi/en/study-options/life-science-technologies-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/life-science-technologies-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Life Science Technologies, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:15:51+00:00",
+      "content_hash": "sha256:1b199aabe86c1cd12ea11407071a9efa7241a52dd4a052c68580ed9f5f5d47ae",
+      "raw_file": "27fall/src_27_aalto_alife_science_technologies.html.gz",
+      "anchor": "",
+      "locator": "Life Science Technologies, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "at least 90 ECTS credits",
+          "at least two of the three following subject categories"
+        ],
+        "materials": [
+          "Self-evaluation form",
+          "Download the summary page as a PDF file",
+          "Motivation letter"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · at least 90 ECTS credits · Self-evaluation form"
+    },
+    {
+      "source_id": "src_27_aalto_aindustrial_engineering_and_management",
+      "url": "https://www.aalto.fi/en/study-options/industrial-engineering-and-management-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/industrial-engineering-and-management-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Industrial Engineering and Management, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:15:54+00:00",
+      "content_hash": "sha256:fa6b96de71cf9a84ce5d316f50024d7bc9895fd764ba56af42fb2adadef12512",
+      "raw_file": "27fall/src_27_aalto_aindustrial_engineering_and_management.html.gz",
+      "anchor": "",
+      "locator": "Industrial Engineering and Management, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "at least 25 ECTS of business studies",
+          "University-level engineering mathematics at least 25 ECTS"
+        ],
+        "materials": [
+          "Motivation letter",
+          "Curriculum Vitae (CV)",
+          "Recommendation letter (at least one)",
+          "Document on grading system and scale"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · at least 25 ECTS of business studies · Motivation letter"
+    },
+    {
+      "source_id": "src_27_aalto_ageoengineering",
+      "url": "https://www.aalto.fi/en/study-options/geoengineering-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/geoengineering-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Geoengineering, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:16:00+00:00",
+      "content_hash": "sha256:1b0d7997e02baa85b16d35438ecf545c90f06932703cf39f1d1e5414ef7d9e07",
+      "raw_file": "27fall/src_27_aalto_ageoengineering.html.gz",
+      "anchor": "",
+      "locator": "Geoengineering, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "mathematics and computations",
+          "strength of materials"
+        ],
+        "materials": [
+          "Motivation letter",
+          "Curriculum Vitae",
+          "Grading scale"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · mathematics and computations · Motivation letter"
+    },
+    {
+      "source_id": "src_27_aalto_awater_and_environmental_engineering",
+      "url": "https://www.aalto.fi/en/study-options/water-and-environmental-engineering-master-of-science-technology",
+      "requested_url": "https://www.aalto.fi/en/study-options/water-and-environmental-engineering-master-of-science-technology",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Water and Environmental Engineering, Master of Science (Technology) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:15:58+00:00",
+      "content_hash": "sha256:4703b208dd7f80e0fc214256209954707e5e4c1e13b6302e4c43c57f5daa94f3",
+      "raw_file": "27fall/src_27_aalto_awater_and_environmental_engineering.html.gz",
+      "anchor": "",
+      "locator": "Water and Environmental Engineering, Master of Science (Technology) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €17000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "mathematics and computational methods",
+          "water engineering, environmental engineering"
+        ],
+        "materials": [
+          "MOTIVATION LETTER - mandatory document Max 1 page",
+          "CURRICULUM VITAE - mandatory document max 2 pages"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €17000/y · Language of instruction: English Duration: 2 years, full-time · mathematics and computational methods · MOTIVATION LETTER - mandatory document Max 1 page"
+    },
+    {
+      "source_id": "src_27_aalto_abusiness_analytics",
+      "url": "https://www.aalto.fi/en/study-options/business-analytics-master-of-science-economics-and-business-administration",
+      "requested_url": "https://www.aalto.fi/en/study-options/business-analytics-master-of-science-economics-and-business-administration",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Business Analytics, Master of Science (Economics and Business Administration) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:17:30+00:00",
+      "content_hash": "sha256:0ced5ad6210a709d8a4811b50c1b72888e3af152ac69f5edc9f4c7e0a6f50252",
+      "raw_file": "27fall/src_27_aalto_abusiness_analytics.html.gz",
+      "anchor": "",
+      "locator": "Business Analytics, Master of Science (Economics and Business Administration) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €15000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "at least 18 ECTS credits",
+          "at least 24 ECTS credits"
+        ],
+        "materials": [
+          "Course descriptions of relevant courses",
+          "Motivation letter CV",
+          "In Admission Group 2: GMAT/GRE test result"
+        ],
+        "test": [
+          "minimum score 600 in GMAT, 555 in GMAT Focus edition or GRE score of 157 verbal reasoning - 158 quantitative reasoning"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €15000/y · Language of instruction: English Duration: 2 years, full-time · at least 18 ECTS credits · Course descriptions of relevant courses · minimum score 600 in GMAT, 555 in GMAT Focus edition or GRE score of 157 verbal reasoning - 158 quantitative reasoning"
+    },
+    {
+      "source_id": "src_27_aalto_aaccounting",
+      "url": "https://www.aalto.fi/en/study-options/accounting-master-of-science-economics-and-business-administration",
+      "requested_url": "https://www.aalto.fi/en/study-options/accounting-master-of-science-economics-and-business-administration",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Accounting, Master of Science (Economics and Business Administration) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:17:26+00:00",
+      "content_hash": "sha256:a6cba63b4ceb832692d8106e3a67057538690b3903551f019a6f1ef7287aee7e",
+      "raw_file": "27fall/src_27_aalto_aaccounting.html.gz",
+      "anchor": "",
+      "locator": "Accounting, Master of Science (Economics and Business Administration) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €15000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "typically at least 18 ECTS credits of studies in accounting"
+        ],
+        "materials": [
+          "Course descriptions of relevant courses",
+          "Motivation letter or motivation video CV",
+          "In Admission Group 2: GMAT/GRE test result"
+        ],
+        "test": [
+          "minimum score 550 in GMAT, 515 in GMAT Focus edition or GRE score of 154 verbal reasoning - 155 quantitative reasoning"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €15000/y · Language of instruction: English Duration: 2 years, full-time · typically at least 18 ECTS credits of studies in accounting · Course descriptions of relevant courses · minimum score 550 in GMAT, 515 in GMAT Focus edition or GRE score of 154 verbal reasoning - 155 quantitative reasoning"
+    },
+    {
+      "source_id": "src_27_aalto_aeconomics",
+      "url": "https://www.aalto.fi/en/study-options/economics-master-of-science-economics-and-business-administration",
+      "requested_url": "https://www.aalto.fi/en/study-options/economics-master-of-science-economics-and-business-administration",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Economics, Master of Science (Economics and Business Administration) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:17:23+00:00",
+      "content_hash": "sha256:5f52b3cdddae610cdb20bc7906e395ef877249d36082660991a140b9210338a6",
+      "raw_file": "27fall/src_27_aalto_aeconomics.html.gz",
+      "anchor": "",
+      "locator": "Economics, Master of Science (Economics and Business Administration) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €15000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "Macroeconomics; Microeconomics; Econometrics"
+        ],
+        "materials": [
+          "Course descriptions of relevant courses",
+          "Motivation letter CV",
+          "In Admission Group 2: GMAT/GRE test result"
+        ],
+        "test": [
+          "minimum score 550 in GMAT, 515 in GMAT Focus edition or GRE score of 154 verbal reasoning - 155 quantitative reasoning"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €15000/y · Language of instruction: English Duration: 2 years, full-time · Macroeconomics; Microeconomics; Econometrics · Course descriptions of relevant courses · minimum score 550 in GMAT, 515 in GMAT Focus edition or GRE score of 154 verbal reasoning - 155 quantitative reasoning"
+    },
+    {
+      "source_id": "src_27_aalto_amarketing",
+      "url": "https://www.aalto.fi/en/study-options/marketing-master-of-science-economics-and-business-administration",
+      "requested_url": "https://www.aalto.fi/en/study-options/marketing-master-of-science-economics-and-business-administration",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Marketing, Master of Science (Economics and Business Administration) | Aalto University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T01:17:32+00:00",
+      "content_hash": "sha256:59a74a6735ca3b5b8a3fd0bd6d8d8e38d12a18b688c5b93a42cca04808eee532",
+      "raw_file": "27fall/src_27_aalto_amarketing.html.gz",
+      "anchor": "",
+      "locator": "Marketing, Master of Science (Economics and Business Administration) | Aalto University",
+      "markers": {
+        "application_period": [
+          "Application period: 7 Dec 2026 – 5 Jan 2027"
+        ],
+        "tuition": [
+          "For non-EU/EEA citizens, €15000/y"
+        ],
+        "teaching": [
+          "Language of instruction: English Duration: 2 years, full-time"
+        ],
+        "academic": [
+          "introductory course on marketing as well as statistics"
+        ],
+        "materials": [
+          "Course descriptions of relevant courses",
+          "Motivation video (2 min",
+          "In Admission Group 2: GMAT/GRE test result"
+        ],
+        "test": [
+          "minimum score 550 in GMAT, 515 in GMAT Focus edition or GRE score of 154 verbal reasoning - 155 quantitative reasoning"
+        ]
+      },
+      "text_snippet": "Application period: 7 Dec 2026 – 5 Jan 2027 · For non-EU/EEA citizens, €15000/y · Language of instruction: English Duration: 2 years, full-time · introductory course on marketing as well as statistics · Course descriptions of relevant courses · minimum score 550 in GMAT, 515 in GMAT Focus edition or GRE score of 154 verbal reasoning - 155 quantitative reasoning"
+    }
+  ]
+}

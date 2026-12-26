@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_james_cook_university",
+  "captured_at": "2026-12-26T05:20:13+00:00",
+  "status": "needs_review",
+  "project_ids": [
+    "u_james_cook_university_main_master_of_nursing_online",
+    "u_james_cook_university_main_online_master_of_nursing"
+  ],
+  "issues": [
+    "按澳新当地学期记录原始日期，不自动等同北半球秋季。未标学年者及项目方向匹配需复核。"
+  ],
+  "pages": [
+    {
+      "url": "https://online.jcu.edu.au/apply",
+      "requested_url": "https://online.jcu.edu.au/apply",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-26T02:43:55+00:00",
+      "content_hash": "sha256:ce605991d5c3961aa3042a66b42ac357dbc9e4c77ee16bcf15d0062eebfcb138",
+      "source_id": "src_supp27_2",
+      "title": "How to Apply | James Cook University Australia",
+      "raw_file": "27fall/src_supp27_2.html.gz",
+      "markers": {
+        "admission_guide": [
+          "Student Enrolment Advisors",
+          "requirements of the online course",
+          "Transcripts and certificates",
+          "Advanced standing documents (if applicable)",
+          "Your CV, including details of relevant work history and any contact details for previous employers",
+          "Proof of English language skills (if applicable)",
+          "to study with JCU Online"
+        ]
+      },
+      "locator": "How to Apply | James Cook University Australia",
+      "class": "official_admission"
+    },
+    {
+      "source_id": "src_27_oc3_jc_nursing",
+      "url": "https://online.jcu.edu.au/online-courses/master-nursing",
+      "source_type": "official_web",
+      "retrieved_at": "2026-12-26T05:20:13+00:00",
+      "verification_status": "extracted",
+      "title": "Master of Nursing | James Cook University Australia",
+      "content_hash": "sha256:41562df20f9b244f06591586ff62c4812551b456aed96e08f2124ca32dff7033",
+      "evidence_text": "To be eligible to enrol in the online Master of Nursing, applicants must have: Completed an AQF Level 7 Bachelor",
+      "markers": {
+        "project.name": [
+          "Master of Nursing"
+        ],
+        "requirements.academic": [
+          "To be eligible to enrol in the online Master of Nursing, applicants must have: Completed an AQF Level 7 Bachelor",
+          "Registration as a Registered Nurse (Division 1) or Registered Midwife",
+          "Completed a minimum of one year of full-time clinical experience",
+          "international students are encouraged to apply",
+          "Master of Nursing will not allow you to become a registered nurse in Australia",
+          "English language proficiency requirements of Band 3a"
+        ]
+      },
+      "requested_url": "https://online.jcu.edu.au/online-courses/master-nursing",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "project_ids": [
+        "u_james_cook_university_main_master_of_nursing_online",
+        "u_james_cook_university_main_online_master_of_nursing"
+      ],
+      "locator": "To be eligible to enrol in the online Master of Nursing, applicants must have: Completed an AQF Level 7 Bachelor"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
     "name": "MSc Computer Science",
     "degree": "MSc",
     "department": "LIACS",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/admission-and-application/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -16,21 +16,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_cs_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_cs_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_cs_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -46,17 +63,60 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：计算机、人工智能或相关本科，计算机领域至少 90 EC；相关本科至少 60 EC 且完成指定预硕也可申请。",
+            "source_id": "src_bnl27_l_cs_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_cs_admission",
+          "verification_status": "needs_review",
+          "notes": "同校同名同学位，沿用 u_leiden_university_main_comp_sci 的官方材料；未标年要求须复核。"
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "23300",
+            "source_id": "src_bnl27_l_cs_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_cs_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17900",
+            "source_id": "src_bnl27_l_cs_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_cs_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_cs_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "项目背景说明信（placement letter）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -70,7 +130,7 @@
     "name": "MSc Data Science",
     "degree": "MSc",
     "department": "LIACS",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/computer-science/data-science-computer-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -79,47 +139,73 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "Data Science · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat9532",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Data Science · 无需签证或居留许可",
+            "source_id": "src_cb9_cat9532",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限计算机科学硕士 Data Science 方向"
+              }
+            ],
+            "source_id": "src_bnlm_mapleic4_43_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic4_43",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic4_43",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "计算机科学硕士 Data Science 方向：境外研究型大学计算机、人工智能或相关本科，计算机领域至少 90 EC；相关本科有至少 60 EC 且通过指定预硕亦可申请。",
+            "source_id": "src_bnlm_mapleic4_43_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapleic4_43_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。学校同时写明应提前申请及所列当日 23:59（中欧时间）截止，建议在前一日完成。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapleic4_43",
+        "verification_status": "needs_review",
+        "material_source_id": "src_cb9_uledocs_data_sci",
+        "materials": [
+          "学历与成绩单原文电子版（非英、荷、德、法语须附上述语言官方译文）",
+          "在读者注明预计毕业日，附现有成绩单及待修科目清单",
+          "语言证明（如适用，可先申请再补达标成绩）",
+          "上传 placement letter，说明与荷兰计算机或人工智能学士同等的能力及至少 90 ECTS 计算机领域课程和项目"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -133,7 +219,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Institute of Physics",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/physics/admission-and-application/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -142,21 +228,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_physics_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_physics_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_physics_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -172,17 +275,60 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：物理本科或同等基础，需掌握经典力学、量子物理、电动力学、统计物理、复分析；宇宙学方向另需粒子物理。",
+            "source_id": "src_bnl27_l_physics_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_physics_admission",
+          "verification_status": "needs_review",
+          "notes": "同校同名同学位，沿用 u_leiden_university_main_physics 的官方材料；未标年要求须复核。"
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "23300",
+            "source_id": "src_bnl27_l_physics_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_physics_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17900",
+            "source_id": "src_bnl27_l_physics_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_physics_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_physics_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "项目背景说明信（placement letter）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -196,7 +342,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Chemistry",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/chemistry/admission-and-application/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -205,21 +351,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_chemistry_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_chemistry_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_chemistry_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -235,17 +398,60 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：分子科学技术或化学相关专业，化学领域至少 100 EC；不满足时可向委员会申请个案审查。",
+            "source_id": "src_bnl27_l_chemistry_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_chemistry_admission",
+          "verification_status": "needs_review",
+          "notes": "同校同名同学位，沿用 u_leiden_university_main_chemistry 的官方材料；未标年要求须复核。"
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "23300",
+            "source_id": "src_bnl27_l_chemistry_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_chemistry_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17900",
+            "source_id": "src_bnl27_l_chemistry_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_chemistry_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_chemistry_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "项目背景说明信（placement letter）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -259,7 +465,7 @@
     "name": "MSc Biology",
     "degree": "MSc",
     "department": "Biology",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/biology/admission-and-application/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -268,21 +474,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_biology_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_biology_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_biology_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -298,17 +521,60 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：生物学或相关本科，相关学分至少 120 EC；基因分子细胞、植物、动物、生态演化与生物多样性四领域各至少 4 EC。",
+            "source_id": "src_bnl27_l_biology_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_biology_admission",
+          "verification_status": "needs_review",
+          "notes": "同校同名同学位，沿用 u_leiden_university_main_biology 的官方材料；未标年要求须复核。"
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "23300",
+            "source_id": "src_bnl27_l_biology_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_biology_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17900",
+            "source_id": "src_bnl27_l_biology_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_biology_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_biology_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "项目背景说明信（placement letter）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -322,7 +588,7 @@
     "name": "MSc Mathematics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/mathematics/admission-and-application/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -331,21 +597,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_mathematics_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_mathematics_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_mathematics_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -361,17 +644,60 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：数学或相关本科，数学基础至少相当于荷兰数学学士。",
+            "source_id": "src_bnl27_l_mathematics_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_mathematics_admission",
+          "verification_status": "needs_review",
+          "notes": "同校同名同学位，沿用 u_leiden_university_main_mathematics 的官方材料；未标年要求须复核。"
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "23300",
+            "source_id": "src_bnl27_l_mathematics_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_mathematics_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17900",
+            "source_id": "src_bnl27_l_mathematics_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_mathematics_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_mathematics_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "项目背景说明信（placement letter）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -385,7 +711,7 @@
     "name": "MSc Statistics",
     "degree": "MSc",
     "department": "Mathematics",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/statistics--data-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -394,47 +720,73 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "Statistics and Data Science · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat388",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Statistics and Data Science · 无需签证或居留许可",
+            "source_id": "src_cb9_cat388",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限Statistics and Data Science"
+              }
+            ],
+            "source_id": "src_bnlm_mapleic12_40_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic12_40",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic12_40",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "Statistics and Data Science：境外研究型大学本科，掌握微积分，统计、方法或数学相关课至少 20 EC，其中统计、方法或概率至少 10 EC，另至少一门 3 EC 命令式编程课；相关课程平均至少 7.5/10 或 GPA 3.4。",
+            "source_id": "src_bnlm_mapleic12_40_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapleic12_40_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。学校同时写明应提前申请及所列当日 23:59（中欧时间）截止，建议在前一日完成。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapleic12_40",
+        "verification_status": "needs_review",
+        "material_source_id": "src_cb9_uledocs_statistics",
+        "materials": [
+          "学历与成绩单原文电子版（非英、荷、德、法语须附上述语言官方译文）",
+          "在读者注明预计毕业日，附现有成绩单及待修科目清单",
+          "语言证明（如适用，可先申请再补达标成绩）",
+          "上传 placement letter 说明先修能力，建议列表注明相关课程和项目的学分、成绩及其他有关经历"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -448,7 +800,7 @@
     "name": "MSc Psychology",
     "degree": "MSc",
     "department": "Psychology",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/psychology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -457,47 +809,76 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "Social and Organisational Psychology · 需签证或居留许可",
+            "source_id": "src_cb9_cat3939",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Social and Organisational Psychology · 无需签证或居留许可",
+            "source_id": "src_cb9_cat3939",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限 Social and Organisational Psychology 方向"
+              }
+            ],
+            "source_id": "src_bnlm_sp_l_psychology_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_psychology",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_psychology",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅 Social and Organisational Psychology 方向：2027 年 9 月入学，非本校直入路径须有研究型大学心理学课程至少 30 ECTS、覆盖至少五个指定领域，统计与研究方法至少 20 ECTS，另有方向课程要求。",
+            "source_id": "src_bnlm_sp_l_psychology_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_sp_l_psychology_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。已持莱顿大学心理学学士学位者按校方说明免交附加材料。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_l_psychology",
+        "verification_status": "needs_review",
+        "material_source_id": "src_cb9_uledocs_psychology",
+        "materials": [
+          "学历与成绩单原文电子版（非英、荷、德、法语须附上述语言官方译文）",
+          "在读者注明预计毕业日，附现有成绩单及待修科目清单",
+          "语言证明（如适用，可先申请再补达标成绩）",
+          "2027 年 9 月入学申请表（通过 uSis 上传）",
+          "本科实证研究成果，说明研究问题、定量数据及统计分析；未完成可交导师批准的计划，非英荷语需附英文摘要或译文"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -637,7 +1018,7 @@
     "name": "LLM Law",
     "degree": "LLM",
     "department": "Law",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/law",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -650,42 +1031,49 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapleic8_44",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "荷兰语",
+                "min_score": "非母语者须通过 TUL 高级或 CNaVT 教育起步／专业水平，豁免另核"
+              }
+            ],
+            "source_id": "src_ebnl_lei_lawr",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic8_44",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic8_44",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅民法方向：开学前完成荷兰大学含法律执业轨道的法学本科。专业代码 50700 可直接申请入学；相近学历而代码不同者，须在 Studielink 后通过 uSis 提交资格审查。",
+            "source_id": "src_ebnl_lei_lawr",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_lei_lawr",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Law (LL.M.) - Leiden University。官网先修条件未单独标年，申请 2027 秋前须核对。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_mapleic8_44",
         "verification_status": "needs_review"
       }
     ],
@@ -700,7 +1088,7 @@
     "name": "MSc Education",
     "degree": "MSc",
     "department": "ICLON",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/education-and-child-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -709,46 +1097,66 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "Education and Child Studies · 需签证或居留许可",
+            "source_id": "src_cb9_cat358",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Education and Child Studies · 无需签证或居留许可",
+            "source_id": "src_cb9_cat358",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限Education and Child Studies"
+              }
+            ],
+            "source_id": "src_bnlm_mapleic5_36_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic5_36",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic5_36",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "Education and Child Studies：相关教育与儿童研究学术型本科；研究方法、统计及数据分析软件至少 20 EC，教育与儿童研究相关课至少 30 EC。莱顿指定本科或预硕另有路径。",
+            "source_id": "src_bnlm_mapleic5_36_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapleic5_36_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_mapleic5_36",
         "verification_status": "needs_review"
       }
     ],
@@ -763,7 +1171,7 @@
     "name": "MA English",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/literary-studies/english-literature-and-culture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -772,47 +1180,75 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "English Literature and Culture · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat3796",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "English Literature and Culture · 无需签证或居留许可",
+            "source_id": "src_cb9_cat3796",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7.5（单项 7.0），仅限文学硕士 English Literature and Culture 方向"
+              }
+            ],
+            "source_id": "src_bnlm_mapleic5_41_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic5_41",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic5_41",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "文学硕士 English Literature and Culture 方向：相关英语研究学位；其他研究型大学本科路径须符合英语能力要求，修过至少 45 EC 英语文学与文化课程，具备文学史知识及论文或研究写作经历。",
+            "source_id": "src_bnlm_mapleic5_41_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapleic5_41_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。Studielink 先选 MA Literary Studies（CROHO 60813），再选 English Literature and Culture。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapleic5_41",
+        "verification_status": "needs_review",
+        "material_source_id": "src_cb9_uledocs_english",
+        "materials": [
+          "学历与成绩单原文电子版（非英、荷、德、法语须附上述语言官方译文）",
+          "在读者注明预计毕业日，附现有成绩单及待修科目清单",
+          "语言证明（如适用，可先申请再补达标成绩）",
+          "硕士申请问卷（专业知识与通用学术技能）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -826,7 +1262,7 @@
     "name": "MA History",
     "degree": "MA",
     "department": "History",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/history",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -835,47 +1271,76 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "Beyond Borders · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat58299",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Beyond Borders · 无需签证或居留许可",
+            "source_id": "src_cb9_cat58299",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限 Beyond Borders 全球与欧洲史方向"
+              }
+            ],
+            "source_id": "src_bnlm_sp_l_history_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_history",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_history",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅 Beyond Borders 全球与欧洲史方向：非莱顿毕业生需具备相当于荷兰学术本科的能力，完成约 45 EC 方向相关历史课程，并能独立研究。",
+            "source_id": "src_bnlm_sp_l_history_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_sp_l_history_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_l_history",
+        "verification_status": "needs_review",
+        "material_source_id": "src_cb9_uledocs_history",
+        "materials": [
+          "学历与成绩单原文电子版（非英、荷、德、法语须附上述语言官方译文）",
+          "在读者注明预计毕业日，附现有成绩单及待修科目清单",
+          "语言证明（如适用，可先申请再补达标成绩）",
+          "硕士申请问卷（专业知识与通用学术技能）",
+          "英文个人研究论文作为写作样本，7,500 至 15,000 词"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -889,7 +1354,7 @@
     "name": "MA Philosophy",
     "degree": "MA",
     "department": "Philosophy",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/philosophy-60ec",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -898,47 +1363,76 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "Moral and Political Philosophy · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat3827",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Moral and Political Philosophy · 无需签证或居留许可",
+            "source_id": "src_cb9_cat3827",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0；仅该方向，豁免另查）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_mapleic10_44",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic10_44",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic10_44",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅道德政治哲学方向：哲学或同等学术本科，以写作样本证明论证能力，具备伦理和政治哲学史基础。",
+            "source_id": "src_bnlx_xb_mapleic10_44",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_mapleic10_44",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Philosophy (MA) (60EC) - Leiden University。官网先修条件未单独标年，申请 2027 秋前须核对。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnlm_mapleic10_44",
+        "verification_status": "needs_review",
+        "material_source_id": "src_cb9_uledocs_philosophy",
+        "materials": [
+          "学历与成绩单原文电子版（非英、荷、德、法语须附上述语言官方译文）",
+          "在读者注明预计毕业日，附现有成绩单及待修科目清单",
+          "语言证明（如适用，可先申请再补达标成绩）",
+          "硕士申请问卷（专业知识与通用学术技能）",
+          "写作样本（如被要求）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -952,7 +1446,7 @@
     "name": "MSc Political Science",
     "degree": "MSc",
     "department": "Political Science",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/political-science",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -961,46 +1455,64 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "eu_eea",
+            "round": "International Organisation · Study in NL EU/EEA",
+            "source_id": "src_cb9_cat3665",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "International Organisation · Study in NL 非 EU/EEA",
+            "source_id": "src_cb9_cat3665",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0；仅该方向，豁免另查）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_l_political_science",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_political_science",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_political_science",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅 International Organisation 方向：政治学学士或相关学士含 80 ECTS 政治课程。",
+            "source_id": "src_bnlx_xb_l_political_science",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_l_political_science",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Political Science (MSc) - Leiden University。官网先修条件未单独标年，申请 2027 秋前须核对。日期仅按 Study in NL 本方向 2027 年 9 月入学表的 EU/EEA 分组；需签证、申请或延长居留许可者请另核校方截止和时刻。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_l_political_science",
         "verification_status": "needs_review"
       }
     ],
@@ -1015,7 +1527,7 @@
     "name": "MSc International Relations",
     "degree": "MSc",
     "department": "Political Science",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/international-relations-and-diplomacy",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1024,46 +1536,54 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_all",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "all",
+            "round": "International Relations and Diplomacy · 全体申请人",
+            "source_id": "src_cb9_cat409",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "7.0，仅限International Relations and Diplomacy 高级硕士"
+              }
+            ],
+            "source_id": "src_bnlm_mapleic7_48_adm_admission_2",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic7_48",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleic7_48",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "International Relations and Diplomacy 高级硕士：政治学、国际关系、国际法、公共管理、经济、社会学、历史本科或同等资格；其他背景限学术突出或相关专业经验等特殊情况。",
+            "source_id": "src_bnlm_mapleic7_48_adm_admission_2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_mapleic7_48_adm_admission_2",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。Study in NL 的 2027 年 9 月入学表两组日期一致，校方要求在该日期前提交。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_mapleic7_48",
         "verification_status": "needs_review"
       }
     ],
@@ -1078,7 +1598,7 @@
     "name": "MSc Public Administration",
     "degree": "MSc",
     "department": "Public Administration",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/public-administration/toelating-en-aanmelding/admission",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1087,21 +1607,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_public-administration_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_public-administration_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_public-administration_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1117,17 +1654,59 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：公共管理、政治学、公共经济等本科并具社会科学研究方法训练。其他本科可凭指定辅修及方法课，或符合条件后走预硕路径。",
+            "source_id": "src_bnl27_l_public-administration_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_public-administration_admission",
+          "verification_status": "needs_review",
+          "notes": "同校同名同学位，沿用 u_leiden_university_main_public_admin 的官方材料；未标年要求须复核。"
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "22900",
+            "source_id": "src_bnl27_l_public-administration_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_public-administration_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17800",
+            "source_id": "src_bnl27_l_public-administration_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_public-administration_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_public-administration_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1141,7 +1720,7 @@
     "name": "MA Archaeology",
     "degree": "MA",
     "department": "Archaeology",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/archaeology",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1150,46 +1729,64 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "Global Archaeology · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat3783",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Global Archaeology · 无需签证或居留许可",
+            "source_id": "src_cb9_cat3783",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限 Global Archaeology 方向"
+              }
+            ],
+            "source_id": "src_bnlm_sp_l_archaeology_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_archaeology",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_archaeology",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅 Global Archaeology 方向：境外考古学或相关学术本科，大学层次考古课程或田野训练至少 60 EC，还须覆盖项目规定领域。",
+            "source_id": "src_bnlm_sp_l_archaeology_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_sp_l_archaeology_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。学校同时写明应提前申请及所列当日 23:59（中欧时间）截止，建议在前一日完成。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_l_archaeology",
         "verification_status": "needs_review"
       }
     ],
@@ -1204,7 +1801,7 @@
     "name": "MA Linguistics",
     "degree": "MA",
     "department": "Linguistics",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/linguistics",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1213,46 +1810,64 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_eu_eea",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-05-15",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "eu_eea",
+            "round": "Linguistics 专业方向 · Study in NL EU/EEA",
+            "source_id": "src_cb9_cat3812",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_non_eu_eea",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-04-01",
+            "date_end": null,
+            "applicant_group": "non_eu_eea",
+            "round": "Linguistics 专业方向 · Study in NL 非 EU/EEA",
+            "source_id": "src_cb9_cat3812",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 6.0；仅该方向，豁免另查）"
+              }
+            ],
+            "source_id": "src_bnlx_xb_l_linguistics",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_linguistics",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_linguistics",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "语言类本科路径需语言学至少 30 EC（核心至少 20 EC），荷兰研究型非相关本科路径语言和语言学至少 45 EC（核心至少 20 EC）。",
+            "source_id": "src_bnlx_xb_l_linguistics",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlx_xb_l_linguistics",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Linguistics (MA) - Leiden University。官网先修条件未单独标年，申请 2027 秋前须核对。日期仅按 Study in NL 本方向 2027 年 9 月入学表的 EU/EEA 分组；需签证、申请或延长居留许可者请另核校方截止和时刻。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_l_linguistics",
         "verification_status": "needs_review"
       }
     ],
@@ -1267,7 +1882,7 @@
     "name": "MA Arts and Culture",
     "degree": "MA",
     "department": "Humanities",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/arts-and-culture",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1276,46 +1891,66 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "Art History · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat11951",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Art History · 无需签证或居留许可",
+            "source_id": "src_cb9_cat11951",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限 Art History 方向"
+              }
+            ],
+            "source_id": "src_bnlm_sp_l_arts_and_culture_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_arts_and_culture",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_arts_and_culture",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅 Art History 方向：艺术史研究型本科，或相关人文与考古学本科且艺术史或博物馆研究相关课至少 40 EC 等。",
+            "source_id": "src_bnlm_sp_l_arts_and_culture_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_sp_l_arts_and_culture_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_l_arts_and_culture",
         "verification_status": "needs_review"
       }
     ],
@@ -1330,7 +1965,7 @@
     "name": "MA Asian Studies",
     "degree": "MA",
     "department": "Area Studies",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/asian-studies",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1339,46 +1974,66 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "date_type": "exact",
+            "date": "2027-04-01",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "applicant_group": "visa_required",
+            "round": "Global Asian Studies 60 EC · 需签证或居留许可（含学习居留延期）",
+            "source_id": "src_cb9_cat58481",
+            "verification_status": "needs_review",
+            "before_date": true
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-05-15",
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "Global Asian Studies 60 EC · 无需签证或居留许可",
+            "source_id": "src_cb9_cat58481",
+            "verification_status": "needs_review",
+            "before_date": true
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS",
+                "min_score": "6.5（单项 6.0），仅限 Global Asian Studies 60 EC 方向"
+              }
+            ],
+            "source_id": "src_bnlm_sp_l_asian_studies_adm_admission",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_asian_studies",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_l_asian_studies",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "仅 Global Asian Studies 60 EC 方向：人文或社科研究型本科路径，东亚、南亚或东南亚地区历史、艺术或文化课程至少 30 学分。其他指定专业路径另查。",
+            "source_id": "src_bnlm_sp_l_asian_studies_adm_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnlm_sp_l_asian_studies_adm_admission",
+          "verification_status": "needs_review",
+          "notes": "仅所列方向；豁免及其他考试另查。未单独标年，2027 年秋季要求待复核。本方向 2027 年 9 月入学日期见 Study in NL。该平台按 EU/EEA 分栏，校方按签证或居留许可需求区分，按校方判断适用组。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_l_asian_studies",
         "verification_status": "needs_review"
       }
     ],
@@ -1456,7 +2111,7 @@
     "name": "MSc Medicine",
     "degree": "MSc",
     "department": "LUMC",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/medicine",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1469,42 +2124,44 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
-            "source_id": "src_7232cf884125",
-            "verification_status": "needs_review"
+            "source_id": "src_bnlm_mapleimedicine",
+            "verification_status": "needs_review",
+            "timeline_id": "deadline_unknown"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
             "tests": [],
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleimedicine",
             "verification_status": "needs_review"
           },
           "gre": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleimedicine",
             "verification_status": "needs_review"
           },
           "gmat": {
             "status": "unknown",
             "min_score": null,
-            "source_id": "src_7232cf884125",
+            "source_id": "src_bnlm_mapleimedicine",
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "须有医学学士且进度考试至少达到 12 级。知识和技能须保持有效；申请时已超过五年的学位原则上视为知识过期。超额时另按科研学分及项目等选拔。",
+            "source_id": "src_ebnl_l_med",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_ebnl_l_med",
+          "verification_status": "needs_review",
+          "notes": "官网专业：Medicine (MSc) - Leiden University。官网先修条件未单独标年，申请 2027 秋前须核对。"
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
+        "source_id": "src_bnlm_mapleimedicine",
         "verification_status": "needs_review"
       }
     ],
@@ -1582,7 +2239,7 @@
     "name": "MSc Biomedical Sciences",
     "degree": "MSc",
     "department": "Medicine",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/biomedical-sciences/masters-application-and-admission/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1591,21 +2248,27 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_all",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "all",
+            "round": "9 月入学：Studielink 截止 4 月 1 日，7 日内在 uSis 提交材料；官网未标年份",
+            "source_id": "src_bnl27_l_biomedical-sciences_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_biomedical-sciences_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1621,17 +2284,26 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：生物医学或同等本科，荷兰制 GPA 至少 6.0；入学前至少 3 个月研究和 3 周实验室训练；免疫学、病理学、生物统计、神经科学各 6 ECTS，分子生物学 9 ECTS，缺课补修须经审核。",
+            "source_id": "src_bnl27_l_biomedical-sciences_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_biomedical-sciences_admission",
+          "verification_status": "needs_review",
+          "notes": ""
         },
         "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "source_id": "src_bnl27_l_biomedical-sciences_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_biomedical-sciences_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "项目申请表（PDF）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",
@@ -1708,7 +2380,7 @@
     "name": "MSc Industrial Ecology",
     "degree": "MSc",
     "department": "Institute of Environmental Sciences",
-    "official_url": "https://www.universiteitleiden.nl/en",
+    "official_url": "https://www.universiteitleiden.nl/en/education/study-programmes/master/industrial-ecology/admission-and-application/admission-requirements",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -1717,21 +2389,38 @@
         "status": "current",
         "timelines": [
           {
+            "timeline_id": "deadline_visa_required",
             "event": "application_deadline",
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_7232cf884125",
+            "applicant_group": "visa_required",
+            "round": "9 月入学：需签证或居留许可（含学习居留延期）4 月 1 日前；官网未标年份",
+            "source_id": "src_bnl27_l_industrial-ecology_application",
+            "verification_status": "needs_review"
+          },
+          {
+            "timeline_id": "deadline_no_visa_required",
+            "event": "application_deadline",
+            "date_type": "unknown",
+            "date": null,
+            "date_end": null,
+            "applicant_group": "no_visa_required",
+            "round": "9 月入学：无需签证或居留许可者 5 月 15 日前；官网未标年份",
+            "source_id": "src_bnl27_l_industrial-ecology_application",
             "verification_status": "needs_review"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_7232cf884125",
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5（单项 ≥6.0；其他考试及豁免见项目页）"
+              }
+            ],
+            "source_id": "src_bnl27_l_industrial-ecology_admission",
             "verification_status": "needs_review"
           },
           "gre": {
@@ -1747,17 +2436,60 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_7232cf884125",
+            "status": "required",
+            "description": "境外研究型大学学历：自然科学、工程或社会科学本科，具跨学科经历及环境可持续性知识；数学、编程和统计合计至少 8 ECTS。",
+            "source_id": "src_bnl27_l_industrial-ecology_admission",
             "verification_status": "needs_review"
           },
-          "source_id": "src_7232cf884125",
-          "verification_status": "needs_review"
+          "source_id": "src_bnl27_l_industrial-ecology_admission",
+          "verification_status": "needs_review",
+          "notes": ""
         },
-        "fees": [],
-        "source_id": "src_7232cf884125",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "tuition_non_eu_eea",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "non_eu_eea",
+            "condition": "2027/28 非 EEA 院校费率，瑞士、苏里南、符合条件的荷兰居留及协议生另计。",
+            "amount": "23300",
+            "source_id": "src_bnl27_l_industrial-ecology_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_statutory",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "statutory",
+            "condition": "2027/28 首个硕士，符合荷兰法定费率的荷兰、EU/EEA、瑞士或苏里南籍学生。",
+            "amount": "2771",
+            "source_id": "src_bnl27_l_industrial-ecology_tuition",
+            "verification_status": "needs_review"
+          },
+          {
+            "fee_id": "tuition_second_master",
+            "type": "tuition",
+            "currency": "EUR",
+            "period": "per_year",
+            "applicant_group": "second_master",
+            "condition": "2027/28 EU/EEA、瑞士或苏里南籍第二个荷兰硕士；过渡安排与例外另查。",
+            "amount": "17900",
+            "source_id": "src_bnl27_l_industrial-ecology_tuition",
+            "verification_status": "needs_review"
+          }
+        ],
+        "source_id": "src_bnl27_l_industrial-ecology_admission",
+        "verification_status": "needs_review",
+        "material_source_id": "src_bnl27_l_industrial-ecology_required",
+        "materials": [
+          "学位及成绩单（在读者列出剩余课程与预计毕业日期）",
+          "必要时附正式翻译",
+          "语言证明（适用时，可后补）",
+          "动机信（按指定格式，1–2 页 A4）"
+        ],
+        "material_verification_status": "needs_review"
       }
     ],
     "status": "active",

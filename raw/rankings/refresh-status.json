@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "qs": {
+      "status": "fallback",
+      "fallback": true,
+      "reason": "ValueError: sitemap.xml 返回 HTTP 403",
+      "activeYear": 2027,
+      "discoveredYear": null,
+      "checkedAt": "2026-12-26T01:23:20Z",
+      "sourceUrl": "https://www.qs.com/sitemap.xml",
+      "batchManifest": "checks/qs/20261226T012320130324Z/manifest.json"
+    },
+    "the": {
+      "status": "current",
+      "fallback": false,
+      "reason": "与已发布快照一致",
+      "activeYear": 2027,
+      "discoveredYear": 2027,
+      "checkedAt": "2026-12-26T01:23:20Z",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking",
+      "batchManifest": "checks/the/20261226T012320842262Z/manifest.json"
+    },
+    "arwu": {
+      "status": "current",
+      "fallback": false,
+      "reason": "与已发布快照一致",
+      "activeYear": 2026,
+      "discoveredYear": 2026,
+      "checkedAt": "2026-12-26T01:23:23Z",
+      "sourceUrl": "https://www.shanghairanking.com/rankings/arwu/2026",
+      "batchManifest": "checks/arwu/20261226T012323210738Z/manifest.json"
+    },
+    "usnews": {
+      "status": "fallback",
+      "fallback": true,
+      "reason": "RuntimeError: 读取 page-01.html 失败（TimeoutError）",
+      "activeYear": 2026,
+      "discoveredYear": null,
+      "checkedAt": "2026-12-26T01:23:23Z",
+      "sourceUrl": "https://www.usnews.com/education/best-global-universities/rankings",
+      "batchManifest": "checks/usnews/20261226T012323851715Z/manifest.json"
+    },
+    "csrankings": {
+      "status": "candidate",
+      "fallback": false,
+      "reason": "候选有变化，待人工审核",
+      "activeYear": 2026,
+      "discoveredYear": 2026,
+      "checkedAt": "2026-12-26T01:23:59Z",
+      "sourceUrl": "https://csrankings.org/#/index?ai&vision&mlmining&nlp&inforet&world",
+      "batchManifest": "checks/csrankings/20261226T012359452154Z/manifest.json"
+    }
+  }
+}

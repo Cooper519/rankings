@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Bookmark, CalendarClock, CheckSquare, Download, Heart, ArrowRight, Inbox, ChevronRight, GripVertical } from 'lucide-react'
+import { Bookmark, CalendarClock, CheckSquare, Heart, ArrowRight, Inbox, ChevronRight, GripVertical } from 'lucide-react'
 import { useData } from '../hooks/useData'
-import { setStatus, statusOf, useUser } from '../store/likes'
+import { setStatus, statusOf, useUser, setSettings } from '../store/likes'
 import type { AppStatus, Program } from '../types'
 import { useDrawer } from '../store/drawer'
-import { daysUntil, toneFor, countdownLabel } from '../components/Countdown'
-import Reveal from '../components/Reveal'
+import { daysUntil, toneFor, countdownLabel, groupLabel, roundLabel, upcoming } from '../utils/countdown'
+import BoardTools from './BoardTools'
+import ProgramCard, { hasRequirement, requirementText } from '../components/ProgramCard'
+import {csv,download} from '../utils/export'
 
 const COLS: { key: AppStatus; name: string; dot: string }[] = [
   { key: 'pending', name: '待处理院校', dot: 'var(--ink-5)' },
@@ -30,95 +32,23 @@ interface CardItem {
   programs: Program[]
   days: number
   date: string | null
+  beforeDate?: boolean
   matsChecked: number
   matsTotal: number
   reqCount: number
 }
 
-function hasRequirement(p: Program): boolean {
-  const r = p.requirements
-  return Boolean(r.gpa || r.ielts || r.toefl || r.gre || r.gmat || r.language || r.academic)
-}
-
-function requirementSummary(p: Program): string {
-  const r = p.requirements
-  const parts: string[] = []
-  if (r.ielts) parts.push(`IELTS ${r.ielts}`)
-  if (r.toefl) parts.push(`TOEFL ${r.toefl}`)
-  if (r.gre) parts.push(r.gre)
-  if (r.gmat) parts.push(r.gmat)
-  if (r.gpa) parts.push(`GPA ${r.gpa}`)
-  if (r.language) parts.push(r.language)
-  return parts.join(' / ')
-}
-
-function download(filename: string, mime: string, content: string) {
-  const blob = new Blob([content], { type: mime })
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = filename
-  a.click()
-  URL.revokeObjectURL(url)
-}
-
-const STATUS_LABEL: Record<AppStatus, string> = {
-  pending: '待处理', submitted: '已投递', result: '出结果', offer: '收到 offer',
-}
-
-function exportCsv(items: CardItem[]) {
-  const esc = (v: string) => '"' + v.replace(/"/g, '""') + '"'
-  const rows = [
-    ['院校', '国家', '状态', '最近截止', '剩余天数', '项目数', '项目名', '要求摘要', '官方源'].join(','),
-    ...items.flatMap((it) =>
-      (it.programs.length ? it.programs : [null]).map((p) => [
-        esc(it.uniName),
-        esc(it.uniCountry),
-        STATUS_LABEL[it.status],
-        it.date || '',
-        Number.isNaN(it.days) ? '' : String(it.days),
-        String(it.programs.length),
-        p ? esc(p.program) : '',
-        p ? esc(requirementSummary(p)) : '',
-        p ? esc(p.sourceUrl || '') : '',
-      ].join(',')),
-    ),
-  ]
-  download('rankingselect-board.csv', 'text/csv;charset=utf-8', '\ufeff' + rows.join('\n'))
-}
-
-function icsDate(iso: string): string {
-  return iso.replace(/-/g, '')
-}
-
-function exportIcs(items: CardItem[]) {
-  const events: string[] = []
-  for (const it of items) {
-    for (const p of it.programs) {
-      for (const d of p.deadlines) {
-        if (!d.date) continue
-        events.push([
-          'BEGIN:VEVENT',
-          `UID:${p.id}-${d.date}@rankingselect`,
-          `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').split('.')[0]}Z`,
-          `DTSTART;VALUE=DATE:${icsDate(d.date)}`,
-          `SUMMARY:${it.uniName} · ${p.program} 申请截止`,
-          p.sourceUrl ? `URL:${p.sourceUrl}` : '',
-          'END:VEVENT',
-        ].filter(Boolean).join('\r\n'))
-      }
-    }
-  }
-  const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RankingSelect//Board//CN', ...events, 'END:VCALENDAR'].join('\r\n')
-  download('rankingselect-deadlines.ics', 'text/calendar;charset=utf-8', body)
-}
-
 export default function Me() {
-  const { unis, programsByUni, ready } = useData()
+  const { unis, programsByUni, byProgramId, ready, today } = useData()
   const user = useUser()
   const { open } = useDrawer()
   const [dragId, setDragId] = useState<string | null>(null)
   const [overCol, setOverCol] = useState<AppStatus | null>(null)
+  function handleDrop(key: AppStatus) {
+    if (dragId) setStatus(dragId,key)
+    setDragId(null)
+    setOverCol(null)
+  }
 
   const items = useMemo<CardItem[]>(() => {
     const out: CardItem[] = []
@@ -128,13 +58,13 @@ export default function Me() {
       const progs = programsByUni[uniId] || []
       const future = progs
         .flatMap((p) => p.deadlines.map((d) => ({ d, days: daysUntil(d.date) })))
-        .filter((x) => !Number.isNaN(x.days) && x.days >= 0)
+        .filter((x) => upcoming(x.d,x.days))
         .sort((a, b) => a.days - b.days)
       const near = future[0]
       let matsTotal = 0, matsChecked = 0
       for (const p of progs) {
         matsTotal += p.materials.length
-        matsChecked += (user.checklist[p.id] || []).length
+        matsChecked += p.materials.filter(m => user.checklist[p.id]?.includes(m)).length
       }
       out.push({
         uniId, uniName: u.name.en, uniCountry: u.country,
@@ -142,18 +72,21 @@ export default function Me() {
         programs: progs,
         days: near ? near.days : NaN,
         date: near ? near.d.date : null,
+        beforeDate: near?.d.beforeDate,
         matsChecked, matsTotal,
         reqCount: progs.filter(hasRequirement).length,
       })
     }
     return out
-  }, [user.likes, unis, programsByUni, user.checklist, user.status])
+  }, [user.likes, unis, programsByUni, user.checklist, user.status,today])
 
   const buckets = useMemo(() => {
     const m: Record<AppStatus, CardItem[]> = { pending: [], submitted: [], result: [], offer: [] }
     for (const it of items) m[it.status].push(it)
     for (const k of ORDER) {
+      if (user.settings.sortBy === 'added') continue
       m[k].sort((a, b) => {
+        if (user.settings.sortBy === 'name') return a.uniName.localeCompare(b.uniName)
         if (Number.isNaN(a.days) && Number.isNaN(b.days)) return a.uniName.localeCompare(b.uniName)
         if (Number.isNaN(a.days)) return 1
         if (Number.isNaN(b.days)) return -1
@@ -161,66 +94,59 @@ export default function Me() {
       })
     }
     return m
-  }, [items])
+  }, [items,user.settings.sortBy])
 
-  const likedCount = user.likes.length
-  const withDeadline = items.filter((i) => !Number.isNaN(i.days)).length
-  const materialsChecked = Object.values(user.checklist).reduce((a, arr) => a + arr.length, 0)
-  const offerCount = buckets.offer.length
-
-  function handleDrop(col: AppStatus) {
-    if (dragId) setStatus(dragId, col)
-    setDragId(null)
-    setOverCol(null)
+  const saved = user.savedPrograms.map(id => byProgramId[id]).filter(p => p && typeof p.id === 'string')
+  const active = [...new Map([...saved,...items.flatMap(x => x.programs)].map(p=>[p.id,p])).values()]
+  const likedCount = items.length
+  const materialsChecked = active.reduce((sum,p) => sum + p.materials.filter(m => user.checklist[p.id]?.includes(m)).length,0)
+  const materialsTotal = active.reduce((sum,p) => sum + p.materials.length,0)
+  const near = active.flatMap(p => p.deadlines.map(d => ({p,d,days:daysUntil(d.date)})))
+    .filter(x=>upcoming(x.d,x.days) && x.days <= 7).sort((a,b) => a.days-b.days)
+  const exportTable = () => {
+    const table = [['院校','国家和地区','进度','项目','申请人','轮次','截止日期','距所列日期天数','要求','材料','已完成材料','官方入口','提交限制']]
+    const row = (id: string, state: string, p?: Program) => {
+      for (const d of p?.deadlines.length ? p.deadlines : [null]) {
+        table.push([unis[id]?.name.en || id,unis[id]?.country || '',state,p?.program || '',d ? groupLabel(d) : '',d?.round || '',
+          d?.date || '',d ? String(daysUntil(d.date)) : '',p ? requirementText(p):'',p?.materials.join(' / ') || '',
+          p ? p.materials.filter(m=>user.checklist[p.id]?.includes(m)).join(' / ') : '',p?.sourceUrl || '',d?.beforeDate?'须在所列日期前提交':''])
+      }
+    }
+    const exported = new Set<string>()
+    for (const it of items) {
+      const label = COLS.find(c => c.key === it.status)!.name
+      if (!it.programs.length) row(it.uniId,label)
+      for (const p of it.programs) {row(it.uniId,label,p);exported.add(p.id)}
+    }
+    for (const p of saved) if (!exported.has(p.id)) row(p.universityId,'收藏项目',p)
+    download('rankingselect-board.csv','text/csv;charset=utf-8',csv(table))
   }
 
   return (
-    <div className="wrap">
-      <section className="me-intro">
-        <Reveal>
-          <div className="eyebrow" style={{ marginBottom: 24 }}>05 / Me · 我的申请看板</div>
-          <h1>
-            我的申请看板,<br />
-            <em>从待办到 offer。</em>
-          </h1>
-          <p>
-            收藏的院校会按申请进度分到四栏。每张卡片显示最近截止日期、材料清单进度和项目数量；
-            点击卡片可展开完整榜单、硕士项目和申请要求，拖拽即可移动状态。
-          </p>
-        </Reveal>
-
-        <Reveal delay={0.06}>
-          <div className="me-stats">
-            <div>
-              <span><Heart size={12} style={{ verticalAlign: '-1px', marginRight: 6 }} />收藏院校</span>
-              <b className="num">{likedCount}</b>
-            </div>
-            <div>
-              <span><CalendarClock size={12} style={{ verticalAlign: '-1px', marginRight: 6 }} />含截止日期</span>
-              <b className="num">{withDeadline}</b>
-            </div>
-            <div>
-              <span><CheckSquare size={12} style={{ verticalAlign: '-1px', marginRight: 6 }} />已勾材料</span>
-              <b className="num">{materialsChecked}</b>
-            </div>
-            <div>
-              <span><Bookmark size={12} style={{ verticalAlign: '-1px', marginRight: 6 }} />收到 offer</span>
-              <b className="num">{offerCount}</b>
-            </div>
-          </div>
-          {likedCount > 0 && (
-            <div style={{ display: 'flex', gap: 12, marginTop: 22, flexWrap: 'wrap' }}>
-              <button className="mbtn" data-cursor onClick={() => exportCsv(items)}>
-                <Download size={13} /> 导出看板 CSV
-              </button>
-              <button className="mbtn" data-cursor onClick={() => exportIcs(items)}>
-                <CalendarClock size={13} /> 导出截止日期日历 (.ics)
-              </button>
-            </div>
-          )}
-        </Reveal>
-      </section>
-
+    <div className="wrap page">
+      <div className="page-title"><h1>我的申请看板</h1><Link to="/compare">对比收藏</Link></div>
+      <div className="actions summary">
+        <Heart size={16}/> {likedCount} 所院校
+        <Bookmark size={16}/> {saved.length} 个项目
+        <CheckSquare size={16}/> 已备材料 {materialsChecked} / {materialsTotal}
+        <CalendarClock size={16}/> 7 天内截止 {near.length} 轮
+      </div>
+      <BoardTools programs={active} exportTable={exportTable}/>
+      {near.length > 0 && <details className="notice"><summary>未来 7 天的截止提醒 · {near.length} 轮</summary>
+        {near.map(({p,d},i) => <p key={i}><Link to={'/program/'+p.id}>{d.date} · {unis[p.universityId]?.name.en} · {p.program} · {roundLabel(d)}</Link></p>)}
+      </details>}
+      {user.savedPrograms.length > 0 && <section className="shortlist">
+        <div className="section-line"><h2>收藏的项目</h2><Link to="/compare?view=programs">对比项目</Link></div>
+        {saved.map(p => <details key={p.id}><summary>{p.program} · {unis[p.universityId]?.name.en} · 材料 {p.materials.filter(m=>user.checklist[p.id]?.includes(m)).length}/{p.materials.length}</summary>
+          <ProgramCard p={p}/></details>)}
+        {saved.length < user.savedPrograms.length && <p>部分收藏项目已不在当前周期，备份仍保留其 ID 和进度。</p>}
+      </section>}
+      <div className="section-line"><h2>院校进度</h2>
+        <select className="field" aria-label="看板排序" value={user.settings.sortBy}
+          onChange={e=>setSettings({sortBy:e.target.value as typeof user.settings.sortBy})}>
+          <option value="deadline">最近截止优先</option><option value="name">按院校名</option><option value="added">按收藏顺序</option>
+        </select>
+      </div>
       <section className="me-board">
         {ready && likedCount === 0 ? (
           <div className="empty">
@@ -245,13 +171,13 @@ export default function Me() {
                   className={`col-body${overCol === col.key ? ' drag-over' : ''}`}
                   onDragOver={(e) => { e.preventDefault(); setOverCol(col.key) }}
                   onDragLeave={(e) => {
-                    if (!e.currentTarget.contains(e.relatedTarget as Node)) setOverCol(null)
+                    if (!(e.relatedTarget instanceof Node) || !e.currentTarget.contains(e.relatedTarget)) setOverCol(null)
                   }}
                   onDrop={(e) => { e.preventDefault(); handleDrop(col.key) }}
                 >
                   {buckets[col.key].map((it) => {
                     const tone = toneFor(it.days)
-                    const prog0 = it.programs[0]
+                    const prog0 = it.programs.find(p=>p.deadlines.some(d=>d.date===it.date)) || it.programs[0]
                     const hasProg = it.programs.length > 0
                     const idx = ORDER.indexOf(it.status)
                     const next = idx < ORDER.length - 1 ? ORDER[idx + 1] : null
@@ -271,7 +197,7 @@ export default function Me() {
                       >
                         <div className="kcard-top">
                           <div className="kcard-uni">
-                            {it.uniName}
+                            <button className="link" onClick={e => { e.stopPropagation(); open(it.uniId) }}>{it.uniName}</button>
                             <small>{it.uniCountry}</small>
                           </div>
                           {hasProg && it.programs.some((p) => p.verified) && <span className="badge ok">已校对</span>}
@@ -282,8 +208,8 @@ export default function Me() {
                         </div>
 
                         <div className="kcard-foot">
-                          {it.date && <span className="num">{it.date}</span>}
-                          {!Number.isNaN(it.days) && <span className={`cd ${tone}`}>{countdownLabel(it.days)}</span>}
+                          {it.date && <span className="num">{it.date}{it.beforeDate && ' 前'}</span>}
+                          {!Number.isNaN(it.days) && <span className={`cd ${tone}`}>{countdownLabel(it.days,it.beforeDate)}</span>}
                         </div>
 
                         <div className="kcard-mats">
@@ -293,7 +219,7 @@ export default function Me() {
 
                         <div className="kcard-status" onClick={(ev) => ev.stopPropagation()}>
                           <select
-                            className="field status-sel"
+                            className="field status-sel" aria-label={it.uniName + " 进度"}
                             value={it.status}
                             data-cursor
                             onChange={(e) => setStatus(it.uniId, e.target.value as AppStatus)}

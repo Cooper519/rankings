@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-08-28T08:15:49.027236+00:00",
-  "status": "extracted",
+  "captured_at": "2026-12-26T02:32:42+00:00",
+  "status": "needs_review",
   "pages": [
     {
       "url": "https://liu.se/en/education/program/6maer",
@@ -55,7 +55,140 @@
       "content_hash": "sha256:93418ac178a27d37b926e475853ee06e2185ccf852699a3249c4e8b23778c988",
       "retrieved_at": "2026-08-28T08:15:13.839972+00:00",
       "text_snippet": "Supporting documentation - Linköping University To content Svenska Search Search on liu.se Menu Education Research Collaboration Home About LiU News Work at LiU Contact Svenska Education Why LiU Essentials Student life Admitted After graduation Contact Research Public disputations Doctoral studies Research infrastructures Research conditions Publications Collaboration International collaboration ECIU Network Alumni Support LiU About LiU Organisation Vision and strategy Always an innovator Enviro"
+    },
+    {
+      "source_id": "src_27_n12_selang",
+      "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "requested_url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "English language requirements",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:14:50+00:00",
+      "content_hash": "sha256:9b4670f75939c6d0087a6caabbc6d892ab4d98ee5998acaf55b55fc7c8bd581d",
+      "raw_file": "27fall/src_27_n12_selang.html.gz",
+      "anchor": "",
+      "locator": "English 6 / English Level 2",
+      "markers": {
+        "language.ielts": [
+          "For English 6/English Level 2*: an overall score of 6.5 and no section below 5.5"
+        ],
+        "language.toefl": [
+          "For English 6/English Level 2*: Total score of 4.5 (scale 1-6) with no section less than 4",
+          "For English 6/English Level 2*: Score of 20 (scale 0-30) in written test, total score of 90",
+          "For test results 21 January 2026 and later"
+        ]
+      },
+      "text_snippet": "For English 6/English Level 2*: an overall score of 6.5 and no section below 5.5 · For English 6/English Level 2*: Total score of 4.5 (scale 1-6) with no section less than 4"
+    },
+    {
+      "source_id": "src_27_n12_sedates",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates",
+      "requested_url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Autumn semester dates",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:20:15+00:00",
+      "content_hash": "sha256:63dd7dbaf96c0b99295c9fdeb3e55ea633621f33ff302f56732bc95ff9ab9b38",
+      "raw_file": "27fall/src_27_n12_sedates.html.gz",
+      "anchor": "First admissions round",
+      "locator": "Autumn semester dates",
+      "markers": {
+        "opening": [
+          "16 October 2026 Application round opens"
+        ],
+        "closing": [
+          "15 January 2027 Application deadline"
+        ],
+        "documents": [
+          "1 February Supporting documentation deadline"
+        ]
+      },
+      "text_snippet": "16 October 2026 Application round opens · 15 January 2027 Application deadline · 1 February Supporting documentation deadline"
+    },
+    {
+      "source_id": "src_27_n12_ldocs",
+      "url": "https://liu.se/en/article/documenting-your-eligibility-for-studies",
+      "requested_url": "https://liu.se/en/article/documenting-your-eligibility-for-studies",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Supporting documentation - Linköping University",
+      "class": "official_admission",
+      "retrieved_at": "2026-12-26T01:18:26+00:00",
+      "content_hash": "sha256:38f39f5224610cd82d6adac4bbff309a000418bc750df42dff14304f26d2f432",
+      "raw_file": "27fall/src_27_n12_ldocs.html.gz",
+      "anchor": "",
+      "locator": "Supporting documentation - Linköping University",
+      "markers": {
+        "materials": [
+          "Certificates and diplomas",
+          "Transcripts of completed courses and grades",
+          "proof of English language skills",
+          "Supporting documents for specific entry requirements",
+          "Copy of passport"
+        ]
+      },
+      "text_snippet": "Certificates and diplomas"
+    },
+    {
+      "source_id": "src_27_n12_lfees",
+      "url": "https://liu.se/en/article/application-and-tuition-fees",
+      "requested_url": "https://liu.se/en/article/application-and-tuition-fees",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "What does it cost to study at LiU? - Linköping University",
+      "class": "official_fee",
+      "retrieved_at": "2026-12-26T01:18:24+00:00",
+      "content_hash": "sha256:ffd5241ab60ed91dd63f55356cf0a30d706948af200cc29b9393a3f8c4d2e8ca",
+      "raw_file": "27fall/src_27_n12_lfees.html.gz",
+      "anchor": "",
+      "locator": "What does it cost to study at LiU? - Linköping University",
+      "markers": {
+        "application_fee": [
+          "An application fee of SEK 900"
+        ],
+        "payment": [
+          "The tuition fee is paid in semester instalments"
+        ]
+      },
+      "text_snippet": "An application fee of SEK 900 · The tuition fee is paid in semester instalments"
+    },
+    {
+      "source_id": "src_27_n12_lold",
+      "url": "https://liu.se/en/education/program/6maer",
+      "requested_url": "https://liu.se/en/education/program/6maer",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Aeronautical Engineering, Master's Programme, 120 credits - Linköping University",
+      "class": "concrete_program",
+      "retrieved_at": "2026-12-26T02:32:42+00:00",
+      "content_hash": "sha256:b81415359414439c696476956a581bd3021feaa9e355167215e4d151c24f01d2",
+      "raw_file": "27fall/src_27_n12_lold.html.gz",
+      "anchor": "Autumn 2027 / Full-time / Linköping",
+      "locator": "Aeronautical Engineering, Master's Programme, 120 credits - Linköping University",
+      "markers": {
+        "application_period": [
+          "Application period: 16 Oct - 15 Jan"
+        ],
+        "language": [
+          "Engelska 6 or Engelska nivå 2"
+        ],
+        "tuition": [
+          "Tuition fees SEK 332000"
+        ],
+        "academic": [
+          "30 ECTS credits in mathematics"
+        ]
+      },
+      "text_snippet": "Application period: 16 Oct - 15 Jan · Engelska 6 or Engelska nivå 2 · Tuition fees SEK 332000 · 30 ECTS credits in mathematics"
     }
   ],
-  "issues": []
+  "issues": [],
+  "schema_version": 1,
+  "cycle_id": "27fall",
+  "university_id": "u_linköping_university",
+  "project_ids": [
+    "u_linköping_university_main_aeronautical_engineering_master_s_programme_120_credits"
+  ]
 }

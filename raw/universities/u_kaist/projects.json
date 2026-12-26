@@ -16,22 +16,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_comp_sci_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · School of Computing，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_comp_sci_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · School of Computing，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -46,17 +75,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · School of Computing。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。强烈建议提前联系导师，导师已确定时应在申请中填写姓名。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_comp_sci_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · School of Computing；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -79,22 +132,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_ee_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Electrical Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_ee_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Electrical Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -109,17 +191,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Electrical Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。强烈建议提前联系导师，导师已确定时应在申请中填写姓名。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_ee_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Electrical Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -142,22 +248,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_mech_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Mechanical Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_mech_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Mechanical Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -172,17 +307,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Mechanical Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_mech_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Mechanical Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -205,22 +364,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_chem_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Chemical and Biomolecular Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_chem_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Chemical and Biomolecular Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -235,17 +423,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Chemical and Biomolecular Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_chem_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Chemical and Biomolecular Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -259,7 +471,7 @@
     "name": "MSc Biological Sciences",
     "degree": "MSc",
     "department": "Department of Biological Sciences",
-    "official_url": "https://www.kaist.ac.kr/en/",
+    "official_url": "https://admission.kaist.ac.kr/intl-graduate/Discover/ExplorePrograms",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -272,10 +484,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kaist_main_mse_bio_27fall_unknown"
           }
         ],
         "requirements": {
@@ -303,8 +516,9 @@
             "source_id": "src_2af5d34812d2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "needs_review",
+          "notes": "2027 秋季国际生学位表中，生物科学仅列硕博连读和博士，未开放独立硕士申请。院系可将连读申请人改录为硕士，不据此套用硕士申请日期。"
         },
         "fees": [],
         "source_id": "src_2af5d34812d2",
@@ -322,7 +536,7 @@
     "name": "MSc Chemistry",
     "degree": "MSc",
     "department": "Department of Chemistry",
-    "official_url": "https://www.kaist.ac.kr/en/",
+    "official_url": "https://admission.kaist.ac.kr/intl-graduate/Discover/ExplorePrograms",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -335,10 +549,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kaist_main_mse_chem_sci_27fall_unknown"
           }
         ],
         "requirements": {
@@ -366,8 +581,9 @@
             "source_id": "src_2af5d34812d2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "needs_review",
+          "notes": "2027 秋季国际生学位表中，化学仅列硕博连读和博士，未开放独立硕士申请。院系可将连读申请人改录为硕士，不据此套用硕士申请日期。"
         },
         "fees": [],
         "source_id": "src_2af5d34812d2",
@@ -385,7 +601,7 @@
     "name": "MSc Physics",
     "degree": "MSc",
     "department": "Department of Physics",
-    "official_url": "https://www.kaist.ac.kr/en/",
+    "official_url": "https://admission.kaist.ac.kr/intl-graduate/Discover/ExplorePrograms",
     "admission_cycles": [
       {
         "cycle_id": "27fall",
@@ -398,10 +614,11 @@
             "date_type": "unknown",
             "date": null,
             "date_end": null,
-            "applicant_group": null,
+            "applicant_group": "unknown",
             "round": null,
             "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "verification_status": "needs_review",
+            "timeline_id": "u_kaist_main_mse_phys_27fall_unknown"
           }
         ],
         "requirements": {
@@ -429,8 +646,9 @@
             "source_id": "src_2af5d34812d2",
             "verification_status": "needs_review"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "needs_review",
+          "notes": "2027 秋季国际生学位表中，物理仅列硕博连读和博士，未开放独立硕士申请。院系可将连读申请人改录为硕士，不据此套用硕士申请日期。"
         },
         "fees": [],
         "source_id": "src_2af5d34812d2",
@@ -457,22 +675,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_math_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Mathematical Sciences，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_math_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Mathematical Sciences，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -487,17 +734,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Mathematical Sciences。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_math_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Mathematical Sciences；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -520,22 +791,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_materials_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Materials Science & Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_materials_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Materials Science & Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -550,17 +850,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Materials Science & Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_materials_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Materials Science & Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -583,22 +907,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_civil_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Civil and Environmental Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_civil_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Civil and Environmental Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -613,17 +966,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Civil and Environmental Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_civil_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Civil and Environmental Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -646,22 +1023,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_aero_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Aerospace Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_aero_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Aerospace Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -676,17 +1082,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Aerospace Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_aero_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Aerospace Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -709,22 +1139,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_bme_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Bio and Brain Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_bme_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Bio and Brain Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -739,17 +1198,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Bio and Brain Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_bme_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Bio and Brain Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -772,22 +1255,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_industrial_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Industrial Design，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_industrial_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Industrial Design，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -802,17 +1314,42 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Industrial Design。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_industrial_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Industrial Design；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）",
+          "展示既往项目的数字作品集"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -835,22 +1372,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mse_design_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Industrial & Systems Engineering，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mse_design_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Industrial & Systems Engineering，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -865,17 +1431,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Industrial & Systems Engineering。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mse_design_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Industrial & Systems Engineering；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -961,22 +1551,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_msd_ai_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Kim Jaechul Graduate School of Artificial Intelligence，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_msd_ai_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · Kim Jaechul Graduate School of Artificial Intelligence，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -991,17 +1610,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · Kim Jaechul Graduate School of Artificial Intelligence。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_msd_ai_27fall_tuition",
+            "type": "tuition",
+            "amount": "9559000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · Kim Jaechul Graduate School of Artificial Intelligence；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
@@ -1024,22 +1667,51 @@
         "status": "current",
         "timelines": [
           {
-            "event": "application_deadline",
-            "date_type": "unknown",
-            "date": null,
+            "timeline_id": "u_kaist_main_mba_27fall_application_open",
+            "event": "application_open",
+            "date_type": "exact",
+            "date": "2027-01-07",
             "date_end": null,
-            "applicant_group": null,
-            "round": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · KAIST MBA，10:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          },
+          {
+            "timeline_id": "u_kaist_main_mba_27fall_application_deadline",
+            "event": "application_deadline",
+            "date_type": "exact",
+            "date": "2027-02-05",
+            "date_end": null,
+            "applicant_group": "international",
+            "round": "国际研究生秋季招生 · KAIST MBA，17:00",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           }
         ],
         "requirements": {
           "language": {
             "status": "required",
-            "tests": [],
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "tests": [
+              {
+                "name": "IELTS Academic",
+                "min_score": "6.5"
+              },
+              {
+                "name": "TOEFL iBT",
+                "min_score": "83（2026-01-21 前考试）或 4.5（此日起考试）"
+              },
+              {
+                "name": "TOEIC 听读",
+                "min_score": "720"
+              },
+              {
+                "name": "TEPS",
+                "min_score": "326"
+              }
+            ],
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
           "gre": {
             "status": "unknown",
@@ -1054,17 +1726,41 @@
             "verification_status": "needs_review"
           },
           "academic": {
-            "status": "unknown",
-            "description": null,
-            "source_id": "src_2af5d34812d2",
-            "verification_status": "needs_review"
+            "status": "required",
+            "description": "2027 年 8 月底前取得认可院校学士或以上学位，须相当于韩国四年制学士。申请人不得持韩国国籍；韩裔另须父母均无韩国国籍，或从小学到高中全程在韩国境外就读。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
           },
-          "source_id": "src_2af5d34812d2",
-          "verification_status": "needs_review"
+          "source_id": "src_27_kaist_guide",
+          "verification_status": "extracted",
+          "notes": "国际研究生秋季招生 · KAIST MBA。须全日制学习。英语考试任选一项，考试日期不早于 2025-02-05，截止前须可查成绩。符合简章所列国籍与学历、英语授课或 KAIST 毕业条件可申请豁免。申请费 80 美元，符合条件可申请减免。"
         },
-        "fees": [],
-        "source_id": "src_2af5d34812d2",
-        "verification_status": "needs_review"
+        "fees": [
+          {
+            "fee_id": "u_kaist_main_mba_27fall_tuition",
+            "type": "tuition",
+            "amount": "14000000",
+            "currency": "KRW",
+            "period": "per_semester",
+            "applicant_group": "international",
+            "condition": "国际研究生秋季招生 · KAIST MBA；2027 年标准，未扣除奖学金。",
+            "source_id": "src_27_kaist_guide",
+            "verification_status": "extracted"
+          }
+        ],
+        "source_id": "src_27_kaist_guide",
+        "verification_status": "extracted",
+        "materials": [
+          "在线申请表、简答题及学习目的陈述（不超过 5,000 字节）",
+          "本人和父母国籍证明（遮挡护照号码）、亲属关系证明；如适用，附退出韩国国籍等证明",
+          "学士及更高学位证明和各就读院校正式成绩单的认证件，应届生按指南提交预计毕业材料",
+          "英语成绩或豁免依据",
+          "个人简历（PDF）",
+          "机构资助证明（如适用）",
+          "推荐信（选交，强烈建议，最多两封，由推荐人在线提交）"
+        ],
+        "material_source_id": "src_27_kaist_guide",
+        "material_verification_status": "extracted"
       }
     ],
     "status": "active",
